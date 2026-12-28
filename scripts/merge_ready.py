@@ -42,11 +42,14 @@ def review_of(sha):
 
 
 def main_state(checks):
-    """'ok', 'running', 'failed' or 'missing', from the checks of main's head."""
-    if any(checks.get(c, "missing") == "missing" for c in CHECKS):
-        return "missing" if not checks else "running"
-    values = [checks[c] for c in CHECKS]
-    return "running" if None in values else "ok" if all(v == "success" for v in values) else "failed"
+    """'ok', 'running', 'failed' or 'missing', from the checks of main's head. The jobs of other workflows, such as
+    the one that runs this script, are checks of that commit too; they say nothing about CI."""
+    found = [checks[c] for c in CHECKS if c in checks]
+    if not found:
+        return "missing"
+    if len(found) < len(CHECKS) or None in found:
+        return "running"
+    return "ok" if all(v == "success" for v in found) else "failed"
 
 
 def ready(pr, checks, review):

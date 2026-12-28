@@ -296,6 +296,8 @@ class Merge(unittest.TestCase):
     def test_main_state(self):
         self.assertEqual(merge_ready.main_state(self.ok), "ok")
         self.assertEqual(merge_ready.main_state({}), "missing")
+        self.assertEqual(merge_ready.main_state({"maintenance": None, "dashboard": "success"}), "missing", "CI never started")
+        self.assertEqual(merge_ready.main_state({"quick": "failure", "build": "skipped"}), "failed")
         self.assertEqual(merge_ready.main_state({"quick": "success"}), "running")
         self.assertEqual(merge_ready.main_state({**self.ok, "build": None}), "running")
         self.assertEqual(merge_ready.main_state({**self.ok, "build": "failure"}), "failed")
