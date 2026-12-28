@@ -5,7 +5,9 @@
 
 Partly adapted from AnabLab/section-conjecture (Apache-2.0).
 """
+import contextlib
 import datetime as dt
+import io
 import json
 import os
 import re
@@ -137,6 +139,8 @@ class Review(Trusting):
         ok = {"state": "APPROVED", "user": {"login": "owner"}, "submitted_at": at(1), "html_url": "u", "commit_id": HEAD}
         self.assertEqual(self.gate(["scripts/check.sh"], reviews=[ok])[0], "success")
         self.assertEqual(self.gate(["scripts/check.sh"], author="owner")[0], "success", "a maintainer's upkeep")
+        self.assertNotIn("by hand", self.gate(["scripts/check.sh"], author="owner")[1])
+        self.assertIn("by hand", self.gate([".github/workflows/ci.yml"], author="owner")[1])
         self.assertEqual(self.gate(["Functoriality/Main.lean"], author="owner")[0], "pending", "Lean needs a review")
 
     def test_review_queue(self):
@@ -288,10 +292,46 @@ class Merge(unittest.TestCase):
                         ({**pr, "mergeable": False}, self.ok, "success"), ({**pr, "mergeable": None}, self.ok, "success")):
             self.assertIsNotNone(merge_ready.ready(p, c, r))
 
-    def test_choose(self):
-        self.assertEqual(merge_ready.choose([(1, False), (2, True), (3, True)]), [2, 3])
-        self.assertEqual(merge_ready.choose([(1, False), (4, False)]), [1])
-        self.assertEqual(merge_ready.choose([]), [])
+    def test_merge_next(self):
+        def merged(candidates, *refused):
+            return merge_ready.merge_next(candidates, lambda n: n not in refused)
+        self.assertEqual(merged([(1, False), (2, True), (3, True)]), [2, 3])
+        self.assertEqual(merged([(1, False), (4, False)]), [1])
+        self.assertEqual(merged([(1, False), (4, False), (5, False)], 1), [4], "the next one gets its turn")
+        self.assertEqual(merged([(1, False), (2, True)], 2), [1])
+        self.assertEqual(len(merged([(n, True) for n in range(9)], 0)), merge_ready.BATCH)
+        self.assertEqual(merged([]), [])
+
+    def run_main(self, *argv):
+        """Three ready pull requests: 1 changes a workflow, GitHub refuses 2, 3 is fine. Returns the calls of gh."""
+        calls = []
+
+        def gh(*args, stdin=None):
+            calls.append(args)
+            if args[:2] == ("pr", "merge") and args[2] == "2":
+                raise RuntimeError("refused")
+            if args[0] != "api":
+                return "[]"
+            if "/check-runs" in args[1]:
+                return json.dumps({"check_runs": [{"id": 1, "name": c, "conclusion": "success", "app": {"slug": "github-actions"}}
+                                                  for c in merge_ready.CHECKS]})
+            if args[1].endswith("/status"):
+                return json.dumps({"statuses": [{"context": "review", "state": "success", "creator": {"login": "github-actions[bot]"}}]})
+            return json.dumps({"draft": False, "mergeable": True}) if "/pulls/" in args[1] else HEAD
+        pulls = [{"number": n, "draft": False, "head": {"sha": f"{n}" * 40}} for n in (1, 2, 3)]
+        files = {1: {".github/workflows/ci.yml"}, 2: {"README.md"}, 3: {"README.md"}}
+        with mock.patch.multiple(merge_ready, gh=gh, lines=lambda path: pulls, changed_files=files.get), \
+                contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()):
+            merge_ready.main(list(argv))
+        return [c[2] for c in calls if c[:2] == ("pr", "merge")], ("workflow", "run") in [c[:2] for c in calls], out.getvalue()
+
+    def test_main(self):
+        tried, started, out = self.run_main()
+        self.assertEqual((tried, started), (["2", "3"], True), "a refused pull request must not block the others")
+        self.assertIn("#1: ready, but a maintainer has to merge it by hand", out)
+        tried, started, out = self.run_main("--dry-run")
+        self.assertEqual((tried, started), ([], False))
+        self.assertIn("would merge #2", out)
 
     def test_review_must_come_from_the_bot(self):
         status = {"context": "review", "state": "success", "creator": {"login": "eve"}}

@@ -60,6 +60,11 @@ def upkeep(author, files):
     return bool(files) and author.lower() in owners() and not any(f.endswith(".lean") for f in files)
 
 
+def by_hand(files):
+    """Does a maintainer have to merge this by hand? The token of a workflow may not change workflows."""
+    return any(f.startswith(".github/workflows/") for f in files)
+
+
 def change(diff):
     """What a diff changes, without what a merge of main can shift: line numbers, blob names, and the
     import lines around a change. Two commits with the same `change` need one review."""
@@ -163,13 +168,14 @@ def gate(number):
         if who and author.lower() not in who and not who & own:
             first = "needs" if by["approve"] else "awaiting a review, then"
             return pr, "pending", f"{first} a code owner's approval ({f})", pr["html_url"]
+    note = "; a maintainer has to merge it by hand" if by_hand(files) else ""
     if by["approve"]:
-        return pr, "success", f"approved by {', '.join(u for u, _ in by['approve'])}", by["approve"][0][1]
+        return pr, "success", f"approved by {', '.join(u for u, _ in by['approve'])}{note}", by["approve"][0][1]
     url = proof_only(head, author, files, rules)
     if url:
         return pr, "success", "no review needed: CI verified that it only adds proved results", url
     if upkeep(author, files):
-        return pr, "success", "no review needed: a maintainer's change without Lean files", pr["html_url"]
+        return pr, "success", f"no review needed: a maintainer's change without Lean files{note}", pr["html_url"]
     return pr, "pending", "awaiting a review (see REVIEWING.md)", pr["html_url"]
 
 
