@@ -69,6 +69,6 @@ status: done            (optional, when it is finished)
 ---
 ```
 
-Links in a task start at the root of the repository, because the text also appears in an issue.
+The text also appears in the issue. Write links as usual, relative to the task's file: the issue gets full links.
 
 **`notes/`**: what contributors found out: comparisons, plans, checked sources. Notes merge without a review.

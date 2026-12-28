@@ -258,8 +258,8 @@ class Roadmap:
             if t["status"] == "open" and "**Done when**" not in t["body"]:
                 P(f, "say when the task is done, in a paragraph that starts with **Done when**")
             for link in re.findall(r"\]\(([^)\s]+)\)", t["body"]):
-                if not re.match(r"https?://", link) and not os.path.exists(os.path.join(self.root, link)):
-                    P(f, f"the link {link} leads nowhere (links start at the root of the repository)")
+                if not re.match(r"https?://", link) and not os.path.exists(os.path.join(self.root, os.path.dirname(f), link)):
+                    P(f, f"the link {link} leads nowhere")
         c = self.cycle({i: t["needs"] for i, t in self.tasks.items()})
         if c:
             P("roadmap/tasks", "tasks need each other in a circle: " + " → ".join(c))

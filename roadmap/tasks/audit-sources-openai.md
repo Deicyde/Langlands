@@ -9,6 +9,6 @@ sources: 157, 158, 159
 ---
 The paper cites three preprints of 2026 from the repository openai/math at one fixed commit (sources 157, 158 and 159). They prove versions of the geometric Langlands equivalence in positive characteristic that the paper extends.
 
-Read them next to the theorems that use them. Confirm or correct the entries in [sources.json](roadmap/sources.json), mark each with `"checked": "your login, date"`, note the hypotheses on the characteristic, and find out whether any of these results has been formalized.
+Read them next to the theorems that use them. Confirm or correct the entries in [sources.json](../sources.json), mark each with `"checked": "your login, date"`, note the hypotheses on the characteristic, and find out whether any of these results has been formalized.
 
 **Done when** the entries are confirmed or corrected, with a summary in `roadmap/notes/source-157-159.md`.
