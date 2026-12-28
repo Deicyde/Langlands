@@ -5,6 +5,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 module
 
 public import Functoriality.Automorphic.Admissible
+public import Functoriality.Group.QuasiSplit
 public import Functoriality.Ramification
 public import Functoriality.Statement
 
@@ -31,6 +32,29 @@ variable {k F : Type} [Field k] [Field F] [Algebra k F] [IsGlobalFunctionField k
   [AddCommGroup X] [AddCommGroup Y] [AddCommGroup X'] [AddCommGroup Y']
   {D : AbsoluteRootData G ι X Y} {D' : AbsoluteRootData H ι' X' Y'} {Gd : DualGroup D} {Hd : DualGroup D'}
   {V : Type} [AddCommGroup V] [Module ℂ V] {π : Representation ℂ (Points G (Adele k F)) V}
+
+/-- Inertia acts trivially on the based root datum at all but finitely many places, because the Galois group acts through
+a finite quotient. -/
+theorem finite_setOf_not_galoisAction_eq_one (D : AbsoluteRootData G ι X Y) :
+    {v : Place k F | ¬ ∀ w : WeilGroup k F, IsInertiaElement v w →
+      D.galoisAction (WeilGroup.toGalois k F w) = 1}.Finite := by
+  refine (Filter.eventually_cofinite.1 (eventually_mem_fixingSubgroup (k := k)
+    D.splittingField.toIntermediateField)).subset fun v hv h ↦ hv fun w hw ↦ ?_
+  have : D.restrictSplittingField (WeilGroup.toGalois k F w) = 1 :=
+    AlgEquiv.ext fun a ↦ Subtype.ext ((D.coe_restrictSplittingField_apply _ a).trans (h w hw a))
+  rw [← D.splittingAction_restrictSplittingField, this, map_one]
+
+/-- A connected reductive group with a Borel subgroup over the global function field `F` is unramified at all but
+finitely many places. -/
+theorem finite_setOf_not_isUnramifiedAt_of_isBorelOver (D : AbsoluteRootData G ι X Y) {B : HopfIdeal F G.obj}
+    (hB : B.IsBorelOver F G.obj) : {v : Place k F | ¬ IsUnramifiedAt D v}.Finite :=
+  (finite_setOf_not_galoisAction_eq_one (k := k) D).subset fun v hv h ↦ hv ⟨⟨_, hB.baseChange v.Completion⟩, h⟩
+
+/-- A group with a pinned form is unramified at all but finitely many places. -/
+theorem PinnedForm.finite_setOf_not_isUnramifiedAt (P : PinnedForm k G) (D : AbsoluteRootData G ι X Y) :
+    {v : Place k F | ¬ IsUnramifiedAt D v}.Finite :=
+  have ⟨_, hB⟩ := P.exists_isBorelOver
+  finite_setOf_not_isUnramifiedAt_of_isBorelOver D hB
 
 /-- A connected reductive group over a global function field is unramified at all but finitely many places.
 
