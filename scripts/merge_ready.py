@@ -105,16 +105,20 @@ def main(argv):
         return 0
     if not dry:
         close_broken()
-    candidates, heads = [], {}
+    candidates, heads, status = [], {}, 0
     for p in sorted(lines(f"repos/{REPO}/pulls?state=open&base=main&per_page=100"), key=lambda p: p["number"]):
         if p["draft"]:
             continue
         head = p["head"]["sha"]
-        checks = checks_of(head)
-        pr = json.loads(gh("api", f"repos/{REPO}/pulls/{p['number']}"))
-        why = ready(pr, checks, review_of(head))
-        if not why and by_hand(changed_files(p["number"])):
-            why = "ready, but a maintainer has to merge it by hand, because it changes a workflow"
+        try:
+            checks = checks_of(head)
+            why = ready(json.loads(gh("api", f"repos/{REPO}/pulls/{p['number']}")), checks, review_of(head))
+            if not why and by_hand(changed_files(p["number"])):
+                why = "ready, but a maintainer has to merge it by hand, because it changes a workflow"
+        except RuntimeError as e:  # keep going for the others
+            print(f"#{p['number']}: {e}", file=sys.stderr)
+            status = 1
+            continue
         print(f"#{p['number']}: {why or 'ready'}")
         if not why:
             candidates.append((p["number"], checks.get("proof-only") == "success"))
@@ -132,7 +136,7 @@ def main(argv):
 
     if merge_next(candidates, merge) and not dry:
         start_ci()
-    return 0
+    return status
 
 
 if __name__ == "__main__":

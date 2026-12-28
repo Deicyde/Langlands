@@ -13,6 +13,7 @@ Adapted from AnabLab/section-conjecture (Apache-2.0).
 import datetime as dt
 import json
 import re
+import sys
 
 import claim
 import contributors
@@ -59,29 +60,43 @@ def unclaimed(prs, tasks, trusted, when):
     return sorted(out.items())
 
 
+def lapse(issue, prs, when):
+    """Release the claims on an issue that lapsed."""
+    n = issue["number"]
+    for login in claim.holders(issue):
+        def claimed_at():
+            since = claim.held_since(claim.events_of(n), login)
+            return time_of(since["created_at"]) if since else when
+        why = stale(n, login, claimed_at, prs, when)
+        if why:
+            claim.drop(n, login)
+            gh("issue", "comment", str(n), "--repo", REPO, "--body",
+               f"Claim by {login} released automatically: {why}. Anyone may `/claim` it now.")
+            print(f"released #{n} from {login}")
+
+
 def main():
-    when = now()
+    when, status = now(), 0
     prs = json.loads(gh("pr", "list", "--repo", REPO, "--state", "open", "--base", "main", "--limit", "1000",
                         "--json", "number,title,body,isDraft,updatedAt,author"))
     for n, login in unclaimed(prs, claim.open_tasks(), contributors.is_trusted, when):
-        claim.ensure_label(login)
-        claim.hold(n, login)
-        print(f"#{n} claimed for {login}: an open pull request closes it")
+        try:
+            claim.ensure_label(login)
+            claim.hold(n, login)
+            print(f"#{n} claimed for {login}: an open pull request closes it")
+        except RuntimeError as e:  # keep going for the others
+            print(f"#{n}: {e}", file=sys.stderr)
+            status = 1
     issues = json.loads(gh("issue", "list", "--repo", REPO, "--label", "claimed", "--state", "open",
                            "--limit", "1000", "--json", "number,assignees,labels"))
     for issue in issues:
-        n = issue["number"]
-        for login in claim.holders(issue):
-            def claimed_at():
-                since = claim.held_since(claim.events_of(n), login)
-                return time_of(since["created_at"]) if since else when
-            why = stale(n, login, claimed_at, prs, when)
-            if why:
-                claim.drop(n, login)
-                gh("issue", "comment", str(n), "--repo", REPO, "--body",
-                   f"Claim by {login} released automatically: {why}. Anyone may `/claim` it now.")
-                print(f"released #{n} from {login}")
+        try:
+            lapse(issue, prs, when)
+        except RuntimeError as e:
+            print(f"#{issue['number']}: {e}", file=sys.stderr)
+            status = 1
+    return status
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -226,6 +226,22 @@ class Claims(Trusting):
         self.assertEqual(stale_claims.unclaimed(prs, self.issues, contributors.is_trusted, when), [(1, "bob")])
 
 
+    def test_one_failure_does_not_stop_the_rest(self):
+        issues = [{"number": n, "labels": [{"name": "by:ann"}], "assignees": []} for n in (1, 2)]
+        dropped = []
+
+        def drop(n, login):
+            if n == 1:
+                raise RuntimeError("GitHub is down")
+            dropped.append((n, login))
+        since = {"created_at": "2020-01-01T00:00:00Z"}
+        with mock.patch.object(stale_claims, "gh", lambda *a: "[]" if a[0] == "pr" else json.dumps(issues)), \
+                mock.patch.multiple(claim, drop=drop, open_tasks=dict, events_of=lambda n: [], held_since=lambda e, l: since), \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(stale_claims.main(), 1, "the run is marked as failed")
+        self.assertEqual(dropped, [(2, "ann")])
+
+
 class Sync(unittest.TestCase):
     def setUp(self):
         self.R = roadmap.load()
@@ -303,7 +319,8 @@ class Merge(unittest.TestCase):
         self.assertEqual(merged([]), [])
 
     def run_main(self, *argv):
-        """Three ready pull requests: 1 changes a workflow, GitHub refuses 2, 3 is fine. Returns the calls of gh."""
+        """Pull request 1 changes a workflow, GitHub refuses 2, 3 is fine, and 4 can't be read. Returns the tried
+        merges, whether CI was started, and the output."""
         calls = []
 
         def gh(*args, stdin=None):
@@ -312,13 +329,15 @@ class Merge(unittest.TestCase):
                 raise RuntimeError("refused")
             if args[0] != "api":
                 return "[]"
+            if args[1].endswith("/pulls/4"):
+                raise RuntimeError("GitHub is down")
             if "/check-runs" in args[1]:
                 return json.dumps({"check_runs": [{"id": 1, "name": c, "conclusion": "success", "app": {"slug": "github-actions"}}
                                                   for c in merge_ready.CHECKS]})
             if args[1].endswith("/status"):
                 return json.dumps({"statuses": [{"context": "review", "state": "success", "creator": {"login": "github-actions[bot]"}}]})
             return json.dumps({"draft": False, "mergeable": True}) if "/pulls/" in args[1] else HEAD
-        pulls = [{"number": n, "draft": False, "head": {"sha": f"{n}" * 40}} for n in (1, 2, 3)]
+        pulls = [{"number": n, "draft": False, "head": {"sha": f"{n}" * 40}} for n in (1, 2, 4, 3)]
         files = {1: {".github/workflows/ci.yml"}, 2: {"README.md"}, 3: {"README.md"}}
         with mock.patch.multiple(merge_ready, gh=gh, lines=lambda path: pulls, changed_files=files.get), \
                 contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()):
