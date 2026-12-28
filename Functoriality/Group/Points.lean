@@ -128,22 +128,45 @@ theorem commute_ofLocal {v : Place k F} {y : Points G (Adele k F)} (hy : toLocal
 theorem continuous_toLocal (v : Place k F) : Continuous (toLocal G v) :=
   AlgHom.continuous_mapValue (Adele.continuous_eval v)
 
+open Classical in
+/-- The coordinate `a` of the point supported at `v` is the constant `ε(a)`, changed by `a(x) - ε(a)` at the place
+`v`. -/
+theorem ofLocal_ofConv_apply (v : Place k F) (x : Points G v.Completion) (a : G.obj) :
+    (ofLocal G v x).ofConv a =
+      algebraMap F (Adele k F) (Coalgebra.counit (R := F) a) + RestrictedProduct.single _ v
+        (x.ofConv a - algebraMap F v.Completion (Coalgebra.counit (R := F) a)) := by
+  refine RestrictedProduct.ext _ _ fun w ↦ ?_
+  rw [← toLocal_ofConv_apply, toLocal_ofLocal]
+  rcases eq_or_ne w v with rfl | hw
+  · simp
+  · simp [Pi.mulSingle_eq_of_ne hw, Pi.single_eq_of_ne hw, AlgHom.convOne_apply]
+
 /-- The embedding `G(F_v) → G(𝔸)` at the place `v` is continuous. -/
 theorem continuous_ofLocal (v : Place k F) : Continuous (ofLocal G v) := by
   classical
   refine PointTopology.continuous_withConv_iff.2 fun a ↦ ?_
-  -- the coordinate `a` of the image of `x` is the constant `ε(a)`, changed by `a(x) - ε(a)` at the place `v`
-  have h (x : Points G v.Completion) : (ofLocal G v x).ofConv a =
-      algebraMap F (Adele k F) (Coalgebra.counit (R := F) a) + RestrictedProduct.single _ v
-        (x.ofConv a - algebraMap F v.Completion (Coalgebra.counit (R := F) a)) := by
-    refine RestrictedProduct.ext _ _ fun w ↦ ?_
-    rw [← toLocal_ofConv_apply, toLocal_ofLocal]
-    rcases eq_or_ne w v with rfl | hw
-    · simp
-    · simp [Pi.mulSingle_eq_of_ne hw, Pi.single_eq_of_ne hw, AlgHom.convOne_apply]
-  simp_rw [h]
+  simp_rw [ofLocal_ofConv_apply]
   exact continuous_const.add ((continuous_restrictedProduct_single _ v).comp
     ((PointTopology.continuous_eval_ofConv a).sub continuous_const))
+
+/-- Choose a point `x v` of `G(F_v)` for every place `v`. If every regular function on `G` takes integral values on
+almost all of them, then the adelic point supported at `v` with component `x v` tends to `1` when `v` leaves every
+finite set of places. -/
+theorem tendsto_ofLocal_cofinite {x : ∀ v : Place k F, Points G v.Completion}
+    (hx : ∀ a : G.obj, ∀ᶠ v in Filter.cofinite, (x v).ofConv a ∈ v.completionPlace.integers) :
+    Filter.Tendsto (fun v ↦ ofLocal G v (x v)) Filter.cofinite (nhds 1) := by
+  classical
+  refine (PointTopology.isEmbedding_coeFn.comp PointTopology.isHomeomorph_ofConv.isEmbedding).tendsto_nhds_iff.2
+    (tendsto_pi_nhds.2 fun a ↦ ?_)
+  -- the coordinate `a` is the constant `ε(a)`, changed at the place `v` by an element `y v` that is integral
+  have h : ∀ᶠ v in Filter.cofinite, ∃ y : v.completionPlace.integers,
+      (y : v.Completion) = (x v).ofConv a - algebraMap F v.Completion (Coalgebra.counit (R := F) a) := by
+    filter_upwards [hx a, Adele.eventually_mem_integers k F (Coalgebra.counit (R := F) a)] with v hv hε
+    exact ⟨⟨_, sub_mem hv (by rwa [v.algebraMap_completion])⟩, rfl⟩
+  obtain ⟨y, hy⟩ := Filter.skolem.1 h
+  have hlim := (tendsto_restrictedProduct_single_cofinite (fun v : Place k F ↦ v.completionPlace.integers)
+    fun v ↦ (y v).2).const_add (algebraMap F (Adele k F) (Coalgebra.counit (R := F) a))
+  simpa [AlgHom.convOne_apply] using hlim.congr' (hy.mono fun v hv ↦ by rw [hv, ← ofLocal_ofConv_apply])
 
 end Points
 
