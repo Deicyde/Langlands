@@ -115,7 +115,14 @@ theorem halfDiscriminant_eq_zero {A : Type*} [CommRing A] (e f g h i x y z : A)
     (hx : f * z + g * y + 2 * h * x = 0) (hy : e * z + g * x + 2 * i * y = 0) (hz : 2 * z + e * y + f * x = 0)
     (hu : IsUnit x ∨ IsUnit y ∨ IsUnit z) :
     4 * h * i - h * e ^ 2 - i * f ^ 2 - g ^ 2 + g * e * f = 0 := by
-  sorry
+  -- the product with the square of each coordinate is a combination of the equations
+  rcases hu with hu | hu | hu <;> refine (hu.pow 2).mul_left_eq_zero.1 ?_
+  · linear_combination (4 * i - e ^ 2) * hq + (e * (2 * z + e * y + f * x) - (e * z + g * x + 2 * i * y)) * hy -
+      i * (2 * z + e * y + f * x) * hz
+  · linear_combination (4 * h - f ^ 2) * hq + (f * (2 * z + e * y + f * x) - (f * z + g * y + 2 * h * x)) * hx -
+      h * (2 * z + e * y + f * x) * hz
+  · linear_combination (4 * h * i - g ^ 2) * hq +
+      (g * (e * z + g * x + 2 * i * y) - i * (f * z + g * y + 2 * h * x)) * hx - h * (e * z + g * x + 2 * i * y) * hy
 
 /-! ### Characteristic three -/
 

@@ -11,6 +11,11 @@ public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.LinearAlgebra.Semisimple
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.RingTheory.Localization.FractionRing
+import Mathlib.Algebra.Order.Monoid.Prod
+import Mathlib.Algebra.Order.Pi
+import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.RingTheory.Finiteness.Cardinality
+import Mathlib.RingTheory.LocalRing.Module
 
 /-!
 # Characters, specialization and dominant weights
@@ -32,7 +37,22 @@ theorem fg_fixed_dominant {X ι : Type*} [AddCommGroup X] [AddGroup.FG X] [Finit
        zero_mem' := by simp
        add_mem' := fun {x y} hx hy ↦ ⟨by rw [map_add, hx.1, hy.1], fun i ↦ by
         rw [map_add]; exact add_nonneg (hx.2 i) (hy.2 i)⟩ } : AddSubmonoid X).FG := by
-  sorry
+  have : Module.Finite ℕ X := Module.Finite.iff_addMonoid_fg.2 (AddGroup.fg_iff_addMonoid_fg.1 ‹_›)
+  obtain ⟨n, π, hπ⟩ := Module.Finite.exists_fin' ℕ X
+  -- the monoid is the image of the pairs `(a, w)` with `θ (π a) = π a` and `c i (π a) = w i`: linear equations over `ℕ`
+  let f : (Fin n → ℕ) × (ι → ℕ) →+ X × (ι → ℤ) :=
+    ((θ.toAddMonoidHom.comp π.toAddMonoidHom).prod (AddMonoidHom.pi fun i ↦ (c i).comp π.toAddMonoidHom)).comp
+      (AddMonoidHom.fst _ _)
+  let g : (Fin n → ℕ) × (ι → ℕ) →+ X × (ι → ℤ) :=
+    π.toAddMonoidHom.prodMap (AddMonoidHom.compLeft (Nat.castAddMonoidHom ℤ) ι)
+  convert (AddSubmonoid.fg_eqLocusM f g).map (π.toAddMonoidHom.comp (AddMonoidHom.fst _ _)) using 1
+  ext x
+  constructor
+  · rintro ⟨hx, hc⟩
+    obtain ⟨a, rfl⟩ := hπ x
+    exact ⟨(a, fun i ↦ (c i (π a)).toNat), Prod.ext hx (funext fun i ↦ (Int.toNat_of_nonneg (hc i)).symm), rfl⟩
+  · rintro ⟨⟨a, w⟩, h, rfl⟩
+    exact ⟨congrArg Prod.fst h, fun i ↦ (congrFun (congrArg Prod.snd h) i).ge.trans' (Int.natCast_nonneg (w i))⟩
 
 /-- Let `B` be a commutative algebra that is a directed union of subalgebras `S i`, and `χ` a character of `B`. If a
 finite-dimensional space `V` of vectors contains for every `i` a vector whose annihilator in `S i` lies in the kernel of
@@ -42,8 +62,33 @@ theorem exists_forall_smul_eq_zero {K B M ι : Type*} [Field K] [CommRing B] [Al
     [Module B M] [IsScalarTower K B M] [Nonempty ι] (S : ι → Subalgebra K B) (hS : Directed (· ≤ ·) S)
     (hS' : ∀ b, ∃ i, b ∈ S i) (χ : B →ₐ[K] K) (V : Submodule K M) [FiniteDimensional K V]
     (h : ∀ i, ∃ v ∈ V, ∀ b ∈ S i, b • v = 0 → χ b = 0) : ∃ v ∈ V, ∀ b : B, b • v = 0 → χ b = 0 := by
-  sorry
+  -- the vectors of `V` that are killed by an element `b` of `S i` with `χ b = 1` form a subspace
+  let U (i : ι) : Submodule K V :=
+    { carrier := {v | ∃ b ∈ S i, b • (v : M) = 0 ∧ χ b = 1}
+      zero_mem' := ⟨1, one_mem _, smul_zero _, map_one χ⟩
+      add_mem' := by
+        rintro v w ⟨b, hb, hbv, hb1⟩ ⟨c, hc, hcw, hc1⟩
+        refine ⟨b * c, mul_mem hb hc, ?_, by rw [map_mul, hb1, hc1, one_mul]⟩
+        rw [Submodule.coe_add, smul_add, mul_smul b c (w : M), hcw, mul_comm, mul_smul, hbv, smul_zero, smul_zero,
+          add_zero]
+      smul_mem' := by
+        rintro a v ⟨b, hb, hbv, hb1⟩
+        exact ⟨b, hb, by rw [Submodule.coe_smul, ← algebraMap_smul B a (v : M), smul_comm, hbv, smul_zero], hb1⟩ }
+  -- these subspaces are directed, so one of them contains all
+  obtain ⟨_, ⟨i, rfl⟩, hi⟩ := WellFounded.has_min (wellFounded_gt (α := Submodule K V)) (Set.range U)
+    (Set.range_nonempty U)
+  obtain ⟨v, hv, hvi⟩ := h i
+  refine ⟨v, hv, fun b hb ↦ by_contra fun hχ ↦ ?_⟩
+  obtain ⟨j, hj⟩ := hS' b
+  obtain ⟨l, hil, hjl⟩ := hS i j
+  have hle : U i ≤ U l := fun _ ⟨c, hc, h⟩ ↦ ⟨c, hil hc, h⟩
+  have hmem : (⟨v, hv⟩ : V) ∈ U l := ⟨(χ b)⁻¹ • b, (S l).smul_mem (hjl hj) _, by rw [smul_assoc, hb, smul_zero],
+    by rw [map_smul, smul_eq_mul, inv_mul_cancel₀ hχ]⟩
+  rw [← eq_of_le_of_not_lt hle (hi _ ⟨l, rfl⟩)] at hmem
+  obtain ⟨c, hc, hcv, hc1⟩ := hmem
+  exact one_ne_zero (hc1.symm.trans (hvi c hc hcv))
 
+open TensorProduct in
 /-- **Continuation from an open set of parameters.** Let `M` be a finitely generated module over a domain `R` and let
 `Ω` be a nonempty set of complex points of `R` that is dense for the Zariski topology. Suppose that for every `z ∈ Ω`
 there is exactly one functional on the specialization of `M` at `z` with the values `z (r i)` on the elements `m i`.
@@ -55,7 +100,77 @@ theorem existsUnique_linearMap_of_specializations {R M ι : Type*} [CommRing R] 
     (h : ∀ z ∈ Ω, ∃! φ : M →ₛₗ[z] ℂ, ∀ i, φ (m i) = z (r i)) :
     ∃! f : M →ₗ[R] FractionRing R, (∀ i, f (m i) = algebraMap R _ (r i)) ∧
       ∀ z ∈ Ω, ∃ s : R, z s ≠ 0 ∧ ∀ x, ∃ y : R, algebraMap R (FractionRing R) y = s • f x := by
-  sorry
+  let π := Finsupp.linearCombination R m
+  let F := Finsupp.linearCombination R r
+  -- a relation between the `m i` holds between the `r i` too, because it does at every point of `Ω`
+  have hker : LinearMap.ker π ≤ LinearMap.ker F := fun a ha ↦ hΩ _ fun z hz ↦ by
+    obtain ⟨φ, hφ, -⟩ := h z hz
+    have : z (F a) = φ (π a) := by
+      simp [π, F, Finsupp.linearCombination_apply, Finsupp.sum, map_sum, hφ]
+    rw [this, LinearMap.mem_ker.1 ha, map_zero]
+  -- near a point of `Ω` the `m i` generate `M`: otherwise the functional there could be changed
+  have hs (z : R →+* ℂ) (hz : z ∈ Ω) : ∃ s : R, z s ≠ 0 ∧ ∀ x, ∃ a, π a = s • x := by
+    by_contra! hcon
+    obtain ⟨p, hpz⟩ : ∃ p : PrimeSpectrum R, p.asIdeal = RingHom.ker z := ⟨⟨_, RingHom.ker_isPrime z⟩, rfl⟩
+    have hp : p ∈ Module.support R (M ⧸ LinearMap.range π) := by
+      refine Module.mem_support_iff_of_finite.2 fun t ht ↦ hpz ▸ by_contra fun hzt ↦ ?_
+      obtain ⟨x, hx⟩ := hcon t hzt
+      have := Module.mem_annihilator.1 ht (Submodule.Quotient.mk x)
+      rw [← Submodule.Quotient.mk_smul, Submodule.Quotient.mk_eq_zero] at this
+      exact hx _ this.choose_spec
+    rw [Module.mem_support_iff_nontrivial_residueField_tensorProduct] at hp
+    obtain ⟨v, hv⟩ := exists_ne (0 : p.asIdeal.ResidueField ⊗[R] (M ⧸ LinearMap.range π))
+    refine hv ((Module.forall_dual_apply_eq_zero_iff p.asIdeal.ResidueField v).1 fun ψ ↦ ?_)
+    let e : p.asIdeal.ResidueField →+* ℂ := Ideal.ResidueField.lift p.asIdeal z hpz.le
+      fun a ha ↦ IsUnit.mk0 _ fun h0 ↦ ha (hpz.ge h0)
+    have he (a : R) : e (algebraMap R _ a) = z a := Ideal.ResidueField.lift_algebraMap ..
+    let η : M →ₛₗ[z] ℂ :=
+      { toFun := fun x ↦ e (ψ (1 ⊗ₜ Submodule.Quotient.mk x))
+        map_add' := fun x y ↦ by simp [TensorProduct.tmul_add]
+        map_smul' := fun a x ↦ by
+          rw [Submodule.Quotient.mk_smul, TensorProduct.tmul_smul, ← algebraMap_smul p.asIdeal.ResidueField a, map_smul,
+            smul_eq_mul, map_mul, he, smul_eq_mul] }
+    obtain ⟨φ, hφ, huniq⟩ := h z hz
+    have hη : η = 0 := by
+      refine left_eq_add.1 (huniq (φ + η) fun i ↦ ?_).symm
+      have : (Submodule.Quotient.mk (m i) : M ⧸ LinearMap.range π) = 0 :=
+        (Submodule.Quotient.mk_eq_zero _).2 ⟨Finsupp.single i 1, by simp [π]⟩
+      simp [η, this, hφ]
+    have hψ : ψ = 0 := by
+      refine TensorProduct.AlgebraTensorModule.ext fun a y ↦ ?_
+      obtain ⟨x, rfl⟩ := Submodule.Quotient.mk_surjective _ y
+      have hx : ψ (1 ⊗ₜ Submodule.Quotient.mk x) = 0 := (map_eq_zero e).1 (DFunLike.congr_fun hη x)
+      rw [← mul_one a, ← smul_eq_mul, ← TensorProduct.smul_tmul', map_smul, hx, smul_zero, LinearMap.zero_apply]
+    rw [hψ, LinearMap.zero_apply]
+  -- a linear map with the given values is determined by its values on the combinations of the `m i`
+  have hf (f : M →ₗ[R] FractionRing R) (hf : ∀ i, f (m i) = algebraMap R _ (r i)) {s : R} {x : M} {a : ι →₀ R}
+      (ha : π a = s • x) : algebraMap R _ (F a) = s • f x := by
+    rw [← map_smul, ← ha]
+    simp [π, F, Finsupp.linearCombination_apply, Finsupp.sum, map_sum, hf, Algebra.smul_def]
+  obtain ⟨z₀, hz₀⟩ := hne
+  obtain ⟨s, hzs, hsM⟩ := hs z₀ hz₀
+  have hs0 : algebraMap R (FractionRing R) s ≠ 0 := by
+    rw [Ne, FaithfulSMul.algebraMap_eq_zero_iff]
+    rintro rfl
+    exact hzs (map_zero z₀)
+  let G : LinearMap.range π →ₗ[R] R := (LinearMap.ker π).liftQ F hker ∘ₗ π.quotKerEquivRange.symm.toLinearMap
+  have hG (a : ι →₀ R) (y : LinearMap.range π) (hy : π a = y) : G y = F a := by
+    have : y = π.quotKerEquivRange (Submodule.Quotient.mk a) := Subtype.ext (by simp [← hy])
+    simp [G, this]
+  let μ : M →ₗ[R] LinearMap.range π := (LinearMap.lsmul R M s).codRestrict _ hsM
+  let f : M →ₗ[R] FractionRing R :=
+    (algebraMap R (FractionRing R) s)⁻¹ • (Algebra.linearMap R (FractionRing R) ∘ₗ G ∘ₗ μ)
+  have hfm (i : ι) : f (m i) = algebraMap R _ (r i) := by
+    have : G (μ (m i)) = s * r i := by
+      rw [hG (Finsupp.single i s) (μ (m i)) (Finsupp.linearCombination_single R s i)]
+      simp [F]
+    simp [f, this, hs0]
+  refine ⟨f, ⟨hfm, fun z hz ↦ ?_⟩, fun f' hf' ↦ LinearMap.ext fun x ↦ ?_⟩
+  · obtain ⟨t, ht, htM⟩ := hs z hz
+    exact ⟨t, ht, fun x ↦ ⟨_, hf f hfm (htM x).choose_spec⟩⟩
+  · have := (hf f' hf'.1 (hsM x).choose_spec).symm.trans (hf f hfm (hsM x).choose_spec)
+    rw [Algebra.smul_def, Algebra.smul_def] at this
+    exact mul_left_cancel₀ hs0 this
 
 /-- Let `θ(g) = J⁻¹ g⁻ᵀ J` on `GL_N(ℂ)`, for a symmetric or alternating matrix `J`. If `t θ(t)` and `t' θ(t')` are
 semisimple and conjugate, then `t` and `t'` are twisted conjugate. So the square detects the conjugacy class of a
