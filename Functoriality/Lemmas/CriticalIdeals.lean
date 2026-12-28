@@ -10,6 +10,8 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.LinearAlgebra.Matrix.Adjugate
 public import Mathlib.RingTheory.Derivation.Basic
 public import Mathlib.RingTheory.PowerSeries.Derivative
+import Mathlib.RingTheory.PowerSeries.Expand
+import Mathlib.RingTheory.PowerSeries.Inverse
 
 /-!
 # Ideals of critical points
@@ -106,7 +108,34 @@ sides are squares. Used for Theorem 36.5. -/
 theorem exists_sq_eq_derivative_quotient {k : Type*} [Field k] [CharP k 2] [PerfectRing k 2] (h i : PowerSeries k)
     (hh : PowerSeries.constantCoeff (PowerSeries.derivative h) ≠ 0) :
     ∃ b d : PowerSeries k, b ^ 2 * PowerSeries.derivative h = PowerSeries.derivative i ∧ d ^ 2 = i + b ^ 2 * h := by
-  sorry
+  have h2 : (2 : k) = 0 := CharTwo.two_eq_zero
+  -- a power series with derivative `0` is a square, because every coefficient is one
+  have hsq (f : PowerSeries k) (hf : PowerSeries.derivative f = 0) : ∃ g : PowerSeries k, g ^ 2 = f := by
+    refine ⟨.mk fun n ↦ (frobeniusEquiv k 2).symm (PowerSeries.coeff (2 * n) f), ?_⟩
+    rw [← PowerSeries.map_frobenius_expand (p := 2) (hp := two_ne_zero)]
+    ext n
+    rw [PowerSeries.coeff_map]
+    obtain ⟨m, rfl | rfl⟩ := Nat.even_or_odd' n
+    · rw [PowerSeries.coeff_expand_mul, PowerSeries.coeff_mk, frobenius_apply_frobeniusEquiv_symm]
+    · rw [PowerSeries.coeff_expand_of_not_dvd _ _ _ (by omega), map_zero]
+      have := congrArg (PowerSeries.coeff (2 * m)) hf
+      rw [PowerSeries.coeff_derivative, map_zero] at this
+      simpa [h2] using this.symm
+  have hdd (f : PowerSeries k) : PowerSeries.derivative (PowerSeries.derivative f) = 0 := by
+    ext n
+    rw [PowerSeries.coeff_derivative, PowerSeries.coeff_derivative, map_zero]
+    obtain ⟨m, rfl | rfl⟩ := Nat.even_or_odd' n <;> push_cast <;> simp [h2, CharTwo.add_self_eq_zero]
+  obtain ⟨u, hu⟩ := hsq _ (hdd h)
+  obtain ⟨w, hw⟩ := hsq _ (hdd i)
+  have hu0 : PowerSeries.constantCoeff u ≠ 0 := fun h0 ↦ hh (by rw [← hu, map_pow, h0, zero_pow two_ne_zero])
+  have hb : (w * u⁻¹) ^ 2 * PowerSeries.derivative h = PowerSeries.derivative i := by
+    rw [← hu, ← hw, ← mul_pow, mul_assoc, PowerSeries.inv_mul_cancel _ hu0, mul_one]
+  -- the derivative of `i + b² h` is `i' + b² h' = 2 i'`
+  obtain ⟨d, hd⟩ := hsq (i + (w * u⁻¹) ^ 2 * h) (by
+    have h2' : (2 : PowerSeries k) = 0 := by rw [← map_ofNat PowerSeries.C 2, h2, map_zero]
+    rw [map_add, Derivation.leibniz, Derivation.leibniz_pow, smul_eq_mul, smul_eq_mul, hb, two_smul]
+    linear_combination (PowerSeries.derivative i + h * ((w * u⁻¹) ^ (2 - 1) • PowerSeries.derivative (w * u⁻¹))) * h2')
+  exact ⟨_, d, hb, hd⟩
 
 /-- The half-discriminant of the ternary quadratic form `z² + e y z + f x z + g x y + h x² + i y²` vanishes if the form
 has a singular point, over any commutative ring. Used for Theorems 35.6 and 35.14. -/
