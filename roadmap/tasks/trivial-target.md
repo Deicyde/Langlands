@@ -5,6 +5,7 @@ area: automorphic-forms
 milestone: M0
 level: standard
 theorems: 2.1
+status: done
 ---
 Take for `H` the trivial group over `F`. Construct its absolute root datum, dual group and pinned form, and prove the conclusion of `langlands_functoriality` for every `G`, `r` and `π`: the lift is the trivial one-dimensional representation.
 
