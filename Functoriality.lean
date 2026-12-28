@@ -3,11 +3,14 @@ module
 public import Functoriality.Automorphic.Admissible
 public import Functoriality.Automorphic.Basic
 public import Functoriality.Automorphic.LocalComponent
+public import Functoriality.ChoiceOfDualGroups
 public import Functoriality.Dual.Basic
 public import Functoriality.Dual.Existence
 public import Functoriality.Dual.Hom
 public import Functoriality.Dual.LGroup
 public import Functoriality.Dual.PinnedAction
+public import Functoriality.Dual.PinnedIso
+public import Functoriality.Dual.Transport
 public import Functoriality.FunctionField.Adele
 public import Functoriality.FunctionField.Basic
 public import Functoriality.GoodPlaces
