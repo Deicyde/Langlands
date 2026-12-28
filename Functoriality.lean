@@ -5,6 +5,7 @@ public import Functoriality.Automorphic.Basic
 public import Functoriality.Automorphic.LocalComponent
 public import Functoriality.ChoiceOfDualGroups
 public import Functoriality.Dual.Basic
+public import Functoriality.Dual.Construction
 public import Functoriality.Dual.Existence
 public import Functoriality.Dual.Hom
 public import Functoriality.Dual.LGroup
@@ -18,11 +19,15 @@ public import Functoriality.GoodPlaces
 public import Functoriality.Group.PinnedForm
 public import Functoriality.Group.Points
 public import Functoriality.Group.QuasiSplit
+public import Functoriality.Lemmas.ChevalleyGroup
+public import Functoriality.Lemmas.ChevalleyMatrices
+public import Functoriality.Lemmas.ChevalleyMatricesExistence
 public import Functoriality.Lemmas.CriticalIdeals
 public import Functoriality.Lemmas.DimensionCounts
 public import Functoriality.Lemmas.ExceptionalRoots
 public import Functoriality.Lemmas.FiniteAlgebras
 public import Functoriality.Lemmas.LieGraph
+public import Functoriality.Lemmas.LieHull
 public import Functoriality.Lemmas.LiftedTorus
 public import Functoriality.Lemmas.PinnedAutomorphisms
 public import Functoriality.Lemmas.PinnedIsomorphism

@@ -5,6 +5,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 module
 
 public import Functoriality.Dual.Basic
+import Functoriality.Dual.Construction
 
 /-!
 # Existence of the root datum and of the dual group
@@ -37,7 +38,7 @@ with the dual based root datum, with the action of the Galois group by pinned au
 *Reference.* B. Conrad, *Reductive group schemes*, Theorem 6.1.16(2) (existence theorem) and Theorem 6.1.17 (isomorphism
 theorem). TauCeti constructs Chevalley groups in `TauCeti.Algebra.AlgebraicGroup.Chevalley`. -/
 theorem DualGroup.nonempty {ι X Y : Type} [AddCommGroup X] [AddCommGroup Y] (D : AbsoluteRootData G ι X Y) :
-    Nonempty (DualGroup D) := by
-  sorry
+    Nonempty (DualGroup D) :=
+  DualGroup.nonempty_of_absoluteRootData D
 
 end Functoriality
