@@ -175,6 +175,57 @@ theorem span_partials_det_genericSymmetric (k : Type*) [Field k] (h2 : (2 : k) �
       Ideal.span (Set.range fun p : Fin 3 × Fin 3 ↦ (genericSymmetric k).adjugate p.1 p.2) := by
   sorry
 
+/-- Monomials whose exponents differ modulo `n` are linearly independent over the polynomials in the `n`-th powers. -/
+private theorem eq_zero_of_sum_expand_mul_monomial_eq_zero {ι σ R : Type*} [Fintype ι] [CommSemiring R] {n : ℕ}
+    (hn : n ≠ 0) {e : ι → σ →₀ ℕ} (he : Pairwise fun i j ↦ ∃ l, ¬ e i l ≡ e j l [MOD n]) {f : ι → MvPolynomial σ R}
+    (h : ∑ i, expand n (f i) * monomial (e i) 1 = 0) : f = 0 := by
+  ext i m
+  -- only the summand of `i` contributes to the coefficient at `n m + e i`
+  have hm := congrArg (lcoeff R (n • m + e i)) h
+  rw [map_sum, Finset.sum_eq_single i (fun j _ hj ↦ ?_) (by simp)] at hm
+  · simpa [hn] using hm
+  · obtain ⟨l, hl⟩ := he hj
+    refine (coeff_mul_monomial' ..).trans (ite_eq_right_iff.2 fun hle ↦ ?_)
+    have hdvd : ¬ n ∣ (n • m + e i - e j) l := by
+      rw [Finsupp.tsub_apply, ← Nat.modEq_iff_dvd' (hle l)]
+      simpa [Nat.ModEq] using hl
+    rw [coeff_expand_of_not_dvd _ hdvd, zero_mul]
+
+/-- Modulo the two-by-two minors, every polynomial is congruent to one of degree at most one off the diagonal. -/
+private theorem exists_sub_sum_rename_mul_mem {k : Type*} [CommRing k] {I : Ideal (MvPolynomial (Fin 6) k)}
+    (hI : ∀ i j, (genericSymmetric k).adjugate i j ∈ I) (p : MvPolynomial (Fin 6) k) :
+    ∃ f : Fin 4 → MvPolynomial (Fin 3) k, p - ∑ i, rename ![0, 1, 2] (f i) * ![1, X 3, X 4, X 5] i ∈ I := by
+  -- in the quotient by `I`, the products of two off-diagonal entries reduce
+  simp_rw [← Ideal.Quotient.eq_zero_iff_mem] at hI
+  simp_rw [← Ideal.Quotient.eq]
+  generalize Ideal.Quotient.mk I = q at *
+  simp [Fin.forall_fin_succ, genericSymmetric] at hI
+  obtain ⟨⟨h₅₅, h₄₅, h₃₅⟩, ⟨-, h₄₄, h₃₄⟩, -, -, h₃₃⟩ := hI
+  induction p using MvPolynomial.induction_on with
+  | C c => exact ⟨![C c, 0, 0, 0], by simp [Fin.sum_univ_four]⟩
+  | add p p' hp hp' =>
+    obtain ⟨f, hf⟩ := hp
+    obtain ⟨g, hg⟩ := hp'
+    exact ⟨f + g, by simp [hf, hg, add_mul, Finset.sum_add_distrib]⟩
+  | mul_X p i hp =>
+    obtain ⟨f, hf⟩ := hp
+    let c (j : Fin 4) := q (rename ![0, 1, 2] (f j))
+    rw [map_mul, hf]
+    -- multiply the normal form of `p` by each of the six entries
+    fin_cases i
+    · exact ⟨fun j ↦ f j * X 0, by simp [Fin.sum_univ_four]; ring⟩
+    · exact ⟨fun j ↦ f j * X 1, by simp [Fin.sum_univ_four]; ring⟩
+    · exact ⟨fun j ↦ f j * X 2, by simp [Fin.sum_univ_four]; ring⟩
+    · refine ⟨![f 1 * (X 0 * X 1), f 0, f 3 * X 1, f 2 * X 0], ?_⟩
+      simp [Fin.sum_univ_four]
+      linear_combination c 2 * h₃₄ + c 3 * h₃₅ - c 1 * h₃₃
+    · refine ⟨![f 2 * (X 0 * X 2), f 3 * X 2, f 0, f 1 * X 0], ?_⟩
+      simp [Fin.sum_univ_four]
+      linear_combination c 1 * h₃₄ + c 3 * h₄₅ - c 2 * h₄₄
+    · refine ⟨![f 3 * (X 1 * X 2), f 2 * X 2, f 1 * X 1, f 0], ?_⟩
+      simp [Fin.sum_univ_four]
+      linear_combination c 1 * h₃₅ + c 2 * h₄₅ - c 3 * h₅₅
+
 /-- The symmetric matrices of size three and rank at most one are the matrices `v vᵀ`, as schemes: the ideal of
 two-by-two minors is the kernel of the homomorphism `M ↦ v vᵀ` to the polynomials in three variables. Used for
 Theorem 25.8. -/
@@ -182,7 +233,29 @@ theorem ker_veronese (k : Type*) [Field k] :
     RingHom.ker (aeval ![X 0 * X 0, X 1 * X 1, X 2 * X 2, X 0 * X 1, X 0 * X 2, X 1 * X 2] :
       MvPolynomial (Fin 6) k →ₐ[k] MvPolynomial (Fin 3) k).toRingHom =
       Ideal.span (Set.range fun p : Fin 3 × Fin 3 ↦ (genericSymmetric k).adjugate p.1 p.2) := by
-  sorry
+  set φ : MvPolynomial (Fin 6) k →ₐ[k] MvPolynomial (Fin 3) k :=
+    aeval ![X 0 * X 0, X 1 * X 1, X 2 * X 2, X 0 * X 1, X 0 * X 2, X 1 * X 2]
+  set I := Ideal.span (Set.range fun p : Fin 3 × Fin 3 ↦ (genericSymmetric k).adjugate p.1 p.2)
+  -- the minors of `v vᵀ` vanish
+  have hle : I ≤ RingHom.ker φ.toRingHom := by
+    refine Ideal.span_le.2 ?_
+    rintro _ ⟨⟨i, j⟩, rfl⟩
+    fin_cases i <;> fin_cases j <;> simp [φ, genericSymmetric] <;> ring
+  refine le_antisymm (fun p hp ↦ ?_) hle
+  -- the normal form of `p` modulo the minors lies in the kernel, too
+  obtain ⟨f, hf⟩ := exists_sub_sum_rename_mul_mem (I := I) (fun i j ↦ Ideal.subset_span ⟨(i, j), rfl⟩) p
+  have h := (Submodule.sub_mem_iff_right _ hp).1 (hle hf)
+  -- its image combines `1`, `v₀ v₁`, `v₀ v₂`, `v₁ v₂` with polynomials in the squares, so it is zero
+  let e : Fin 4 → Fin 3 →₀ ℕ :=
+    ![0, .single 0 1 + .single 1 1, .single 0 1 + .single 2 1, .single 1 1 + .single 2 1]
+  have h₁ : φ.comp (rename ![0, 1, 2]) = expand 2 := algHom_ext fun i ↦ by fin_cases i <;> simp [φ, sq]
+  have h₂ (i) : φ (![1, X 3, X 4, X 5] i) = monomial (e i) 1 := by
+    fin_cases i <;> simp [φ, e, monomial_add_single, ← X_pow_eq_monomial]
+  have hf₀ : f = 0 := by
+    refine eq_zero_of_sum_expand_mul_monomial_eq_zero two_ne_zero (e := e) (fun i j hij ↦ ?_)
+      (by simpa [← h₁, ← h₂] using h)
+    fin_cases i <;> fin_cases j <;> simp [e, Nat.ModEq, Fin.exists_fin_succ] at hij ⊢
+  simpa [hf₀] using hf
 
 /-- If two is invertible, the image of the homomorphism `M ↦ v vᵀ` consists of the polynomials in three variables that
 are invariant under `v ↦ -v`. Used for Theorem 25.8. -/
