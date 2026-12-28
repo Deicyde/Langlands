@@ -4,6 +4,7 @@ name: Claim
 on:
   issue_comment:
     types: [created]
+  workflow_dispatch: # by maintenance.yml, for comments whose own run failed
 
 permissions:
   contents: read
@@ -13,9 +14,10 @@ permissions:
 jobs:
   claim:
     if: >-
-      !github.event.issue.pull_request &&
-      (startsWith(github.event.comment.body, '/claim') ||
-       startsWith(github.event.comment.body, '/release'))
+      github.event_name == 'workflow_dispatch' ||
+      (!github.event.issue.pull_request &&
+       (startsWith(github.event.comment.body, '/claim') ||
+        startsWith(github.event.comment.body, '/release')))
     # One job at a time answers all comments that wait, so a newer one may replace a
     # waiting one. On the job, not the workflow: a skipped run must not do that.
     concurrency:

@@ -4,14 +4,15 @@ name: Maintenance
 # - Merges pull requests that are ready, and starts CI on main (scripts/merge_ready.py).
 # - Releases stale claims (scripts/stale_claims.py).
 # It runs the scripts of main. It never checks out or runs code from pull requests.
-# The schedule is switched on with the repository variable LIVE.
+# The schedule is switched on with the repository variable LIVE. GitHub skips most scheduled runs, so everything that
+# matters also starts this workflow itself: the end of CI, a verdict in a comment, and the events in wake.yml.
 on:
   schedule:
     - cron: "*/20 * * * *"
   issue_comment: # a reviewer's verdict
     types: [created, edited, deleted]
   workflow_run:
-    workflows: [CI]
+    workflows: [CI, Wake]
     types: [completed]
   workflow_dispatch:
 
@@ -54,6 +55,9 @@ jobs:
       - name: Release stale claims
         if: always()
         run: python3 scripts/stale_claims.py
+      - name: Answer claims whose own run failed
+        if: always() && github.event_name != 'issue_comment'
+        run: gh workflow run claim.yml --repo "$GITHUB_REPOSITORY" --ref main
       - name: Requests left for the workflows' token
         if: always()
         run: gh api rate_limit --jq '.resources.core | "\(.remaining) of \(.limit), reset at \(.reset | todate)"'

@@ -1,0 +1,20 @@
+name: Wake
+
+# Two events after which a pull request may be ready to merge: a draft is marked as ready, and somebody reviews with
+# GitHub's buttons. When the pull request comes from a fork, their token may only read, so there is nothing to do here.
+# maintenance.yml starts when this ends.
+on:
+  pull_request:
+    types: [ready_for_review]
+    branches: [main]
+  pull_request_review:
+    types: [submitted, dismissed]
+
+permissions: {}
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "The maintenance workflow starts now."
