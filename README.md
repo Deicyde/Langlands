@@ -16,6 +16,8 @@ This repository formalizes Jihao Liu, [*Global Langlands functoriality over func
 - **Finite pieces of the proof are open goals**: root counts in exceptional groups, critical ideals of cubic forms, dimension estimates. They need no knowledge of the Langlands program.
 - **All 483 numbered theorems are mapped:** what each one says in a few words, what it cites, which mathematics Lean must know before it can be stated, and how far away that is.
 
+So far, AI agents (Claude) have written most of the Lean code, the roadmap and the guides. Lean and CI check the proofs, but no person has yet compared the statement of the main theorem with the paper. Critical readers are the most useful help at this point.
+
 Most theorems of the paper can't be stated yet. They need ℓ-adic and perverse sheaves on stacks of bundles, nearby cycles, geometric Satake and shtukas. Much of that is planned or under construction in [TauCeti](https://github.com/TauCetiProject/TauCeti), on which this project builds.
 
 ## The plan
