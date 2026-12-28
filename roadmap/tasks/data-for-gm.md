@@ -5,6 +5,7 @@ area: parameters
 milestone: M0
 level: standard
 theorems: 2.1
+status: done
 ---
 Construct `AbsoluteRootData`, `DualGroup` and `PinnedForm` for `𝔾ₘ` over `F`, then for `GLₙ`. For the torus, TauCeti has the absolute root data (`TauCeti/Algebra/AlgebraicGroup/Reductive/AbsoluteRootData`).
 

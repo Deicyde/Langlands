@@ -186,7 +186,8 @@
     "used_by": [
      "9.1",
      "11.11",
-     "11.12"
+     "11.12",
+     "18.4"
     ],
     "sure": true
    }
@@ -253,7 +254,8 @@
      "16.6",
      "16.9",
      "35.1",
-     "35.5"
+     "35.5",
+     "36.10"
     ],
     "sure": true
    },
@@ -264,6 +266,7 @@
      "6.1",
      "9.1",
      "12.8",
+     "12.9",
      "13.3",
      "16.2",
      "19.4",
@@ -271,6 +274,7 @@
      "35.1",
      "35.5",
      "36.9",
+     "36.10",
      "37.7"
     ],
     "sure": true
@@ -281,6 +285,7 @@
     "used_by": [
      "34.8",
      "34.9",
+     "36.10",
      "42.7"
     ],
     "sure": true
@@ -305,6 +310,7 @@
      "34.8",
      "34.9",
      "36.9",
+     "36.10",
      "37.7",
      "37.8",
      "42.7"
@@ -424,8 +430,17 @@
   "year": 2005,
   "url": "https://arxiv.org/abs/math/0505280",
   "area": "geometric-langlands",
-  "summary": "Mentioned in the text only; no theorem names it as an input.",
-  "results": []
+  "summary": "Relates modules over the small quantum group to sheaves on the semi-infinite flag manifold. The paper uses the part on baby Whittaker sheaves.",
+  "results": [
+   {
+    "place": "§2.2, Theorem 2.2.2, Corollary 2.2.3",
+    "what": "Convolution with baby Whittaker sheaves, and extensions of them that are clean.",
+    "used_by": [
+     "14.8"
+    ],
+    "sure": true
+   }
+  ]
  },
  {
   "ref": 18,
@@ -516,6 +531,7 @@
      "9.13",
      "10.5",
      "11.1",
+     "29.3",
      "29.4",
      "39.5",
      "39.6"
@@ -741,6 +757,14 @@
      "21.7"
     ],
     "sure": true
+   },
+   {
+    "place": "Lemmas 53.4.1 and 53.4.2",
+    "what": "The dualizing sheaf of a smooth proper curve, and duality with it.",
+    "used_by": [
+     "15.1"
+    ],
+    "sure": true
    }
   ]
  },
@@ -770,8 +794,17 @@
   "year": 2026,
   "url": "https://stacks.math.columbia.edu/tag/04XV",
   "area": "stacks",
-  "summary": "Mentioned in the text only; no theorem names it as an input.",
-  "results": []
+  "summary": "A statement of the Stacks Project on monomorphisms of schemes.",
+  "results": [
+   {
+    "place": "Tag 04XV",
+    "what": "A monomorphism of schemes that is proper is a closed immersion.",
+    "used_by": [
+     "21.10"
+    ],
+    "sure": true
+   }
+  ]
  },
  {
   "ref": 35,
@@ -1015,6 +1048,7 @@
     "what": "Generic freeness, and a discrete valuation ring with prescribed fraction field dominating a given local domain.",
     "used_by": [
      "15.2",
+     "33.14",
      "34.1"
     ],
     "sure": true
@@ -1117,8 +1151,17 @@
   "year": 2026,
   "url": "https://stacks.math.columbia.edu/tag/03V2",
   "area": "weights",
-  "summary": "Mentioned in the text only; no theorem names it as an input.",
-  "results": []
+  "summary": "Statements of the Stacks Project on étale cohomology over finite fields.",
+  "results": [
+   {
+    "place": "Tag 03V2",
+    "what": "Over a finite field, étale cohomology with compact support is finite-dimensional, and the trace formula counts points with it.",
+    "used_by": [
+     "11.2"
+    ],
+    "sure": true
+   }
+  ]
  },
  {
   "ref": 48,
@@ -1134,7 +1177,8 @@
     "what": "Duality property of the relative dualizing sheaf, compatible with base change, for smooth projective curve families.",
     "used_by": [
      "11.8",
-     "11.12"
+     "11.12",
+     "42.4"
     ],
     "sure": true
    }
@@ -1366,7 +1410,8 @@
     "place": "Lemma 15.1, Propositions 15.2–3, (15.2)–(15.4)",
     "what": "The restriction functor on spherical perverse sheaves and its compatibility with tensor structure through two-point fusion.",
     "used_by": [
-     "34.9"
+     "34.9",
+     "36.10"
     ],
     "sure": true
    }
@@ -1453,8 +1498,17 @@
   "year": 2013,
   "url": "https://arxiv.org/abs/1302.7053",
   "area": "geometric-langlands",
-  "summary": "Mentioned in the text only; no theorem names it as an input.",
-  "results": []
+  "summary": "Springer theory for the stack of semistable bundles of degree zero on an elliptic curve. The paper adapts one of its methods.",
+  "results": [
+   {
+    "place": "§4, Lemmas 4.1–4.6",
+    "what": "The model for a method of reducing the structure group twice. The paper proves its own version, twisted and in positive characteristic.",
+    "used_by": [
+     "16.10"
+    ],
+    "sure": true
+   }
+  ]
  },
  {
   "ref": 63,
@@ -1490,11 +1544,13 @@
     "used_by": [
      "2.1",
      "3.3",
+     "4.1",
      "4.4",
      "5.4",
      "5.5",
      "6.3",
-     "6.4"
+     "6.4",
+     "7.1"
     ],
     "sure": true
    },
@@ -1503,11 +1559,13 @@
     "what": "Automorphic forms are detected by their cuspidal constant terms; bounded support and finite-dimensionality of cusp forms at fixed level.",
     "used_by": [
      "3.3",
+     "4.1",
      "4.4",
      "5.4",
      "5.5",
      "6.3",
      "6.4",
+     "7.1",
      "45.14"
     ],
     "sure": true
@@ -1519,7 +1577,8 @@
      "2.1",
      "3.2",
      "4.13",
-     "5.6"
+     "5.6",
+     "7.1"
     ],
     "sure": true
    },
@@ -1529,6 +1588,7 @@
     "used_by": [
      "3.2",
      "4.13",
+     "7.1",
      "45.14"
     ],
     "sure": true
@@ -1539,6 +1599,7 @@
     "used_by": [
      "4.13",
      "5.6",
+     "7.1",
      "45.14"
     ],
     "sure": true
@@ -1775,6 +1836,7 @@
     "used_by": [
      "4.3",
      "6.3",
+     "8.3",
      "27.8",
      "28.4",
      "28.8",
@@ -1814,6 +1876,15 @@
     "what": "Quotients by central multiplicative subgroups, applied to a split Levi.",
     "used_by": [
      "28.4"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§1.1 (pp. 6–10, 14–15): Theorems 1.1.8 and 1.1.19, Remarks 1.1.6 and 1.1.20",
+    "what": "Smooth linear algebraic groups over a field: quotients, conjugacy of maximal tori, and centralizers of tori, which are connected if the group is.",
+    "used_by": [
+     "8.3",
+     "40.2"
     ],
     "sure": true
    }
@@ -1915,6 +1986,7 @@
     "used_by": [
      "11.10",
      "16.3",
+     "16.10",
      "16.12"
     ],
     "sure": true
@@ -2096,6 +2168,7 @@
     "place": "Theorem 18.9",
     "what": "Weyl's theorem: finite-dimensional representations of semisimple Lie algebras in characteristic zero are completely reducible.",
     "used_by": [
+     "14.10",
      "15.7"
     ],
     "sure": true
@@ -2104,6 +2177,7 @@
     "place": "§26.3, Theorem 26.4, Corollary 26.5",
     "what": "Weyl character formula and Weyl denominator formula.",
     "used_by": [
+     "14.10",
      "36.14"
     ],
     "sure": true
@@ -2322,6 +2396,14 @@
      "14.12"
     ],
     "sure": false
+   },
+   {
+    "place": "Theorem 3.1.2.1",
+    "what": "Averaging against a Whittaker character gives zero if the moment map sends the singular support to elements that are not regular.",
+    "used_by": [
+     "14.8"
+    ],
+    "sure": true
    }
   ]
  },
@@ -2386,6 +2468,7 @@
     "used_by": [
      "9.8",
      "12.7",
+     "19.5",
      "35.5"
     ],
     "sure": true
@@ -2422,14 +2505,19 @@
      "11.11",
      "12.5",
      "12.7",
+     "12.9",
      "13.5",
      "17.2",
      "17.5",
+     "18.4",
      "19.4",
+     "19.8",
      "22.13",
      "23.1",
      "26.5",
+     "26.7",
      "27.4",
+     "29.3",
      "29.4",
      "35.1",
      "35.5",
@@ -2469,6 +2557,7 @@
      "12.8",
      "13.3",
      "14.9",
+     "14.10",
      "14.11",
      "15.8",
      "17.4",
@@ -2583,6 +2672,8 @@
     "used_by": [
      "19.2",
      "21.7",
+     "21.9",
+     "21.10",
      "21.13",
      "23.4",
      "26.8",
@@ -2593,6 +2684,7 @@
      "27.1",
      "27.2",
      "27.5",
+     "27.6",
      "28.5",
      "35.3",
      "35.8",
@@ -2648,7 +2740,8 @@
     "place": "Theorem 6 and Corollary 7",
     "what": "Identifies rational differentials with Weil differentials through residue duality, and determines the local conductor of the resulting characters.",
     "used_by": [
-     "6.6"
+     "6.6",
+     "8.3"
     ],
     "sure": false
    }
@@ -2814,10 +2907,12 @@
     "used_by": [
      "3.1",
      "3.3",
+     "4.1",
      "5.3",
      "5.5",
      "5.6",
-     "6.6"
+     "6.6",
+     "7.1"
     ],
     "sure": false
    },
@@ -2827,10 +2922,12 @@
     "used_by": [
      "3.1",
      "3.3",
+     "4.1",
      "5.3",
      "5.5",
      "5.6",
-     "6.6"
+     "6.6",
+     "7.1"
     ],
     "sure": false
    }
@@ -2874,10 +2971,12 @@
      "13.1",
      "14.2",
      "14.3",
+     "14.4",
      "14.9",
      "17.1",
      "17.3",
-     "18.1"
+     "18.1",
+     "18.4"
     ],
     "sure": true
    },
@@ -2894,6 +2993,7 @@
      "17.3",
      "26.4",
      "26.6",
+     "26.7",
      "27.4",
      "35.1",
      "35.5"
@@ -2929,6 +3029,7 @@
      "12.4",
      "12.5",
      "12.6",
+     "12.9",
      "13.1",
      "13.4",
      "13.5",
@@ -2937,10 +3038,12 @@
      "17.3",
      "17.5",
      "18.1",
+     "18.4",
      "19.3",
      "19.4",
      "19.6",
      "19.7",
+     "19.8",
      "20.1",
      "20.2",
      "20.3",
@@ -2948,6 +3051,7 @@
      "21.4",
      "21.6",
      "21.9",
+     "21.10",
      "21.11",
      "21.12",
      "21.13",
@@ -2969,6 +3073,7 @@
      "24.6",
      "24.8",
      "24.13",
+     "25.2",
      "25.3",
      "25.4",
      "25.6",
@@ -2980,6 +3085,7 @@
      "26.4",
      "26.5",
      "26.6",
+     "26.7",
      "27.1",
      "27.4",
      "27.7",
@@ -2990,6 +3096,7 @@
      "27.12",
      "27.13",
      "27.14",
+     "28.1",
      "28.2",
      "28.3",
      "28.4",
@@ -3002,6 +3109,7 @@
      "28.13",
      "28.14",
      "29.1",
+     "29.3",
      "29.4",
      "30.1",
      "30.4",
@@ -3017,6 +3125,7 @@
      "33.6",
      "33.10",
      "33.11",
+     "33.14",
      "34.1",
      "34.4",
      "35.1",
@@ -3080,6 +3189,7 @@
      "12.3",
      "12.5",
      "12.6",
+     "12.9",
      "13.1",
      "13.4",
      "13.5",
@@ -3088,10 +3198,12 @@
      "17.3",
      "17.5",
      "18.1",
+     "18.4",
      "19.3",
      "19.4",
      "19.6",
      "19.7",
+     "19.8",
      "20.1",
      "20.2",
      "20.3",
@@ -3101,6 +3213,7 @@
      "23.1",
      "24.3",
      "24.6",
+     "25.2",
      "25.3",
      "25.4",
      "25.6",
@@ -3110,9 +3223,11 @@
      "26.4",
      "26.5",
      "26.6",
+     "26.7",
      "27.1",
      "27.4",
      "27.14",
+     "28.1",
      "28.2",
      "28.10",
      "28.11",
@@ -3120,6 +3235,7 @@
      "28.13",
      "28.14",
      "29.1",
+     "29.3",
      "29.4",
      "30.12",
      "30.13",
@@ -3127,6 +3243,7 @@
      "31.1",
      "31.11",
      "33.2",
+     "33.14",
      "34.1",
      "35.1",
      "35.4",
@@ -3180,6 +3297,7 @@
      "12.3",
      "12.5",
      "12.6",
+     "12.9",
      "13.1",
      "17.1",
      "17.3",
@@ -3187,6 +3305,7 @@
      "19.4",
      "19.7",
      "21.9",
+     "21.10",
      "21.13",
      "23.1",
      "26.4",
@@ -3199,6 +3318,7 @@
      "29.4",
      "30.11",
      "30.12",
+     "33.14",
      "35.5",
      "35.8",
      "37.8",
@@ -3212,6 +3332,7 @@
     "place": "Theorem 6.8(i)–(ii)",
     "what": "Restriction to the generic fibre is exact and faithful on ULA relative perverse sheaves, giving uniqueness of extensions.",
     "used_by": [
+     "21.10",
      "27.7",
      "27.8",
      "28.4",
@@ -3231,6 +3352,7 @@
      "19.3",
      "30.1",
      "30.4",
+     "33.14",
      "41.9",
      "41.12"
     ],
@@ -3241,7 +3363,11 @@
     "what": "Tests for universal local acyclicity, through geometric specialization, duality and base change to valuation rings.",
     "used_by": [
      "9.11",
+     "18.4",
+     "21.10",
      "24.13",
+     "25.2",
+     "26.7",
      "27.4",
      "27.7",
      "27.8",
@@ -3252,6 +3378,7 @@
      "29.4",
      "30.1",
      "30.11",
+     "33.14",
      "34.1",
      "35.1",
      "35.5",
@@ -3269,8 +3396,11 @@
      "11.9",
      "13.5",
      "17.5",
+     "18.4",
      "26.5",
+     "26.7",
      "27.4",
+     "33.14",
      "34.1",
      "35.1",
      "35.5",
@@ -3285,6 +3415,7 @@
      "11.9",
      "11.10",
      "12.3",
+     "25.2",
      "29.1",
      "29.4",
      "33.3",
@@ -3293,6 +3424,22 @@
      "42.2"
     ],
     "sure": true
+   },
+   {
+    "place": "Theorem 4.4",
+    "what": "Universal local acyclicity can be tested over valuation rings of rank one.",
+    "used_by": [
+     "18.4"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 2.2",
+    "what": "Descent for constructible complexes, used to come down to a finite level.",
+    "used_by": [
+     "33.14"
+    ],
+    "sure": false
    }
   ]
  },
@@ -3303,8 +3450,17 @@
   "year": 2011,
   "url": "https://arxiv.org/abs/0806.0476",
   "area": "foundations",
-  "summary": "Mentioned in the text only; no theorem names it as an input.",
-  "results": []
+  "summary": "A de Rham theory for semialgebraic sets. The paper uses only the triangulations.",
+  "results": [
+   {
+    "place": "§2",
+    "what": "Compact semialgebraic sets have triangulations that are compatible with given semialgebraic subsets.",
+    "used_by": [
+     "14.10"
+    ],
+    "sure": true
+   }
+  ]
  },
  {
   "ref": 115,
@@ -4108,7 +4264,9 @@
     "place": "Theorem 7.2 with Definition 6.1 and Lemma 6.2",
     "what": "Sheaves with equal wild ramification have equal rational Brauer traces on nearby cycle stalks over a strictly henselian trait.",
     "used_by": [
+     "12.2",
      "20.1",
+     "33.14",
      "34.1",
      "41.8"
     ],
@@ -4118,6 +4276,7 @@
     "place": "Definitions 5.8 and 6.6, Lemmas 6.4–6.5, Theorem 6.8",
     "what": "Valuative criterion for having the same wild ramification, its stability under pullback, and comparison with conductors.",
     "used_by": [
+     "33.14",
      "34.1",
      "41.8"
     ],
@@ -4176,9 +4335,18 @@
     "place": "Theorem 8.5, §10.1.1, Theorems 9.4 and 10.1, Lemma 10.8",
     "what": "Representations of inertia and wild inertia, conductors, duality and the Euler characteristic formula on curves.",
     "used_by": [
+     "11.2",
      "16.2"
     ],
     "sure": false
+   },
+   {
+    "place": "§§3.6–3.7 and 4.4: Definitions 3.44, 3.52, 3.54, 4.82, 4.85, Propositions 3.34, 3.53, Lemma 4.70",
+    "what": "The ramification filtrations, how wild inertia acts, and Swan conductors.",
+    "used_by": [
+     "11.2"
+    ],
+    "sure": true
    }
   ]
  },
@@ -4196,6 +4364,7 @@
     "what": "Over characteristic zero, quasi-projective varieties admit resolutions by projective birational maps that change nothing where the variety is already smooth.",
     "used_by": [
      "14.7",
+     "15.1",
      "15.2"
     ],
     "sure": true
@@ -4220,6 +4389,7 @@
      "6.8",
      "6.9",
      "6.14",
+     "7.1",
      "7.3",
      "7.4",
      "9.2"
@@ -4235,6 +4405,7 @@
      "6.8",
      "6.9",
      "6.14",
+     "7.1",
      "7.3",
      "7.4"
     ],
@@ -4248,6 +4419,14 @@
      "9.2"
     ],
     "sure": true
+   },
+   {
+    "place": "Theorem VII.6(i)–(ii), Appendix B (pp. 222–224) with Theorem B.4",
+    "what": "Consequences of the correspondence for ℓ-adic sheaves on varieties over finite fields, and the description of local representations by segments.",
+    "used_by": [
+     "7.1"
+    ],
+    "sure": false
    }
   ]
  },
@@ -4264,6 +4443,7 @@
     "place": "Theorems 0.1 and 12.3, Remarks 12.2 and 12.4",
     "what": "Decomposes cusp forms at finite level by semisimple Langlands parameters via excursion operators, unramified places matching Satake parameters.",
     "used_by": [
+     "4.1",
      "4.2",
      "4.3",
      "4.10",
@@ -4292,6 +4472,7 @@
      "17.5",
      "18.3",
      "19.4",
+     "19.8",
      "35.1"
     ],
     "sure": true
@@ -4315,6 +4496,7 @@
     "place": "Theorem 12.16 and §§12.3.1–12.3.2",
     "what": "Normalized twisted geometric Satake kernels and excursion operators for non-split groups, using the L-group.",
     "used_by": [
+     "4.1",
      "4.2",
      "4.3",
      "6.1",
@@ -4337,7 +4519,9 @@
      "17.3",
      "17.5",
      "17.6",
+     "18.4",
      "19.4",
+     "19.8",
      "26.5",
      "27.4",
      "35.1"
@@ -4372,7 +4556,9 @@
      "17.3",
      "17.5",
      "17.6",
+     "18.4",
      "19.4",
+     "19.5",
      "26.5",
      "27.4",
      "35.1",
@@ -4637,8 +4823,17 @@
   "year": 2016,
   "url": "https://arxiv.org/abs/1201.1585",
   "area": "weights",
-  "summary": "Mentioned in the text only; no theorem names it as an input.",
-  "results": []
+  "summary": "The Langlands–Shahidi method over function fields, which defines automorphic L-functions and their local factors.",
+  "results": [
+   {
+    "place": "(2.1), §§5.1–5.2 (published version, pp. 1756–1758)",
+    "what": "The normalization of the parameters and the method that determines local factors. The paper computes the unramified factor again.",
+    "used_by": [
+     "7.1"
+    ],
+    "sure": true
+   }
+  ]
  },
  {
   "ref": 141,
@@ -4760,6 +4955,7 @@
     "used_by": [
      "14.5",
      "14.8",
+     "14.10",
      "15.2"
     ],
     "sure": false
@@ -4769,7 +4965,8 @@
     "what": "Microsupport of a perverse sheaf, the intersection formula, and perversity of suitably shifted vanishing cycles.",
     "used_by": [
      "14.5",
-     "14.8"
+     "14.8",
+     "14.10"
     ],
     "sure": false
    },
@@ -4788,6 +4985,14 @@
      "43.10"
     ],
     "sure": false
+   },
+   {
+    "place": "Example 2.39, Proposition 2.44, Theorem 2.45",
+    "what": "Perverse sheaves on complex varieties: when a shifted sheaf is perverse, finite length, and intermediate extensions.",
+    "used_by": [
+     "14.10"
+    ],
+    "sure": true
    }
   ]
  },
@@ -4837,8 +5042,17 @@
   "year": 1982,
   "url": "https://doi.org/10.4153/CJM-1982-009-2",
   "area": "automorphic-forms",
-  "summary": "Mentioned in the text only; no theorem names it as an input.",
-  "results": []
+  "summary": "Eisenstein series for reductive groups over function fields: construction, continuation and constant terms.",
+  "results": [
+   {
+    "place": "Part I, §§0.2, 4.1, 4.5–4.6, 5.4–5.5, 5.9; part II, §§1.1–1.2, 1.6–1.8, 3.2, 3.6; part III, §§1.3–1.4, 2.4, (2.3.2), Theorem 5.2(i)",
+    "what": "Eisenstein series over function fields: reduction theory, and in rank one the absence of poles everywhere on the unit circle.",
+    "used_by": [
+     "7.1"
+    ],
+    "sure": true
+   }
+  ]
  },
  {
   "ref": 149,
@@ -4900,7 +5114,8 @@
     "place": "§7.1, Proposition 7.2.5",
     "what": "Construction of excursion data and reconstruction of a reductive tuple from a free group action.",
     "used_by": [
-     "34.9"
+     "34.9",
+     "36.10"
     ],
     "sure": false
    }
@@ -4963,6 +5178,7 @@
      "10.5",
      "12.7",
      "19.4",
+     "19.8",
      "35.5"
     ],
     "sure": true
@@ -4974,6 +5190,7 @@
      "9.12",
      "12.7",
      "14.3",
+     "14.10",
      "17.4"
     ],
     "sure": false
@@ -5053,6 +5270,7 @@
     "what": "Quot schemes with fixed Hilbert polynomial on projective families over a noetherian base are projective, via embedding in Grassmannians.",
     "used_by": [
      "14.3",
+     "14.4",
      "14.7",
      "15.1",
      "15.3",
@@ -5292,6 +5510,7 @@
      "33.11",
      "34.4",
      "35.4",
+     "36.10",
      "36.12",
      "38.5",
      "38.6",
@@ -5336,6 +5555,7 @@
      "31.11",
      "34.4",
      "35.4",
+     "36.10",
      "36.12",
      "38.5",
      "38.6",
@@ -5408,6 +5628,7 @@
      "33.11",
      "34.4",
      "35.4",
+     "36.10",
      "36.12",
      "38.5",
      "38.6",
@@ -5448,6 +5669,7 @@
      "33.11",
      "34.4",
      "35.4",
+     "36.10",
      "36.12",
      "38.5",
      "38.6",
@@ -5521,14 +5743,17 @@
      "26.2",
      "26.4",
      "26.6",
+     "26.7",
      "27.4",
      "27.14",
+     "28.1",
      "28.2",
      "28.11",
      "28.12",
      "29.1",
      "29.4",
      "33.2",
+     "33.14",
      "34.10",
      "35.1",
      "35.5",
@@ -5591,14 +5816,17 @@
      "26.2",
      "26.4",
      "26.6",
+     "26.7",
      "27.4",
      "27.14",
+     "28.1",
      "28.2",
      "28.11",
      "28.12",
      "29.1",
      "29.4",
      "33.2",
+     "33.14",
      "35.1",
      "35.5",
      "36.4",
@@ -5712,7 +5940,8 @@
     "used_by": [
      "4.9",
      "9.1",
-     "11.11"
+     "11.11",
+     "18.4"
     ],
     "sure": true
    },
@@ -5982,6 +6211,7 @@
     "place": "§12, Théorèmes 1–3",
     "what": "Analytification preserves coherent cohomology and is an equivalence, so analytic subsheaves and morphisms on projective varieties are algebraic.",
     "used_by": [
+     "14.4",
      "14.14",
      "15.3",
      "15.8"
@@ -6005,8 +6235,17 @@
   "year": 2025,
   "url": "https://arxiv.org/abs/2512.18685",
   "area": "smooth-representations",
-  "summary": "Mentioned in the text only; no theorem names it as an input.",
-  "results": []
+  "summary": "Standard modules of reductive p-adic groups and the intertwining operators between them.",
+  "results": [
+   {
+    "place": "Theorem A, §§2 and 4, (4.2), Lemma 4.6",
+    "what": "A standard module has exactly one irreducible quotient, and intertwining operators describe it.",
+    "used_by": [
+     "7.1"
+    ],
+    "sure": true
+   }
+  ]
  },
  {
   "ref": 175,
@@ -6188,10 +6427,12 @@
     "what": "For correspondences contracting near fixed points, such as Frobenius-twisted ones, local terms are the naive traces over a general geometric base.",
     "used_by": [
      "9.12",
+     "12.9",
      "13.2",
      "13.4",
      "17.3",
-     "19.4"
+     "19.4",
+     "19.8"
     ],
     "sure": true
    },
@@ -6231,8 +6472,17 @@
   "year": 2003,
   "url": "https://doi.org/10.1017/S1474748003000082",
   "area": "smooth-representations",
-  "summary": "Mentioned in the text only; no theorem names it as an input.",
-  "results": []
+  "summary": "A complete proof of the Plancherel formula for p-adic groups after Harish-Chandra, with the theory of tempered representations.",
+  "results": [
+   {
+    "place": "Corollary III.1.2, Lemma III.2.3, Proposition IV.2.1",
+    "what": "Properties of tempered representations of p-adic groups, and convergence of the local integrals that are built from them.",
+    "used_by": [
+     "7.1"
+    ],
+    "sure": true
+   }
+  ]
  },
  {
   "ref": 186,
@@ -6408,8 +6658,17 @@
   "year": 1980,
   "url": "https://www.numdam.org/item/ASENS_1980_4_13_2_165_0/",
   "area": "smooth-representations",
-  "summary": "Mentioned in the text only; no theorem names it as an input.",
-  "results": []
+  "summary": "Classifies the irreducible representations of general linear groups over p-adic fields by segments.",
+  "results": [
+   {
+    "place": "Theorem 9.7(a)",
+    "what": "A product of representations of general linear groups that belong to segments is irreducible if no two of the segments are linked.",
+    "used_by": [
+     "7.1"
+    ],
+    "sure": true
+   }
+  ]
  },
  {
   "ref": 194,
@@ -6449,6 +6708,7 @@
      "14.11",
      "17.6",
      "27.1",
+     "33.14",
      "35.1",
      "35.5"
     ],
@@ -6477,6 +6737,7 @@
     "what": "Weight functors, pinning of the dual group, grading, cyclotomic correction and half Tate twists.",
     "used_by": [
      "12.8",
+     "12.9",
      "13.3",
      "16.11",
      "16.12",
@@ -6501,6 +6762,7 @@
     "used_by": [
      "14.7",
      "14.8",
+     "14.10",
      "14.11",
      "14.12",
      "15.6"
