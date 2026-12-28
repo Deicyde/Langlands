@@ -16,6 +16,9 @@ import Mathlib.Algebra.Order.Pi
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Finiteness.Cardinality
 import Mathlib.RingTheory.LocalRing.Module
+import TauCeti.Algebra.Polynomial.Semiconj
+import TauCeti.LinearAlgebra.Matrix.Transpose
+import TauCeti.RingTheory.Nilpotent.PolynomialRoot
 
 /-!
 # Characters, specialization and dominant weights
@@ -172,6 +175,17 @@ theorem existsUnique_linearMap_of_specializations {R M ι : Type*} [CommRing R] 
     rw [Algebra.smul_def, Algebra.smul_def] at this
     exact mul_left_cancel₀ hs0 this
 
+/-- An invertible matrix `C` with `A Cᵀ = C A` has a square root `D` with `A Dᵀ = D A`. -/
+private theorem exists_mul_self_eq_of_mul_transpose_eq {n : Type*} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+    {C : GL n ℂ} (h : A * C.val.transpose = C.val * A) :
+    ∃ D : GL n ℂ, D * D = C ∧ A * D.val.transpose = D.val * A := by
+  -- there is a square root that is a polynomial in `C`, and all polynomials in `C` satisfy the relation
+  obtain ⟨q, hq⟩ := (Algebra.IsIntegral.isIntegral (R := ℂ) C.val).exists_aeval_pow_eq C.isUnit (n := 2) (by simp)
+  obtain ⟨D, hD⟩ := (isUnit_pow_iff two_ne_zero).1 (hq ▸ C.isUnit)
+  refine ⟨D, Units.ext (by rw [Units.val_mul, ← sq, hD, hq]), ?_⟩
+  rw [hD, ← Matrix.aeval_transpose, Polynomial.aeval_eq_smeval, Polynomial.aeval_eq_smeval]
+  exact SemiconjBy.smeval_right h q
+
 /-- Let `θ(g) = J⁻¹ g⁻ᵀ J` on `GL_N(ℂ)`, for a symmetric or alternating matrix `J`. If `t θ(t)` and `t' θ(t')` are
 semisimple and conjugate, then `t` and `t'` are twisted conjugate. So the square detects the conjugacy class of a
 semisimple element of the nontrivial component of `GL_N(ℂ) ⋊ ℤ/2`. Used for Theorem 6.6. -/
@@ -181,6 +195,32 @@ theorem exists_twisted_conj_iff {n : Type*} [Fintype n] [DecidableEq n] (J t t' 
     (ht : Module.End.IsSemisimple (Matrix.toLin' (t * θ t).val))
     (ht' : Module.End.IsSemisimple (Matrix.toLin' (t' * θ t').val)) :
     (∃ g, t' = g * t * (θ g)⁻¹) ↔ IsConj (t * θ t) (t' * θ t') := by
-  sorry
+  have _ := ht -- not needed
+  have _ := ht' -- not needed
+  -- `θ` is an automorphism, and an involution because `J` is symmetric or alternating
+  have hmul (x y : GL n ℂ) : θ (x * y) = θ x * θ y := Units.ext <| by simp [hθ, Matrix.mul_assoc]
+  have hinv (x : GL n ℂ) : θ x⁻¹ = (θ x)⁻¹ := map_inv (MonoidHom.mk' θ hmul) x
+  have hθθ (x : GL n ℂ) : θ (θ x) = x := Units.ext <| by
+    have hneg : (-J.val)⁻¹ = -J.val⁻¹ := Matrix.inv_eq_left_inv (by simp)
+    rw [hθ, ← hinv, hθ]
+    rcases hJ with h | h <;> simp [h, hneg, Matrix.transpose_nonsing_inv, Matrix.mul_assoc]
+  -- so twisted conjugation of `t` conjugates `t θ(t)`
+  have hsq (g : GL n ℂ) : g * t * (θ g)⁻¹ * θ (g * t * (θ g)⁻¹) = g * (t * θ t) * g⁻¹ := by
+    simp [hmul, hinv, hθθ, mul_assoc]
+  refine ⟨fun ⟨g, hg⟩ ↦ isConj_iff.2 ⟨g, by rw [hg, hsq]⟩, fun h ↦ ?_⟩
+  -- if `s θ(s) = t' θ(t')` and `t' = c s`, then `s θ(c)⁻¹ = c s`; for a square root `d` of `c` with the same property
+  -- we get `d s θ(d)⁻¹ = d d s = t'`
+  have key (s : GL n ℂ) (hs : s * θ s = t' * θ t') : ∃ d, t' = d * s * (θ d)⁻¹ := by
+    -- the property says `A xᵀ = x A` for `A = s J⁻¹`
+    have hA (x : GL n ℂ) : s * (θ x)⁻¹ = x * s ↔ (s * J⁻¹).val * x.val.transpose = x.val * (s * J⁻¹).val := by
+      rw [← hinv, Units.ext_iff, ← (J⁻¹).mul_left_inj]
+      simp [hθ, Matrix.mul_assoc]
+    obtain ⟨c, rfl⟩ : ∃ c, t' = c * s := ⟨t' * s⁻¹, by group⟩
+    rw [hmul, ← mul_assoc, mul_left_inj] at hs
+    obtain ⟨d, rfl, hd⟩ := exists_mul_self_eq_of_mul_transpose_eq ((hA c).1 (mul_inv_eq_of_eq_mul hs))
+    exact ⟨d, by rw [mul_assoc d s, (hA d).2 hd, mul_assoc]⟩
+  obtain ⟨g, hg⟩ := isConj_iff.1 h
+  obtain ⟨d, hd⟩ := key _ ((hsq g).trans hg)
+  exact ⟨d * g, by rw [hd, hmul]; group⟩
 
 end Functoriality
