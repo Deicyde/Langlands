@@ -251,9 +251,12 @@
    "have": [
     "TauCeti/RepresentationTheory/Langlands/LGroup",
     "Functoriality/Dual/Basic",
-    "Functoriality/Dual/LGroup"
+    "Functoriality/Dual/LGroup",
+    "Functoriality/Dual/GaloisForm",
+    "Functoriality/Dual/Transport",
+    "Functoriality/Dual/PinnedIsoExistence"
    ],
-   "gap": "The L-group in Weil form and admissible homomorphisms are defined here for a given dual group. Open: existence and uniqueness of the dual group of a reductive group.",
+   "gap": "The L-group in Weil form and in Galois form and admissible homomorphisms are defined here for a given dual group, and the dual group is unique up to a unique pinned isomorphism. Open: existence of the dual group of a reductive group.",
    "upstream": [
     "LanglandsParametersAndPacketsDictionary"
    ]
@@ -265,9 +268,13 @@
    "status": "partial",
    "have": [
     "TauCeti/NumberTheory/ClassFieldTheory/WeilGroup",
-    "Functoriality/Weil/Global"
+    "Functoriality/Weil/Global",
+    "Functoriality/Weil/Frobenius",
+    "Functoriality/Weil/Density",
+    "Functoriality/Weil/Decomposition",
+    "Functoriality/Chebotarev"
    ],
-   "gap": "Local Weil groups come from TauCeti; the Weil group of a global function field is defined here. Open: density in the Galois group and the comparison of local and global Frobenius elements beyond the definition.",
+   "gap": "Local Weil groups come from TauCeti. The Weil group of a global function field is defined here, with its density in the Galois group, its Frobenius elements and Chebotarev's density theorem. Open: class field theory, that is, the isomorphism of the abelianized Weil group with the idele class group, and Weil groups of open subsets of the curve.",
    "upstream": [
     "ClassFieldTheory",
     "FunctionFieldArithmetic"
@@ -342,9 +349,11 @@
    "status": "partial",
    "have": [
     "Functoriality/Automorphic/Basic",
-    "Functoriality/Automorphic/Admissible"
+    "Functoriality/Automorphic/Admissible",
+    "Functoriality/Automorphic/Space",
+    "Functoriality/Automorphic/LocalComponent"
    ],
-   "gap": "Automorphic forms and automorphic representations are defined here for function fields. Open: cusp forms, constant terms, Harder's finiteness theorem, decomposition into local components.",
+   "gap": "Automorphic forms and automorphic representations are defined here for function fields, and local components exist. Open: cusp forms, constant terms, Harder's finiteness theorem, and the decomposition into a restricted tensor product.",
    "upstream": [
     "AutomorphicFormsOnReductiveGroups",
     "FunctionFieldArithmetic"
