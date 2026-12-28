@@ -192,7 +192,8 @@ theorem E6.dominant_family (q : ℕ) (ε : ℤ) (hε : ε = 0 ∨ ε = 1) :
   intro μ
   have h : E6.cartan *ᵥ μ = ![0, ε, 0, q, 0, q] := by
     rw [show μ = (q : ℤ) • (E6.highestRoot + ![1, 0, 1, 1, 1, 1]) + ε • E6.highestRoot from rfl, mulVec_add,
-      mulVec_smul, mulVec_smul, show E6.cartan *ᵥ (E6.highestRoot + ![1, 0, 1, 1, 1, 1]) = ![0, 0, 0, 1, 0, 1] by decide,
+      mulVec_smul, mulVec_smul,
+      show E6.cartan *ᵥ (E6.highestRoot + ![1, 0, 1, 1, 1, 1]) = ![0, 0, 0, 1, 0, 1] by decide,
       show E6.cartan *ᵥ E6.highestRoot = ![0, 1, 0, 0, 0, 0] by decide]
     ext j
     fin_cases j <;> simp
