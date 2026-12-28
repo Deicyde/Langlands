@@ -53,6 +53,7 @@ You don't have to prove anything to help. We need readers who [compare the state
 | [`docs/STATEMENT.md`](docs/STATEMENT.md) | The choices behind the statement, with the points that still need a second reader |
 | [`scripts/`](scripts) | Checks, claims, reviews, merging, dashboard |
 | [`AGENTS.md`](AGENTS.md), [`REVIEWING.md`](REVIEWING.md) | The working rules |
+| [`docs/MAINTAINING.md`](docs/MAINTAINING.md) | What only a maintainer can do |
 
 ## The paper's text
 

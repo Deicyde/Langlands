@@ -283,10 +283,10 @@ class Sync(unittest.TestCase):
     def test_task_files(self):
         t = {"id": "x", "file": "roadmap/tasks/x.md", "title": "T", "kind": "definition", "level": "large", "area": "stacks",
              "milestone": "M1", "status": "open", "theorems": ["4.8"], "sources": ["64"], "needs": [],
-             "body": "See [a file](Functoriality/Main.lean) and [a page](https://example.org).\n\n**Done when** done."}
+             "body": "See [a file](../../Functoriality/Main.lean) and [a page](https://example.org).\n\n**Done when** done."}
         spec = sync_issues.task_spec(self.R, t)
         self.assertEqual(spec["labels"], {"task", "M1", "area:stacks", "definition", "large"})
-        self.assertIn("](https://github.com/", spec["body"].split("a page")[0])
+        self.assertIn(f"[a file]({sync_issues.MAIN}/Functoriality/Main.lean)", spec["body"])
         self.assertIn("(https://example.org)", spec["body"])
         self.assertEqual(sync_issues.mark_of(spec["body"]), ("task", "x"))
 
@@ -422,11 +422,13 @@ class TheRoadmap(unittest.TestCase):
         R = roadmap.load()
         R.theorems["4.8"]["cites"] = ["99.1"]
         R.theorems["4.8"]["needs"] = ["nonsense"]
-        next(iter(R.tasks.values()))["needs"] = ["nonsense"]
+        t = next(iter(R.tasks.values()))
+        t["needs"], t["body"] = ["nonsense"], "**Done when** [this](Functoriality/Main.lean) is done."
         problems = "\n".join(R.check())
         self.assertIn("unknown theorem 99.1", problems)
         self.assertIn("unknown concept nonsense", problems)
         self.assertIn("unknown task nonsense", problems)
+        self.assertIn("the link Functoriality/Main.lean leads nowhere", problems)
 
     def test_states(self):
         R = roadmap.load()
