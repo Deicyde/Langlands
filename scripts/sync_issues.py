@@ -26,7 +26,7 @@ import sys
 import time
 
 import roadmap
-from common import GOAL, REPO, ROOT, TASK, gh
+from common import GOAL, REPO, ROOT, TASK, gh, lines
 
 BLOB = f"https://github.com/{REPO}/blob"
 MAIN = f"{BLOB}/main"
@@ -212,8 +212,9 @@ def main(argv):
     if dry and os.environ.get("NO_GITHUB"):
         issues, since = [], ""
     else:
-        issues = json.loads(gh("issue", "list", "--repo", REPO, "--label", "task", "--state", "all", "--limit", "5000",
-                               "--json", "number,title,body,labels,state,closedAt"))
+        # Not `gh issue list`: with a label it searches, and a search returns 1,000 issues at most.
+        issues = [{**i, "state": i["state"].upper(), "closedAt": i["closed_at"]}
+                  for i in lines(f"repos/{REPO}/issues?labels=task&state=all&per_page=100") if "pull_request" not in i]
         since = gh("api", f"repos/{REPO}/commits/{commit}", "--jq", ".commit.committer.date").strip()
     status = 0
     for step in plan(specs, issues, since):

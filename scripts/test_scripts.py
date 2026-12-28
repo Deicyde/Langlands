@@ -85,6 +85,42 @@ class Locks(unittest.TestCase):
         self.assertTrue(why(["Functoriality/Main.lean"], dict(base)))
         self.assertTrue(why(a, dict(base), moved=a))
 
+    def test_waits_for_the_state_of_main(self):
+        """The last merge changed the file of this pull request, and CI on main publishes its state later."""
+        old, new, newer = "a" * 40, "b" * 40, "c" * 40  # newer: a later commit, which changed another file
+
+        def git(*args):
+            return {("diff", "--name-only", "--no-renames", "HEAD^1", "HEAD"): "Functoriality/A.lean\n",
+                    ("diff", "--name-only", "--no-renames", old, "HEAD^1"): "Functoriality/A.lean\n",
+                    ("diff", "--name-only", "--no-renames", newer, "HEAD^1"): "Functoriality/B.lean\n",
+                    ("rev-parse", "HEAD^1"): new + "\n"}.get(args, "")
+
+        def classify(published, after):
+            """The reasons and the number of tries, if this state comes out after so many."""
+            tries = []
+            with tempfile.TemporaryDirectory() as base, tempfile.TemporaryDirectory() as pr:
+                def state(folder, sha):
+                    for name, text in (("main.sha", sha), ("tasks.lock", ""), ("decls.lock", f"Functoriality.A\tthm\t1\tf\t2:{sha[0]}\n")):
+                        with open(os.path.join(folder, name), "w") as f:
+                            f.write(text)
+
+                def fetch_state(name, folder):
+                    tries.append(name)
+                    if name == "check.tar.gz":
+                        state(folder, published if len(tries) > after else old)
+                        return True
+                    return published == new and len(tries) > after and not state(folder, new)
+                state(base, old)
+                state(pr, new)
+                with mock.patch.multiple(classify_pr, git=git, fetch_state=fetch_state), contextlib.redirect_stdout(io.StringIO()):
+                    return classify_pr.classify(base, pr, sleep=lambda s: None), len(tries)
+        self.assertEqual(classify(new, 6), ([], 7))
+        why, tries = classify(new, 1000)
+        self.assertEqual(tries, 4 * classify_pr.WAIT, "it gives up")
+        self.assertIn("main changed Functoriality/A.lean", why[0])
+        why, tries = classify(newer, 5)
+        self.assertEqual((why, tries), (["changes thm f"], 6), "a newer state does as well, and it shows a real change")
+
 
 class Review(Trusting):
     def verdict(self, comments, reviews=(), author="ann", head=HEAD):
@@ -342,7 +378,9 @@ class Merge(unittest.TestCase):
     def test_merge_next(self):
         def merged(candidates, *refused):
             return merge_ready.merge_next(candidates, lambda n: n not in refused)
-        self.assertEqual(merged([(1, False), (2, True), (3, True)]), [2, 3])
+        self.assertEqual(merged([(1, True), (2, False), (3, True)]), [1, 3])
+        self.assertEqual(merged([(1, False), (2, True), (3, True)]), [1], "the oldest one decides")
+        self.assertEqual(merged([(1, False), (2, True), (3, True)], 1), [2, 3])
         self.assertEqual(merged([(1, False), (4, False)]), [1])
         self.assertEqual(merged([(1, False), (4, False), (5, False)], 1), [4], "the next one gets its turn")
         self.assertEqual(merged([(1, False), (2, True)], 2), [1])
@@ -367,15 +405,14 @@ class Merge(unittest.TestCase):
                 return "[]"
             if args[1].endswith("/pulls/4"):
                 raise KeyError("something new in GitHub's answer")
-            if "/check-runs" in args[1]:
-                return json.dumps({"check_runs": [{"id": 1, "name": c, "conclusion": "success", "app": {"slug": "github-actions"}}
-                                                  for c in merge_ready.CHECKS]})
             if "/statuses" in args[1]:
                 return json.dumps([{"context": "review", "state": "success", "creator": {"login": "github-actions[bot]"}}])
             return json.dumps({"draft": False, "mergeable": True}) if "/pulls/" in args[1] else HEAD
         pulls = [{"number": n, "draft": False, "head": {"sha": f"{n}" * 40}} for n in (1, 2, 4, 3)]
+        passed = [{"id": 1, "name": c, "conclusion": "success", "app": {"slug": "github-actions"}} for c in merge_ready.CHECKS]
         files = {1: {".github/workflows/ci.yml"}, 2: {"README.md"}, 3: {"README.md"}}
-        with mock.patch.multiple(merge_ready, gh=gh, lines=lambda path: pulls, changed_files=files.get), \
+        with mock.patch.multiple(merge_ready, gh=gh, lines=lambda path, items=None: passed if "/check-runs" in path else pulls,
+                                 changed_files=files.get), \
                 contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()):
             merge_ready.main(list(argv))
         merged, closed = ([c[2] for c in calls if c[:2] == kind] for kind in (("pr", "merge"), ("issue", "close")))
@@ -389,6 +426,17 @@ class Merge(unittest.TestCase):
         tried, closed, started, out = self.run_main("--dry-run")
         self.assertEqual((tried, closed, started), ([], [], False))
         self.assertIn("would merge #2", out)
+
+    def test_second_chance(self):
+        def again(*runs):
+            """Whether CI gets or has another try, and whether this started one."""
+            with mock.patch.multiple(merge_ready, lines=lambda *a: list(runs), start_ci=mock.DEFAULT) as m:
+                return merge_ready.second_chance(HEAD), m["start_ci"].called
+        first = {"event": "push", "status": "completed"}
+        self.assertEqual(again(first), (True, True))
+        self.assertEqual(again(first, {"event": "pull_request", "status": "completed"}), (True, True))
+        self.assertEqual(again({"event": "workflow_dispatch", "status": "queued"}, first), (True, False), "on its way")
+        self.assertEqual(again({**first, "event": "workflow_dispatch"}, first), (False, False), "failed twice")
 
     def test_review_must_come_from_the_bot(self):
         def review(*statuses):

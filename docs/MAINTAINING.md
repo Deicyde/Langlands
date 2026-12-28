@@ -10,7 +10,7 @@ Claims, review statuses, merges, issues for new goals and the dashboard run by t
 | Somebody asks to join | `python3 scripts/contributors.py add LOGIN`. It takes effect at once. Trusted people can hold 12 tasks instead of 2 and review, and their proofs merge without a review. They need no push access. |
 | A pull request changes a [protected path](../.github/CODEOWNERS) | Approve it on GitHub. A verdict in a comment is not enough here. |
 | A pull request changes `.github/workflows/` | Merge it by hand when its checks pass. GitHub doesn't let the bot's token do that. |
-| An issue has the label `main-broken` | CI fails on `main`, and nothing merges until it passes. Merge the repair by hand. The issue closes by itself. |
+| An issue has the label `main-broken` | CI has failed twice on `main`, and nothing merges until it passes. Merge the repair by hand. The issue closes by itself. |
 | An issue has the label `statement` | Decide whether a statement is wrong. The next section says how to correct one. |
 
 ## Correcting a statement
@@ -42,7 +42,7 @@ An open goal in Lean becomes an issue when it reaches `main`. Any other task is 
 scripts/github_setup.sh live
 ```
 
-This switches on GitHub Pages for the dashboard, protects the branches `main` and `contributors`, and sets the variable `LIVE`, which runs the schedules: maintenance every 20 minutes, the dashboard every 30. It has been done. Run it again if a setting got lost or the repository gets a new name; every step can be repeated. GitHub redirects old links to a renamed repository, but not to its dashboard.
+This switches on GitHub Pages for the dashboard, protects the branches `main` and `contributors`, and sets the variable `LIVE`, which switches on the schedules of the maintenance bot and the dashboard. GitHub skips most scheduled runs. So the bot also starts after every CI run and every verdict, and the dashboard after every merge and claim. All of this has been set up. Run it again if a setting got lost or the repository gets a new name; every step can be repeated. GitHub redirects old links to a renamed repository, but not to its dashboard.
 
 ## When something hangs
 
@@ -52,5 +52,7 @@ python3 scripts/review_gate.py --check 12    # whether pull request 12 has the r
 gh workflow run maintenance.yml              # run the bot now
 gh workflow disable maintenance.yml          # stop all automatic merges; `enable` starts them again
 ```
+
+After 60 days without activity GitHub switches off workflows that have a schedule. Then run `gh workflow enable maintenance.yml` and `gh workflow enable dashboard.yml`.
 
 The bot tests `main` after every merge and merges the next pull request when that has passed, so a queue moves by one step every 10 to 20 minutes. Pull requests that only add proofs merge up to five at a time.

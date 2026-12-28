@@ -9,7 +9,7 @@ its head commit. `review` decides who may merge what (scripts/review_gate.py).
 Two pull requests can each be fine and break main together. So nothing merges unless CI has passed on
 the current head of main, and then either one pull request merges, or several at once if CI found that
 each of them only adds proofs (`proof-only`). If GitHub refuses one, the next one gets its turn. If CI on
-main fails, an issue with the label `main-broken` says so, and a maintainer merges the repair by hand.
+main fails twice, an issue with the label `main-broken` says so, and a maintainer merges the repair by hand.
 
 Merges made with the token of a workflow start no workflows and close no issues, so this script starts CI on main and
 closes the issues that a merged pull request names (`closes #N`).
@@ -27,7 +27,7 @@ CHECKS = ("quick", "build")
 
 def checks_of(sha):
     """name -> conclusion of the newest run of each check of GitHub Actions (None while it runs)."""
-    runs = json.loads(gh("api", f"repos/{REPO}/commits/{sha}/check-runs?per_page=100"))["check_runs"]
+    runs = lines(f"repos/{REPO}/commits/{sha}/check-runs?per_page=100", ".check_runs[]")
     return {r["name"]: r["conclusion"] for r in sorted(runs, key=lambda r: r["id"])
             if r["app"]["slug"] == "github-actions"}
 
@@ -68,9 +68,13 @@ def ready(pr, checks, review):
 
 
 def merge_next(candidates, merge):
-    """Merge some of the ready pull requests, [(number, proof-only?)] oldest first: up to BATCH that only add
-    proofs, or else one. `merge(number)` says whether GitHub accepted it. Returns the merged ones."""
-    for proofs, most in ((True, BATCH), (False, 1)):
+    """Merge some of the ready pull requests, [(number, proof-only?)] oldest first. The oldest one decides whether
+    this is up to BATCH that only add proofs, or one other. `merge(number)` says whether GitHub accepted it.
+    Returns the merged ones."""
+    order = [(True, BATCH), (False, 1)]
+    if candidates and not candidates[0][1]:
+        order.reverse()
+    for proofs, most in order:
         merged = []
         for n, free in candidates:
             if free == proofs and len(merged) < most and merge(n):
@@ -106,6 +110,17 @@ def start_ci():
     gh("workflow", "run", "ci.yml", "--repo", REPO, "--ref", "main")
 
 
+def second_chance(sha):
+    """CI failed on this commit of main. A download or a runner may be the reason, so it runs once more. False if it
+    has done so already."""
+    runs = lines(f"repos/{REPO}/actions/workflows/ci.yml/runs?head_sha={sha}&per_page=100", ".workflow_runs[]")
+    runs = [r for r in runs if r["event"] != "pull_request"]
+    if len(runs) < 2:
+        start_ci()
+        return True
+    return any(r["status"] != "completed" for r in runs)
+
+
 def main(argv):
     dry = "--dry-run" in argv
     sha = gh("api", f"repos/{REPO}/commits/main", "--jq", ".sha").strip()
@@ -113,7 +128,7 @@ def main(argv):
     print(f"main {sha[:8]}: {state}")
     if state == "missing" and not dry:
         start_ci()
-    if state == "failed" and not dry:
+    if state == "failed" and not dry and not second_chance(sha):
         report_broken(sha)
     if state != "ok":
         return 0
