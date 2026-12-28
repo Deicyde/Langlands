@@ -321,14 +321,19 @@ class Merge(unittest.TestCase):
         self.assertEqual(merged([]), [])
 
     def run_main(self, *argv):
-        """Pull request 1 changes a workflow, GitHub refuses 2, 3 is fine, and 4 can't be read. Returns the tried
-        merges, whether CI was started, and the output."""
+        """Pull request 1 changes a workflow, GitHub refuses 2, 3 is fine, and 4 can't be read. Each of them names its
+        issue, such as 30, and one of another repository. Returns the tried merges, the closed issues, whether CI was
+        started, and the output."""
         calls = []
 
         def gh(*args, stdin=None):
             calls.append(args)
             if args[:2] == ("pr", "merge") and args[2] == "2":
                 raise RuntimeError("refused")
+            if args[:2] == ("pr", "view"):
+                return json.dumps({"closingIssuesReferences": [
+                    {"number": n, "url": f"https://github.com/{repo}/issues/{n}"}
+                    for repo, n in ((common.REPO, int(args[2]) * 10), ("other/repo", 7))]})
             if args[0] != "api":
                 return "[]"
             if args[1].endswith("/pulls/4"):
@@ -344,14 +349,16 @@ class Merge(unittest.TestCase):
         with mock.patch.multiple(merge_ready, gh=gh, lines=lambda path: pulls, changed_files=files.get), \
                 contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()):
             merge_ready.main(list(argv))
-        return [c[2] for c in calls if c[:2] == ("pr", "merge")], ("workflow", "run") in [c[:2] for c in calls], out.getvalue()
+        merged, closed = ([c[2] for c in calls if c[:2] == kind] for kind in (("pr", "merge"), ("issue", "close")))
+        return merged, closed, ("workflow", "run") in [c[:2] for c in calls], out.getvalue()
 
     def test_main(self):
-        tried, started, out = self.run_main()
+        tried, closed, started, out = self.run_main()
         self.assertEqual((tried, started), (["2", "3"], True), "a refused pull request must not block the others")
+        self.assertEqual(closed, ["30"], "only the issues of the merged pull request, and only in this repository")
         self.assertIn("#1: ready, but a maintainer has to merge it by hand", out)
-        tried, started, out = self.run_main("--dry-run")
-        self.assertEqual((tried, started), ([], False))
+        tried, closed, started, out = self.run_main("--dry-run")
+        self.assertEqual((tried, closed, started), ([], [], False))
         self.assertIn("would merge #2", out)
 
     def test_review_must_come_from_the_bot(self):

@@ -4,6 +4,9 @@ description = "A Lean 4 formalization of global Langlands functoriality over fun
 keywords = ["math"]
 license = "Apache-2.0"
 defaultTargets = ["Functoriality"]
+# With Lake's artifact cache, a file that was built before, say on another branch, is used from the cache. Put it back
+# into the build folder too: `lake env lean` and scripts/check.sh look for it there.
+restoreAllArtifacts = true
 
 [leanOptions]
 autoImplicit = false

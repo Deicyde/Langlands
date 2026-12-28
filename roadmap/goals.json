@@ -6,7 +6,7 @@
  "Functoriality.E8.IsRoot.abs_le": {"milestone": "M5", "area": "exceptional-algebra", "level": "starter", "theorems": ["20.11", "21.7"]},
  "Functoriality.E8.ncard_roots_node6": {"milestone": "M8", "area": "exceptional-algebra", "level": "starter", "theorems": ["43.4"]},
  "Functoriality.E8.ncard_roots_node7": {"milestone": "M7", "area": "exceptional-algebra", "level": "starter", "theorems": ["36.5"]},
- "Functoriality.IsGoodPlace.map_parameter_of_geometricFrobenius": {"milestone": "M0", "area": "smooth-representations", "level": "standard", "theorems": ["2.1"]},
+ "Functoriality.IsGoodPlace.map_parameter_of_geometricFrobenius": {"milestone": "M0", "area": "smooth-representations", "level": "large", "theorems": ["2.1"]},
  "Functoriality.IsLocalComponent.nonempty_equiv": {"milestone": "M0", "area": "automorphic-forms", "level": "large", "theorems": ["2.1"]},
  "Functoriality.IsSatakeParameter.exists_conj": {"milestone": "M0", "area": "smooth-representations", "level": "large", "theorems": ["2.1"]},
  "Functoriality.LHom.finite_setOf_ramified": {"milestone": "M0", "area": "parameters", "level": "standard", "theorems": ["3.1"]},
