@@ -84,6 +84,14 @@ theorem eval_apply (v : Place k F) (a : Adele k F) : eval v a = a v := rfl
 theorem continuous_eval (v : Place k F) : Continuous (eval (k := k) (F := F) v) :=
   RestrictedProduct.continuous_eval v
 
+open scoped ValuativeRel in
+/-- The rings of integers are compact, so the adeles are locally compact. -/
+instance compactSpace_integers (v : Place k F) : CompactSpace v.completionPlace.integers := by
+  have h : CompactSpace 𝒪[v.Completion] := inferInstance
+  rwa [v.integer_completion_eq] at h
+
+example : LocallyCompactSpace (Adele k F) := inferInstance
+
 end Adele
 
 end Functoriality
