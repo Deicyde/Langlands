@@ -16,6 +16,9 @@ It may add lemmas and definitions: Lean checks their proofs, and the statements 
 main. CI has then verified all that matters, so the pull request needs no review (see
 scripts/review_gate.py). Anything unclear counts as not proof-only.
 
+Right after a merge, CI on main is still busy, and BASE_DIR holds an older state. If main has changed the same files
+since then, this waits for the new state, at most WAIT minutes. Nothing would look at the pull request again later.
+
 Prints the reasons. With GITHUB_OUTPUT set, also writes proof_only=true|false. Always exits 0.
 
 Adapted from AnabLab/section-conjecture (Apache-2.0).
@@ -24,7 +27,11 @@ import os
 import re
 import subprocess
 import sys
+import time
 
+from common import REPO
+
+WAIT = 25
 ROOT_FILE = "Functoriality.lean"
 LEAN = re.compile(r"Functoriality/[\w/]+\.lean")
 NOTES = re.compile(r"roadmap/notes/[\w-]+\.md")  # nothing depends on them
@@ -101,6 +108,31 @@ def git(*args):
     return subprocess.run(["git", *args], check=True, capture_output=True, text=True).stdout
 
 
+def fetch_state(name, base_dir):
+    """Put a state that CI on main has published into base_dir. False if there is none (yet)."""
+    r = subprocess.run(["gh", "release", "download", "check-main", "--repo", REPO, "--pattern", name, "--output", "-"],
+                       capture_output=True)
+    return (r.returncode == 0 and bool(r.stdout)
+            and subprocess.run(["tar", "-xzf", "-", "-C", base_dir], input=r.stdout, capture_output=True).returncode == 0)
+
+
+def classify(base_dir, pr_dir, sleep=time.sleep):
+    """The reasons why a pull request is not proof-only, if need be from a newer state of main."""
+    why = compare(base_dir, pr_dir)
+    for i in range(2 * WAIT):
+        if len(why) != 1 or not why[0].startswith("main changed "):
+            break
+        if i == 0:
+            print("Waiting for CI on main, which has just changed the same files.", flush=True)
+        else:
+            sleep(30)
+        # When several pull requests merge at once, only the last commit gets a state.
+        sha = git("rev-parse", "HEAD^1").strip()
+        if fetch_state(f"check-{sha}.tar.gz", base_dir) or fetch_state("check.tar.gz", base_dir):
+            why = compare(base_dir, pr_dir)
+    return why
+
+
 def compare(base_dir, pr_dir):
     try:
         with open(os.path.join(base_dir, "main.sha")) as f:
@@ -123,7 +155,7 @@ def compare(base_dir, pr_dir):
 
 
 def main(base_dir, pr_dir):
-    why = compare(base_dir, pr_dir)
+    why = classify(base_dir, pr_dir)
     if why:
         print("This pull request needs a review:")
         for w in why[:20]:

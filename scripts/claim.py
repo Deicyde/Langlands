@@ -89,10 +89,10 @@ def drop(n, login, free=True):
 
 def open_tasks():
     """number -> {file, labels, holders} for every open task issue."""
-    issues = json.loads(gh("issue", "list", "--repo", REPO, "--label", "task", "--state", "open",
-                           "--limit", "2000", "--json", "number,body,labels,assignees"))
     out = {}
-    for i in issues:
+    for i in lines(f"repos/{REPO}/issues?labels=task&state=open&per_page=100"):
+        if "pull_request" in i:
+            continue
         m = WHERE.search(i["body"] or "")
         out[i["number"]] = {"file": m.group(1) if m else None,
                             "labels": {l["name"] for l in i["labels"]}, "holders": holders(i)}

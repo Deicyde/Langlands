@@ -201,8 +201,9 @@ def main(argv):
         _, state, desc, _ = gate(int(argv[1]))
         print(f"#{argv[1]}: {state} ({desc})")
         return 0 if state == "success" else 1
+    # Each pull request costs about five of the 5,000 requests per hour, so drafts have to wait until they are ready.
     numbers = [int(a) for a in argv] or [
-        p["number"] for p in lines(f"repos/{REPO}/pulls?state=open&base=main&per_page=100")]
+        p["number"] for p in lines(f"repos/{REPO}/pulls?state=open&base=main&per_page=100") if not p["draft"]]
     status = 0
     for n in numbers:
         try:

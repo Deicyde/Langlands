@@ -147,6 +147,7 @@ General rules for Lean files:
 - New files go under `Functoriality/`. They need not be imported in `Functoriality.lean`: every file there is built and checked.
 - Follow the files around you: header, `module`, `public import`, a module docstring, `@[expose] public section`, docstrings on public declarations, Mathlib's naming, lines up to 120 characters.
 - `maxHeartbeats` stays at or below 400000.
+- Make a helper lemma `private`, or start its name with the name of the goal. Two pull requests that add the same name pass CI one by one and break `main` together.
 - If a definition should be changed, open a `[statement]` issue first. Maintainers can allow it.
 
 ### 8. Check, then mark it ready
@@ -157,11 +158,11 @@ Bring your branch up to date first: `git fetch origin && git rebase origin/main`
 scripts/build.sh
 gh release download check-main -R Deicyde/Langlands -p check.tar.gz -O - | tar -xzf - -C /tmp tasks.lock
 scripts/check.sh /tmp/tasks.lock
-git push && gh pr ready
+git push --force-with-lease && gh pr ready
 ```
 
 - A pull request that finishes a task from `roadmap/tasks/` sets `status: done` in the task's file. That opens the tasks that waited for it. Leave the status of `shared` tasks alone: a maintainer closes them.
-- When CI passes, and a reviewer has approved if a review is needed, the pull request merges by itself within about 20 minutes. Don't wait: go on with the loop.
+- When CI passes, and a reviewer has approved if a review is needed, the pull request merges by itself. This can take a while, because the bot tests `main` after every merge. Don't wait: go on with the loop.
 - If CI fails, `gh pr checks` shows the run, and `gh run view RUN_ID -R Deicyde/Langlands --log-failed` prints the log. Fix it and push.
 - If `main` moved and there is a conflict, rebase your branch on `origin/main` (in a fork: `git fetch upstream && git rebase upstream/main`) and push with `--force-with-lease`.
 - If a reviewer asks for changes, address every finding, push, and say in a comment that it is ready again.
