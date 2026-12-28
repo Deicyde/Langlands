@@ -8,16 +8,17 @@ its head commit. `review` decides who may merge what (scripts/review_gate.py).
 
 Two pull requests can each be fine and break main together. So nothing merges unless CI has passed on
 the current head of main, and then either one pull request merges, or several at once if CI found that
-each of them only adds proofs (`proof-only`). If CI on main fails, an issue with the label `main-broken`
-says so, and a maintainer merges the repair by hand.
+each of them only adds proofs (`proof-only`). If GitHub refuses one, the next one gets its turn. If CI on
+main fails, an issue with the label `main-broken` says so, and a maintainer merges the repair by hand.
 
 Merges made with the token of a workflow start no workflows, so this script starts CI on main itself.
-Pull requests that change .github/workflows need a maintainer: that token may not merge them.
+Pull requests that change .github/workflows are left to a maintainer: that token may not merge them.
 """
 import json
 import sys
 
 from common import REPO, gh, lines
+from review_gate import by_hand, changed_files
 
 BATCH = 5
 CHECKS = ("quick", "build")
@@ -32,18 +33,23 @@ def checks_of(sha):
 
 def review_of(sha):
     """The state of the `review` status, if the workflows' bot set it."""
-    for s in json.loads(gh("api", f"repos/{REPO}/commits/{sha}/status"))["statuses"]:
+    # The newest one comes first. The summary at `/status` would not say who set it.
+    for s in json.loads(gh("api", f"repos/{REPO}/commits/{sha}/statuses?per_page=100")):
         if s["context"] == "review":
-            return s["state"] if s["creator"]["login"] == "github-actions[bot]" else "set by somebody else"
+            by = (s["creator"] or {}).get("login")
+            return s["state"] if by == "github-actions[bot]" else "set by somebody else"
     return None
 
 
 def main_state(checks):
-    """'ok', 'running', 'failed' or 'missing', from the checks of main's head."""
-    if any(checks.get(c, "missing") == "missing" for c in CHECKS):
-        return "missing" if not checks else "running"
-    values = [checks[c] for c in CHECKS]
-    return "running" if None in values else "ok" if all(v == "success" for v in values) else "failed"
+    """'ok', 'running', 'failed' or 'missing', from the checks of main's head. The jobs of other workflows, such as
+    the one that runs this script, are checks of that commit too; they say nothing about CI."""
+    found = [checks[c] for c in CHECKS if c in checks]
+    if not found:
+        return "missing"
+    if len(found) < len(CHECKS) or None in found:
+        return "running"
+    return "ok" if all(v == "success" for v in found) else "failed"
 
 
 def ready(pr, checks, review):
@@ -60,10 +66,17 @@ def ready(pr, checks, review):
     return None if pr["mergeable"] else "GitHub is still checking for conflicts"
 
 
-def choose(candidates):
-    """Which of the ready pull requests, [(number, proof-only?)] oldest first, merge now."""
-    proofs = [n for n, free in candidates if free]
-    return proofs[:BATCH] or [n for n, _ in candidates[:1]]
+def merge_next(candidates, merge):
+    """Merge some of the ready pull requests, [(number, proof-only?)] oldest first: up to BATCH that only add
+    proofs, or else one. `merge(number)` says whether GitHub accepted it. Returns the merged ones."""
+    for proofs, most in ((True, BATCH), (False, 1)):
+        merged = []
+        for n, free in candidates:
+            if free == proofs and len(merged) < most and merge(n):
+                merged.append(n)
+        if merged:
+            return merged
+    return []
 
 
 def report_broken(sha):
@@ -97,32 +110,38 @@ def main(argv):
         return 0
     if not dry:
         close_broken()
-    candidates, heads = [], {}
+    candidates, heads, status = [], {}, 0
     for p in sorted(lines(f"repos/{REPO}/pulls?state=open&base=main&per_page=100"), key=lambda p: p["number"]):
         if p["draft"]:
             continue
         head = p["head"]["sha"]
-        checks = checks_of(head)
-        pr = json.loads(gh("api", f"repos/{REPO}/pulls/{p['number']}"))
-        why = ready(pr, checks, review_of(head))
+        try:
+            checks = checks_of(head)
+            why = ready(json.loads(gh("api", f"repos/{REPO}/pulls/{p['number']}")), checks, review_of(head))
+            if not why and by_hand(changed_files(p["number"])):
+                why = "ready, but a maintainer has to merge it by hand, because it changes a workflow"
+        except Exception as e:  # keep going for the others
+            print(f"#{p['number']}: {e!r}", file=sys.stderr)
+            status = 1
+            continue
         print(f"#{p['number']}: {why or 'ready'}")
         if not why:
             candidates.append((p["number"], checks.get("proof-only") == "success"))
             heads[p["number"]] = head
-    merged = 0
-    for n in choose(candidates):
-        if dry:
-            print(f"would merge #{n}")
-            continue
-        try:
-            gh("pr", "merge", str(n), "--repo", REPO, "--squash", "--match-head-commit", heads[n])
-            print(f"merged #{n}")
-            merged += 1
-        except RuntimeError as e:
-            print(f"#{n}: {e}", file=sys.stderr)
-    if merged:
+
+    def merge(n):
+        if not dry:
+            try:
+                gh("pr", "merge", str(n), "--repo", REPO, "--squash", "--match-head-commit", heads[n])
+            except RuntimeError as e:
+                print(f"#{n}: {e}", file=sys.stderr)
+                return False
+        print(f"{'would merge' if dry else 'merged'} #{n}")
+        return True
+
+    if merge_next(candidates, merge) and not dry:
         start_ci()
-    return 0
+    return status
 
 
 if __name__ == "__main__":

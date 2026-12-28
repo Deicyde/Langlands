@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """List what is waiting for you: your pull requests that need action, and your claims that no open pull
-request of yours mentions. Read-only. Prints nothing when nothing waits for you.
+request of yours mentions. Read-only.
 
     python3 scripts/my_work.py
 
@@ -38,9 +38,7 @@ def actions(pr):
 def main():
     prs = json.loads(gh("api", "graphql", "-f", f"query={QUERY}", "-f",
                         f"q=repo:{REPO} is:pr is:open author:@me"))["data"]["search"]["nodes"]
-    for pr in sorted(prs, key=lambda p: p["number"]):
-        for a in actions(pr):
-            print(f"PR #{pr['number']}\t{pr['title']}\t{a}")
+    out = [f"PR #{pr['number']}\t{pr['title']}\t{a}" for pr in sorted(prs, key=lambda p: p["number"]) for a in actions(pr)]
     text = "\n".join(f"{p['title']}\n{p['body']}" for p in prs)
     mentioned = {int(n) for n in re.findall(r"(?:#|/issues/)(\d+)\b", text)}
     me = gh("api", "user", "--jq", ".login").strip()
@@ -49,9 +47,9 @@ def main():
         for i in json.loads(gh("issue", "list", "--repo", REPO, *mine, "--label", "task",
                                "--state", "open", "--limit", "200", "--json", "number,title")):
             claims[i["number"]] = i
-    for _, i in sorted(claims.items()):
-        if i["number"] not in mentioned:
-            print(f"#{i['number']}\t{i['title']}\tclaimed, but no open pull request of yours mentions it")
+    out += [f"#{n}\t{i['title']}\tclaimed, but no open pull request of yours mentions it"
+            for n, i in sorted(claims.items()) if n not in mentioned]
+    print("\n".join(out) or "Nothing waits for you.")
 
 
 if __name__ == "__main__":

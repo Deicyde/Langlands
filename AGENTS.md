@@ -66,7 +66,7 @@ If it lists something, review the first entry as [REVIEWING.md](REVIEWING.md) de
 ### 4. Pick and claim
 
 ```bash
-python3 scripts/tasks.py            # everything you can claim, by file and by kind
+python3 scripts/tasks.py            # every free task, by file and by kind
 python3 scripts/tasks.py starter    # only tasks with a label: starter, M0, definition, area:stacks, audit, ...
 python3 scripts/tasks.py --pick     # one group at random
 ```

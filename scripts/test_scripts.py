@@ -5,7 +5,9 @@
 
 Partly adapted from AnabLab/section-conjecture (Apache-2.0).
 """
+import contextlib
 import datetime as dt
+import io
 import json
 import os
 import re
@@ -137,6 +139,8 @@ class Review(Trusting):
         ok = {"state": "APPROVED", "user": {"login": "owner"}, "submitted_at": at(1), "html_url": "u", "commit_id": HEAD}
         self.assertEqual(self.gate(["scripts/check.sh"], reviews=[ok])[0], "success")
         self.assertEqual(self.gate(["scripts/check.sh"], author="owner")[0], "success", "a maintainer's upkeep")
+        self.assertNotIn("by hand", self.gate(["scripts/check.sh"], author="owner")[1])
+        self.assertIn("by hand", self.gate([".github/workflows/ci.yml"], author="owner")[1])
         self.assertEqual(self.gate(["Functoriality/Main.lean"], author="owner")[0], "pending", "Lean needs a review")
 
     def test_review_queue(self):
@@ -222,6 +226,22 @@ class Claims(Trusting):
         self.assertEqual(stale_claims.unclaimed(prs, self.issues, contributors.is_trusted, when), [(1, "bob")])
 
 
+    def test_one_failure_does_not_stop_the_rest(self):
+        issues = [{"number": n, "labels": [{"name": "by:ann"}], "assignees": []} for n in (1, 2)]
+        dropped = []
+
+        def drop(n, login):
+            if n == 1:
+                raise RuntimeError("GitHub is down")
+            dropped.append((n, login))
+        since = {"created_at": "2020-01-01T00:00:00Z"}
+        with mock.patch.object(stale_claims, "gh", lambda *a: "[]" if a[0] == "pr" else json.dumps(issues)), \
+                mock.patch.multiple(claim, drop=drop, open_tasks=dict, events_of=lambda n: [], held_since=lambda e, l: since), \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(stale_claims.main(), 1, "the run is marked as failed")
+        self.assertEqual(dropped, [(2, "ann")])
+
+
 class Sync(unittest.TestCase):
     def setUp(self):
         self.R = roadmap.load()
@@ -276,6 +296,8 @@ class Merge(unittest.TestCase):
     def test_main_state(self):
         self.assertEqual(merge_ready.main_state(self.ok), "ok")
         self.assertEqual(merge_ready.main_state({}), "missing")
+        self.assertEqual(merge_ready.main_state({"maintenance": None, "dashboard": "success"}), "missing", "CI never started")
+        self.assertEqual(merge_ready.main_state({"quick": "failure", "build": "skipped"}), "failed")
         self.assertEqual(merge_ready.main_state({"quick": "success"}), "running")
         self.assertEqual(merge_ready.main_state({**self.ok, "build": None}), "running")
         self.assertEqual(merge_ready.main_state({**self.ok, "build": "failure"}), "failed")
@@ -288,18 +310,62 @@ class Merge(unittest.TestCase):
                         ({**pr, "mergeable": False}, self.ok, "success"), ({**pr, "mergeable": None}, self.ok, "success")):
             self.assertIsNotNone(merge_ready.ready(p, c, r))
 
-    def test_choose(self):
-        self.assertEqual(merge_ready.choose([(1, False), (2, True), (3, True)]), [2, 3])
-        self.assertEqual(merge_ready.choose([(1, False), (4, False)]), [1])
-        self.assertEqual(merge_ready.choose([]), [])
+    def test_merge_next(self):
+        def merged(candidates, *refused):
+            return merge_ready.merge_next(candidates, lambda n: n not in refused)
+        self.assertEqual(merged([(1, False), (2, True), (3, True)]), [2, 3])
+        self.assertEqual(merged([(1, False), (4, False)]), [1])
+        self.assertEqual(merged([(1, False), (4, False), (5, False)], 1), [4], "the next one gets its turn")
+        self.assertEqual(merged([(1, False), (2, True)], 2), [1])
+        self.assertEqual(len(merged([(n, True) for n in range(9)], 0)), merge_ready.BATCH)
+        self.assertEqual(merged([]), [])
+
+    def run_main(self, *argv):
+        """Pull request 1 changes a workflow, GitHub refuses 2, 3 is fine, and 4 can't be read. Returns the tried
+        merges, whether CI was started, and the output."""
+        calls = []
+
+        def gh(*args, stdin=None):
+            calls.append(args)
+            if args[:2] == ("pr", "merge") and args[2] == "2":
+                raise RuntimeError("refused")
+            if args[0] != "api":
+                return "[]"
+            if args[1].endswith("/pulls/4"):
+                raise KeyError("something new in GitHub's answer")
+            if "/check-runs" in args[1]:
+                return json.dumps({"check_runs": [{"id": 1, "name": c, "conclusion": "success", "app": {"slug": "github-actions"}}
+                                                  for c in merge_ready.CHECKS]})
+            if "/statuses" in args[1]:
+                return json.dumps([{"context": "review", "state": "success", "creator": {"login": "github-actions[bot]"}}])
+            return json.dumps({"draft": False, "mergeable": True}) if "/pulls/" in args[1] else HEAD
+        pulls = [{"number": n, "draft": False, "head": {"sha": f"{n}" * 40}} for n in (1, 2, 4, 3)]
+        files = {1: {".github/workflows/ci.yml"}, 2: {"README.md"}, 3: {"README.md"}}
+        with mock.patch.multiple(merge_ready, gh=gh, lines=lambda path: pulls, changed_files=files.get), \
+                contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()):
+            merge_ready.main(list(argv))
+        return [c[2] for c in calls if c[:2] == ("pr", "merge")], ("workflow", "run") in [c[:2] for c in calls], out.getvalue()
+
+    def test_main(self):
+        tried, started, out = self.run_main()
+        self.assertEqual((tried, started), (["2", "3"], True), "a refused pull request must not block the others")
+        self.assertIn("#1: ready, but a maintainer has to merge it by hand", out)
+        tried, started, out = self.run_main("--dry-run")
+        self.assertEqual((tried, started), ([], False))
+        self.assertIn("would merge #2", out)
 
     def test_review_must_come_from_the_bot(self):
-        status = {"context": "review", "state": "success", "creator": {"login": "eve"}}
-        with mock.patch.object(merge_ready, "gh", lambda *a: json.dumps({"statuses": [status]})):
-            self.assertNotEqual(merge_ready.review_of(HEAD), "success")
-        status["creator"]["login"] = "github-actions[bot]"
-        with mock.patch.object(merge_ready, "gh", lambda *a: json.dumps({"statuses": [status]})):
-            self.assertEqual(merge_ready.review_of(HEAD), "success")
+        def review(*statuses):
+            # GitHub's list, newest first. Only this one names the creator, not the summary at `/status`.
+            answers = {f"repos/{common.REPO}/commits/{HEAD}/statuses?per_page=100": list(statuses)}
+            with mock.patch.object(merge_ready, "gh", lambda *a: json.dumps(answers[a[1]])):
+                return merge_ready.review_of(HEAD)
+        good = {"context": "review", "state": "success", "creator": {"login": "github-actions[bot]"}}
+        self.assertEqual(review({**good, "context": "other", "state": "failure"}, good), "success")
+        self.assertEqual(review({**good, "state": "pending"}, good), "pending", "the newest one counts")
+        self.assertNotEqual(review({**good, "creator": {"login": "eve"}}, good), "success")
+        self.assertNotEqual(review({**good, "creator": None}), "success")
+        self.assertIsNone(review())
 
 
 class Lists(unittest.TestCase):
@@ -307,10 +373,12 @@ class Lists(unittest.TestCase):
         def i(n, body, *labels, assignees=()):
             return {"number": n, "title": f"t{n}", "body": body, "labels": [{"name": l} for l in labels], "assignees": list(assignees)}
         where = "**Where:** [Functoriality/A.lean:3](u)"
-        issues = [i(1, where, "M8"), i(2, where, "M0", "starter"), i(3, "", "audit", "M1"), i(4, "", "M0", "reserved"),
-                  i(5, "", "M0", assignees=[{"login": "x"}])]
-        self.assertEqual([(g, [n for _, n, _ in t]) for g, t in tasks.groups_of(issues)], [("Functoriality/A.lean", [2, 1]), ("audit", [3])])
+        issues = [i(1, where, "M8", "available"), i(2, where, "M0", "starter", "available"), i(3, "", "audit", "M1", "available"),
+                  i(4, "", "M0", "reserved"), i(5, "", "M0", "available", assignees=[{"login": "x"}]), i(6, "", "M0", "claimed"),
+                  i(7, "", "audit", "M1", "shared", assignees=[{"login": "x"}])]
+        self.assertEqual([(g, [n for _, n, _ in t]) for g, t in tasks.groups_of(issues)], [("Functoriality/A.lean", [2, 1]), ("audit", [3, 7])])
         self.assertEqual([[n for _, n, _ in t] for _, t in tasks.groups_of(issues, ["starter"])], [[2]])
+        self.assertEqual([t[2] for t in tasks.groups_of(issues, ["shared"])[0][1]], ["t7  (M1, no claim needed)"])
 
     def test_my_work(self):
         def pr(checks=(), draft=False, state="CLEAN"):
