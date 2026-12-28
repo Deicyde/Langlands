@@ -17,7 +17,7 @@ You are helping to formalize, in Lean 4, the proof of Langlands functoriality ov
 - **Proofs merge without a review.** If CI finds that a pull request changes only Lean files (or `roadmap/notes/`), changes no existing statement or definition and adds no `sorry`, the check `proof-only` appears and the pull request merges by itself. New lemmas and definitions are fine.
 - **Everything else needs one review** by a trusted contributor other than the author ([REVIEWING.md](REVIEWING.md)): new open goals, changed statements, roadmap changes.
 - **Protected paths** ([`.github/CODEOWNERS`](.github/CODEOWNERS)) also need a maintainer. If you need a change there, open an issue.
-- **Trusted contributors only.** Logins on [the list](https://github.com/Deicyde/function-field-functoriality/blob/contributors/trusted-contributors.txt) can claim tasks and review, and only their pull requests merge automatically. If your human's login is not on it, they should ask in an issue.
+- **Trusted contributors.** Everybody can claim tasks and open pull requests. Logins on [the list](https://github.com/Deicyde/function-field-functoriality/blob/contributors/trusted-contributors.txt) can also review, and their proofs merge without a review; a maintainer looks at the pull requests of everybody else. If your human's login is not on the list, they can ask for it in an issue titled `[question] Please add me`.
 
 ## One-time setup
 
@@ -87,8 +87,8 @@ gh issue comment N -R Deicyde/function-field-functoriality --body "/claim"
 ```
 
 - The answer says what you got. The label `by:LOGIN` shows who holds a task.
-- You can hold 12 tasks. Those that an open pull request of yours closes don't count.
-- A claim lapses after 24 hours unless an open pull request of yours mentions the issue. A draft keeps it for 48 hours after its last update, a pull request that is ready for 7 days.
+- You can hold 12 tasks, or 2 as long as you are not on the list of trusted contributors. Those that an open pull request of yours closes don't count, unless it is a draft.
+- A claim lapses after 3 days unless an open pull request of yours mentions the issue. The pull request keeps it for 7 days after its last update.
 - `reserved` tasks belong to the maintainers. `shared` tasks need no claim: several people may do them.
 
 ### 5. Open a draft pull request right away

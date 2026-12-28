@@ -181,7 +181,6 @@ class Claims(Trusting):
         self.assertIn("Claimed by ann: #1.", self.say("/claim"))
         self.assertIn("already hold", self.say("/claim"))
         self.assertIn("already claimed by ann", self.say("/claim", "owner"))
-        self.assertIn("not on the list", self.say("/claim", "eve"))
         self.assertIsNone(self.say("I would like to claim this"))
         self.assertIn("reserved", self.say("/claim", issue=5))
         self.assertIn("needs no claim", self.say("/claim", issue=6))
@@ -201,6 +200,13 @@ class Claims(Trusting):
             self.assertIn("more than 1 tasks", self.say("/claim #2"))
         self.assertEqual(self.issues[2]["holders"], [])
 
+    def test_everybody_can_claim(self):
+        self.assertIn("Welcome!", self.say("/claim", "eve"))
+        self.assertNotIn("Welcome!", self.say("/claim", issue=2))
+        with mock.patch.object(claim, "MAX_NEW", 1):
+            self.assertIn("more than 1 tasks", self.say("/claim", "eve", 3))
+        self.assertEqual(self.issues[3]["holders"], [])
+
     def test_release(self):
         self.assertIn("Released by bob: #4", self.say("/release", "bob", 4))
         self.assertIn("you don't hold it", self.say("/release", "bob", 1))
@@ -214,16 +220,18 @@ class Claims(Trusting):
         self.assertEqual([x["id"] for _, x in found], [3], "a stranger can't answer for the bot")
 
     def test_stale(self):
-        when = common.time_of(at(60 * 30))
+        when = common.time_of(at(60 * 80))
         pr = {"title": "x", "body": "closes #4", "isDraft": True, "updatedAt": at(60 * 20), "author": {"login": "Bob"}, "number": 9}
         early = lambda: common.time_of(at(0))
         self.assertIsNone(stale_claims.stale(4, "bob", early, [pr], when))
-        self.assertIn("within 24 hours", stale_claims.stale(4, "bob", early, [], when))
-        self.assertIn("no activity", stale_claims.stale(4, "bob", early, [{**pr, "updatedAt": at(-60 * 40)}], when))
+        self.assertIn("within 3 days", stale_claims.stale(4, "bob", early, [], when))
+        self.assertIn("no activity", stale_claims.stale(4, "bob", early, [{**pr, "updatedAt": at(-60 * 100)}], when))
         self.assertIsNone(stale_claims.stale(4, "bob", lambda: when, [], when))
         self.assertFalse(stale_claims.mentions({"title": "", "body": "see #45"}, 4))
         prs = [{**pr, "body": "Closes #1, closes #5, closes #6"}, {**pr, "number": 10, "author": {"login": "eve"}, "body": "fixes #2"}]
-        self.assertEqual(stale_claims.unclaimed(prs, self.issues, contributors.is_trusted, when), [(1, "bob")])
+        self.assertEqual(stale_claims.unclaimed(prs, self.issues, contributors.is_trusted, when), [(1, "bob"), (2, "eve")])
+        with mock.patch.object(claim, "MAX_NEW", 0):
+            self.assertEqual(stale_claims.unclaimed(prs, self.issues, contributors.is_trusted, when), [(1, "bob")])
 
 
     def test_one_failure_does_not_stop_the_rest(self):

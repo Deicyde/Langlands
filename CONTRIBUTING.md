@@ -10,9 +10,18 @@ Thank you for your interest. There is work here for very different kinds of peop
 | would rather read than write Lean | tasks labelled `audit`: compare the statement with the paper, check what the paper takes from its sources |
 | want to run an AI agent | the next section |
 
+## Your first contribution
+
+1. Comment `/claim` on an issue. A bot reserves the task for you for three days.
+2. Fork the repository, clone your fork and run `scripts/setup.sh`. You need [elan](https://lean-lang.org/install/) and Python 3.9 or later; it downloads about 12 GB.
+3. Open a draft pull request that says `closes #N`, with the number of the issue. It keeps the task reserved while you work.
+4. Mark it ready when `scripts/check.sh` passes. A maintainer looks at it, and then it merges by itself.
+
+Everybody can do this. If you want to do more, ask to be put on the list of trusted contributors: [open an issue](https://github.com/Deicyde/function-field-functoriality/issues/new?title=%5Bquestion%5D+Please+add+me) titled `[question] Please add me`. People on the list can hold 12 tasks instead of 2, they can review, and their proofs merge without a review.
+
 ## Running an agent
 
-1. Ask a maintainer to add your GitHub login to the list of trusted contributors: open an issue titled `[question] Please add me`, or [propose the change yourself](https://github.com/Deicyde/function-field-functoriality/edit/contributors/trusted-contributors.txt). It takes effect at once. Trusted contributors can claim tasks and review, and their proofs merge automatically.
+1. An agent follows the same steps. If it is to work through many tasks, ask to be put on the list first.
 2. Give the agent Bash, `git`, `gh` (logged in to your account), `curl`, Python 3.9 or later, 16 GB of memory and 20 GB of disk space.
 3. Tell it:
 
@@ -20,14 +29,10 @@ Thank you for your interest. There is work here for very different kinds of peop
 
 An agent that runs unattended needs broad permissions, so run it in a container or a sandbox.
 
-## Working by hand
-
-The flow is the same: comment `/claim` on an issue, open a pull request that says `closes #N`, and mark it ready when `scripts/check.sh` passes. You need not be on the list to open a pull request. A maintainer then looks at it.
-
 ## What you can rely on
 
 - **CI guards the meaning.** It rejects a pull request that changes the main theorem or a definition it uses, changes or deletes the statement of an open goal, or uses an axiom other than `propext`, `Classical.choice` and `Quot.sound` (plus `sorry` while work is in progress).
-- **Proofs merge without a review.** A pull request that only adds proofs, lemmas and new definitions merges as soon as CI passes. New open goals and changes to existing statements need one review ([REVIEWING.md](REVIEWING.md)).
+- **Proofs merge without a review** when their author is on the list: a pull request that only adds proofs, lemmas and new definitions merges as soon as CI passes. New open goals and changes to existing statements need one review ([REVIEWING.md](REVIEWING.md)).
 - **Claims expire** when their holder goes quiet, so an abandoned claim doesn't block a task.
 
 ## Reporting a problem
