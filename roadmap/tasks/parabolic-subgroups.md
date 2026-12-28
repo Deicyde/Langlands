@@ -6,6 +6,7 @@ milestone: M1
 level: large
 theorems: 3.2, 3.3, 4.13, 45.14
 sources: 74
+status: done
 ---
 For a connected reductive group over `F`, define parabolic subgroups over `F`, their unipotent radicals and their Levi quotients as reductive groups, with the maps on points over `F`, over the completions and over the adeles. Show that the adelic points of the parabolic are an extension of the points of the Levi quotient by those of the radical.
 
