@@ -16,7 +16,7 @@ AI agents read all 483 statements and wrote this map in December 2026.
 
 - **Reliable:** theorem numbers, pages, word counts and the citations between theorems. They were extracted from the links in the PDF.
 - **Good for orientation:** summaries, areas, kinds, prerequisites. A summary is one or two sentences for a statement of 800 words, so it leaves out hypotheses.
-- **To be checked before use:** the pieces, and what the paper takes from a source. The entries in `sources.json` were written from the paper's citations and from general knowledge, without opening the sources. `"sure": false` marks those where the writer was not certain which result is meant.
+- **To be checked before use:** the pieces, and what the paper takes from a source. The entries in `sources.json` that have a `checked` field were compared with the source. The others were written from the paper's citations and from general knowledge, without opening the sources. `"sure": false` marks those where the writer was not certain which result is meant.
 
 Corrections are welcome. A pull request that changes a row needs one review.
 

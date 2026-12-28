@@ -138,9 +138,10 @@
     "TauCeti/Algebra/AlgebraicGroup/Reductive",
     "TauCeti/Algebra/AlgebraicGroup/Pinning",
     "TauCeti/Algebra/AlgebraicGroup/IntegralModel",
-    "TauCeti/Algebra/AlgebraicGroup/Parabolic"
+    "TauCeti/Algebra/AlgebraicGroup/Parabolic",
+    "Functoriality/Group/Parabolic"
    ],
-   "gap": "Good theory over a field: maximal tori, Borel and parabolic subgroups, pinnings, smooth models over a valuation ring. No theory over a general base such as a curve, and no root datum attached to a general reductive group.",
+   "gap": "Good theory over a field: maximal tori, Borel and parabolic subgroups, pinnings, smooth models over a valuation ring. Parabolic subgroups with their Levi quotients and points are here. No theory over a general base such as a curve, and in characteristic p no root datum attached to a general reductive group.",
    "upstream": [
     "ReductiveGroups",
     "ReductiveGroupsPartII",
@@ -206,9 +207,10 @@
     "TauCeti/Algebra/Lie/E6",
     "TauCeti/Algebra/Lie/E7",
     "TauCeti/Algebra/Lie/E8",
-    "TauCeti/Algebra/Lie/D4"
+    "TauCeti/Algebra/Lie/D4",
+    "Functoriality/Lemmas/ChevalleyForm"
    ],
-   "gap": "Exceptional Lie algebras and Chevalley groups exist. Open: the integral forms in the normalization used here, nilpotent orbits and centralizers in characteristics 2, 3 and 5.",
+   "gap": "Exceptional Lie algebras and Chevalley groups exist, and invariant forms on Chevalley Lie algebras are here. Open: the integral forms in the normalization used here, nilpotent orbits and centralizers in characteristics 2, 3 and 5.",
    "upstream": [
     "ChevalleyGroups",
     "ReductiveGroupsPartIII"
@@ -254,9 +256,11 @@
     "Functoriality/Dual/LGroup",
     "Functoriality/Dual/GaloisForm",
     "Functoriality/Dual/Transport",
-    "Functoriality/Dual/PinnedIsoExistence"
+    "Functoriality/Dual/PinnedIsoExistence",
+    "Functoriality/Dual/Existence",
+    "Functoriality/Dual/Construction"
    ],
-   "gap": "The L-group in Weil form and in Galois form and admissible homomorphisms are defined here for a given dual group, and the dual group is unique up to a unique pinned isomorphism. Open: existence of the dual group of a reductive group.",
+   "gap": "The L-group in Weil form and in Galois form and admissible homomorphisms are defined here. Every absolute root datum has a dual group, which is unique up to a unique pinned isomorphism. Open: parabolic subgroups of L-groups and their relation with parabolic subgroups of the group.",
    "upstream": [
     "LanglandsParametersAndPacketsDictionary"
    ]
@@ -304,9 +308,10 @@
    "status": "partial",
    "have": [
     "TauCeti/NumberTheory/HeckeRing/GLn/HeckePolynomial/Satake",
-    "Functoriality/Local/Satake"
+    "Functoriality/Local/Satake",
+    "Functoriality/Examples/SplitTorusSatake"
    ],
-   "gap": "The relation between an unramified representation and its parameter is defined here through principal series. Open: existence, uniqueness and the Satake isomorphism for unramified groups.",
+   "gap": "The relation between an unramified representation and its parameter is defined here through principal series, and computed for split tori. Open: existence, uniqueness and the Satake isomorphism for unramified groups.",
    "upstream": [
     "GlobalShtukasAndFunctionFieldLanglands"
    ]
@@ -351,9 +356,11 @@
     "Functoriality/Automorphic/Basic",
     "Functoriality/Automorphic/Admissible",
     "Functoriality/Automorphic/Space",
-    "Functoriality/Automorphic/LocalComponent"
+    "Functoriality/Automorphic/LocalComponent",
+    "Functoriality/Group/ParabolicAdele",
+    "Functoriality/Automorphic/Character"
    ],
-   "gap": "Automorphic forms and automorphic representations are defined here for function fields, and local components exist. Open: cusp forms, constant terms, Harder's finiteness theorem, and the decomposition into a restricted tensor product.",
+   "gap": "Automorphic forms and automorphic representations are defined here for function fields, local components exist, and automorphic characters are treated. Open: cusp forms, constant terms, Harder's finiteness theorem, and the decomposition into a restricted tensor product.",
    "upstream": [
     "AutomorphicFormsOnReductiveGroups",
     "FunctionFieldArithmetic"

@@ -1,14 +1,18 @@
 ---
-title: State and prove Theorem 4.8 on primes that divide the order of the Weyl group
+title: Theorem 4.8 for reductive groups, on primes that divide the order of the Weyl group
 kind: theorem
 area: exceptional-algebra
 milestone: M1
-level: standard
+level: large
 theorems: 4.8
 sources: 158
 ---
-Let `G` be connected and reductive in characteristic `p` (the base field is algebraically closed). Three conditions on `G` are equivalent; the first is that `p` does not divide the order of the Weyl group, the second is that the Lie algebra has a nondegenerate invariant symmetric form that is also nondegenerate on the centre of the Lie algebra of every Levi subgroup. (The form has to be nondegenerate on the whole Lie algebra as well: PGL₂ in characteristic 2 shows why.) The third collects the hypotheses of source 158.
+Let `G` be connected and reductive in characteristic `p` (the base field is algebraically closed). Three conditions on `G` are equivalent; the first is that `p` does not divide the order of the Weyl group, the second is that the Lie algebra has a nondegenerate invariant symmetric form that is also nondegenerate on the centre of the Lie algebra of every Levi subgroup. The third collects the hypotheses of source 158.
 
-The theorem cites nothing else in the paper, and every object in it exists in Mathlib or TauCeti. Pieces `4.8a`, `4.8b` and `4.8c` describe its parts.
+The first two conditions are equivalent for the Lie algebra that is built from a root datum: `not_dvd_card_weylGroup_iff_exists_lieInvariant` in [Lemmas/WeylGroupOrder.lean](../../Functoriality/Lemmas/WeylGroupOrder.lean). What remains:
 
-**Done when** the equivalence of the first two conditions is stated and proved, and the third is stated or explained.
+1. The transfer to `G`. It needs that the Lie algebra of `G`, with the action of a maximal torus and of the root groups, is the one of the root datum of `G`. In characteristic `p` TauCeti does not have this yet, and the open goal `exists_absoluteRootData` has the same gap.
+2. Piece `4.8b`, on the restriction of invariant polynomials to the Lie algebra of a maximal torus.
+3. The third condition, which the module docstring explains in words.
+
+**Done when** the equivalence of the first two conditions is proved for `G`, and the third is stated or explained.
