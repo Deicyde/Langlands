@@ -102,8 +102,10 @@ def task_spec(R, t):
         labels.add(t["level"])
     if t.get("shared"):
         labels.add("shared")
-    text = re.sub(r"\]\((?!https?://)([^)\s]+)\)", rf"]({MAIN}/\1)", t["body"])
-    out = [text]
+    folder = os.path.dirname(t["file"])
+    # relative links in the file become full links in the issue
+    out = [re.sub(r"\]\((?!https?://)([^)\s]+)\)",
+                  lambda m: f"]({MAIN}/{os.path.normpath(os.path.join(folder, m[1]))})", t["body"])]
     if t["theorems"]:
         out.append("**Theorems of the paper**\n\n" + theorem_list(R, t["theorems"]))
     if t["sources"]:
