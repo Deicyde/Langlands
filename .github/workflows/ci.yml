@@ -181,3 +181,20 @@ jobs:
       - name: Sync the task issues
         if: steps.newer.outputs.state != 'behind' && vars.ISSUES == 'true'
         run: python3 scripts/sync_issues.py .lake/check/sorries.json "$GITHUB_SHA"
+
+  # GitHub starts no workflow after a run that a workflow's own token has started, as the merge bot does after each
+  # merge. So such a run starts the next steps itself: the bot, which merges the next pull request or reports that
+  # main is broken, and the dashboard.
+  next:
+    needs: [build, publish]
+    if: always() && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: gh workflow run maintenance.yml --ref main
+      - if: vars.LIVE == 'true'
+        run: gh workflow run dashboard.yml --ref main
