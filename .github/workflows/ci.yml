@@ -47,10 +47,12 @@ jobs:
         with:
           fetch-depth: 2 # the merge commit and its parents, for scripts/classify_pr.py
 
+      # The build needs about 16 GB. Deleting takes minutes, so it goes on beside the next steps.
       - name: Free disk space
         run: |
-          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
           df -h /
+          nohup sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL \
+            > /dev/null 2>&1 &
 
       - name: Install elan
         run: |
