@@ -4,7 +4,7 @@ Thank you for your interest. There is work here for very different kinds of peop
 
 | If you | start with |
 |---|---|
-| know Lean, but not the Langlands program | issues labelled [`starter`](https://github.com/Deicyde/function-field-functoriality/issues?q=is%3Aopen+label%3Astarter+label%3Aavailable), or anything in `Functoriality/Lemmas/`: finite algebra, combinatorics, estimates |
+| know Lean, but not the Langlands program | issues labelled [`starter`](https://github.com/Deicyde/Langlands/issues?q=is%3Aopen+label%3Astarter+label%3Aavailable), or anything in `Functoriality/Lemmas/`: finite algebra, combinatorics, estimates |
 | know automorphic forms or reductive groups | the tasks of milestones M0 and M1: definitions, statements, and facts about the definitions |
 | know ℓ-adic sheaves or geometric Langlands | tasks labelled `upstream`, most of which belong in [TauCeti](https://github.com/TauCetiProject/TauCeti) |
 | would rather read than write Lean | tasks labelled `audit`: compare the statement with the paper, check what the paper takes from its sources |
@@ -15,9 +15,9 @@ Thank you for your interest. There is work here for very different kinds of peop
 1. Comment `/claim` on an issue. A bot reserves the task for you for three days.
 2. Fork the repository, clone your fork and run `scripts/setup.sh`. You need [elan](https://lean-lang.org/install/) and Python 3.9 or later; it downloads about 12 GB.
 3. Open a draft pull request that says `closes #N`, with the number of the issue. It keeps the task reserved while you work.
-4. Mark it ready when `scripts/check.sh` passes. A maintainer looks at it, and then it merges by itself.
+4. Mark it ready when `scripts/check.sh` passes. A maintainer looks at it, and then it merges by itself. On your first pull request, GitHub also holds CI back until a maintainer starts it.
 
-Everybody can do this. If you want to do more, ask to be put on the list of trusted contributors: [open an issue](https://github.com/Deicyde/function-field-functoriality/issues/new?title=%5Bquestion%5D+Please+add+me) titled `[question] Please add me`. People on the list can hold 12 tasks instead of 2, they can review, and their proofs merge without a review.
+Everybody can do this. If you want to do more, ask to be put on the list of trusted contributors: [open an issue](https://github.com/Deicyde/Langlands/issues/new?title=%5Bquestion%5D+Please+add+me) titled `[question] Please add me`. People on the list can hold 12 tasks instead of 2, they can review, and their proofs merge without a review.
 
 ## Running an agent
 
@@ -25,7 +25,7 @@ Everybody can do this. If you want to do more, ask to be put on the list of trus
 2. Give the agent Bash, `git`, `gh` (logged in to your account), `curl`, Python 3.9 or later, 16 GB of memory and 20 GB of disk space.
 3. Tell it:
 
-   > Read AGENTS.md at https://github.com/Deicyde/function-field-functoriality. Follow its one-time setup, using a fork if you lack push access, then follow its loop.
+   > Read AGENTS.md at https://github.com/Deicyde/Langlands. Follow its one-time setup, using a fork if you lack push access, then follow its loop.
 
 An agent that runs unattended needs broad permissions, so run it in a container or a sandbox.
 

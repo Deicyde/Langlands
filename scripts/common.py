@@ -5,7 +5,7 @@ import os
 import re
 import subprocess
 
-REPO = os.environ.get("GITHUB_REPOSITORY", "Deicyde/function-field-functoriality")
+REPO = os.environ.get("GITHUB_REPOSITORY", "Deicyde/Langlands")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # In issues for open goals: the file of the goal.
 WHERE = re.compile(r"\*\*Where:\*\* \[([^\]:]+):(\d+)\]")
@@ -15,10 +15,11 @@ TASK = re.compile(r"<!-- task: (\S+) -->")
 
 
 def gh(*args, stdin=None):
-    r = subprocess.run(["gh", *args], capture_output=True, text=True, input=stdin)
+    # Bytes: text mode would turn a lone CR into the end of a line, and scripts/review_gate.py compares diffs.
+    r = subprocess.run(["gh", *args], capture_output=True, input=None if stdin is None else stdin.encode())
     if r.returncode:
-        raise RuntimeError(f"gh {' '.join(args[:4])}: {r.stderr.strip()}")
-    return r.stdout
+        raise RuntimeError(f"gh {' '.join(args[:4])}: {r.stderr.decode(errors='replace').strip()}")
+    return r.stdout.decode("utf-8", "surrogateescape")
 
 
 def lines(path):

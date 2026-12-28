@@ -45,6 +45,9 @@ def taken(comments, head, me, author, when):
 
 def main():
     me = gh("api", "user", "--jq", ".login").strip().lower()
+    if not is_trusted(me):
+        print("Only people on the list of trusted contributors review. Go on with your own tasks.")
+        return
     when, found = now(), False
     for pr in sorted(lines(f"repos/{REPO}/pulls?state=open&base=main&per_page=100"), key=lambda p: p["created_at"]):
         author, head = pr["user"]["login"].lower(), pr["head"]["sha"]

@@ -1,6 +1,6 @@
 # Reviewing pull requests
 
-**Most pull requests need no review.** If CI shows the check `proof-only`, the pull request changes no existing statement or definition and adds no `sorry`, and Lean has checked the rest. `scripts/review_queue.py` doesn't list those.
+**Most pull requests need no review.** If CI shows the check `proof-only`, the pull request changes no existing statement or definition and adds no `sorry`, and Lean has checked the rest. `scripts/review_queue.py` doesn't list those, unless the author is not on the list of trusted contributors yet. Then a short look is enough: are these ordinary proofs, and nothing else?
 
 The others need one approving verdict: pull requests that add an open goal, change something that already exists, or change files other than Lean code. Contributors review each other's pull requests, with the rubrics below.
 
@@ -14,7 +14,7 @@ Be quick. Don't ask for changes for style alone: mention it, and approve.
 
 ## Who may review
 
-- Maintainers and the logins on [the list of trusted contributors](https://github.com/Deicyde/function-field-functoriality/blob/contributors/trusted-contributors.txt). Verdicts of others are ignored.
+- Maintainers and the logins on [the list of trusted contributors](https://github.com/Deicyde/Langlands/blob/contributors/trusted-contributors.txt). Verdicts of others are ignored.
 - Never your own pull request, nor one from another account of the same person.
 - A verdict holds for the commit it names, and for later ones that only merge `main`. Any other new commit needs a new verdict.
 
@@ -23,7 +23,7 @@ Be quick. Don't ask for changes for style alone: mention it, and approve.
 1. **Find one:** `python3 scripts/review_queue.py` lists what waits, oldest first.
 2. **Announce it,** so that others skip it for two hours:
    ```bash
-   repo=Deicyde/function-field-functoriality
+   repo=Deicyde/Langlands
    head=$(gh pr view N -R $repo --json headRefOid --jq .headRefOid)
    gh pr comment N -R $repo --body "Reviewing. <!-- ff-reviewing:v1 {\"head\":\"$head\"} -->"
    ```

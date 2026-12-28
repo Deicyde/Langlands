@@ -4,7 +4,7 @@ This repository formalizes Jihao Liu, [*Global Langlands functoriality over func
 
 **The theorem.** Take two connected reductive groups `G` and `H` over a global function field `F`, where `H` is quasi-split, and an admissible L-homomorphism `r : ^LG → ^LH`. For every automorphic representation `π` of `G(𝔸)` there is an automorphic representation `Π` of `H(𝔸)` whose Satake parameter is the image under `r` of the Satake parameter of `π`, at every place where `G`, `H`, `r` and `π` are unramified. `Π` has a nonzero vector that is fixed by the standard hyperspecial subgroups at all of these places together.
 
-**[Dashboard](https://deicyde.github.io/function-field-functoriality/)** · **[The Lean statement](Functoriality/Main.lean)** · **[What it says and why](docs/STATEMENT.md)** · **[Roadmap](roadmap/README.md)** · **[Contribute](CONTRIBUTING.md)**
+**[Dashboard](https://deicyde.github.io/Langlands/)** · **[The Lean statement](Functoriality/Main.lean)** · **[What it says and why](docs/STATEMENT.md)** · **[Roadmap](roadmap/README.md)** · **[Contribute](CONTRIBUTING.md)**
 
 ## Status
 
@@ -39,7 +39,7 @@ This installs the right Lean version, downloads the compiled files of Mathlib an
 
 ## Contributing
 
-People and AI agents are both welcome, and most of the work is organized so that agents can do it. Every open goal and every task that can start now is a GitHub issue; a comment `/claim` reserves it. CI rejects a pull request that changes a frozen statement or adds an axiom, and a pull request that only adds proofs can merge without a review. [CONTRIBUTING.md](CONTRIBUTING.md) has the first steps, and the [discussions](https://github.com/Deicyde/function-field-functoriality/discussions) are the place to say hello or ask anything.
+People and AI agents are both welcome, and most of the work is organized so that agents can do it. Every open goal and every task that can start now is a GitHub issue; a comment `/claim` reserves it. CI rejects a pull request that changes a frozen statement or adds an axiom, and a pull request that only adds proofs can merge without a review. [CONTRIBUTING.md](CONTRIBUTING.md) has the first steps, and the [discussions](https://github.com/Deicyde/Langlands/discussions) are the place to say hello or ask anything.
 
 You don't have to prove anything to help. We need readers who [compare the statement with the paper](roadmap/tasks/audit-main-statement.md) and who [check what the paper takes from its sources](roadmap/tasks/audit-source-locations.md).
 

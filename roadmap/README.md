@@ -1,6 +1,6 @@
 # The roadmap
 
-This folder describes the paper as data. The issues on GitHub and the [dashboard](https://deicyde.github.io/function-field-functoriality/) are made from it, and CI checks that it is consistent.
+This folder describes the paper as data. The issues on GitHub and the [dashboard](https://deicyde.github.io/Langlands/) are made from it, and CI checks that it is consistent.
 
 ```bash
 python3 scripts/roadmap.py stats         # the state of the milestones

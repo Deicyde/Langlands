@@ -112,8 +112,16 @@ class Review(Trusting):
         self.assertEqual(review_gate.change(diff.format(10)), review_gate.change(diff.format(90)))
         self.assertNotEqual(review_gate.change(diff.format(10)), review_gate.change(diff.format(10).replace("+new", "+other")))
 
-    def gate(self, files, comments=(), author="ann", reviews=(), runs=()):
-        pr = {"number": 7, "state": "open", "head": {"sha": HEAD}, "user": {"login": author}, "html_url": "pr"}
+    def test_change_sees_everything(self):
+        diff = "diff --git a/F.lean b/F.lean\nindex 1..2 100644\n--- a/F.lean\n+++ b/F.lean\n@@ -1 +1,2 @@\n a\n+/-{0}diff --git {0}index -/{1}\n"
+        for c in "\f\v\r\x1c\x85\u2028":
+            self.assertNotEqual(review_gate.change(diff.format(c, "")), review_gate.change(diff.format(c, " axiom a : 1 = 2")), repr(c))
+        binary = "diff --git a/F.lean b/F.lean\nindex 1..{} 100644\nBinary files a/F.lean and b/F.lean differ\n"
+        self.assertNotEqual(review_gate.change(binary.format(2)), review_gate.change(binary.format(3)))
+
+    def gate(self, files, comments=(), author="ann", reviews=(), runs=(), count=1):
+        pr = {"number": 7, "state": "open", "head": {"sha": HEAD}, "user": {"login": author}, "html_url": "pr",
+              "changed_files": count}
 
         def gh(*args, stdin=None):
             if "/check-runs" in args[1]:
@@ -133,7 +141,10 @@ class Review(Trusting):
         self.assertEqual(self.gate(lean, [comment("bob", "approve"), comment("owner", "block")])[0], "failure")
         self.assertEqual(self.gate(lean, runs=[free])[0], "success", "proof-only")
         self.assertEqual(self.gate(lean, author="eve", runs=[free])[0], "pending", "the author is not trusted")
+        self.assertIn("not on the list", self.gate(lean, author="eve", runs=[free])[1])
+        self.assertEqual(self.gate(lean, [comment("bob", "approve")], author="eve", runs=[free])[0], "success")
         self.assertEqual(self.gate(lean, runs=[{**free, "app": {"slug": "somebody"}}])[0], "pending")
+        self.assertEqual(self.gate(lean, [comment("bob", "approve")], runs=[free], count=3000)[0], "failure", "a cut list")
         self.assertEqual(self.gate([*lean, "scripts/check.sh"], runs=[free])[0], "pending", "changes CI")
         self.assertIn("code owner", self.gate(["scripts/check.sh"], [comment("bob", "approve")])[1])
         ok = {"state": "APPROVED", "user": {"login": "owner"}, "submitted_at": at(1), "html_url": "u", "commit_id": HEAD}
@@ -284,6 +295,12 @@ class Sync(unittest.TestCase):
         t = {"id": "x", "file": "roadmap/tasks/x.md", "title": "T", "kind": "definition", "level": "large", "area": "stacks",
              "milestone": "M1", "status": "open", "theorems": ["4.8"], "sources": ["64"], "needs": [],
              "body": "See [a file](../../Functoriality/Main.lean) and [a page](https://example.org).\n\n**Done when** done."}
+        self.assertEqual(sync_issues.statement("scripts/common.py", 1), "")
+        self.assertEqual(sync_issues.statement("/etc/hosts", 1), "")
+        self.assertNotEqual(sync_issues.statement("Functoriality/Main.lean", 1), "")
+        shared = sync_issues.task_spec(self.R, {**t, "shared": True})["body"]
+        self.assertIn("leave the `status`", shared)
+        self.assertNotIn("/claim", shared)
         spec = sync_issues.task_spec(self.R, t)
         self.assertEqual(spec["labels"], {"task", "M1", "area:stacks", "definition", "large"})
         self.assertIn(f"[a file]({sync_issues.MAIN}/Functoriality/Main.lean)", spec["body"])
