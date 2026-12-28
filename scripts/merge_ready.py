@@ -33,9 +33,11 @@ def checks_of(sha):
 
 def review_of(sha):
     """The state of the `review` status, if the workflows' bot set it."""
-    for s in json.loads(gh("api", f"repos/{REPO}/commits/{sha}/status"))["statuses"]:
+    # The newest one comes first. The summary at `/status` would not say who set it.
+    for s in json.loads(gh("api", f"repos/{REPO}/commits/{sha}/statuses?per_page=100")):
         if s["context"] == "review":
-            return s["state"] if s["creator"]["login"] == "github-actions[bot]" else "set by somebody else"
+            by = (s["creator"] or {}).get("login")
+            return s["state"] if by == "github-actions[bot]" else "set by somebody else"
     return None
 
 
@@ -115,8 +117,8 @@ def main(argv):
             why = ready(json.loads(gh("api", f"repos/{REPO}/pulls/{p['number']}")), checks, review_of(head))
             if not why and by_hand(changed_files(p["number"])):
                 why = "ready, but a maintainer has to merge it by hand, because it changes a workflow"
-        except RuntimeError as e:  # keep going for the others
-            print(f"#{p['number']}: {e}", file=sys.stderr)
+        except Exception as e:  # keep going for the others
+            print(f"#{p['number']}: {e!r}", file=sys.stderr)
             status = 1
             continue
         print(f"#{p['number']}: {why or 'ready'}")

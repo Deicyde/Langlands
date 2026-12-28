@@ -84,16 +84,16 @@ def main():
             claim.ensure_label(login)
             claim.hold(n, login)
             print(f"#{n} claimed for {login}: an open pull request closes it")
-        except RuntimeError as e:  # keep going for the others
-            print(f"#{n}: {e}", file=sys.stderr)
+        except Exception as e:  # keep going for the others
+            print(f"#{n}: {e!r}", file=sys.stderr)
             status = 1
     issues = json.loads(gh("issue", "list", "--repo", REPO, "--label", "claimed", "--state", "open",
                            "--limit", "1000", "--json", "number,assignees,labels"))
     for issue in issues:
         try:
             lapse(issue, prs, when)
-        except RuntimeError as e:
-            print(f"#{issue['number']}: {e}", file=sys.stderr)
+        except Exception as e:
+            print(f"#{issue['number']}: {e!r}", file=sys.stderr)
             status = 1
     return status
 

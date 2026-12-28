@@ -330,12 +330,12 @@ class Merge(unittest.TestCase):
             if args[0] != "api":
                 return "[]"
             if args[1].endswith("/pulls/4"):
-                raise RuntimeError("GitHub is down")
+                raise KeyError("something new in GitHub's answer")
             if "/check-runs" in args[1]:
                 return json.dumps({"check_runs": [{"id": 1, "name": c, "conclusion": "success", "app": {"slug": "github-actions"}}
                                                   for c in merge_ready.CHECKS]})
-            if args[1].endswith("/status"):
-                return json.dumps({"statuses": [{"context": "review", "state": "success", "creator": {"login": "github-actions[bot]"}}]})
+            if "/statuses" in args[1]:
+                return json.dumps([{"context": "review", "state": "success", "creator": {"login": "github-actions[bot]"}}])
             return json.dumps({"draft": False, "mergeable": True}) if "/pulls/" in args[1] else HEAD
         pulls = [{"number": n, "draft": False, "head": {"sha": f"{n}" * 40}} for n in (1, 2, 4, 3)]
         files = {1: {".github/workflows/ci.yml"}, 2: {"README.md"}, 3: {"README.md"}}
@@ -353,12 +353,17 @@ class Merge(unittest.TestCase):
         self.assertIn("would merge #2", out)
 
     def test_review_must_come_from_the_bot(self):
-        status = {"context": "review", "state": "success", "creator": {"login": "eve"}}
-        with mock.patch.object(merge_ready, "gh", lambda *a: json.dumps({"statuses": [status]})):
-            self.assertNotEqual(merge_ready.review_of(HEAD), "success")
-        status["creator"]["login"] = "github-actions[bot]"
-        with mock.patch.object(merge_ready, "gh", lambda *a: json.dumps({"statuses": [status]})):
-            self.assertEqual(merge_ready.review_of(HEAD), "success")
+        def review(*statuses):
+            # GitHub's list, newest first. Only this one names the creator, not the summary at `/status`.
+            answers = {f"repos/{common.REPO}/commits/{HEAD}/statuses?per_page=100": list(statuses)}
+            with mock.patch.object(merge_ready, "gh", lambda *a: json.dumps(answers[a[1]])):
+                return merge_ready.review_of(HEAD)
+        good = {"context": "review", "state": "success", "creator": {"login": "github-actions[bot]"}}
+        self.assertEqual(review({**good, "context": "other", "state": "failure"}, good), "success")
+        self.assertEqual(review({**good, "state": "pending"}, good), "pending", "the newest one counts")
+        self.assertNotEqual(review({**good, "creator": {"login": "eve"}}, good), "success")
+        self.assertNotEqual(review({**good, "creator": None}), "success")
+        self.assertIsNone(review())
 
 
 class Lists(unittest.TestCase):
