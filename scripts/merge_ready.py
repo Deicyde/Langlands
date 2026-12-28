@@ -11,7 +11,8 @@ the current head of main, and then either one pull request merges, or several at
 each of them only adds proofs (`proof-only`). If GitHub refuses one, the next one gets its turn. If CI on
 main fails, an issue with the label `main-broken` says so, and a maintainer merges the repair by hand.
 
-Merges made with the token of a workflow start no workflows, so this script starts CI on main itself.
+Merges made with the token of a workflow start no workflows and close no issues, so this script starts CI on main and
+closes the issues that a merged pull request names (`closes #N`).
 Pull requests that change .github/workflows are left to a maintainer: that token may not merge them.
 """
 import json
@@ -93,6 +94,14 @@ def close_broken():
         gh("issue", "close", str(i["number"]), "--repo", REPO, "--comment", "CI passes on main again.")
 
 
+def close_issues(n):
+    """Close the issues of this repository that the merged pull request `n` names with `closes #N`."""
+    pr = json.loads(gh("pr", "view", str(n), "--repo", REPO, "--json", "closingIssuesReferences"))
+    for i in pr["closingIssuesReferences"]:
+        if i["url"].startswith(f"https://github.com/{REPO}/issues/"):
+            gh("issue", "close", str(i["number"]), "--repo", REPO, "--comment", f"Closed by #{n}.")
+
+
 def start_ci():
     gh("workflow", "run", "ci.yml", "--repo", REPO, "--ref", "main")
 
@@ -136,6 +145,10 @@ def main(argv):
             except RuntimeError as e:
                 print(f"#{n}: {e}", file=sys.stderr)
                 return False
+            try:
+                close_issues(n)
+            except Exception as e:  # the pull request is merged all the same
+                print(f"#{n}: {e!r}", file=sys.stderr)
         print(f"{'would merge' if dry else 'merged'} #{n}")
         return True
 
