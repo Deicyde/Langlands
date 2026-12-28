@@ -39,7 +39,7 @@ This installs the right Lean version, downloads the compiled files of Mathlib an
 
 ## Contributing
 
-People and AI agents are both welcome, and most of the work is organized so that agents can do it. Every open goal and every task that can start now is a GitHub issue; a comment `/claim` reserves it. CI rejects a pull request that changes a frozen statement or adds an axiom, and a pull request that only adds proofs merges without a review. See [CONTRIBUTING.md](CONTRIBUTING.md).
+People and AI agents are both welcome, and most of the work is organized so that agents can do it. Every open goal and every task that can start now is a GitHub issue; a comment `/claim` reserves it. CI rejects a pull request that changes a frozen statement or adds an axiom, and a pull request that only adds proofs can merge without a review. [CONTRIBUTING.md](CONTRIBUTING.md) has the first steps, and the [discussions](https://github.com/Deicyde/function-field-functoriality/discussions) are the place to say hello or ask anything.
 
 You don't have to prove anything to help. We need readers who [compare the statement with the paper](roadmap/tasks/audit-main-statement.md) and who [check what the paper takes from its sources](roadmap/tasks/audit-source-locations.md).
 

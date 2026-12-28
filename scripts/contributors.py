@@ -18,7 +18,6 @@ import time
 from common import REPO, ROOT, gh
 
 BRANCH, FILE = "contributors", "trusted-contributors.txt"
-URL = f"https://github.com/{REPO}/edit/{BRANCH}/{FILE}"
 _cache = []
 
 
