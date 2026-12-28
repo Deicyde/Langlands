@@ -112,6 +112,10 @@ class Review(Trusting):
         self.assertEqual(review_gate.change(diff.format(10)), review_gate.change(diff.format(90)))
         self.assertNotEqual(review_gate.change(diff.format(10)), review_gate.change(diff.format(10).replace("+new", "+other")))
 
+    def test_odd_characters_in_a_title(self):
+        with mock.patch.object(common, "gh", lambda *a, **k: '{"title": "a\x85b"}\n{"title": "c"}\n'):
+            self.assertEqual([p["title"] for p in common.lines("x")], ["a\x85b", "c"])
+
     def test_change_sees_everything(self):
         diff = "diff --git a/F.lean b/F.lean\nindex 1..2 100644\n--- a/F.lean\n+++ b/F.lean\n@@ -1 +1,2 @@\n a\n+/-{0}diff --git {0}index -/{1}\n"
         for c in "\f\v\r\x1c\x85\u2028":

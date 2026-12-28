@@ -9,7 +9,7 @@ This repository formalizes Jihao Liu, [*Global Langlands functoriality over func
 ## Status
 
 > [!IMPORTANT]
-> The proof in the paper has not been checked by independent readers. Its page says that the first version was written by an AI system, and that the mark "machine-verified" there stands for checks by AI reviewers, not for a formal proof. This repository does not confirm the paper: today it contains the statement and a plan.
+> As far as we know, no independent reader has checked the proof in the paper. [Its page](https://jihaoliu.org/abs/2612.0205/) says that an AI system wrote the first version from the problem, ideas and prompts of humans, and that humans may have revised or checked it since. The mark "machine-verified" there stands for [checks by AI reviewers](https://jihaoliu.org/liuxiv.html#verification), not for a formal proof. This repository does not confirm the paper: today it contains the statement and a plan.
 
 - **The main theorem is stated.** Every definition it uses is complete, without `sorry`: adelic points, automorphic representations, the global Weil group, dual groups and L-groups, L-homomorphisms, hyperspecial subgroups, Satake parameters. The proof is a `sorry`.
 - **Facts about the definitions are open goals,** for example that all but finitely many places are good, and that Satake parameters exist and are unique.
@@ -23,9 +23,11 @@ Most theorems of the paper can't be stated yet. They need ℓ-adic and perverse 
 | | Milestone | What it gives |
 |---|---|---|
 | M0 | The statement | The main theorem in Lean, with proofs that its definitions behave as intended |
-| M1 | The reduction | The main theorem follows from one *occurrence statement* for each simple factor of the dual side |
-| M2 | Classical groups | Occurrence for split classical groups, unitary groups and even orthogonal groups, in every characteristic, and for exceptional groups in large characteristic |
-| M3–M8 | Exceptional groups in small characteristic | The remaining cases, from G₂ in characteristic 2 to E₈ in characteristic 3 |
+| M1 | The reduction | The main theorem follows from one *occurrence statement* for each simple factor of the Levi subgroups of `H` |
+| M2 | Classical groups | Occurrence for split classical groups, unitary groups and even orthogonal groups in every characteristic, and for split exceptional groups in large characteristic |
+| M3–M8 | Exceptional groups and triality | The remaining cases: exceptional groups in small characteristic, the triality forms of D₄ and the outer forms of E₆. The last case is E₈ in characteristic 3 |
+
+*Occurrence* for a simple group means that every elliptic parameter comes from a nonzero cusp form of the expected level.
 
 M0 to M2 cover 46 of the 483 theorems, about 7% of the text, and already give functoriality for many pairs of groups. M8 needs almost the whole paper. `python3 scripts/roadmap.py stats` prints the state of each milestone.
 

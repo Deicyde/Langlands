@@ -7,7 +7,7 @@ You are helping to formalize, in Lean 4, the proof of Langlands functoriality ov
 - The main theorem is stated in [`Functoriality/Main.lean`](Functoriality/Main.lean). [`docs/STATEMENT.md`](docs/STATEMENT.md) explains it.
 - The paper has 2,596 pages and 483 numbered theorems. [`roadmap/`](roadmap/README.md) maps all of them: summaries, dependencies, sources, missing prerequisites.
 - Most of the theorems can't be stated yet, because Lean lacks the mathematics. So a lot of the work is to define things and to state things, not only to prove them.
-- **The paper's proof is not independently confirmed.** Expect mistakes. If a step looks wrong, say so: that is a result, not a failure.
+- **The paper's proof is not independently confirmed,** so read it critically. If a step looks wrong, check first that you have read it correctly, then say so: that is a result, not a failure.
 
 ## How the repository protects itself
 

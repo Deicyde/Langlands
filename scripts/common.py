@@ -24,7 +24,8 @@ def gh(*args, stdin=None):
 
 def lines(path):
     """All pages of a REST list, as a list."""
-    return [json.loads(l) for l in gh("api", "--paginate", path, "--jq", ".[]").splitlines() if l.strip()]
+    # Not splitlines(): a title or comment may contain U+0085, which would cut the JSON in two.
+    return [json.loads(l) for l in gh("api", "--paginate", path, "--jq", ".[]").split("\n") if l.strip()]
 
 
 def time_of(s):

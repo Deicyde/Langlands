@@ -21,6 +21,7 @@ scan() { grep -rnE --include='*.lean' "$1" "${@:3}" && { echo "::error::$2"; sta
 
 scan 'skipKernelTC|addDeclWithoutChecking|implemented_by|native_decide|\bofReduceBool\b|(@\[|attribute *\[)[^]]*\bextern\b|^\s*((private|protected|noncomputable|@\[[^]]*\]) *)*(axiom|unsafe)\s|set_option\s+debug\.' \
   "forbidden construct (axiom, unsafe code, native_decide or kernel bypass)" "$@"
-scan '#(eval|exit|guard|synth|reduce)|\brun_(cmd|elab|meta|tac)\b|\bby_elab\b|\beval%|\bIO\b|\b(builtin_)?(initialize|simproc|dsimproc)(_decl)?\b|\b(elab|elab_rules|macro|macro_rules|syntax|declare_syntax_cat|meta|command_elab|term_elab|app_unexpander|app_delab|delab)\b|\b(Core|Meta|Tactic|TermElab|CommandElab|Macro|Delab|Unexpand)M\b|\bLean\.(Elab|Meta|Parser)\b|(@\[|attribute *\[)[^]]*\b((builtin_)?init|tactic|norm_num|positivity)\b' \
+scan '#(eval|exit|guard|synth|reduce)|\brun_(cmd|elab|meta|tac)\b|\bby_elab\b|\beval%|\bIO\b|\b(builtin_)?(initialize|simproc|dsimproc)(_decl)?\b|\b(elab|elab_rules|macro|macro_rules|syntax|declare_syntax_cat|command_elab|term_elab|app_unexpander|app_delab|delab)\b|\b(Core|Meta|Tactic|TermElab|CommandElab|Macro|Delab|Unexpand)M\b|\bLean\.(Elab|Meta|Parser)\b|\bmeta +(import|section|def|instance|abbrev|partial|unsafe|mutual)\b|(@\[|attribute *\[)[^]]*\b((builtin_)?init|tactic|norm_num|positivity)\b' \
   "code that runs at compile time (#eval, run_cmd, IO, initialize, custom syntax, macros or elaborators; in a comment, use another word)" "$@"
+scan '(@\[|\battribute *\[)[^]]*$' "an attribute has to end on the line where it starts, so that this search sees all of it" "$@"
 exit $status
