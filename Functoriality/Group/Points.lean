@@ -8,6 +8,7 @@ public import Functoriality.FunctionField.Adele
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
 
 /-!
 # Rational, local and adelic points of an algebraic group
@@ -114,6 +115,35 @@ theorem toLocal_ofLocal_same (v : Place k F) (x : Points G v.Completion) :
 theorem toLocal_ofLocal_of_ne {v w : Place k F} (h : w ≠ v) (x : Points G v.Completion) :
     toLocal G w (ofLocal G v x) = 1 := by
   classical simp [Pi.mulSingle_eq_of_ne h]
+
+/-- The point supported at `v` commutes with every adelic point that is trivial at `v`. -/
+theorem commute_ofLocal {v : Place k F} {y : Points G (Adele k F)} (hy : toLocal G v y = 1)
+    (x : Points G v.Completion) : Commute (ofLocal G v x) y := by
+  refine ext_toLocal fun w ↦ ?_
+  rcases eq_or_ne w v with rfl | hw
+  · simp [hy]
+  · rw [map_mul, map_mul, toLocal_ofLocal_of_ne G hw, one_mul, mul_one]
+
+/-- The component at `v` depends continuously on the adelic point. -/
+theorem continuous_toLocal (v : Place k F) : Continuous (toLocal G v) :=
+  AlgHom.continuous_mapValue (Adele.continuous_eval v)
+
+/-- The embedding `G(F_v) → G(𝔸)` at the place `v` is continuous. -/
+theorem continuous_ofLocal (v : Place k F) : Continuous (ofLocal G v) := by
+  classical
+  refine PointTopology.continuous_withConv_iff.2 fun a ↦ ?_
+  -- the coordinate `a` of the image of `x` is the constant `ε(a)`, changed by `a(x) - ε(a)` at the place `v`
+  have h (x : Points G v.Completion) : (ofLocal G v x).ofConv a =
+      algebraMap F (Adele k F) (Coalgebra.counit (R := F) a) + RestrictedProduct.single _ v
+        (x.ofConv a - algebraMap F v.Completion (Coalgebra.counit (R := F) a)) := by
+    refine RestrictedProduct.ext _ _ fun w ↦ ?_
+    rw [← toLocal_ofConv_apply, toLocal_ofLocal]
+    rcases eq_or_ne w v with rfl | hw
+    · simp
+    · simp [Pi.mulSingle_eq_of_ne hw, Pi.single_eq_of_ne hw, AlgHom.convOne_apply]
+  simp_rw [h]
+  exact continuous_const.add ((continuous_restrictedProduct_single _ v).comp
+    ((PointTopology.continuous_eval_ofConv a).sub continuous_const))
 
 end Points
 
