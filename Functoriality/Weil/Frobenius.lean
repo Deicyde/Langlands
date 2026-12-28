@@ -8,6 +8,9 @@ public import Functoriality.Weil.Global
 
 /-!
 # Existence of geometric Frobenius elements
+
+The local Weil group at a place `v` has an element of degree `-1`. Its restriction to the algebraic closure of `F` is a
+geometric Frobenius element, because it acts on the algebraic closure of the constants as a power of their Frobenius.
 -/
 
 @[expose] public section
@@ -46,6 +49,19 @@ theorem exists_pow_natCard_pow_eq {k L : Type*} [Field k] [Finite k] [Field L] [
   rw [← Module.natCard_eq_pow_finrank, Nat.card_eq_fintype_card]
   exact congrArg Subtype.val (FiniteField.pow_card (IntermediateField.AdjoinSimple.gen k x))
 
+/-- An algebraic element over the constants is a root of `X ^ (q ^ r) - X` for some `r ≠ 0`, where `q` is the order of
+the residue field at a given place. -/
+theorem exists_pow_natCard_residueField_pow_eq (v : Place k F) (x : algebraicClosure k (AlgebraicClosure F)) :
+    ∃ r : ℕ, r ≠ 0 ∧ (x : AlgebraicClosure F) ^ Nat.card 𝓀[v.Completion] ^ r = x := by
+  have : Finite k := IsGlobalFunctionField.finite F
+  obtain ⟨d, hd⟩ := exists_natCard_residueField v
+  obtain ⟨r, hr, hx⟩ := exists_pow_natCard_pow_eq (mem_algebraicClosure_iff.1 x.2)
+  have h (e : ℕ) : (x : AlgebraicClosure F) ^ (Nat.card k ^ r) ^ e = x := by
+    induction e with
+    | zero => simp
+    | succ e ih => rw [pow_succ, pow_mul, ih, hx]
+  exact ⟨r, hr, by rw [hd, ← pow_mul, mul_comm, pow_mul, h d]⟩
+
 theorem constantFrobenius_apply (x : algebraicClosure k (AlgebraicClosure F)) :
     constantFrobenius k F x = x ^ Nat.card k := by
   have : Finite k := IsGlobalFunctionField.finite F
@@ -67,7 +83,6 @@ constants as the power `-deg v` of the arithmetic Frobenius, because this closur
 extension of `F_v`, and the residue field at `v` has degree `deg v` over the constants. So the restriction belongs to
 the Weil group of `F`. -/
 theorem nonempty_geometricFrobenius (v : Place k F) : Nonempty (GeometricFrobenius v) := by
-  have : Finite k := IsGlobalFunctionField.finite F
   let i : PlaceEmbedding v := IsAlgClosed.lift
   obtain ⟨w, hw⟩ := ClassFieldTheory.surjective_weilDegree v.Completion (.ofAdd 1)
   have hσ := ClassFieldTheory.weilDegree_eq_ofAdd_one_iff.1 hw
@@ -88,15 +103,8 @@ theorem nonempty_geometricFrobenius (v : Place k F) : Nonempty (GeometricFrobeni
     change i (constantAction k F τ x : AlgebraicClosure F) = i ((x : AlgebraicClosure F) ^ Nat.card k ^ d)
     have h : ((constantAction k F τ x : algebraicClosure k (AlgebraicClosure F)) : AlgebraicClosure F) = τ x :=
       AlgEquiv.restrictNormal_commutes _ _ x
-    obtain ⟨r, hr, hx⟩ := exists_pow_natCard_pow_eq (mem_algebraicClosure_iff.1 x.2)
-    have hx' : (x : AlgebraicClosure F) ^ Nat.card 𝓀[v.Completion] ^ r = x := by
-      rw [hd, ← pow_mul, mul_comm, pow_mul]
-      have : ∀ e : ℕ, (x : AlgebraicClosure F) ^ (Nat.card k ^ r) ^ e = x := fun e ↦ by
-        induction e with
-        | zero => simp
-        | succ e ih => rw [pow_succ, pow_mul, ih, hx]
-      exact this d
-    rw [h, hτ, isArithFrobeniusLift_iff.1 hσ (i x) r hr (by rw [← map_pow, hx']), hd, map_pow]
+    obtain ⟨r, hr, hx⟩ := exists_pow_natCard_residueField_pow_eq v x
+    rw [h, hτ, isArithFrobeniusLift_iff.1 hσ (i x) r hr (by rw [← map_pow, hx]), hd, map_pow]
   refine ⟨⟨i, w⁻¹, by rw [map_inv, hw]; rfl, ⟨(τ⁻¹, .ofAdd (-d)), ?_⟩, fun x ↦ ?_⟩⟩
   · change constantAction k F τ⁻¹ = constantFrobenius k F ^ (-(d : ℤ))
     exact (map_inv (constantAction k F) τ).trans

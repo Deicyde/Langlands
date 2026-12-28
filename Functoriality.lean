@@ -22,6 +22,7 @@ public import Functoriality.Local.PrincipalSeries
 public import Functoriality.Local.Satake
 public import Functoriality.Local.SatakeClass
 public import Functoriality.Main
+public import Functoriality.Ramification
 public import Functoriality.Statement
 public import Functoriality.Weil.Frobenius
 public import Functoriality.Weil.Global
