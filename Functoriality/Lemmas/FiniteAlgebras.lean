@@ -12,8 +12,10 @@ public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.Length
 public import Mathlib.RingTheory.LocalRing.Basic
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+import Mathlib.Algebra.MvPolynomial.Coeff
 import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
+import TauCeti.RingTheory.MvPolynomial.Quotient.Local
 
 /-!
 # Finite algebras and their modules
@@ -34,19 +36,81 @@ namespace Functoriality
 noncomputable def ideal27 {A : Type*} [CommRing A] (c : A) : Ideal (MvPolynomial (Fin 2) A) :=
   Ideal.span {X 0 * (X 1 ^ 2 + C c * X 0 ^ 2), X 1 * (X 1 ^ 2 + C c * X 0 ^ 2) + X 0 ^ 12}
 
+/-- The coordinates of `uᵃ yᵇ` in the basis of `exists_basis_ideal27`, by `u y² = -c u³` and `y³ = -c u² y - u¹²`. -/
+private noncomputable def coord27 {A : Type*} [CommRing A] (c : A) : ℕ → ℕ → (Fin 3 ⊕ Fin 12 × Fin 2 →₀ A)
+  | 0, 0 => .single (.inl 0) 1
+  | 0, 1 => .single (.inl 1) 1
+  | 0, 2 => .single (.inl 2) 1
+  | 0, b + 3 => -c • coord27 c 2 (b + 1) - coord27 c 12 b
+  | a + 1, 0 => if h : a < 12 then .single (.inr (⟨a, h⟩, 0)) 1 else 0
+  | a + 1, 1 => if h : a < 12 then .single (.inr (⟨a, h⟩, 1)) 1 else 0
+  | a + 1, b + 2 => -c • coord27 c (a + 3) b
+
+/-- The coordinates of a multiple of `u¹³` are zero. -/
+private theorem coord27_add_thirteen {A : Type*} [CommRing A] (c : A) : ∀ a b, coord27 c (a + 13) b = 0
+  | a, 0 | a, 1 => by simp [coord27]
+  | a, b + 2 => by rw [coord27, coord27_add_thirteen c (a + 2) b, smul_zero]
+
 /-- Over any commutative ring the algebra `A[u, y] / (u (y² + c u²), y (y² + c u²) + u¹²)` is free of rank `27`, with
 the basis `1, y, y²` and `uᵃ, uᵃ y` for `1 ≤ a ≤ 12`. Used for Theorem 21.10. -/
 theorem exists_basis_ideal27 {A : Type*} [CommRing A] (c : A) :
     ∃ b : Module.Basis (Fin 3 ⊕ Fin 12 × Fin 2) A (MvPolynomial (Fin 2) A ⧸ ideal27 c),
       (∀ j, b (.inl j) = Ideal.Quotient.mk _ (X 1 ^ (j : ℕ))) ∧
         ∀ a j, b (.inr (a, j)) = Ideal.Quotient.mk _ (X 0 ^ ((a : ℕ) + 1) * X 1 ^ (j : ℕ)) := by
-  sorry
+  -- the basis `T (a, b) = uᵃ yᵇ` of the polynomial ring
+  let T := (basisMonomials (Fin 2) A).reindex (finTwoArrowEquiv' ℕ)
+  have hT a b : T (a, b) = X 0 ^ a * X 1 ^ b := by simp [T, monomial_fin_two]
+  -- a linear map vanishes on the ideal if and only if it respects the rules `u y² = -c u³` and `y³ = -c u² y - u¹²`
+  let J := (ideal27 c).restrictScalars A
+  have hJ {W : Type _} [AddCommGroup W] [Module A W] (L : MvPolynomial (Fin 2) A →ₗ[A] W) :
+      J ≤ LinearMap.ker L ↔ ∀ a b, L (T (a + 1, b + 2)) = -c • L (T (a + 3, b)) ∧
+        L (T (a, b + 3)) = -c • L (T (a + 2, b + 1)) - L (T (a + 12, b)) := by
+    have h₁ a b : T (a, b) * (X 0 * (X 1 ^ 2 + C c * X 0 ^ 2)) = T (a + 1, b + 2) - -c • T (a + 3, b) := by
+      simp only [hT, smul_eq_C_mul, map_neg]
+      ring
+    have h₂ a b : T (a, b) * (X 1 * (X 1 ^ 2 + C c * X 0 ^ 2) + X 0 ^ 12) =
+        T (a, b + 3) - (-c • T (a + 2, b + 1) - T (a + 12, b)) := by
+      simp only [hT, smul_eq_C_mul, map_neg]
+      ring
+    rw [show J = _ from (Submodule.span_smul_of_span_eq_top T.span_eq _).symm, Submodule.span_le, Set.smul_subset_iff]
+    simp [h₁, h₂, sub_eq_zero, -sub_neg_eq_add]
+  -- the map `F` that sends `uᵃ yᵇ` to its coordinates respects them
+  let F := T.constr A fun t ↦ coord27 c t.1 t.2
+  have hF : J ≤ LinearMap.ker F := (hJ F).2 fun a b ↦ by cases a <;> simp [F, coord27, coord27_add_thirteen]
+  -- so does the quotient map; the two rules for `u y³` then give `u¹³ = 0`
+  have h := (hJ J.mkQ).1 J.ker_mkQ.ge
+  have h₀ a b (ha : ¬ a < 12) : J.mkQ (T (a + 1, b)) = 0 := by
+    obtain ⟨a, rfl⟩ := Nat.exists_eq_add_of_le' (not_lt.1 ha)
+    exact sub_eq_self.1 ((h (a + 1) b).2.symm.trans (h a (b + 1)).1)
+  -- hence modulo the ideal `uᵃ yᵇ` is the combination `G` with these coordinates
+  let G := Finsupp.linearCombination A
+    (Sum.elim (fun j : Fin 3 ↦ J.mkQ (T (0, j))) fun i : Fin 12 × Fin 2 ↦ J.mkQ (T (i.1 + 1, i.2)))
+  have hG a b : G (coord27 c a b) = J.mkQ (T (a, b)) := by
+    fun_induction coord27 c a b with
+    | case4 b ih₁ ih₂ => rw [map_sub, map_smul, ih₁, ih₂, (h 0 b).2]
+    | case6 a ha | case8 a ha => rw [map_zero, h₀ a _ ha]
+    | case9 a b ih => rw [map_smul, ih, (h a b).1]
+    | _ => simp [G]
+  -- so `F` and `G` induce inverse maps
+  let e : (MvPolynomial (Fin 2) A ⧸ J) ≃ₗ[A] _ := .ofLinearMap (J.liftQ F hF) G
+    (by ext (j | ⟨a, j⟩) <;> fin_cases j <;> simp [F, G, coord27])
+    (Submodule.linearMap_qext _ (T.ext fun t ↦ by simp [F, hG]))
+  exact ⟨(Module.Basis.ofRepr e).map (Submodule.Quotient.restrictScalarsEquiv A _),
+    fun j ↦ by simp [e, G, J, hT], fun a j ↦ by simp [e, G, J, hT]⟩
 
 /-- Over a field the algebra of rank `27` is local, so it is the coordinate ring of a point of length `27`. Used for
 Theorem 31.6. -/
 theorem isLocalRing_quotient_ideal27 {k : Type*} [Field k] (c : k) :
     IsLocalRing (MvPolynomial (Fin 2) k ⧸ ideal27 c) := by
-  sorry
+  -- both generators have constant term zero
+  have hI : ideal27 c ≤ idealOfVars (Fin 2) k := by
+    simp [ideal27, Ideal.span_le, Set.insert_subset_iff, ← ker_constantCoeff, RingHom.mem_ker]
+  -- modulo the ideal `u¹³` is zero, and `y³` is a multiple of `u`
+  have h₀ : X 0 ∈ (ideal27 c).radical := ⟨13, Ideal.mem_span_pair.2 ⟨-X 1, X 0, by ring⟩⟩
+  have h₁ : X 1 ^ 3 + X 0 * (C c * X 0 * X 1 + X 0 ^ 11) ∈ ideal27 c := Ideal.mem_span_pair.2 ⟨0, 1, by ring⟩
+  have h₂ : X 1 ^ 3 ∈ (ideal27 c).radical :=
+    (Ideal.add_mem_iff_left _ (Ideal.mul_mem_right _ _ h₀)).1 (Ideal.le_radical h₁)
+  exact isLocalRing_quotient_of_le_idealOfVars hI (Fin.forall_fin_two.2 ⟨h₀, Ideal.mem_radical_of_pow_mem h₂⟩)
 
 /-! ### Modules over an exterior algebra -/
 
