@@ -1,0 +1,401 @@
+[
+ {
+  "id": "12.1",
+  "page": 364,
+  "title": "G2 and E8: singular Whittaker defect as cohomology of a residual perverse sheaf",
+  "summary": "For G2 at two or E8 at five over singular Gorenstein degenerations, the vertical Whittaker defect of each relative perverse cohomology is the compact cohomology of an equivariant perverse sheaf on the residual space R, hence lives in degrees below dim R. Under conditions on these sheaves, including dim R=1 with split skyscrapers, Whittaker specialization is an isomorphism.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "perverse-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "whittaker",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "9.8",
+   "9.9"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   753,
+   2178
+  ],
+  "lean": []
+ },
+ {
+  "id": "12.2",
+  "page": 367,
+  "title": "Tame stabilizer symmetry and the one-dimensional obstruction to Whittaker specialization",
+  "summary": "In the setting of Theorem 12.1, the characters of the roots of unity of order h=p+1 occur uniformly in the residual perverse sheaves away from zero, giving rank criteria for vanishing. When the residual space is a line these sheaves are classified into explicit summands, and an example without Hecke data shows that a defect can occur.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "perverse-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "9.8",
+   "9.9",
+   "12.1"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   794,
+   3619
+  ],
+  "lean": []
+ },
+ {
+  "id": "12.3",
+  "page": 372,
+  "title": "A nonzero specialized Hecke family forces lisse extension and limits wild branches",
+  "summary": "For Hecke families on bundles over a degenerating curve, if a member survives on the special fibre then the lisse systems in its generic Hecke transforms extend across the special open. Under further hypotheses this is equivalent to Whittaker specialization being invertible, and it bounds wild ramification of the parameter at singular points, forcing tameness at nodes.",
+  "area": "geometric-langlands",
+  "also": [
+   "ramification",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "local-systems",
+   "ramification-theory",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "9.8",
+   "9.9",
+   "10.4",
+   "11.14",
+   "12.2"
+  ],
+  "sources": [
+   113,
+   119
+  ],
+  "words": [
+   1229,
+   2227
+  ],
+  "lean": []
+ },
+ {
+  "id": "12.4",
+  "page": 375,
+  "title": "Middle average and trace formula for wild triality with a torus-power quotient level",
+  "summary": "Using the degeneration of Theorem 11.13, a level stack over the mixed-characteristic base is built by quotienting torus frames by a power. A sheaf on bundles over the nodal middle curve averages to one on this stack, preserving Hecke identities, and its return supertrace on Whittaker coefficients is multiplied by an explicit nonzero factor.",
+  "area": "stacks",
+  "also": [
+   "geometric-langlands",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "bun-g",
+   "level-structures",
+   "algebraic-stacks",
+   "hecke-stacks",
+   "etale-sheaves",
+   "whittaker",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "9.8",
+   "11.1",
+   "11.5",
+   "11.8",
+   "11.13",
+   "12.3"
+  ],
+  "sources": [
+   112,
+   113
+  ],
+  "words": [
+   1004,
+   5269
+  ],
+  "lean": []
+ },
+ {
+  "id": "12.5",
+  "page": 382,
+  "title": "Vertical specialization and excursion criterion at torus quotient level, wild triality",
+  "summary": "For the wild triality D4 group over a mixed-characteristic base, a sheaf satisfying generic Hecke identities extends universally locally acyclically and its Whittaker coefficient is preserved by specialization. A family with compatible Hecke data, returns and nonzero supertrace then yields a cuspidal excursion eigenfunction with the prescribed parameter at some principal level.",
+  "area": "geometric-langlands",
+  "also": [
+   "shtukas",
+   "automorphic-forms"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "galois-parameters",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "excursion-operators",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "4.4",
+   "4.7",
+   "8.1",
+   "8.4",
+   "9.8",
+   "9.9",
+   "11.1",
+   "11.8",
+   "11.11",
+   "11.13",
+   "12.4"
+  ],
+  "sources": [
+   98,
+   112,
+   113,
+   119,
+   130,
+   146,
+   165
+  ],
+  "words": [
+   1469,
+   8914
+  ],
+  "lean": []
+ },
+ {
+  "id": "12.6",
+  "page": 392,
+  "title": "Whittaker specialization for a Spin8 enlargement at two with thick level",
+  "summary": "Over a rank-one valuation ring with residue characteristic two or zero, for the group (Spin8 × G_m³)/μ₂² with possibly thick level, a universally locally acyclic family with generic minuscule and highest-root Hecke identities, allowing constant triality, has invertible Whittaker specialization. Vanishing cycles of a related chart restriction also vanish.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "reductive-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "root-data",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "4.7",
+   "9.7",
+   "9.9",
+   "11.4",
+   "12.5"
+  ],
+  "sources": [
+   112,
+   113,
+   165
+  ],
+  "words": [
+   1017,
+   6945
+  ],
+  "lean": []
+ },
+ {
+  "id": "12.7",
+  "page": 400,
+  "title": "Whittaker vacuum computed by simple-coordinate cubes for split groups with torus centre",
+  "summary": "In characteristic zero, when H is split reductive with a central torus, on a curve of genus at least one and any sheaf with nilpotent singular support on the bundle stack, the unprojected Whittaker vacuum coefficient equals, up to an explicit shift, the iterated cofiber in simple-root coordinates of the pushforward from the unipotent bundle stack.",
+  "area": "geometric-langlands",
+  "also": [
+   "stacks",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics",
+   "reductive-group-schemes",
+   "bun-g",
+   "etale-sheaves",
+   "singular-support",
+   "whittaker",
+   "geometric-eisenstein"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "9.8"
+  ],
+  "sources": [
+   97,
+   98,
+   119,
+   152
+  ],
+  "words": [
+   541,
+   1999
+  ],
+  "lean": []
+ },
+ {
+  "id": "12.8",
+  "page": 403,
+  "title": "E6 and D4 enlargements: eigensheaf family with nonvanishing supertrace on the generic fibre",
+  "summary": "For central enlargements J of E6 (p=3) or D4 (p=2), a D-local system on a characteristic-zero curve with arithmetic transport and finiteness conditions yields an exact family of nilpotent sheaves on Bun_J. It satisfies spectral Hecke identities, has a prescribed vacuum coefficient, and the arithmetic supertraces on its regular member are nonzero.",
+  "area": "geometric-langlands",
+  "also": [
+   "parameters",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "local-systems",
+   "bun-g",
+   "hecke-eigensheaves",
+   "spectral-action",
+   "whittaker",
+   "singular-support",
+   "weights-purity"
+  ],
+  "other": [
+   "stacks of local systems with restricted variation"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "6.5",
+   "9.1",
+   "9.10",
+   "11.1",
+   "12.7"
+  ],
+  "sources": [
+   13,
+   36,
+   98,
+   118,
+   119,
+   195
+  ],
+  "words": [
+   953,
+   4903
+  ],
+  "lean": []
+ },
+ {
+  "id": "12.9",
+  "page": 409,
+  "title": "Cuspidal eigenfunctions for split and constant outer Spin8 in characteristic two",
+  "summary": "For Spin8 twisted by a constant diagram action (identity, transposition or triality) over a characteristic-two function field, every continuous parameter with reductive closure and finite centralizer, unramified on a given open, occurs as a cuspidal excursion eigenfunction at some principal level, with all prescribed Satake classes. No tameness is assumed.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "weil-group",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "4.4",
+   "6.5",
+   "8.4",
+   "9.1",
+   "9.10",
+   "9.12",
+   "11.1",
+   "12.5",
+   "12.6",
+   "12.7",
+   "12.8"
+  ],
+  "sources": [
+   119,
+   130
+  ],
+  "words": [
+   326,
+   6590
+  ],
+  "lean": []
+ }
+]

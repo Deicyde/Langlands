@@ -1,0 +1,542 @@
+[
+ {
+  "id": "16.1",
+  "page": 600,
+  "title": "Spectral descent and arithmetic functional for a finite étale diagram twist",
+  "summary": "For a curve over F_q with a finite étale diagram torsor, the coherently universal leg-system category is a colimit presentation of descended restricted K-systems, equal to quasi-coherent sheaves on the fixed-point stack in the proper case. For quasi-split semisimple simply connected groups, a continuous functional on its Frobenius trace recovers compact shtuka cohomology with level.",
+  "area": "shtukas",
+  "also": [
+   "parameters",
+   "geometric-langlands",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "local-systems",
+   "shtukas",
+   "excursion-operators",
+   "level-structures",
+   "bruhat-tits",
+   "infinity-categories",
+   "etale-sheaves"
+  ],
+  "other": [
+   "stack of restricted local systems",
+   "symmetric monoidal coHom of DG categories"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [],
+  "sources": [
+   13,
+   15,
+   130,
+   188
+  ],
+  "words": [
+   853,
+   5288
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.2",
+  "page": 607,
+  "title": "Spectral decomposition on affine curves with wild ramification and finite diagram",
+  "summary": "For a smooth affine curve over F_q, the universal category of leg systems for a reductive group is quasi-coherent sheaves on the stack of restricted local systems, with no bound on wild ramification. A finite étale diagram version holds, including the Frobenius trace, so the compact shtuka functional is defined on the Frobenius fixed stack.",
+  "area": "geometric-langlands",
+  "also": [
+   "parameters",
+   "shtukas",
+   "ramification"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "dual-group-l-group",
+   "local-systems",
+   "etale-sheaves",
+   "infinity-categories",
+   "excursion-operators",
+   "shtukas",
+   "ramification-theory"
+  ],
+  "other": [
+   "stack of restricted local systems",
+   "derived fixed points under a finite group"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "16.1"
+  ],
+  "sources": [
+   8,
+   13,
+   127
+  ],
+  "words": [
+   403,
+   4741
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.3",
+  "page": 613,
+  "title": "Arithmetic restriction and elliptic localization for diagram-twisted groups over function fields",
+  "summary": "The stack of Frobenius-fixed restricted systems splits into open and closed pieces by geometric semisimplification, with degree-zero functions described by Weil transports and spanned by excursions. A parameter σ with finite centralizer gives an isolated point, and its idempotent cuts out the cuspidal excursion eigenspace for σ in automorphic functions.",
+  "area": "shtukas",
+  "also": [
+   "parameters",
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "weil-group",
+   "excursion-operators",
+   "shtukas",
+   "local-systems",
+   "automorphic-forms",
+   "satake-parameters",
+   "level-structures"
+  ],
+  "other": [
+   "derived stack of restricted local systems"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "5.4",
+   "5.5",
+   "16.1",
+   "16.2"
+  ],
+  "sources": [
+   13,
+   64,
+   78,
+   99,
+   130,
+   143
+  ],
+  "words": [
+   936,
+   4610
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.4",
+  "page": 618,
+  "title": "Excursion line for ramified triality D4 and outer E6 on the projective line",
+  "summary": "For quasi-split D₄ with triality or E₆ with its involution over F_q(t), ramified at 0 and ∞ with p large, a rigid Artin–Schreier sheaf has a Hecke eigen-property giving a Galois parameter ρ. Automorphic functions with the matching Iwahori and pro-unipotent character form one cuspidal line with all excursion values of ρ.",
+  "area": "shtukas",
+  "also": [
+   "ramification",
+   "automorphic-forms",
+   "geometric-langlands"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "bruhat-tits",
+   "automorphic-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "shtukas",
+   "excursion-operators",
+   "bun-g",
+   "level-structures",
+   "etale-sheaves",
+   "geometric-satake"
+  ],
+  "other": [
+   "Moy–Prasad filtration subgroups",
+   "Artin–Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "8.4",
+   "16.1"
+  ],
+  "sources": [
+   108,
+   119,
+   130,
+   191,
+   192
+  ],
+  "words": [
+   730,
+   6436
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.5",
+  "page": 626,
+  "title": "A uniform excursion projector onto an elliptic parameter using prime-degree Frobenii",
+  "summary": "For adjoint dual K with finite diagram action, one fixed excursion label works for every curve and every Weil parameter σ with finite centralizer: finite combinations of excursions on Frobenius elements of large prime degree d give the idempotent of σ on automorphic functions, whose trace computes the dimension of the cuspidal eigenspace.",
+  "area": "shtukas",
+  "also": [
+   "weights",
+   "automorphic-forms",
+   "parameters"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "dual-group-l-group",
+   "galois-parameters",
+   "weil-group",
+   "excursion-operators",
+   "shtukas",
+   "local-systems",
+   "weights-purity",
+   "ramification-theory",
+   "quasi-split-forms",
+   "automorphic-forms"
+  ],
+  "other": [
+   "based Frobenius elements at a common base point"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "16.1",
+   "16.2",
+   "16.3"
+  ],
+  "sources": [
+   83,
+   130
+  ],
+  "words": [
+   883,
+   3536
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.6",
+  "page": 630,
+  "title": "Isolating an elliptic unramified parameter's cusp space, with a trace criterion",
+  "summary": "For quasi-split semisimple simply connected H on a curve of genus ≥ 1 at empty level, the idempotent of an everywhere unramified parameter σ with finite centralizer gives the cuspidal excursion space of σ. Assumed trace comparisons with a module category make this space a line, or compute it.",
+  "area": "shtukas",
+  "also": [
+   "geometric-langlands",
+   "parameters",
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "galois-parameters",
+   "excursion-operators",
+   "shtukas",
+   "local-systems",
+   "automorphic-forms",
+   "satake-parameters",
+   "categorical-trace",
+   "infinity-categories"
+  ],
+  "other": [
+   "derived stack of restricted local systems"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "4.4",
+   "5.5",
+   "16.1"
+  ],
+  "sources": [
+   13,
+   130
+  ],
+  "words": [
+   771,
+   3994
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.7",
+  "page": 635,
+  "title": "Excursion pairing ratio unchanged under extension of the finite field",
+  "summary": "For unramified quasi-split H, a sheaf on Bun_H with Frobenius structures over F_q and F_{q^m}, satisfying one Hecke variation condition, has the same normalized excursion pairing over both fields. It follows that nonvanishing of the σ-projector over F_q can be tested after a constant field extension, including by spherical Hecke operators.",
+  "area": "shtukas",
+  "also": [
+   "automorphic-forms",
+   "geometric-langlands",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "quasi-split-forms",
+   "shtukas",
+   "excursion-operators",
+   "etale-sheaves",
+   "geometric-satake",
+   "galois-parameters",
+   "hecke-algebras",
+   "automorphic-forms",
+   "hecke-stacks"
+  ],
+  "other": [
+   "sheaf-function dictionary with automorphism weighting"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "16.1",
+   "16.3",
+   "16.4",
+   "16.5",
+   "16.6"
+  ],
+  "sources": [
+   119,
+   130
+  ],
+  "words": [
+   855,
+   3871
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.8",
+  "page": 640,
+  "title": "Borel constant terms transform Weil excursions by torus class field theory",
+  "summary": "For quasi-split semisimple simply connected H with principal level over a function field, the Borel constant term paired with a torus character χ intertwines every arithmetic excursion operator with its value at the torus parameter built from χ by class field theory, twisted by formal degree variables. No regularity condition on the parameter is needed.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "automorphic-forms",
+   "eisenstein-series",
+   "excursion-operators",
+   "shtukas",
+   "dual-group-l-group",
+   "galois-parameters",
+   "weil-group",
+   "level-structures"
+  ],
+  "other": [
+   "class field theory for induced tori"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "16.1",
+   "16.2",
+   "16.3"
+  ],
+  "sources": [
+   109,
+   130,
+   180
+  ],
+  "words": [
+   646,
+   3226
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.9",
+  "page": 644,
+  "title": "Nilpotent singular support vanishes near an elliptic twisted arithmetic parameter",
+  "summary": "For a diagram-twisted semisimple group on a positive genus curve over F_q and an arithmetic parameter σ with finite centralizer, the connected component of restricted systems through σ has no nonzero nilpotent singularity directions. So quasi-coherent sheaves there agree with nilpotent ind-coherent sheaves, which gives a criterion for an excursion line.",
+  "area": "geometric-langlands",
+  "also": [
+   "parameters",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "dual-group-l-group",
+   "galois-parameters",
+   "local-systems",
+   "etale-sheaves",
+   "singular-support",
+   "infinity-categories",
+   "categorical-trace"
+  ],
+  "other": [
+   "stack of restricted local systems",
+   "ind-coherent sheaves with singular support"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "6.2",
+   "16.1",
+   "16.6"
+  ],
+  "sources": [
+   13,
+   130
+  ],
+  "words": [
+   513,
+   2704
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.10",
+  "page": 648,
+  "title": "Unramified realization on genus one for geometric triality D4 and outer E6",
+  "summary": "On a genus one curve over F_q with an étale geometric triality or E₆ twist, take an L-parameter σ with finite centralizer and p prime to the diagram order. The projector for the geometric class of σ is nonzero; if the geometric centralizer satisfies a connectedness or fixed-point condition, a cuspidal unramified representation realizes σ.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "automorphic-forms",
+   "galois-parameters",
+   "weil-group",
+   "dual-group-l-group",
+   "satake-parameters",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "16.3",
+   "16.5",
+   "16.7",
+   "16.8",
+   "16.9"
+  ],
+  "sources": [
+   81,
+   130
+  ],
+  "words": [
+   368,
+   6434
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.11",
+  "page": 655,
+  "title": "Every finite-centralizer parameter occurs on genus one for twisted D4 and E6",
+  "summary": "On a genus one curve over F_q with an étale geometric triality or outer E₆ twist, and p prime to the diagram order, every continuous L-parameter σ with reductive image closure and finite centralizer is realized: there is an everywhere unramified cuspidal automorphic representation with the Satake classes of σ. No multiplicity is claimed.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "automorphic-forms",
+   "galois-parameters",
+   "weil-group",
+   "dual-group-l-group",
+   "satake-parameters",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "16.1",
+   "16.3",
+   "16.6",
+   "16.7",
+   "16.8",
+   "16.10"
+  ],
+  "sources": [
+   119,
+   130,
+   179,
+   195
+  ],
+  "words": [
+   347,
+   9166
+  ],
+  "lean": []
+ },
+ {
+  "id": "16.12",
+  "page": 664,
+  "title": "Spherical transfer of unramified classes to quasi-split groups in genus one",
+  "summary": "On a genus one curve over F_q, Satake classes coming from an everywhere unramified automorphic representation or Weil parameter are realized by an automorphic representation of a quasi-split unramified H, unless some orbit of simple factors of type E₆ (p = 2) or E₇ (p = 3) with constant action fails an explicit polynomial degree test.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "curves-divisors",
+   "function-field-places",
+   "quasi-split-forms",
+   "automorphic-forms",
+   "satake-parameters",
+   "dual-group-l-group",
+   "weil-group",
+   "galois-parameters",
+   "excursion-operators",
+   "l-functions"
+  ],
+  "other": [
+   "cuspidal excursion spaces for exceptional factors"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "6.3",
+   "9.3",
+   "16.1",
+   "16.3",
+   "16.7",
+   "16.8",
+   "16.9",
+   "16.10",
+   "16.11"
+  ],
+  "sources": [
+   78,
+   81,
+   119,
+   130,
+   179,
+   195
+  ],
+  "words": [
+   869,
+   7236
+  ],
+  "lean": []
+ }
+]

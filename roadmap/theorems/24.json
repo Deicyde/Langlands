@@ -1,0 +1,541 @@
+[
+ {
+  "id": "24.1",
+  "page": 1057,
+  "title": "Transfer in characteristic three through E₇ types, with an automorphic criterion for E₈",
+  "summary": "For quasi-split targets over a global function field of characteristic three, an automorphic representation or matching Weil label transfers to an automorphic representation with prescribed unramified classes when all simple derived factors have types A to D, G₂, F₄, E₆ or E₇. With E₈ factors, sufficient cuspidal conditions and an exact E₈ equivalence are given.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "reductive-groups",
+   "shtukas"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "automorphic-forms",
+   "weil-group",
+   "galois-parameters",
+   "dual-group-l-group",
+   "satake-parameters",
+   "quasi-split-forms",
+   "reductive-group-schemes",
+   "excursion-operators",
+   "l-functions",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "4.3",
+   "6.3",
+   "8.3",
+   "9.3",
+   "19.9",
+   "22.13",
+   "23.6"
+  ],
+  "sources": [],
+  "words": [
+   1195,
+   1779
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.2",
+  "page": 1061,
+  "title": "Integral modifications on the F₄ residual slice in characteristic two, with level",
+  "summary": "For split F₄ in characteristic two, all integral modifications on a residual Whittaker slice are parametrized explicitly by degrees and radical coordinates. For the resulting global bundle-field pairs, with or without level, isomorphism classes at fixed degrees form torsors under two first cohomology groups, and pure endpoint subsets are separated by a residue pairing.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "stacks",
+   "function-fields"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "root-data",
+   "chevalley-lie-algebras",
+   "affine-grassmannian",
+   "curves-divisors",
+   "reductive-group-schemes",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3"
+  ],
+  "sources": [],
+  "words": [
+   767,
+   2700
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.3",
+  "page": 1064,
+  "title": "Recovering iterated Hecke outputs for the F₄ contact parabolic in characteristic two",
+  "summary": "For split F₄ in characteristic two with many moving legs and identity-divisor corrections, a projective integral built from the critical complex receives a map from the iterated Hecke output. The cone vanishes in degrees below twice the number of legs minus a constant, so any bounded range of degrees of the output is eventually recovered.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "19.3",
+   "20.2",
+   "20.6",
+   "20.10",
+   "20.12",
+   "21.13",
+   "24.2"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1147,
+   5584
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.4",
+  "page": 1071,
+  "title": "For F₄ at two, an eight-dimensional centralizing subgroup and leg smoothness",
+  "summary": "For split F₄ over the 2-adic integers, an explicit slice of Levi fields carries a smooth eight-dimensional subgroup centralizing each field, geometrically generically a long-root A₂ up to conjugacy. On a curve with enough general legs, varying flags and line positions maps smoothly to torsors under this subgroup.",
+  "area": "reductive-groups",
+  "also": [
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "algebraic-stacks",
+   "bun-g",
+   "hecke-stacks",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "24.2",
+   "24.3"
+  ],
+  "sources": [],
+  "words": [
+   805,
+   3071
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.5",
+  "page": 1075,
+  "title": "Integral cubic critical scheme for the F₄ cut in characteristic two",
+  "summary": "For split F₄ with special characteristic two and moving highest-coroot legs, the critical scheme is cut out by a fourteen-variable nondegenerate quadratic form plus a depressed cubic and its derivatives. With many nonidentity legs the reduced locus comes from one global section, but the scheme has double-point directions obstructing compensation by pole translations.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra",
+   "sheaf-theory"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "algebraic-stacks",
+   "chevalley-lie-algebras",
+   "root-data",
+   "commutative-algebra",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "19.3",
+   "20.10",
+   "20.14",
+   "24.2",
+   "24.3"
+  ],
+  "sources": [],
+  "words": [
+   1008,
+   3201
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.6",
+  "page": 1079,
+  "title": "Support on the auxiliary axes for the corrected F₄ coefficient in characteristic two",
+  "summary": "For split F₄ in characteristic two, when the nonidentity legs number more than 17(2g−2) and their flag coordinates admit no low-pole-order interpolation, the critical scheme is smooth and each identity leg contributes an even quadratic factor. The corrected defect then has zero stalks on both auxiliary axes, restricting its support there.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "9.12",
+   "19.3",
+   "20.10",
+   "21.1",
+   "22.10",
+   "24.3",
+   "24.4",
+   "24.5"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   901,
+   5974
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.7",
+  "page": 1086,
+  "title": "Degenerate integral modification space of F₄ at two is rank one",
+  "summary": "For split F₄ in characteristic two and a field lacking the outside simple term, the integral points of the affine Grassmannian coincide with the affine Grassmannian of SL₂ inside a rank-eight group. Relative positions are explicit, and bounded pieces and chains correspond through closed graphs with universally homeomorphic projections.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "reductive-groups"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "affine-grassmannian",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "11.3",
+   "24.2",
+   "24.3",
+   "24.4"
+  ],
+  "sources": [],
+  "words": [
+   523,
+   2771
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.8",
+  "page": 1089,
+  "title": "Projecting the moving F₄ test after integral histories at one site",
+  "summary": "For split F₄ in characteristic two, appending one corrected moving step after any integral history splits its proper integral into the generic Hecke expression plus an explicit flag-cohomology factor. That factor comes from hyperplane sections of the fifteen-dimensional flag variety whose extra cohomology is tabulated according to the local field type.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "20.10",
+   "23.5",
+   "24.2",
+   "24.5"
+  ],
+  "sources": [
+   113,
+   154
+  ],
+  "words": [
+   1000,
+   4928
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.9",
+  "page": 1095,
+  "title": "Moving critical flags in the degenerate F₄ test in characteristic two",
+  "summary": "For split F₄ in characteristic two, the moving critical flag locus is smooth of relative dimension four with rank-twelve transverse Hessian. Modifications along such flags can be compensated smoothly by changing the first choices, and the corrected coefficient is the derived star extension from the open where the extra legs are nonidentity.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "chevalley-lie-algebras",
+   "reductive-group-schemes",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "24.4",
+   "24.6",
+   "24.7",
+   "24.8"
+  ],
+  "sources": [],
+  "words": [
+   804,
+   4429
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.10",
+  "page": 1100,
+  "title": "Sharp range for iterating the F₄ projection in characteristic two",
+  "summary": "For split F₄ in characteristic two, after j consecutive pure steps with j at least 2n−1, n further full-line steps project as repeated sums of the Hecke output and a shift by three. At j=2n−2 the last projection acquires its extra term only on an explicit nonempty proper closed locus.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "24.2",
+   "24.8"
+  ],
+  "sources": [],
+  "words": [
+   758,
+   3121
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.11",
+  "page": 1104,
+  "title": "Collision geometry of degenerate integral histories for F₄ in characteristic two",
+  "summary": "On a curve in characteristic two, the bounded integral Beilinson–Drinfeld spaces for split F₄ with a degenerate field correspond to those of SL₂ through universal homeomorphisms. The resolved history space is smooth of dimension 5n, and its proper surjections have connected simply connected geometric fibres.",
+  "area": "affine-grassmannians",
+  "also": [
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "affine-grassmannian",
+   "hecke-stacks",
+   "bun-g",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "24.4",
+   "24.7",
+   "24.8",
+   "24.9",
+   "24.10"
+  ],
+  "sources": [],
+  "words": [
+   616,
+   2729
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.12",
+  "page": 1108,
+  "title": "Comparing ordered F₄ histories with the unordered endpoint near full collision",
+  "summary": "For split F₄ in characteristic two, near points where all extra legs coincide, the ordinary direct-image sheaves of the defect on resolved histories become, after a smooth change of base, isomorphic to pullbacks from the unordered endpoint, compatibly with permutations. This needs no Hecke eigenidentity and also holds with finite coefficients.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "curves-divisors",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "24.4",
+   "24.6",
+   "24.7",
+   "24.9",
+   "24.11"
+  ],
+  "sources": [
+   165
+  ],
+  "words": [
+   721,
+   6320
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.13",
+  "page": 1115,
+  "title": "Uniform permutation bound for punctured rank-one histories at the total diagonal",
+  "summary": "In characteristic two, for bounded SL₂ modification endpoints at n colliding sites, nearby-cycle stalks of the pushforward from the all-nonidentity locus are filtered by at most n+1 pieces from modules of total rank at most 22ⁿ. So a power n+1 of an alternating-polynomial ideal in the group algebra annihilates them.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "curves-divisors",
+   "finite-group-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "24.7",
+   "24.8",
+   "24.10",
+   "24.11"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   488,
+   2012
+  ],
+  "lean": []
+ },
+ {
+  "id": "24.14",
+  "page": 1118,
+  "title": "Bounded-width test for symmetric-group growth with a reductive coefficient group",
+  "summary": "Let Z be a reductive group in characteristic zero, V a 2r-dimensional orthogonal representation and T an additive functor to graded spaces nonzero on the trivial representation. A filtered spectral sequence of the prescribed shape built from T of tensor powers has abutment containing symmetric-group irreducibles of dimension about rⁿ, so bounded alternating-identity ideals cannot annihilate it.",
+  "area": "finite-groups",
+  "also": [
+   "foundations",
+   "reductive-groups"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "finite-group-representations",
+   "reductive-group-schemes",
+   "commutative-algebra"
+  ],
+  "other": [],
+  "distance": "now",
+  "milestone": "M6",
+  "cites": [],
+  "sources": [],
+  "words": [
+   423,
+   1865
+  ],
+  "lean": []
+ }
+]

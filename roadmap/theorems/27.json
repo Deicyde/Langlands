@@ -1,0 +1,671 @@
+[
+ {
+  "id": "27.1",
+  "page": 1312,
+  "title": "E6 in characteristic two: forced jumps at triple splittings of spectral zeros",
+  "summary": "For split simply connected E₆ over curves on a valuation base with closed characteristic two, a nonzero perverse residual piece forces the moving-cut complex to jump on a cone of cubes. At critical negative flags with identity corrections, the kernel of specialization is bounded below by a positive multiplicity times the residual stalk dimension.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "curves-divisors",
+   "valuation-rings",
+   "bun-g",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support",
+   "dual-group-l-group",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "cubic spectral cover α² = c"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "9.9",
+   "10.2",
+   "20.6",
+   "20.10",
+   "21.9",
+   "21.13"
+  ],
+  "sources": [
+   102,
+   113,
+   195
+  ],
+  "words": [
+   1667,
+   6471
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.2",
+  "page": 1320,
+  "title": "E6 and E7: removing detected outside multipliers on moving Hecke lines",
+  "summary": "For split simply connected E₆ in characteristic two or E₇ in characteristic three, a block of outside multipliers detected by tests at the legs can be removed from the moving-cut defect by a supported Gysin isomorphism. In E₆ the kernel rank at a triple splitting is computed, giving binomial lower bounds for specialization kernels.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "root-data",
+   "curves-divisors",
+   "valuation-rings",
+   "bun-g",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "dual-group-l-group",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "spectral curve αᵖ = c"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "20.4",
+   "20.6",
+   "20.7",
+   "20.10",
+   "20.13",
+   "21.9",
+   "21.13",
+   "21.14",
+   "27.1"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   1826,
+   5526
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.3",
+  "page": 1328,
+  "title": "E6 in characteristic two: conjugate-minuscule cut on two-step parabolic extensions",
+  "summary": "Using the enlarged E₆ coefficient, a space of extensions for a parabolic radical with negative leg twists is built over the Levi chart and moving legs. The restricted cut defect is supported at zero vector class in explicit planes of central classes, where it matches the paired-collision complex, so compact Betti estimates of order 158^m follow.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "bruhat-tits",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "spaces of extensions for a two-step unipotent radical"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "4.7",
+   "8.1",
+   "19.2",
+   "21.7",
+   "22.1",
+   "26.4",
+   "26.6",
+   "26.7",
+   "26.12",
+   "26.14",
+   "27.2"
+  ],
+  "sources": [
+   24,
+   44
+  ],
+  "words": [
+   1394,
+   6210
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.4",
+  "page": 1335,
+  "title": "Quasi-split E6 with constant opposition in characteristic two: reduction to one integral",
+  "summary": "For quasi-split E₆ over a characteristic two function field, outer via the constant quadratic extension, occurrence of a cuspidal eigenfunction for a given parameter holds in low genus without punctures. Otherwise it follows unless an explicit compact trace on the residual affine space equals a nonzero value, testable through paired minuscule collisions.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "geometric-langlands",
+   "shtukas"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "quasi-split-forms",
+   "automorphic-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "excursion-operators",
+   "bun-g",
+   "level-structures",
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "nearby-cycles"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "4.7",
+   "6.5",
+   "8.1",
+   "8.4",
+   "9.10",
+   "13.2",
+   "15.8",
+   "17.4",
+   "18.2",
+   "18.3",
+   "19.2",
+   "19.8",
+   "26.4",
+   "26.5",
+   "26.6",
+   "26.7",
+   "26.12",
+   "26.14",
+   "27.3"
+  ],
+  "sources": [
+   24,
+   31,
+   43,
+   50,
+   98,
+   112,
+   113,
+   119,
+   130,
+   165
+  ],
+  "words": [
+   1217,
+   9751
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.5",
+  "page": 1346,
+  "title": "E6 in characteristic two: length-two Witt groups through Higgs stabilizers",
+  "summary": "For modifications preserving the residual E₆ field, every Higgs automorphism lies in the identity component of bundle automorphisms, via an additive group or length-two Witt group whose stabilizer has two components. On pulled-back coefficients the resulting Artin–Schreier twisted part vanishes, so inserting such automorphisms cannot change stalk traces.",
+  "area": "stacks",
+  "also": [
+   "sheaf-theory",
+   "ramification",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "level-structures",
+   "local-systems",
+   "weights-purity",
+   "etale-sheaves"
+  ],
+  "other": [
+   "length-two Witt vector group",
+   "Artin–Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.7",
+   "26.4",
+   "26.5",
+   "26.6",
+   "26.7",
+   "26.8",
+   "26.9"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   679,
+   1978
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.6",
+  "page": 1349,
+  "title": "Which spherical positions keep a regular coadjoint field integral",
+  "summary": "Over k[[t]] in positive characteristic, for a split simple group and a coadjoint field starting at the regular functional, feasibility of spherical positions is bounded by exponents of canonical flags, reduces to canonical Levis, and depends on a finite jet. For several exceptional types in characteristic two explicit root inequalities decide it.",
+  "area": "exceptional-algebra",
+  "also": [
+   "reductive-groups",
+   "affine-grassmannians",
+   "function-fields"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "reductive-group-schemes",
+   "root-data",
+   "chevalley-lie-algebras",
+   "affine-grassmannian",
+   "valuation-rings"
+  ],
+  "other": [
+   "coadjoint orbit of the regular functional",
+   "Puiseux-type series with p-power denominators"
+  ],
+  "distance": "soon",
+  "milestone": "M6",
+  "cites": [
+   "9.5",
+   "19.2"
+  ],
+  "sources": [],
+  "words": [
+   893,
+   3690
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.7",
+  "page": 1354,
+  "title": "Adjoint E6 in characteristic two: support bounds at a total minuscule collision",
+  "summary": "For n colliding minuscule modifications in split adjoint E₆ over a mixed characteristic valuation base, with a field whose exceptional coefficient vanishes to first order and an arbitrary universally locally acyclic sheaf, the symmetric invariant defect can be nonzero only at positions losing a specified minimum of the coroot α₃ from nλ.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "root-data",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "valuation-rings",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "21.11",
+   "27.6"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   484,
+   5509
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.8",
+  "page": 1359,
+  "title": "Adjoint E6 in characteristic two: first branching position of the collision test",
+  "summary": "In the symmetric n-leg collision test for adjoint E₆, the stalks at position (n−2)λ+ν vanish for n≥6 and for 3≤n≤5 lie on an affine line or plane of flags. There they are given by a single pullback on an explicit GSpin chart; for n≥6 all nonzero positions satisfy an improved dominance bound.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "root-data",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "GSpin group and Clifford algebra model of a D₅ Levi"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "21.10",
+   "21.11",
+   "21.12",
+   "27.6",
+   "27.7"
+  ],
+  "sources": [
+   42,
+   74,
+   113
+  ],
+  "words": [
+   1291,
+   9816
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.9",
+  "page": 1370,
+  "title": "E6 in characteristic two: from cubic collisions to opposite minuscule pairs",
+  "summary": "For the enlarged E₆ coefficient, an S₃-symmetric test with three colliding minuscule legs maps into the opposite-pair complex supported on a conic and a line in a quadric cone. It produces retracts of the residual complex tensored with 651-dimensional subspaces of End(27), and a compactly supported shifted copy from punctured conics.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "dual-group-l-group",
+   "affine-grassmannian",
+   "curves-divisors"
+  ],
+  "other": [
+   "invariant cubic form on the 27",
+   "quadric cone in P³"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "26.6",
+   "26.7",
+   "26.12",
+   "27.7",
+   "27.8"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   1268,
+   4422
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.10",
+  "page": 1376,
+  "title": "E6 in characteristic two: supported infinitesimal Hecke action at minuscule collisions",
+  "summary": "When two dual minuscule legs of residual E₆ collide, each element of the Lie algebra of type E₆ acts by a degree-zero endomorphism supported on the hyperplane at infinity of a quadric cone, inducing its commutator on the 27-dimensional endomorphisms. The 650 and adjoint parts occur as point-supported summands, including compatibility with Frobenius return.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "dual-group-l-group",
+   "affine-grassmannian",
+   "weights-purity"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "26.7",
+   "26.9",
+   "26.12",
+   "27.4",
+   "27.5",
+   "27.9"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   742,
+   5351
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.11",
+  "page": 1383,
+  "title": "F4 in characteristic two: leg residue detects a double collision",
+  "summary": "For split F₄ with two further moving highest-coroot steps, a Kummer residue along a punctured trait, composed with pure retraction and the complementary Satake projector, surjects onto that projector's part of the diagonal Hecke output. This yields lower bounds on cohomology dimensions of the double pure stalk and of a twisted cubic and line boundary.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "20.10",
+   "22.12",
+   "23.2",
+   "24.8",
+   "26.3",
+   "27.10"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   824,
+   3414
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.12",
+  "page": 1387,
+  "title": "F4 in characteristic two: two projective lines detect symmetric and exterior squares",
+  "summary": "For split F₄ at a point where the residual coefficient vanishes simply, the swap-invariant defect of two colliding legs, optionally perturbed by the product of leg coordinates, equals the symmetric or alternating part of the two-leg Hecke output. Its nontrivial part is detected on two explicit lines meeting at one point.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "affine-grassmannian",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "20.10",
+   "21.6",
+   "21.11",
+   "24.2",
+   "24.5",
+   "24.8",
+   "26.3",
+   "27.10",
+   "27.11"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   731,
+   7082
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.13",
+  "page": 1395,
+  "title": "F4 in characteristic two: collision endpoint spaces and rank bounds",
+  "summary": "For exceptional fields whose second critical flag locus is a point, conic or line, the collided endpoint space is identified with spaces of rank-two sublattices of fixed colength. Nearby cycles on it admit filtrations with at most n+1 pieces whose ranks are bounded by binomial coefficients, giving uniform polynomial ideal bounds.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "punctual quotients of a rank-two bundle",
+   "Galois action on a strict local base"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "24.7",
+   "24.11",
+   "24.13",
+   "26.2"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   757,
+   3018
+  ],
+  "lean": []
+ },
+ {
+  "id": "27.14",
+  "page": 1399,
+  "title": "Large symmetric-group constituents from a nonzero projective stalk, split F4, characteristic two",
+  "summary": "For split simply connected F4 over a mixed-characteristic valuation base with residue characteristic two, suppose a certain projective defect stalk is nonzero. Then adding many disjoint modification legs forces, in the nearby-cycle cohomology near a diagonal point, symmetric-group constituents of exponentially large dimension, so some explicit polynomial ideals of smaller rank cannot annihilate it.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "valuation-rings",
+   "finite-group-representations",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "24.4",
+   "24.7",
+   "24.8",
+   "24.9",
+   "24.13",
+   "24.14",
+   "25.2",
+   "25.3",
+   "25.4",
+   "26.2"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   588,
+   4196
+  ],
+  "lean": []
+ }
+]

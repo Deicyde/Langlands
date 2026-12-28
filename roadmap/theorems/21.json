@@ -1,0 +1,606 @@
+[
+ {
+  "id": "21.1",
+  "page": 858,
+  "title": "Finite poles cancel after many pure positions in the E7 Whittaker test",
+  "summary": "In the E₇ characteristic-three test with at least 81(g−1) moving modifications, the defect on an added line vanishes at zero. Once that many legs are at the pure position, it is a sum of quadratic Kummer sheaves off zero, so the pure fibre of a further leg computes the generic Hecke output.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [
+   "quadratic Kummer sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.6",
+   "20.7",
+   "20.10",
+   "20.12",
+   "20.14"
+  ],
+  "sources": [],
+  "words": [
+   440,
+   4059
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.2",
+  "page": 862,
+  "title": "Kummer descent of nonzero finite poles to a fixed extension space",
+  "summary": "For any numbers of pure and nonzero finite positions in the E₇ characteristic-three test, the defect on the torus of pole coordinates is a product of quadratic Kummer sheaves times the pullback of a complex on a space of dimension 81(g−1). That complex is built from a bounded number of legs.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "fourier-transform",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [
+   "compactly supported pushforward along the principal parts map"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.14",
+   "21.1"
+  ],
+  "sources": [],
+  "words": [
+   715,
+   4892
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.3",
+  "page": 868,
+  "title": "Polynomial compact Betti bounds on finite-pole strata of the E7 test",
+  "summary": "With fewer than N = 81(g−1) pure positions and arbitrarily many nonzero finite positions, the total compactly supported Betti number of the E₇ defect on the pole torus is at most C(1+m)^(N−1) in the number m of finite legs, with cohomology confined to a fixed window of degrees.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [
+   "quadratic Kummer sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "21.2"
+  ],
+  "sources": [
+   171,
+   186
+  ],
+  "words": [
+   519,
+   1721
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.4",
+  "page": 871,
+  "title": "Separating the non-identity strata in the split E₇ Whittaker test, characteristic three",
+  "summary": "For split E₇ over a curve with special fibre in characteristic three, the specialization defect on a chart with many moving Hecke legs, restricted to non-identity positions, splits canonically into extensions by zero from strata indexed by the legs with finite nonzero pole. Each stratum contributes quadratic Kummer sheaves times constant cohomology, and one extra pure leg reproduces the generic Hecke identity.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "theta-characteristics",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.10",
+   "20.14",
+   "21.1",
+   "21.2",
+   "21.3"
+  ],
+  "sources": [
+   113,
+   164,
+   171,
+   186
+  ],
+  "words": [
+   618,
+   3645
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.5",
+  "page": 875,
+  "title": "E₇ in characteristic three: how cohomology jumps when two legs collide",
+  "summary": "For split E₇ with special fibre in characteristic three, two moving steps are placed at one general leg. Away from a distinguished flag the resulting complex on a projective line bundle is described explicitly over a smooth conic. On the line over that flag, cohomology exceeds the Hecke summand by exactly the dimensions of the one-step and zero-step defect stalks one degree lower.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.6",
+   "20.7",
+   "20.9",
+   "20.10",
+   "20.14",
+   "21.1",
+   "21.2",
+   "21.4"
+  ],
+  "sources": [],
+  "words": [
+   755,
+   5512
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.6",
+  "page": 881,
+  "title": "Projection onto the adjoint tensor unit via one reverse flag, E₇, characteristic three",
+  "summary": "In the two-step E₇ setting in characteristic three, restricting the double Hecke transform to the line over any point of the critical conic other than the continued flag, modulo the identity section, is a split epimorphism onto the zero-step defect. At the reverse flag it is a nonzero multiple of projection from the squared dual adjoint representation to its unit summand.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "dual-group-l-group",
+   "geometric-satake",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.6",
+   "20.10",
+   "20.14",
+   "21.1",
+   "21.4",
+   "21.5"
+  ],
+  "sources": [
+   113,
+   164,
+   167
+  ],
+  "words": [
+   788,
+   4326
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.7",
+  "page": 887,
+  "title": "Integral modifications on the E₆ Whittaker slice in characteristic two",
+  "summary": "For simply connected E₆ in characteristic two and a residual Whittaker field with a valuation-one top-root term, the integral points of the affine Grassmannian are classified by degrees relative to a D₄ Levi. Allowed degrees form a cone, centralizer orbits are parametrized by an explicit lattice quotient, and with enough legs global orbits are products of local ones.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "stacks",
+   "function-fields"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "root-data",
+   "chevalley-lie-algebras",
+   "affine-grassmannian",
+   "curves-divisors",
+   "reductive-group-schemes",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M5",
+  "cites": [
+   "11.3",
+   "19.2",
+   "20.9"
+  ],
+  "sources": [
+   32,
+   102,
+   108
+  ],
+  "words": [
+   696,
+   3712
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.8",
+  "page": 891,
+  "title": "Punctured-plane tests at several minuscule collisions for adjoint E₆, characteristic two",
+  "summary": "For adjoint E₆ with special fibre in characteristic two and several pairs of minuscule legs colliding at separate points, assuming local Hecke models and partial eigen-identities, the specialization defect over each pair is supported on an explicit affine plane. Restrictions from direct images to points are split or injective, giving lower bounds on support dimension and cohomology.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "affine-grassmannians",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "19.2"
+  ],
+  "sources": [],
+  "words": [
+   1467,
+   4381
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.9",
+  "page": 898,
+  "title": "Residual Whittaker integral and two cubic boundary tests, simply connected E₆, characteristic two",
+  "summary": "For simply connected E₆ over a family of curves degenerating to characteristic two, the defect of a Whittaker chart reduces to a compact integral over pointwise nilpotent fields. If that integral is nonzero, two cubically augmented degenerations must show specified nonvanishing cohomology and support dimension. These are necessary conditions only, not a proof that the comparison holds or fails.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "whittaker",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "4.7",
+   "8.1",
+   "9.8",
+   "9.9",
+   "19.2",
+   "19.3",
+   "19.4",
+   "20.3",
+   "20.4",
+   "20.5"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1679,
+   8015
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.10",
+  "page": 908,
+  "title": "Sharp minuscule collision bound on the adjoint E₆ slice in characteristic two",
+  "summary": "For adjoint E₆ over k[[t]] in characteristic two, the fixed scheme of the residual field on a minuscule flag variety is finite free of rank 27 with an explicit presentation, and jet solutions modulo tⁿ are described exactly. Consequently, for at least five colliding legs, a quadratic perturbation of the leg coordinates forces the invariant defect on the top stratum to vanish.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "chevalley-lie-algebras",
+   "affine-grassmannian",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "curves-divisors",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "19.2",
+   "21.7",
+   "21.8",
+   "21.9"
+  ],
+  "sources": [],
+  "words": [
+   921,
+   4520
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.11",
+  "page": 914,
+  "title": "Adjoint E₆, characteristic two: paired-leg defect computed on projective lines",
+  "summary": "For adjoint E₆ with paired minuscule legs and a bilinear perturbation of the cut in characteristic two, the swap-invariant defect is supported on a product of projective lines. Given an equivariant eigen-identity, its proper pushforward to the scalar parameters is an external product of extensions from the punctured line with coefficients from the swap eigenspaces.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "affine-grassmannians",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "19.3",
+   "21.8"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1075,
+   5023
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.12",
+  "page": 920,
+  "title": "Coroot-height loss of eight per block at higher E₆ collisions, characteristic two",
+  "summary": "For adjoint E₆ with blocks of at least five colliding minuscule legs in characteristic two, the block-invariant perturbed defect over distinct centres has final positions below a bound eight coroot heights under the maximum per block. Given equivariant eigen-identities, its cohomology is computed by exterior-type coefficients and injects into that of an explicit closed limit.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "affine-grassmannians",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "root-data",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "19.2",
+   "21.8",
+   "21.10",
+   "21.11"
+  ],
+  "sources": [
+   113,
+   119
+  ],
+  "words": [
+   1174,
+   7072
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.13",
+  "page": 929,
+  "title": "Recovering Hecke outputs from projective integrals, E₆ (char 2) and E₇ (char 3)",
+  "summary": "For simply connected E₆ in characteristic two and E₇ in characteristic three, with moving legs on a degree-p spectral cover and extra legs carrying full lines, the compactly supported pushforward of the critical complex vanishes and its projective integral is a direct sum of iterated Hecke outputs. So the output for the extra legs is a direct summand in all degrees.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras",
+   "theta-characteristics",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "10.2",
+   "11.3",
+   "19.2",
+   "19.3",
+   "20.2",
+   "20.4",
+   "20.6",
+   "20.7",
+   "20.9",
+   "20.10",
+   "20.11",
+   "20.12",
+   "21.9"
+  ],
+  "sources": [
+   102,
+   113,
+   165
+  ],
+  "words": [
+   1715,
+   5721
+  ],
+  "lean": []
+ },
+ {
+  "id": "21.14",
+  "page": 936,
+  "title": "Removing normal directions on the many-leg E₇ cuts in characteristic three",
+  "summary": "For simply connected E₇ in characteristic three with many moving legs, a block of outside multipliers can be removed from the chart, giving comparison maps from the reduced projective integral to the original. They are isomorphisms when the retained legs alone number at least 81(g−1); otherwise the cone lives in degrees bounded above by −31 times the number of extra legs plus a constant.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "reductive-group-schemes",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "11.3",
+   "19.3",
+   "20.4",
+   "20.6",
+   "20.7",
+   "20.9",
+   "20.10",
+   "20.11",
+   "20.12",
+   "20.13"
+  ],
+  "sources": [],
+  "words": [
+   863,
+   2702
+  ],
+  "lean": []
+ }
+]

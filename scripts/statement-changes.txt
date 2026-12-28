@@ -1,0 +1,3 @@
+# Open goals whose statement a pull request may change, one name per line, with the reason after `#`.
+# scripts/compare_tasks.py fails when the statement of an open goal of main changes and the goal is
+# not listed here. Only a code owner may merge a change of this file. Remove the lines after the merge.

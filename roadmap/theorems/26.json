@@ -1,0 +1,651 @@
+[
+ {
+  "id": "26.1",
+  "page": 1221,
+  "title": "E8 characteristic three: identity correction cancels the affine singular line",
+  "summary": "At the split vertex of the enlarged E₈ chart, the signed identity complex on a flag hyperplane is supported at the base flag and on one affine line, where it is constant. A boundary map followed by a top trace cancels the line contribution, leaving a triangle relating nonidentity cohomology, the Hecke output and the base flag stalk.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [
+   "Schubert varieties in the contact flag variety"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "19.3",
+   "20.7",
+   "23.5",
+   "25.6",
+   "25.7",
+   "25.8",
+   "25.9",
+   "25.13",
+   "25.14"
+  ],
+  "sources": [],
+  "words": [
+   777,
+   5692
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.2",
+  "page": 1228,
+  "title": "F4 characteristic two: table of critical flags and residual stalks at exceptional fields",
+  "summary": "For split F₄ in residue characteristic two, the second critical flag locus of each exceptional field is listed as a point, a smooth conic or a projective line according to explicit coefficient conditions. In a triangle with the one-leg Hecke output, the residual term is either zero or one copy of the old stalk.",
+  "area": "geometric-langlands",
+  "also": [
+   "exceptional-algebra",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "root-data",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [
+   "moving critical flag incidence variety"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "24.4",
+   "24.6",
+   "24.7",
+   "24.8",
+   "24.9",
+   "25.2",
+   "25.3",
+   "25.4",
+   "26.1"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1036,
+   4108
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.3",
+  "page": 1233,
+  "title": "F4 characteristic two: highest-coroot Hecke output splits through pure position",
+  "summary": "For split F₄ in residue characteristic two with generic one-leg Hecke identities, the defect on the resolved line over the canonical flag admits a morphism from star to shriek restriction at the pure section. It makes the pushforward a direct summand supported there, so restriction to pure position is split injective.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "20.10",
+   "21.6",
+   "22.12",
+   "23.2",
+   "24.3",
+   "24.5",
+   "24.8"
+  ],
+  "sources": [
+   113,
+   164,
+   169
+  ],
+  "words": [
+   651,
+   4115
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.4",
+  "page": 1238,
+  "title": "Whittaker comparison for quasi-split E6 with varying opposition, including characteristic two",
+  "summary": "For E₆ twisted by the diagram involution over a curve on a mixed characteristic trait, the four-coordinate Whittaker test commutes with specialization in residue characteristic zero. In residue characteristic two, with arbitrary wild ramification, its cone is computed by compactly supported cohomology of an affine space of dimension 3·deg L.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "ramification",
+   "reductive-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "bruhat-tits",
+   "curves-divisors",
+   "bun-g",
+   "level-structures",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "whittaker"
+  ],
+  "other": [
+   "gerbe banded by finite torus torsion",
+   "quotient stacky nodal curves"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "4.7",
+   "8.1",
+   "9.9",
+   "17.1",
+   "19.2"
+  ],
+  "sources": [
+   7,
+   42,
+   112,
+   113,
+   165
+  ],
+  "words": [
+   1471,
+   6088
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.5",
+  "page": 1245,
+  "title": "Prescribed-place automorphy for outer E6 in characteristic two, conditional on one integral",
+  "summary": "For quasi-split simply connected E₆ over a characteristic two function field, outer via a geometrically nontrivial quadratic cover, a parameter with finite dual centralizer gets a cuspidal eigenfunction and automorphic representation matching all places unless a specific compact trace equals a nonzero value. Failure forces nonzero defect at fields of canonical parabolic type D₄.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "geometric-langlands",
+   "shtukas"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "quasi-split-forms",
+   "bruhat-tits",
+   "automorphic-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "satake-parameters",
+   "excursion-operators",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "level-structures",
+   "hecke-eigensheaves"
+  ],
+  "other": [
+   "Weil restriction level group and gerbe"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "6.5",
+   "8.4",
+   "9.10",
+   "12.4",
+   "15.8",
+   "17.2",
+   "17.4",
+   "18.2",
+   "18.3",
+   "18.4",
+   "26.4"
+  ],
+  "sources": [
+   98,
+   113,
+   119,
+   130,
+   165
+  ],
+  "words": [
+   1680,
+   6888
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.6",
+  "page": 1254,
+  "title": "E6 in characteristic two: central frames through wild quadratic collisions",
+  "summary": "In the E₆ wild setting, the group is enlarged by a central Gₘ and integral smooth models are built using a divided norm equation. The resulting Whittaker chart lets central translation identities remove the central directions, expresses the specialization cone as a compact integral over an affine space, and matches the test for the simply connected group.",
+  "area": "geometric-langlands",
+  "also": [
+   "reductive-groups",
+   "ramification",
+   "sheaf-theory"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "bruhat-tits",
+   "root-data",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "whittaker"
+  ],
+  "other": [
+   "smooth models of a norm-one torus"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "4.7",
+   "8.1",
+   "9.9",
+   "17.1",
+   "17.3",
+   "17.4",
+   "19.2",
+   "26.4"
+  ],
+  "sources": [
+   7,
+   23,
+   112,
+   113,
+   165
+  ],
+  "words": [
+   1870,
+   6895
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.7",
+  "page": 1263,
+  "title": "Outer E6 in characteristic two: minuscule Hecke family carrying the residual complex",
+  "summary": "For the quasi-split E₆ criterion in characteristic two, a middle average on the group enlarged by a central Gₘ yields a coefficient whose pullback agrees with the simply connected one. It carries paired rank-27 Hecke identities, and its residual complex equals the original up to an even shift and Tate twist, so it may replace it in the trace test.",
+  "area": "geometric-langlands",
+  "also": [
+   "parameters",
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "gerbes from torsion in a finite torus band"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "17.4",
+   "26.4",
+   "26.5",
+   "26.6"
+  ],
+  "sources": [],
+  "words": [
+   1201,
+   5598
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.8",
+  "page": 1270,
+  "title": "E6 in characteristic two: classifying modified Higgs pairs on a D4 slice",
+  "summary": "For split E₆ on a curve of genus at least two in characteristic two, local modifications preserving a specified adjoint field are classified up to unrestricted Higgs isomorphism by parabolic degrees, a local parameter and a torsor under an extension of cohomology groups. For quasi-minuscule bounds the complete invariant is a class in H¹ of a double cover.",
+  "area": "stacks",
+  "also": [
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "root-data",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "affine-grassmannian",
+   "hecke-stacks"
+  ],
+  "other": [
+   "G-Higgs pairs and their isomorphisms",
+   "purely inseparable or ramified double cover σ² = c"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "19.2",
+   "20.6",
+   "21.7"
+  ],
+  "sources": [
+   46,
+   102,
+   154
+  ],
+  "words": [
+   1003,
+   3263
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.9",
+  "page": 1274,
+  "title": "Outer E6 in characteristic two: global Higgs quotient with quadratic correction",
+  "summary": "Including wild ramification, modifications preserving the residual field for the varying E₆ group or its Gₘ enlargement are classified by degrees, local parameters and an extension torsor. On quasi-minuscule lines the invariant lies in H¹ modulo a quadratic image, and examples show distinct classes identified and disconnected automorphism groups.",
+  "area": "stacks",
+  "also": [
+   "affine-grassmannians",
+   "ramification",
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "bruhat-tits",
+   "root-data",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "affine-grassmannian",
+   "level-structures"
+  ],
+  "other": [
+   "G-Higgs pairs",
+   "quadratic algebra with trace ideal"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "19.2",
+   "21.7",
+   "26.4",
+   "26.6",
+   "26.8"
+  ],
+  "sources": [
+   46,
+   102
+  ],
+  "words": [
+   1247,
+   6249
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.10",
+  "page": 1281,
+  "title": "F4 in characteristic two: moving critical germs admit no added-leg splitting",
+  "summary": "For the full Whittaker cut of split F₄ with many nonidentity legs, a cotangent invariant built from squares shows the complete local critical rings cannot split off extra nonidentity or canonical identity legs as an independent factor, even after adding formal variables. Hence the function is not étale locally a sum of the old one and new variables.",
+  "area": "geometric-langlands",
+  "also": [
+   "stacks",
+   "foundations"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "commutative-algebra"
+  ],
+  "other": [
+   "relative critical scheme of a function",
+   "completed local rings"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "24.5"
+  ],
+  "sources": [],
+  "words": [
+   809,
+   2545
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.11",
+  "page": 1285,
+  "title": "Outer E6 in characteristic two: rigidity of moving highest-coroot critical schemes",
+  "summary": "For residual E₆ with wild opposition or split over a curve, the critical scheme of the moving resolved chart has explicit equations in flag coordinates. With many legs its completed local ring admits no splitting off of added legs, and the pointed germ with its input Higgs map determines finite pole positions up to one common scalar.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "level-structures",
+   "affine-grassmannian",
+   "commutative-algebra"
+  ],
+  "other": [
+   "relative critical scheme of a function"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "19.2",
+   "25.5",
+   "26.4",
+   "26.6",
+   "26.8",
+   "26.9",
+   "26.10"
+  ],
+  "sources": [
+   7,
+   46,
+   102
+  ],
+  "words": [
+   1085,
+   7462
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.12",
+  "page": 1294,
+  "title": "Outer E6 in characteristic two: punctured-plane test at paired minuscule collisions",
+  "summary": "At collisions of conjugate minuscule legs, the support of the cut defect is parametrized by the residual affine space times quadric cones in P³. On punctured planes the residual complex, tensored with graded spaces of total rank 158 per collision, is a retract of a compact pushforward, so an o(158^m) Betti bound would give the desired cuspidal occurrence.",
+  "area": "geometric-langlands",
+  "also": [
+   "parameters",
+   "weights",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "quadric cone parametrizing support"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.7",
+   "21.8",
+   "22.3",
+   "26.5",
+   "26.6",
+   "26.7",
+   "26.9"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   1321,
+   5835
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.13",
+  "page": 1301,
+  "title": "F4 in characteristic two: classifying moving hypersurface germs over input bundles",
+  "summary": "For the residual F₄ field with disjoint moving highest-coroot modifications at canonical flags, completed ambient germs carrying one function to the other over the input exist only for identical legs, pure subsets and finite poles. Comparing hypersurfaces alone allows exactly one extra common cube root of unity on the finite poles.",
+  "area": "stacks",
+  "also": [
+   "geometric-langlands",
+   "foundations"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "commutative-algebra"
+  ],
+  "other": [
+   "completed hypersurface germs over a smooth atlas"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "11.3",
+   "19.3",
+   "24.2",
+   "24.5"
+  ],
+  "sources": [],
+  "words": [
+   523,
+   4405
+  ],
+  "lean": []
+ },
+ {
+  "id": "26.14",
+  "page": 1306,
+  "title": "Outer E6 in characteristic two: projective cotangent invariant of conjugate-minuscule cuts",
+  "summary": "For E₆ twisted by opposition with paired minuscule steps at collision centres, the tangent image of the critical scheme is computed, and a subspace of section pairs depends only on the germ of the cut relative to input bundles. One Higgs pair therefore carries many inequivalent germs, which one-step Frobenius return can permute.",
+  "area": "stacks",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "commutative-algebra"
+  ],
+  "other": [
+   "critical scheme of a function and its tangent map"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "19.2",
+   "21.7",
+   "21.10",
+   "26.4",
+   "26.6",
+   "26.7",
+   "26.9",
+   "26.11",
+   "26.12",
+   "26.13"
+  ],
+  "sources": [
+   46,
+   102
+  ],
+  "words": [
+   1257,
+   3945
+  ],
+  "lean": []
+ }
+]

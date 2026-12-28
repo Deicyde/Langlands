@@ -1,0 +1,645 @@
+[
+ {
+  "id": "43.1",
+  "page": 2405,
+  "title": "Linear Loewy length growth on one dual pencil in the E₈ test",
+  "summary": "For E₈ in characteristic three with nonzero old defect, the perverse sheaf on the dual section space and on the full graph need at least m−g+1 semisimple layers. Even the monodromy on one generic line has large quotients by socle layers, so its length is at least about m/6.",
+  "area": "sheaf-theory",
+  "also": [
+   "weights",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "curves-divisors",
+   "dual-group-l-group"
+  ],
+  "other": [
+   "socle filtration and Loewy length",
+   "Lie superalgebra presented by quadratic relations"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "37.3",
+   "37.4",
+   "41.13",
+   "41.14",
+   "42.3"
+  ],
+  "sources": [],
+  "words": [
+   766,
+   4095
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.2",
+  "page": 2410,
+  "title": "Exponential ranks surviving linearly many socle layers on generic E₈ affine slices",
+  "summary": "For slices of codimension c of the E₈ characteristic-three dual graph, the monodromy on a generic line has explicit binomial lower bounds for the rank remaining after j socle layers. With codimension about 3m/5 and j about m/15, the exponential rate exceeds 400.",
+  "area": "sheaf-theory",
+  "also": [
+   "weights",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "curves-divisors",
+   "dual-group-l-group"
+  ],
+  "other": [
+   "socle filtration and Loewy length",
+   "Lie superalgebra presented by quadratic relations"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "37.3",
+   "37.4",
+   "42.3",
+   "42.9",
+   "42.10",
+   "42.11",
+   "43.1"
+  ],
+  "sources": [],
+  "words": [
+   817,
+   2612
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.3",
+  "page": 2413,
+  "title": "Loewy length growth with the rank-two bundle fixed in the E₈ dual test",
+  "summary": "For E₈ in characteristic three, pulling the dual complex back to the space of surjections from one fixed rank-two extension still yields monodromy whose socle quotients have the same explicit rank lower bounds. Its Loewy length on a generic line is at least about m/6.",
+  "area": "sheaf-theory",
+  "also": [
+   "weights",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "curves-divisors",
+   "dual-group-l-group"
+  ],
+  "other": [
+   "socle filtration and Loewy length",
+   "extensions of line bundles on a curve"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "37.3",
+   "37.4",
+   "42.3",
+   "42.9",
+   "42.10",
+   "42.11",
+   "42.14",
+   "43.1",
+   "43.2"
+  ],
+  "sources": [],
+  "words": [
+   815,
+   3108
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.4",
+  "page": 2417,
+  "title": "E₈ in characteristic three: smooth rank-two chart linearising a quotient pencil",
+  "summary": "For split E₈ over a curve family with residue characteristic three, a test restriction of nearby cycles is recomputed on a chart containing a rank-two extension bundle. Tangent equations then vary linearly along a pencil of quotients, and earlier exponential singularity counts and long monodromy bounds carry over.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "perverse-sheaves",
+   "hecke-stacks",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "19.3",
+   "25.7",
+   "33.2",
+   "41.13",
+   "42.12",
+   "42.13",
+   "42.14",
+   "43.3"
+  ],
+  "sources": [],
+  "words": [
+   1424,
+   2275
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.5",
+  "page": 2421,
+  "title": "E₈ in characteristic three: rotating open Hecke cells realises a quotient pencil",
+  "summary": "Over an elementary rank-two modification at many moving points, a single root-group rotation of the output gluing, with fixed output bundle, fixed cell positions and fixed input, varies the extension class along a whole pencil of quotients. The resulting nearby-cycle test recovers the earlier restriction, so its exponential singularity and monodromy bounds hold.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "perverse-sheaves",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "25.7",
+   "25.8",
+   "33.2",
+   "42.12",
+   "42.13",
+   "42.14",
+   "43.3",
+   "43.4"
+  ],
+  "sources": [],
+  "words": [
+   1395,
+   2827
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.6",
+  "page": 2425,
+  "title": "E₈ in characteristic three: monodromy growth along the last simple-root jet coordinate",
+  "summary": "At one fixed point carrying a high-multiplicity modification, restrict the nearby-cycle coefficient to a line that varies only the last coefficient of the α₇ jet. Assuming a certain old defect is nonzero, the geometric monodromy there has Loewy length at least m/6 + O(1), and vanishing cycles have exponentially many singularities with exponentially large total rank.",
+  "area": "weights",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "perverse-sheaves",
+   "local-systems",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [
+   "Lie superalgebra on the adjoint representation with odd generators, via its graded dimensions"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "33.2",
+   "41.12",
+   "41.13",
+   "41.14",
+   "42.3",
+   "42.10",
+   "42.11",
+   "42.12",
+   "43.2",
+   "43.3"
+  ],
+  "sources": [],
+  "words": [
+   1214,
+   3751
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.7",
+  "page": 2430,
+  "title": "E₆ in characteristic two: exterior-power lower bounds at Levi flags",
+  "summary": "For simply connected E₆ over a curve family, take a nonzero cube parameter and mark k of its distinct zeros. The cohomology of the resolved Hecke test at the chosen Levi flags surjects onto the iterated output tensored with an exterior algebra on k+1 degree-one generators, and specialization losses grow like binomial multiples of dim((Ad^{⊗k})^{Ĝ}).",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "relative-perversity",
+   "affine-grassmannian",
+   "dual-group-l-group",
+   "geometric-satake",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "20.10",
+   "21.9",
+   "21.13",
+   "27.1",
+   "33.14",
+   "41.6"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   1326,
+   4760
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.8",
+  "page": 2436,
+  "title": "E₆ in characteristic two: simultaneous retraction onto the all-pure positions",
+  "summary": "On the moving resolved highest-coroot correspondence with any number of disjoint legs, the pushed-forward defect is a direct summand through the section of pure positions, so pulling back to those positions is injective on a derived level, with a splitting. This removes the split-injection hypothesis used previously for the position-retaining exterior-power bounds at a nonzero cube.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "geometric-satake",
+   "chevalley-lie-algebras",
+   "valuation-rings",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.7",
+   "20.10",
+   "21.6",
+   "21.9",
+   "21.13",
+   "22.10",
+   "22.12",
+   "23.2",
+   "26.3",
+   "27.1",
+   "33.14",
+   "41.6",
+   "43.7"
+  ],
+  "sources": [
+   102,
+   113,
+   164,
+   169
+  ],
+  "words": [
+   969,
+   4628
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.9",
+  "page": 2442,
+  "title": "E₆ in characteristic two: a summand of the resolved transform finite over the cut",
+  "summary": "Near points where the cut differential gives a regular nilpotent value on every leg, the resolved highest-coroot transform has a summand supported on a reduced closed subscheme that is finite and universally injective over the cut and computes the Hecke output. Consequently relative perverse truncation arrows lift locally after tensoring with tautological line factors.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "relative-perversity",
+   "singular-support",
+   "affine-grassmannian",
+   "geometric-satake",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.9",
+   "20.10",
+   "21.9",
+   "21.13",
+   "43.7",
+   "43.8"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   844,
+   4435
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.10",
+  "page": 2447,
+  "title": "Hecke transforms of perverse subquotients split into separate leg factors",
+  "summary": "For split simply connected simply laced G, suppose a sheaf on bundles has one-leg Hecke transforms that are products with lisse leg factors. Then moving Hecke chains applied to any of its perverse subquotients are, after extending the valuation base, finite extensions of exterior products, so cohomology and specialization tests are lisse along the legs.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "geometric-satake",
+   "affine-grassmannian",
+   "relative-perversity",
+   "valuation-rings",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "14.3",
+   "14.9",
+   "43.7",
+   "43.8"
+  ],
+  "sources": [
+   98,
+   113,
+   145
+  ],
+  "words": [
+   714,
+   1878
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.11",
+  "page": 2450,
+  "title": "E₆ in characteristic two: constituents of large rank at pure Levi flags",
+  "summary": "Marking k zeros of a cube parameter in resolved highest-coroot modifications, the defects of a relative perverse piece are perverse and their simple constituents supported on a specific stratum closure have total generic rank at least β·dim((Ad^{⊗k})^{Ĝ}), β a residual rank. The same bound holds for characteristic cycle multiplicities and iterated vanishing cycles.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "perverse-sheaves",
+   "relative-perversity",
+   "singular-support",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "dual-group-l-group",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.9",
+   "21.9",
+   "27.1",
+   "33.14",
+   "41.8",
+   "41.9",
+   "43.7",
+   "43.8",
+   "43.9",
+   "43.10"
+  ],
+  "sources": [
+   169
+  ],
+  "words": [
+   999,
+   2684
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.12",
+  "page": 2454,
+  "title": "E₆ in characteristic two: unipotent monodromy bounds from all marked triple zeros",
+  "summary": "On the unmodified resolved cuts, iterated vanishing cycles of nearby and vanishing cycles carry a tame inertia action whose powers (γ − ε)^j, for cube roots of unity ε, have rank at least dim((Ad^{⊗k})^{Ĝ})·β times ranks of powers of J₂^{⊗k} − 1. This forces numerous unipotent blocks whose length is k or more.",
+  "area": "sheaf-theory",
+  "also": [
+   "weights",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "relative-perversity",
+   "perverse-sheaves",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "dual-group-l-group",
+   "local-systems",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.9",
+   "20.10",
+   "21.9",
+   "27.1",
+   "41.8",
+   "41.9",
+   "41.10",
+   "43.7",
+   "43.8",
+   "43.9",
+   "43.11"
+  ],
+  "sources": [
+   102,
+   113,
+   195
+  ],
+  "words": [
+   919,
+   5759
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.13",
+  "page": 2461,
+  "title": "E₆ in characteristic two, both end roots omitted: star quotient and wild pencil",
+  "summary": "Omitting both end nodes of E₆, the defect on a one-parameter cut surjects onto the star extension from t ≠ 0, and has a quotient on an explicit boundary that is a middle extension of the residual local system. A pencil of iterated vanishing cycles has dimension and Swan conductor at least (2h−2)β in each cube-root eigenspace, h = 8g−7.",
+  "area": "sheaf-theory",
+  "also": [
+   "ramification",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "perverse-sheaves",
+   "relative-perversity",
+   "fourier-transform",
+   "ramification-theory",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "local-systems"
+  ],
+  "other": [
+   "Artin-Schreier sheaves and Swan conductors",
+   "quadratic cover of the curve cut out by a square root"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "21.9",
+   "27.1",
+   "33.14",
+   "41.8",
+   "41.9",
+   "41.10"
+  ],
+  "sources": [
+   102,
+   165
+  ],
+  "words": [
+   1230,
+   6308
+  ],
+  "lean": []
+ },
+ {
+  "id": "43.14",
+  "page": 2468,
+  "title": "E₆ in characteristic two: long Jordan blocks on all three monodromy branches",
+  "summary": "Where both end coordinates vanish together, mark k zeros of the common arm section in the resolved highest-coroot correspondence. The defect has constituents on the orbit closure of rank at least β·dim((Ad^{⊗k})^{Ĝ}), and tame monodromy in all three cube-root eigenspaces has at least 2^k times that many long Jordan blocks.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "perverse-sheaves",
+   "relative-perversity",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "dual-group-l-group",
+   "local-systems",
+   "curves-divisors",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.9",
+   "10.2",
+   "20.10",
+   "21.9",
+   "21.13",
+   "27.1",
+   "41.9",
+   "43.7",
+   "43.8",
+   "43.9",
+   "43.10",
+   "43.11",
+   "43.12",
+   "43.13"
+  ],
+  "sources": [
+   102,
+   113,
+   195
+  ],
+  "words": [
+   841,
+   7631
+  ],
+  "lean": []
+ }
+]

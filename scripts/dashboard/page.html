@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Langlands functoriality over function fields, in Lean</title>
+<meta name="description" content="State of the Lean formalization: open goals, tasks to claim, prerequisites and a map of all theorems.">
+<!-- Filled in by scripts/dashboard/build.py. Everything is drawn from the JSON at the end of the page. -->
+<style>
+:root {
+  color-scheme: light;
+  --plane: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #606060; --grid: #e7e7e7; --axis: #c2c2c2;
+  --ring: rgba(11, 11, 11, .10); --accent: #257de0; --link: #1b64be; --wash: #eef4fc;
+  /* how far along: not in Lean, stated, reduced, proved */
+  --s0: #dfdfdf; --s1: #84b9f3; --s2: #257de0; --s3: #0f4a96;
+  /* share of the paper's text, five steps */
+  --q1: #cce3fd; --q2: #9dc8f7; --q3: #6aabf1; --q4: #2370cd; --q5: #0f4a96; --qi: #191919; --qj: #ffffff;
+  --good: #0aac23; --critical: #dc3c3d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --plane: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #a3a3a3; --grid: #303030; --axis: #474747;
+    --ring: rgba(255, 255, 255, .10); --accent: #338ced; --link: #84b9f3; --wash: #1d2733;
+    --s0: #3a3a3a; --s1: #1757ac; --s2: #257de0; --s3: #84b9f3;
+    --q1: #0e3d7e; --q2: #1757ac; --q3: #2370cd; --q4: #84b9f3; --q5: #cce3fd; --qi: #ffffff; --qj: #191919;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --plane: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #a3a3a3; --grid: #303030; --axis: #474747;
+  --ring: rgba(255, 255, 255, .10); --accent: #338ced; --link: #84b9f3; --wash: #1d2733;
+  --s0: #3a3a3a; --s1: #1757ac; --s2: #257de0; --s3: #84b9f3;
+  --q1: #0e3d7e; --q2: #1757ac; --q3: #2370cd; --q4: #84b9f3; --q5: #cce3fd; --qi: #ffffff; --qj: #191919;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 60px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--plane); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 36px 0 10px; letter-spacing: -.01em; text-wrap: balance; }
+h2 { font-size: 20px; line-height: 1.3; margin: 0 0 4px; }
+h3 { font-size: 15px; line-height: 1.4; margin: 0; }
+p { margin: 0; }
+code { font: .9em ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.lede { max-width: 70ch; font-size: 16px; }
+.meta { color: var(--ink2); margin-top: 10px; font-size: 14px; }
+.meta a { color: inherit; }
+nav { position: sticky; top: 0; z-index: 5; background: var(--plane); border-bottom: 1px solid var(--grid); margin-top: 20px; }
+nav .wrap { display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; }
+nav a { padding: 12px 0; color: var(--ink2); text-decoration: none; white-space: nowrap; font-size: 14px; }
+nav a:hover { color: var(--ink); }
+section { margin: 40px 0; }
+.intro { color: var(--ink2); max-width: 72ch; margin-bottom: 16px; }
+.card { background: var(--surface); border-radius: 10px; box-shadow: 0 0 0 1px var(--ring); padding: 18px; }
+
+.tiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 24px 0 0; }
+.tile { padding: 14px 16px; }
+.tile .label { color: var(--ink2); font-size: 13px; line-height: 1.35; }
+.tile .value { font-size: 30px; line-height: 1.2; font-weight: 600; margin-top: 6px; }
+.tile .value small { font-size: 15px; font-weight: 400; color: var(--ink2); }
+.tile .note { color: var(--ink2); font-size: 13px; line-height: 1.35; margin-top: 4px; }
+
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.cases { width: 100%; border-collapse: separate; border-spacing: 2px; table-layout: fixed; }
+.cases th { font-weight: 400; font-size: 13px; color: var(--ink2); text-align: left; padding: 0 6px 0 0; white-space: nowrap; }
+.cases thead th { text-align: center; padding: 0 0 4px; }
+.cases thead th:first-child { width: 76px; text-align: left; }
+.cases td { padding: 0; }
+.cases button { display: block; width: 100%; height: 30px; border: 0; border-radius: 4px; cursor: pointer; font-size: 14px;
+  color: var(--qi); background: var(--q1); font-variant-numeric: tabular-nums; }
+.cases button:hover { box-shadow: inset 0 0 0 2px var(--ink); }
+.cases .b2 { background: var(--q2); } .cases .b3 { background: var(--q3); }
+.cases .b4 { background: var(--q4); color: var(--qj); } .cases .b5 { background: var(--q5); color: var(--qj); }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--ink2); margin-top: 12px; align-items: center; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 12px; height: 12px; border-radius: 3px; flex: none; }
+
+.stones { display: grid; gap: 14px; }
+.stone .top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.stone .fig { color: var(--ink2); font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.seg { display: flex; gap: 2px; height: 8px; }
+.seg i { border-radius: 4px; min-width: 3px; }
+.stone .seg { margin-top: 5px; }
+.stone p { font-size: 13px; color: var(--ink2); margin-top: 5px; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: end; margin-bottom: 14px; }
+.controls label { display: grid; gap: 3px; font-size: 12px; color: var(--ink2); }
+.controls select, .controls input { font-size: 14px; color: var(--ink); background: var(--surface); border: 1px solid var(--axis);
+  border-radius: 6px; padding: 6px 8px; height: 34px; max-width: 100%; }
+.controls input { width: 210px; }
+.plain { background: none; border: 0; padding: 0; color: var(--link); cursor: pointer; text-decoration: underline;
+  text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.btn { background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 5px 11px; cursor: pointer; font-size: 14px; }
+.btn:hover { background: var(--wash); }
+
+.scroll { overflow-x: auto; }
+table.list { width: 100%; border-collapse: collapse; }
+.list th { text-align: left; font-size: 12px; font-weight: 400; color: var(--ink2); padding: 0 12px 8px 0; vertical-align: bottom; }
+.list td { border-top: 1px solid var(--grid); padding: 10px 12px 10px 0; vertical-align: top; font-size: 14px; }
+.list td:last-child, .list th:last-child { padding-right: 0; }
+.list .sub { color: var(--ink2); font-size: 13px; margin-top: 2px; overflow-wrap: anywhere; }
+.list .nowrap { white-space: nowrap; }
+.num { font-variant-numeric: tabular-nums; }
+.tag { white-space: nowrap; }
+.more { margin-top: 14px; }
+
+.map { display: grid; gap: 2px; grid-template-columns: 24px repeat(45, minmax(0, 1fr)); font-size: 10px; color: var(--ink2); }
+.map > * { grid-column: calc(var(--s) + 1); grid-row: calc(var(--n) + 1); }
+.map .head { display: grid; place-items: center; min-height: 16px; font-variant-numeric: tabular-nums; }
+.cell { position: relative; aspect-ratio: 1; border: 0; padding: 0; border-radius: 3px; background: var(--s0); cursor: pointer; }
+.map[data-mode="distance"] .soon { background: var(--s1); }
+.map[data-mode="distance"] .now { background: var(--s3); }
+.map[data-mode="state"] .stated { background: var(--s1); }
+.map[data-mode="state"] .reduced { background: var(--s2); }
+.map[data-mode="state"] .proved { background: var(--s3); }
+.map[data-mode="distance"] .lean::after { content: ""; position: absolute; inset: 32%; border-radius: 50%; background: var(--ink); }
+.map[data-mode="distance"] .now.lean::after { background: var(--surface); }
+.cell:hover { box-shadow: 0 0 0 1px var(--surface), 0 0 0 3px var(--ink); z-index: 2; }
+.cell[aria-pressed="true"] { box-shadow: 0 0 0 1px var(--surface), 0 0 0 3px var(--ink); z-index: 1; }
+.map.dim .cell:not(.on) { opacity: .22; }
+.banner { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; min-height: 24px; margin: 0 0 10px; font-size: 14px; }
+.panel { border-top: 1px solid var(--grid); margin-top: 18px; padding-top: 16px; display: grid; gap: 20px 32px;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); min-height: 230px; align-items: start; }
+.panel h3 { font-size: 17px; margin: 2px 0 8px; }
+.panel .where { color: var(--ink2); font-size: 13px; }
+.facts { display: grid; gap: 12px; font-size: 14px; }
+.facts dt { color: var(--ink2); font-size: 12px; }
+.facts dd { margin: 2px 0 0; }
+.pieces { margin: 10px 0 0; padding-left: 18px; font-size: 14px; }
+.pieces li { margin-top: 6px; }
+.ball { width: 12px; height: 12px; flex: none; vertical-align: -1px; margin-right: 6px; }
+.needs { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+
+.bar { display: grid; grid-template-columns: minmax(0, 1fr) 34px; gap: 8px; align-items: center; }
+.bar i { display: block; height: 10px; background: var(--accent); border-radius: 0 4px 4px 0; min-width: 2px; }
+.bar b { font-weight: 400; font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
+details summary { cursor: pointer; }
+details .body { color: var(--ink2); font-size: 13px; margin: 6px 0 2px; display: grid; gap: 6px; max-width: 68ch; }
+
+.activity { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.items { list-style: none; margin: 10px 0 0; padding: 0; }
+.items li { border-top: 1px solid var(--grid); padding: 8px 0; font-size: 14px; }
+.items .sub { color: var(--ink2); font-size: 13px; }
+.empty { color: var(--ink2); font-size: 14px; margin-top: 8px; }
+.charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 12px; }
+.charts svg { display: block; width: 100%; height: 190px; overflow: visible; }
+.charts text { font-size: 11px; fill: var(--ink2); }
+
+#tip { position: fixed; z-index: 10; pointer-events: none; max-width: 300px; background: var(--surface); color: var(--ink);
+  border-radius: 8px; box-shadow: 0 0 0 1px var(--ring), 0 6px 24px rgba(0, 0, 0, .18); padding: 8px 11px; font-size: 13px;
+  line-height: 1.4; opacity: 0; transition: opacity .08s; }
+#tip.on { opacity: 1; }
+#tip span { display: block; color: var(--ink2); }
+footer { color: var(--ink2); font-size: 13px; }
+#footer { border-top: 1px solid var(--grid); padding: 18px 0 48px; }
+footer p + p { margin-top: 6px; }
+
+@media (max-width: 900px) {
+  .tiles { grid-template-columns: repeat(2, 1fr); }
+  .tile:last-child { grid-column: 1 / -1; }
+  .two, .activity, .panel, .charts { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .wrap { padding: 0 14px; }
+  .card { padding: 14px; }
+  h1 { font-size: 24px; margin-top: 24px; }
+  .map { grid-template-columns: 24px repeat(14, minmax(0, 1fr)); }
+  .map > * { grid-column: calc(var(--n) + 1); grid-row: calc(var(--s) + 1); }
+  .controls label { flex: 1 1 130px; }
+  .controls select, .controls input { width: 100%; }
+  .stack thead { display: none; }
+  .stack tr { display: grid; gap: 4px; border-top: 1px solid var(--grid); padding: 10px 0; }
+  .stack td { border: 0; padding: 0; }
+  .stack td[data-name]::before { content: attr(data-name) " "; color: var(--ink2); font-size: 12px; }
+  #work-table tr { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+  #work-table td { font-size: 13px; color: var(--ink2); }
+  #work-table td:first-child { flex: 0 0 100%; font-size: 14px; color: var(--ink); }
+  .stack tbody tr:first-child { border-top: 0; padding-top: 0; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Langlands functoriality over function fields, in Lean</h1>
+  <p class="lede" id="lede"></p>
+  <p class="meta" id="meta"></p>
+  <div class="tiles" id="tiles"></div>
+</header>
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#plan">Plan</a><a href="#work">Work to do</a><a href="#map">Map of the paper</a>
+  <a href="#prerequisites">Prerequisites</a><a href="#sources">Sources</a><a href="#activity">Activity</a>
+</div></nav>
+<main class="wrap">
+  <section id="plan">
+    <h2>Plan</h2>
+    <p class="intro">The main theorem reduces to one statement, <em>occurrence</em>, for each type of simple group and each
+      characteristic <em>p</em>. The milestones settle these cases, the shortest proofs first.</p>
+    <div class="two">
+      <div class="card">
+        <h3>Theorems of the paper behind each case</h3>
+        <table class="cases" id="cases"></table>
+        <div class="legend" id="cases-legend"></div>
+      </div>
+      <div class="card">
+        <h3>Milestones</h3>
+        <div class="legend" id="stones-legend" style="margin: 4px 0 14px"></div>
+        <div class="stones" id="stones"></div>
+      </div>
+    </div>
+  </section>
+  <section id="work">
+    <h2>Work to do</h2>
+    <p class="intro" id="work-intro"></p>
+    <div class="controls" id="work-controls"></div>
+    <div class="card"><table class="list stack" id="work-table"></table><div id="work-more"></div></div>
+  </section>
+  <section id="map">
+    <h2>Map of the paper</h2>
+    <p class="intro">One square for each numbered theorem, ordered by section. Select a square to see what the theorem says,
+      what it needs, and what uses it.</p>
+    <div class="controls" id="map-controls"></div>
+    <div class="card">
+      <div class="banner" id="banner" aria-live="polite"></div>
+      <div class="map" id="map-grid" role="group" aria-label="All numbered theorems, by section" data-mode="distance"></div>
+      <div class="legend" id="map-legend"></div>
+      <div class="panel" id="panel"></div>
+    </div>
+    <p class="more"><button class="btn" id="map-table-button" aria-expanded="false">Show as a table</button></p>
+    <div class="card scroll" id="map-table" hidden></div>
+  </section>
+  <section id="prerequisites">
+    <h2>Prerequisites</h2>
+    <p class="intro">What Lean must know before the theorems can be stated. General theory is built in
+      <a href="https://github.com/TauCetiProject/TauCeti">TauCeti</a>, and the last column shows the state of its roadmaps.</p>
+    <div class="controls" id="concept-controls"></div>
+    <div class="card"><table class="list stack" id="concept-table"></table></div>
+  </section>
+  <section id="sources">
+    <h2>Sources</h2>
+    <p class="intro" id="source-intro"></p>
+    <div class="card"><table class="list stack" id="source-table"></table><div id="source-more"></div></div>
+  </section>
+  <section id="activity">
+    <h2>Activity</h2>
+    <div id="history" class="card" style="margin: 12px 0 16px"></div>
+    <div class="activity" id="activity-lists"></div>
+  </section>
+</main>
+<footer class="wrap"><div id="footer"></div></footer>
+<div id="tip" role="presentation"></div>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+(() => {
+'use strict';
+const D = JSON.parse(document.getElementById('data').textContent);
+const T = D.theorems, index = new Map(T.map((t, i) => [t.id, i]));
+const $ = id => document.getElementById(id);
+const num = n => n.toLocaleString('en-US');
+const count = (n, one, many = one + 's') => `${num(n)} ${n === 1 ? one : many}`;
+const STATE = {'': 'not in Lean', stated: 'stated', reduced: 'reduced to open goals', proved: 'proved'};
+const COLOR = {'': 'var(--s0)', stated: 'var(--s1)', reduced: 'var(--s2)', proved: 'var(--s3)'};
+const FAR = {now: 'can be stated now', soon: 'after a few definitions', far: 'needs a theory that Lean lacks'};
+const READY = {ready: 'yes', partial: 'partly', missing: 'no'};
+const KIND = {proof: 'Proof', definition: 'Definition', statement: 'Statement', theorem: 'Theorem', upstream: 'Upstream',
+  audit: 'Reading', infra: 'Tools'};
+const area = Object.fromEntries(D.areas.map(a => [a.id, a.title]));
+const concept = Object.fromEntries(D.concepts.map(c => [c.id, c]));
+
+/* Text always goes through text nodes: titles of issues and pull requests come from strangers. */
+function el(tag, attrs, ...kids) {
+  const [name, ...classes] = tag.split('.');
+  const n = document.createElement(name);
+  if (classes.length) n.className = classes.join(' ');
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k.startsWith('on')) n.addEventListener(k.slice(2), v);
+    else if (k === 'style') for (const [p, x] of Object.entries(v)) n.style.setProperty(p, x);
+    else n.setAttribute(k, v === true ? '' : v);
+  }
+  n.append(...kids.flat(3).filter(k => k != null && k !== false).map(k => k instanceof Node ? k : String(k)));
+  return n;
+}
+const link = (url, ...kids) => /^(https:\/\/|#)/.test(url || '') ? el('a', {href: url}, ...kids) : el('span', null, ...kids);
+const option = (value, text) => el('option', {value}, text);
+function picker(label, options, onchange, value) {
+  const s = el('select', {onchange: () => onchange(s.value)}, options.map(([v, t]) => option(v, t)));
+  if (value != null) s.value = value;
+  return el('label', null, label, s);
+}
+const swatch = (color, text) => el('span', null, el('i.sw', {style: {background: color}}), text);
+/* A circle that is empty, half full or full. */
+function ball(state) {
+  const ns = 'http://www.w3.org/2000/svg', s = document.createElementNS(ns, 'svg');
+  s.setAttribute('viewBox', '0 0 12 12'); s.setAttribute('class', 'ball'); s.setAttribute('aria-hidden', 'true');
+  const add = (tag, at) => { const n = document.createElementNS(ns, tag); for (const k in at) n.setAttribute(k, at[k]); s.append(n); };
+  add('circle', {cx: 6, cy: 6, r: 5, fill: state === 'ready' ? 'var(--accent)' : 'none', stroke: 'var(--accent)', 'stroke-width': 1.5});
+  if (state === 'partial') add('path', {d: 'M6 1a5 5 0 0 1 0 10z', fill: 'var(--accent)'});
+  return s;
+}
+function ago(date) {
+  const m = Math.round((Date.now() - new Date(date)) / 60000);
+  if (m < 2) return 'just now';
+  if (m < 90) return `${m} minutes ago`;
+  if (m < 60 * 36) return `${Math.round(m / 60)} hours ago`;
+  return `${Math.round(m / 1440)} days ago`;
+}
+
+/* One tooltip for the page. It repeats what labels, panels and tables say. */
+const tip = $('tip');
+function tipOn(node, lines) {
+  const show = () => {
+    const [first, ...rest] = lines();
+    tip.replaceChildren(first, ...rest.map(r => el('span', null, r)));
+    const b = node.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, b.left + b.width / 2 - w / 2)) + 'px';
+    tip.style.top = (b.top - h - 8 > 8 ? b.top - h - 8 : b.bottom + 8) + 'px';
+    tip.classList.add('on');
+  };
+  const hide = () => tip.classList.remove('on');
+  node.addEventListener('pointerenter', show); node.addEventListener('pointerleave', hide);
+  node.addEventListener('focus', () => node.matches(':focus-visible') && show()); node.addEventListener('blur', hide);
+}
+addEventListener('scroll', () => tip.classList.remove('on'), {passive: true});
+
+/* Graph */
+const usedBy = T.map(() => []);
+T.forEach((t, i) => t.cites.forEach(c => usedBy[c].push(i)));
+function reach(start, next) {
+  const seen = new Set(), todo = [...next(start)];
+  while (todo.length) { const i = todo.pop(); if (!seen.has(i)) { seen.add(i); todo.push(...next(i)); } }
+  return seen;
+}
+const below = i => reach(i, j => T[j].cites), above = i => reach(i, j => usedBy[j]);
+const tally = ids => { const n = {'': 0, stated: 0, reduced: 0, proved: 0}; for (const i of ids) n[T[i].state]++; return n; };
+function inLean(n) {
+  const parts = ['proved', 'reduced', 'stated'].filter(s => n[s]).map(s => `${n[s]} ${s}`);
+  return parts.length ? parts.join(', ') : 'none in Lean yet';
+}
+
+/* Head */
+const all = tally(T.keys()), free = D.work.filter(w => w.state === 'available' || w.state === 'shared');
+const goals = D.work.filter(w => w.kind === 'proof');
+{
+  $('lede').append('In a ', link('https://jihaoliu.org/abs/2612.0205/', 'paper of 2,596 pages'),
+    ', Jihao Liu gives a proof that automorphic representations transfer along maps of L-groups, over every global function field. ',
+    T[index.get('2.1')].state === 'proved' ? 'This project has checked the theorem in Lean.'
+      : 'This project checks it in Lean. The main theorem is stated, and its proof is open. Nobody has confirmed the paper independently.');
+  const ci = D.ci.state === 'success' ? '✓ main builds' : D.ci.state ? '✕ CI fails on main' : '';
+  const parts = [link(D.url, 'Repository'), link(`${D.url}/blob/main/CONTRIBUTING.md`, 'How to contribute'),
+    link(`${D.url}/blob/main/docs/STATEMENT.md`, 'The statement explained'),
+    ci && (D.ci.url ? link(D.ci.url, ci) : ci), el('span', {title: D.generated}, `updated ${ago(D.generated)}`)].filter(Boolean);
+  $('meta').append(...parts.flatMap((p, i) => i ? [' · ', p] : [p]));
+  const tile = (label, value, of, note) => el('div.card.tile', null, el('div.label', null, label),
+    el('div.value', null, value, of && el('small', null, ` of ${of}`)), el('div.note', null, note));
+  const have = T.length - all[''], ready = s => D.concepts.filter(c => c.status === s).length;
+  const week = D.merged.filter(p => Date.now() - new Date(p.date) < 7 * 864e5).length;
+  $('tiles').append(
+    tile('Theorems in Lean', num(have), num(T.length), all.proved ? `${all.proved} proved` : 'stated, none proved yet'),
+    tile('Open goals', num(goals.length), '', 'statements in Lean that need a proof'),
+    tile('Free tasks', num(free.length), '', `open goals included; ${free.filter(w => w.level === 'starter').length} are good first tasks`),
+    tile('Prerequisites in Lean', num(ready('ready')), num(D.concepts.length), `${ready('partial')} partly, ${ready('missing')} missing`),
+    tile('Open pull requests', num(D.pulls.length), '', `${week || 'none'} merged in the last 7 days`));
+}
+
+/* Plan */
+const stateLegend = () => Object.keys(STATE).map(s => swatch(COLOR[s], STATE[s]));
+{
+  const step = [.05, .15, .35, .7, 1.01], bin = s => step.findIndex(x => s < x) + 1;
+  const at = {};
+  D.cases.forEach(c => c.cells.forEach(x => { at[x] = c; }));
+  const head = el('tr', null, el('th', {scope: 'col'}, 'Type'),
+    D.columns.map(c => el('th', {scope: 'col'}, c === '7+' ? 'p ≥ 7' : `p = ${c}`)));
+  const rows = D.rows.map(r => {
+    const tr = el('tr', null, el('th', {scope: 'row'}, r.label));
+    for (let i = 0; i < D.columns.length;) {
+      const c = at[`${r.id}:${D.columns[i]}`];
+      let span = 1;
+      while (i + span < D.columns.length && at[`${r.id}:${D.columns[i + span]}`] === c) span++;
+      const n = tally(c.need), done = n.proved === c.need.length, some = n[''] < c.need.length;
+      const first = D.columns[i], last = D.columns[i + span - 1];
+      const p = span === D.columns.length ? 'every characteristic' : last === '7+' ? `p ≥ ${first.replace('+', '')}` : `p = ${first}`;
+      const name = `${r.label}, ${p}`;
+      const b = el(`button.b${bin(c.share)}`, {type: 'button', 'aria-label': `${name}: rests on ${c.need.length} theorems`,
+        onclick: () => { highlight(`${name}: rests on ${count(c.need.length, 'theorem')}`, c.need); go('map'); }},
+        done ? '✓ ' : '', num(c.need.length));
+      tipOn(b, () => [name, `Theorem${c.roots.length > 1 ? 's' : ''} ${c.roots.join(', ')} and what ${c.roots.length > 1 ? 'they rest' : 'it rests'} on: ${count(c.need.length, 'theorem')}, ${(100 * c.share).toFixed(1)}% of the text`,
+        inLean(n), `Milestone ${c.milestone}`]);
+      tr.append(el('td', {colspan: span}, b));
+      i += span;
+    }
+    return tr;
+  });
+  $('cases').append(el('thead', null, head), el('tbody', null, rows));
+  const names = ['under 5%', '15%', '35%', '70%', 'more'];
+  $('cases-legend').append('Share of the paper’s text:', ...names.map((t, i) => swatch(`var(--q${i + 1})`, i && i < 4 ? `up to ${t}` : t)));
+
+  $('stones-legend').append(...stateLegend());
+  const widest = Math.max(...D.milestones.map(m => m.theorems.length));
+  $('stones').append(...D.milestones.map(m => {
+    const n = tally(m.theorems), size = m.theorems.length;
+    const bar = el('div.seg', {style: {width: `${100 * size / widest}%`}, role: 'img', 'aria-label': `${size} theorems, ${inLean(n)}`},
+      ['proved', 'reduced', 'stated', ''].filter(s => n[s]).map(s => el('i', {style: {flex: `${n[s]} 1 0`, background: COLOR[s]}})));
+    return el('div.stone', null,
+      el('div.top', null, el('h3', null, el('button.plain', {type: 'button', onclick: () => {
+        highlight(`${m.id}, ${m.title}: ${count(size, 'theorem')}`, m.theorems); go('map'); }}, m.id), ` ${m.title}`),
+        el('span.fig', null, count(size, 'theorem') + (n[''] < size ? `, ${inLean(n)}` : ''))),
+      bar, el('p', null, m.text));
+  }));
+}
+
+/* Work to do */
+{
+  const f = {show: 'free', kind: '', area: '', milestone: '', level: '', text: ''};
+  let open = false;
+  const order = {available: 0, shared: 0, claimed: 1, reserved: 2, waiting: 3}, level = {starter: 0, standard: 1, large: 2};
+  const work = [...D.work].sort((a, b) => order[a.state] - order[b.state] || (a.milestone || 'Z').localeCompare(b.milestone || 'Z')
+    || level[a.level] - level[b.level] || a.title.localeCompare(b.title));
+  const present = k => [...new Set(work.map(w => w[k]).filter(Boolean))];
+  $('work-intro').append(D.issues || work.some(w => w.issue)
+    ? 'Claim a task with the comment ' : 'Every free task gets an issue. Claim it with the comment ', el('code', null, '/claim'),
+    ' on its issue. ', link(`${D.url}/blob/main/AGENTS.md`, 'AGENTS.md'), ' explains the rest, for people and for AI agents.');
+  function stateOf(w) {
+    if (w.state === 'claimed') return ['claimed by ', link(`https://github.com/${encodeURIComponent(w.by)}`, w.by)];
+    if (w.state === 'waiting') return [`waits for: ${w.waits.join('; ')}`];
+    return [{available: 'free', shared: 'free, several people may do it', reserved: 'for maintainers'}[w.state]];
+  }
+  function draw() {
+    const words = f.text.toLowerCase().split(/\s+/).filter(Boolean);
+    const rows = work.filter(w => (f.show !== 'free' || order[w.state] === 0) && ['kind', 'area', 'milestone', 'level'].every(k => !f[k] || w[k] === f[k])
+      && words.every(x => `${w.title} ${w.text} ${w.file} ${w.theorems.join(' ')} #${w.issue}`.toLowerCase().includes(x)));
+    const cut = open ? rows.length : 12;
+    $('work-table').replaceChildren(
+      el('thead', null, el('tr', null, ['Task', 'Kind', 'Area', 'Milestone', 'Level', 'State'].map(h => el('th', {scope: 'col'}, h)))),
+      el('tbody', null, rows.slice(0, cut).map(w => el('tr', null,
+        el('td', null, link(w.url, w.title), w.issue ? ` #${w.issue}` : '', el('div.sub', null, w.text)),
+        el('td.nowrap', null, KIND[w.kind] || w.kind), el('td', null, area[w.area] || ''), el('td.nowrap', null, w.milestone),
+        el('td.nowrap', null, w.level === 'starter' ? 'good first task' : w.level), el('td', null, stateOf(w)))),
+      !rows.length && el('tr', null, el('td', {colspan: 6}, 'Nothing matches these filters.'))));
+    $('work-more').replaceChildren(rows.length > cut ? el('p.more', null,
+      el('button.btn', {type: 'button', onclick: () => { open = true; draw(); }}, `Show all ${num(rows.length)}`)) : '');
+  }
+  const set = k => v => { f[k] = v; draw(); };
+  $('work-controls').append(
+    picker('Show', [['free', 'Free tasks'], ['all', 'All open work']], set('show')),
+    picker('Kind', [['', 'Any'], ...Object.entries(KIND).filter(([k]) => present('kind').includes(k))], set('kind')),
+    picker('Area', [['', 'Any'], ...D.areas.filter(a => present('area').includes(a.id)).map(a => [a.id, a.title])], set('area')),
+    picker('Milestone', [['', 'Any'], ...present('milestone').sort().map(m => [m, m])], set('milestone')),
+    picker('Level', [['', 'Any'], ['starter', 'Good first task'], ['standard', 'Standard'], ['large', 'Large']], set('level')),
+    el('label', null, 'Search', el('input', {type: 'search', placeholder: 'root, Satake, 4.8 …', oninput: e => set('text')(e.target.value)})));
+  draw();
+}
+
+/* Map */
+const cells = [], grid = $('map-grid'), narrow = matchMedia('(max-width: 760px)');
+let selected = -1;
+function go(id) { $(id).scrollIntoView(); }
+function highlight(label, ids, from) {
+  const on = ids && new Set(ids);
+  for (const c of document.querySelectorAll('[data-highlight]')) if (c !== from) c.value = '';
+  grid.classList.toggle('dim', !!on);
+  cells.forEach((c, i) => c.classList.toggle('on', !!on && on.has(i)));
+  $('banner').replaceChildren(...(on ? [el('span', null, label), el('button.plain', {type: 'button', onclick: () => highlight()}, 'Show all theorems')]
+    : [el('span', {style: {color: 'var(--ink2)'}}, `${num(T.length)} theorems in 45 sections`)]));
+}
+function select(i, scroll) {
+  if (selected >= 0) { cells[selected].setAttribute('aria-pressed', 'false'); cells[selected].tabIndex = -1; }
+  selected = i;
+  cells[i].setAttribute('aria-pressed', 'true'); cells[i].tabIndex = 0;
+  drawPanel(i);
+  if (scroll) go('map');
+}
+const ref = i => el('button.plain', {type: 'button', title: T[i].title, onclick: () => select(i)}, T[i].id);
+const list = (items, f) => items.flatMap((x, n) => n ? [', ', f(x)] : [f(x)]);
+function longList(items, f, max = 24) {
+  if (items.length <= max) return list(items, f);
+  const rest = el('span', null, list(items.slice(0, max), f), ' ');
+  rest.append(el('button.plain', {type: 'button', onclick: () => rest.replaceChildren(...list(items, f))}, `and ${items.length - max} more`));
+  return [rest];
+}
+function workList(work, max = 5) {
+  const ul = el('ul.needs');
+  const fill = n => ul.replaceChildren(...work.slice(0, n).map(w => el('li', null, link(w.url, w.title))),
+    ...(work.length > n ? [el('li', null, el('button.plain', {type: 'button', onclick: () => fill(work.length)}, `and ${work.length - n} more`))] : []));
+  fill(max);
+  return ul;
+}
+function drawPanel(i) {
+  const t = T[i], down = below(i), up = above(i), stone = D.milestones.find(m => m.id === t.milestone);
+  const work = D.work.filter(w => w.theorems.includes(t.id));
+  const show = (label, ids) => el('button.plain', {type: 'button', onclick: () => { highlight(label, ids); go('map'); }}, 'show on the map');
+  const fact = (name, ...v) => el('div', null, el('dt', null, name), el('dd', null, ...v));
+  $('panel').replaceChildren(
+    el('div', null,
+      el('p.where', null, `Theorem ${t.id}, page ${num(t.page)} · ${area[t.area]} · ${t.milestone} ${stone.title}`),
+      el('h3', null, t.title), el('p', null, t.summary),
+      t.pieces.length > 0 && [el('p.where', {style: {'margin-top': '14px'}}, 'Parts that can be stated on their own (check them against the paper first)'),
+        el('ul.pieces', null, t.pieces.map(p => el('li', null, p.text, p.lean.length > 0 && [' ', p.lean.map(n => el('code', null, n.replace('Functoriality.', '') + ' '))])))]),
+    el('dl.facts', {style: {margin: 0}},
+      fact('In Lean', t.state ? [STATE[t.state], ': ', ...list(t.lean, n => el('code', null, n.replace('Functoriality.', '')))]
+        : `not yet; ${t.distance === 'now' ? 'it can be stated now' : t.distance === 'soon' ? 'it can be stated after a few definitions' : 'its statement needs a theory that Lean lacks'}`),
+      t.needs.length > 0 && fact('Its statement uses', el('ul.needs', null, t.needs.map(c => el('li', null, ball(concept[c].status), concept[c].title,
+        concept[c].status !== 'ready' && ` (${concept[c].status === 'partial' ? 'partly in Lean' : 'missing in Lean'})`)))),
+      fact('Cites', t.cites.length ? [longList(t.cites, ref), '. ', `It rests on ${count(down.size, 'theorem')} in all: `,
+        show(`Theorem ${t.id} rests on ${count(down.size, 'theorem')}`, [...down, i]), '.'] : 'no other theorem of the paper'),
+      fact('Cited by', usedBy[i].length ? [longList(usedBy[i], ref), '. ', `${count(up.size, 'theorem')} rest${up.size === 1 ? 's' : ''} on it: `,
+        show(`${count(up.size, 'theorem')} rest${up.size === 1 ? 's' : ''} on Theorem ${t.id}`, [...up, i]), '.'] : 'no other theorem of the paper'),
+      t.sources.length > 0 && fact('Uses results from', list(t.sources, r => {
+        const s = D.sources.find(x => x.ref === r);
+        return link(s && s.url, s ? `[${r}] ${s.authors.split(',')[0].split(' and ')[0]}` : `[${r}]`);
+      })),
+      work.length > 0 && fact('Open work', workList(work))));
+}
+{
+  const sections = Math.max(...T.map(t => +t.id.split('.')[0])), most = Math.max(...T.map(t => +t.id.split('.')[1]));
+  for (let s = 1; s <= sections; s++) grid.append(el('span.head', {style: {'--s': s, '--n': 0}, title: `Section ${s}`}, s));
+  for (let n = 1; n <= most; n++) grid.append(el('span.head', {style: {'--s': 0, '--n': n}, 'aria-hidden': 'true'}, `.${n}`));
+  grid.append(el('span.head', {style: {'--s': 0, '--n': 0}, 'aria-hidden': 'true'}, '§'));
+  T.forEach((t, i) => {
+    const [s, n] = t.id.split('.');
+    const c = el(`button.cell.${t.distance}${t.state ? `.lean.${t.state}` : ''}`, {type: 'button', style: {'--s': s, '--n': n}, tabindex: -1,
+      'aria-label': `Theorem ${t.id}: ${t.title}`, 'aria-pressed': 'false', onclick: () => {
+        select(i); history.replaceState(null, '', `#theorem-${t.id}`); if (narrow.matches) go('panel'); }});
+    tipOn(c, () => [`${t.id} ${t.title}`, `${t.state ? STATE[t.state] : FAR[t.distance]} · ${t.milestone} · used by ${usedBy[i].length}`]);
+    cells.push(c); grid.append(c);
+  });
+  grid.addEventListener('keydown', e => {
+    const move = {ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1]}[e.key];
+    const i = cells.indexOf(document.activeElement);
+    if (!move || i < 0) return;
+    e.preventDefault();
+    let [s, n] = T[i].id.split('.').map(Number);
+    const [ds, dn] = narrow.matches ? [move[1], move[0]] : move;
+    for (let k = 0; k < 60; k++) {
+      s += ds; n += dn;
+      const j = index.get(`${s}.${n}`);
+      if (j != null) { cells[i].tabIndex = -1; cells[j].tabIndex = 0; cells[j].focus(); return; }
+      if (s < 1 || s > sections || n < 1 || n > most) return;
+    }
+  });
+  function legend(mode) {
+    grid.dataset.mode = mode;
+    $('map-legend').replaceChildren(...(mode === 'state' ? stateLegend() : [
+      swatch('var(--s3)', FAR.now), swatch('var(--s1)', FAR.soon), swatch('var(--s0)', FAR.far),
+      swatch('radial-gradient(circle, var(--surface) 28%, var(--s3) 34%)', 'already in Lean')]));
+  }
+  const pick = picker('Highlight', [['', 'Nothing'], ...D.milestones.map(m => [m.id, `${m.id} ${m.title}`]),
+    ...D.areas.filter(a => T.some(t => t.area === a.id)).map(a => [`area ${a.id}`, a.title])], v => {
+      const box = pick.querySelector('select'), m = D.milestones.find(x => x.id === v);
+      if (!v) return highlight();
+      if (m) return highlight(`${m.id}, ${m.title}: ${count(m.theorems.length, 'theorem')}`, m.theorems, box);
+      const ids = [...T.keys()].filter(i => `area ${T[i].area}` === v);
+      highlight(`${area[v.slice(5)]}: ${count(ids.length, 'theorem')}`, ids, box);
+    });
+  pick.querySelector('select').dataset.highlight = '';
+  const search = el('input', {type: 'search', placeholder: 'nearby cycles, E₇, 9.7 …', 'data-highlight': '', oninput: () => {
+    const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+    if (!words.length) return highlight(null, null, search);
+    const ids = [...T.keys()].filter(i => words.every(w => T[i].id === w || `${T[i].title} ${T[i].summary}`.toLowerCase().includes(w)));
+    highlight(`${count(ids.length, 'theorem')} with “${search.value.trim()}”`, ids, search);
+    if (ids.length === 1) select(ids[0]);
+  }});
+  $('map-controls').append(picker('Color', [['distance', 'How far from Lean'], ['state', 'State in Lean']], legend), pick,
+    el('label', null, 'Search', search));
+  legend('distance');
+  highlight();
+  const fromHash = scroll => { const m = /^#theorem-(\d+\.\d+)$/.exec(location.hash), i = m && index.get(m[1]); if (i != null) select(i, scroll); return i != null; };
+  if (!fromHash(true)) select(index.get('2.1'));
+  addEventListener('hashchange', () => fromHash(true));
+  $('map-table-button').addEventListener('click', e => {
+    const box = $('map-table'), on = box.hidden;
+    if (on && !box.firstChild) box.append(el('table.list', null,
+      el('thead', null, el('tr', null, ['Theorem', 'Page', 'What it is about', 'Area', 'Milestone', 'To state it', 'State', 'Rests on', 'Cited by'].map(h => el('th', {scope: 'col'}, h)))),
+      el('tbody', null, T.map((t, i) => el('tr', null, el('td.num', null, link(`#theorem-${t.id}`, t.id)), el('td.num', null, num(t.page)), el('td', null, t.title),
+        el('td', null, area[t.area]), el('td', null, t.milestone), el('td', null, FAR[t.distance]), el('td', null, STATE[t.state]),
+        el('td.num', null, below(i).size), el('td.num', null, usedBy[i].length))))));
+    box.hidden = !on;
+    e.target.textContent = on ? 'Hide the table' : 'Show as a table';
+    e.target.setAttribute('aria-expanded', String(on));
+  });
+}
+
+/* Prerequisites */
+{
+  const RM = 'https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/';
+  let upTo = D.milestones.length - 1, by = 'use';
+  const sum = c => c.upstream.map(r => D.upstream[r]).filter(Boolean).reduce((a, r) => {
+    for (const k of ['done', 'partial', 'untouched']) a[k] += r[k] || 0; return a; }, {done: 0, partial: 0, untouched: 0});
+  function upstream(c) {
+    if (!c.upstream.length) return ['no roadmap yet'];
+    const n = sum(c), total = n.done + n.partial + n.untouched;
+    if (!total) return [count(c.upstream.length, 'roadmap')];
+    return [el('div.seg', {style: {'max-width': '170px', 'margin-top': '6px'}, 'aria-hidden': 'true'}, [['done', 'var(--s3)'], ['partial', 'var(--s1)'], ['untouched', 'var(--s0)']]
+      .filter(([k]) => n[k]).map(([k, color]) => el('i', {style: {flex: `${n[k]} 1 0`, background: color}}))),
+      el('div.sub', null, [n.done && `${n.done} done`, n.partial && `${n.partial} begun`, n.untouched && `${n.untouched} to do`].filter(Boolean).join(', '))];
+  }
+  function draw() {
+    const near = new Set(D.milestones.slice(0, upTo + 1).map(m => m.id));
+    const uses = Object.fromEntries(D.concepts.map(c => [c.id, []]));
+    T.forEach((t, i) => { if (near.has(t.milestone)) t.needs.forEach(c => uses[c].push(i)); });
+    const rows = D.concepts.filter(c => uses[c.id].length || upTo === D.milestones.length - 1);
+    const rank = {missing: 0, partial: 1, ready: 2}, place = Object.fromEntries(D.areas.map((a, i) => [a.id, i]));
+    rows.sort((a, b) => (by === 'area' ? place[a.area] - place[b.area] : by === 'status' ? rank[a.status] - rank[b.status] : 0)
+      || uses[b.id].length - uses[a.id].length);
+    const most = Math.max(1, ...rows.map(c => uses[c.id].length));
+    $('concept-table').replaceChildren(
+      el('thead', null, el('tr', null, ['Prerequisite', 'In Lean', 'Theorems whose statement uses it', 'Upstream roadmaps, in layers'].map((h, i) =>
+        el('th', {scope: 'col', style: {width: ['40%', '12%', '28%', '20%'][i]}}, h)))),
+      el('tbody', null, rows.map(c => {
+        const n = uses[c.id].length;
+        return el('tr', null,
+          el('td', null, el('details', null, el('summary', null, c.title), el('div.body', null, el('p', null, c.gap),
+            c.have.length > 0 && el('p', null, 'Exists: ', list(c.have, h => el('code', null, h))),
+            c.upstream.length > 0 && el('p', null, 'Upstream: ', list(c.upstream, r => link(RM + r, r))),
+            n > 0 && el('p', null, el('button.plain', {type: 'button', onclick: () => {
+              highlight(`${c.title}: ${count(n, 'theorem')}`, uses[c.id]); go('map'); }}, 'Show these theorems on the map')))),
+            el('div.sub', null, area[c.area])),
+          el('td.nowrap', {'data-name': 'In Lean:'}, ball(c.status), READY[c.status]),
+          el('td', {'data-name': 'Used by:'}, el('div.bar', null, el('i', {style: {width: `${100 * n / most}%`}}), el('b', null, num(n)))),
+          el('td', {'data-name': 'Upstream:'}, upstream(c)));
+      })));
+  }
+  $('concept-controls').append(
+    picker('Count the theorems of', D.milestones.map((m, i) => [i, i === D.milestones.length - 1 ? 'the whole paper' : i ? `M0 to ${m.id}` : 'M0']).reverse(),
+      v => { upTo = +v; draw(); }),
+    picker('Order', [['use', 'Most used first'], ['status', 'Missing first'], ['area', 'By area']], v => { by = v; draw(); }));
+  draw();
+}
+
+/* Sources */
+{
+  let open = false;
+  const rows = D.sources.filter(s => s.used).sort((a, b) => b.used - a.used || a.ref - b.ref), most = rows[0].used;
+  const total = k => D.sources.reduce((n, s) => n + s[k], 0);
+  $('source-intro').append(`The proof relies on ${num(rows.length)} publications. The roadmap lists ${num(total('results'))} results that it takes from them. `,
+    total('checked') ? `${num(total('checked'))} of these entries have been ` : 'None of these entries has been ',
+    link(`${D.url}/blob/main/roadmap/tasks/audit-source-locations.md`, 'compared with the source'), `${total('checked') ? '' : ' yet'}; ${num(total('unsure'))} are uncertain.`);
+  function draw() {
+    $('source-table').replaceChildren(
+      el('thead', null, el('tr', null, ['Source', 'Theorems that use it', 'Entries checked'].map((h, i) =>
+        el('th', {scope: 'col', style: {width: ['56%', '28%', '16%'][i]}}, h)))),
+      el('tbody', null, rows.slice(0, open ? rows.length : 12).map(s => el('tr', null,
+        el('td', null, link(s.url, s.title), el('div.sub', null, `[${s.ref}] ${s.authors}, ${s.year}`)),
+        el('td', {'data-name': 'Used by:'}, el('div.bar', null, el('i', {style: {width: `${100 * s.used / most}%`}}), el('b', null, s.used))),
+        el('td', {'data-name': 'Entries checked:'}, s.results ? `${s.checked} of ${s.results}` : 'none listed', s.unsure > 0 && el('div.sub', null, `${s.unsure} uncertain`))))));
+    $('source-more').replaceChildren(open ? '' : el('p.more', null, el('button.btn', {type: 'button', onclick: () => { open = true; draw(); }}, `Show all ${rows.length}`)));
+  }
+  draw();
+}
+
+/* Activity */
+function chart(title, points) {
+  const box = el('div', null, el('h3', null, title)), ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+  box.append(svg);
+  const add = (tag, at, text) => { const n = document.createElementNS(ns, tag); for (const k in at) n.setAttribute(k, at[k]); if (text != null) n.textContent = text; svg.append(n); return n; };
+  function draw() {
+    svg.replaceChildren();
+    const W = svg.clientWidth || 480, H = 190, L = 34, R = 40, top = 12, bottom = 24;
+    const t0 = points[0].x, t1 = points[points.length - 1].x, max = Math.max(1, ...points.map(p => p.y));
+    const raw = max / 3, mag = 10 ** Math.floor(Math.log10(raw)), step = Math.max(1, [1, 2, 5, 10].map(k => k * mag).find(k => k >= raw));
+    const hi = Math.ceil(max / step) * step;
+    const x = v => L + (W - L - R) * (v - t0) / (t1 - t0), y = v => top + (H - top - bottom) * (1 - v / hi);
+    for (let v = 0; v <= hi; v += step) {
+      add('line', {x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: v ? 'var(--grid)' : 'var(--axis)', 'stroke-width': 1});
+      add('text', {x: L - 8, y: y(v) + 4, 'text-anchor': 'end'}, num(v));
+    }
+    const day = v => new Date(v).toLocaleDateString('en-GB', {day: 'numeric', month: 'short'});
+    add('text', {x: L, y: H - 4}, day(t0)); add('text', {x: W - R, y: H - 4, 'text-anchor': 'end'}, day(t1));
+    add('path', {d: points.map((p, i) => `${i ? 'L' : 'M'}${x(p.x).toFixed(1)} ${y(p.y).toFixed(1)}`).join(''), fill: 'none', stroke: 'var(--accent)', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round'});
+    const end = points[points.length - 1];
+    add('circle', {cx: x(end.x), cy: y(end.y), r: 4.5, fill: 'var(--accent)', stroke: 'var(--surface)', 'stroke-width': 2});
+    add('text', {x: x(end.x) + 9, y: y(end.y) + 4, style: 'fill: var(--ink); font-size: 13px; font-weight: 600'}, num(end.y));
+    const hair = add('line', {y1: top, y2: H - bottom, stroke: 'var(--axis)', 'stroke-width': 1, visibility: 'hidden'});
+    const hit = add('rect', {x: L, y: 0, width: W - L - R, height: H - bottom, fill: 'transparent'});
+    hit.addEventListener('pointermove', e => {
+      const px = e.clientX - svg.getBoundingClientRect().left;
+      const p = points.reduce((a, b) => Math.abs(x(b.x) - px) < Math.abs(x(a.x) - px) ? b : a);
+      hair.setAttribute('x1', x(p.x)); hair.setAttribute('x2', x(p.x)); hair.setAttribute('visibility', 'visible');
+      tip.replaceChildren(el('strong', null, num(p.y)), el('span', null, day(p.x)));
+      const b = svg.getBoundingClientRect();
+      tip.style.left = Math.min(innerWidth - tip.offsetWidth - 8, b.left + x(p.x) + 10) + 'px'; tip.style.top = b.top + y(p.y) - 20 + 'px';
+      tip.classList.add('on');
+    });
+    hit.addEventListener('pointerleave', () => { hair.setAttribute('visibility', 'hidden'); tip.classList.remove('on'); });
+  }
+  requestAnimationFrame(draw);
+  addEventListener('resize', draw);
+  return box;
+}
+{
+  const days = new Set(D.history.map(r => r.date.slice(0, 10)));
+  const line = k => D.history.map(r => ({x: +new Date(r.date), y: r[k]}));
+  $('history').append(el('h3', null, 'Progress over time'), days.size > 1
+    ? el('div.charts', null, chart('Open goals', line('open')), chart('Theorems of the paper that are proved', line('proved')))
+    : el('p.empty', null, 'The charts start when there are two days of history.'));
+  if (days.size > 1) {
+    const last = new Map(D.history.map(r => [r.date.slice(0, 10), r]));
+    $('history').append(el('details', {style: {'margin-top': '14px'}}, el('summary', null, 'Show as a table'), el('div.scroll', null, el('table.list', {style: {'margin-top': '10px'}},
+      el('thead', null, el('tr', null, ['Day', 'Open goals', 'Finished declarations', 'Theorems stated', 'Theorems proved'].map(h => el('th', {scope: 'col'}, h)))),
+      el('tbody', null, [...last.values()].reverse().map(r => el('tr', null, [r.date.slice(0, 10), r.open, r.done, r.stated, r.proved].map(v => el('td.num', null, v)))))))));
+  }
+  const card = (title, items, f, empty) => el('div.card', null, el('h3', null, title, items.length > 0 && ` (${num(items.length)})`),
+    items.length ? el('ul.items', null, items.slice(0, 15).map(x => el('li', null, f(x))),
+      items.length > 15 && el('li', null, `and ${num(items.length - 15)} more`)) : el('p.empty', null, empty));
+  const who = login => link(`https://github.com/${encodeURIComponent(login)}`, login);
+  const missing = D.github ? '' : 'This page was built without data from GitHub.';
+  const claims = D.work.filter(w => w.by);
+  const people = {};
+  D.merged.forEach(p => { (people[p.by] = people[p.by] || []).push(p); });
+  const ranked = Object.entries(people).sort((a, b) => b[1].length - a[1].length);
+  $('activity-lists').append(
+    card('Open pull requests', D.pulls, p => [link(p.url, p.title), el('div.sub', null, `#${p.number} by `, who(p.by), ` · ${p.state} · ${ago(p.date)}`)], missing || 'None at the moment.'),
+    card('Claimed tasks', claims, w => [link(w.url, w.title), el('div.sub', null, `#${w.issue} by `, who(w.by), w.since && ` · ${ago(w.since)}`)], missing || 'Nobody has claimed a task yet.'),
+    card('Reported problems and questions', D.reports, r => [link(r.url, r.title), el('div.sub', null, `#${r.number} by `, who(r.by), ` · ${ago(r.date)}`)], missing || 'None are open.'),
+    card('Recently merged', D.merged, p => [link(p.url, p.title), el('div.sub', null, `#${p.number} by `, who(p.by), ` · ${ago(p.date)}`)], missing || 'No pull request has been merged yet.'),
+    ranked.length > 0 && card('Contributors', ranked, ([login, prs]) => [who(login), el('div.sub', null, `${count(prs.length, 'merged pull request')}, the last one ${ago(prs[0].date)}`)], '') || '');
+}
+$('footer').append(
+  el('p', null, 'Computed from ', D.commit ? link(`${D.url}/tree/${D.commit}`, `commit ${D.commit.slice(0, 8)}`) : 'the repository', ` on ${new Date(D.generated).toLocaleString('en-GB', {dateStyle: 'long', timeStyle: 'short'})}. The summaries were written by AI agents who read the paper; `,
+    link(`${D.url}/blob/main/roadmap/README.md`, 'how far to trust them'), '.'),
+  el('p', null, 'This project is independent of the author of the paper. The paper itself is not in the repository.'));
+})();
+</script>
+</body>
+</html>

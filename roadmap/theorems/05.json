@@ -1,0 +1,243 @@
+[
+ {
+  "id": "5.1",
+  "page": 75,
+  "title": "Transfer to split targets at all good places when p exceeds type bounds",
+  "summary": "For any connected reductive G over a function field, any automorphic representation and any admissible map to a split group H, there is a transfer matching at every good place when p>b(H), where b is 0, 3, 5, 7 by type. Weaker conditions use a minimal Levi of a parameter or cusp forms on its exceptional factors.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "weil-group",
+   "automorphic-forms",
+   "satake-parameters",
+   "galois-parameters",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "3.1",
+   "3.3",
+   "3.4",
+   "4.1",
+   "4.11",
+   "4.14"
+  ],
+  "sources": [],
+  "words": [
+   749,
+   1218
+  ],
+  "lean": []
+ },
+ {
+  "id": "5.2",
+  "page": 77,
+  "title": "Elliptic realization and transfer to split groups, including very good exceptional primes",
+  "summary": "For split H over a function field and p above the bound 0, 3 or 5 (classical; G₂, F₄, E₆, E₇; E₈), elliptic parameters occur as cuspidal excursion eigenvalues. Consequently Weil parameters are realized and automorphic representations of any reductive group transfer to H at all good places.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "weil-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "3.4",
+   "4.5",
+   "4.6",
+   "4.8",
+   "4.9",
+   "4.10",
+   "4.11",
+   "4.12",
+   "4.14",
+   "5.1"
+  ],
+  "sources": [],
+  "words": [
+   779,
+   1431
+  ],
+  "lean": []
+ },
+ {
+  "id": "5.3",
+  "page": 80,
+  "title": "Descent of spherical representations from split odd to inert even orthogonal groups",
+  "summary": "Over a nonarchimedean local field of any residue characteristic, take a spherical representation of split SO(4n+1) with a specified Siegel-type Satake class. Its twisted Jacquet module along a Bessel character vanishes if the smaller SO(2n) is split, and otherwise is a subquotient of an explicit unramified induction. GSpin analogues hold.",
+  "area": "smooth-representations",
+  "also": [
+   "reductive-groups"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "smooth-representations",
+   "satake-parameters",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   110,
+   120,
+   121
+  ],
+  "words": [
+   576,
+   4034
+  ],
+  "lean": []
+ },
+ {
+  "id": "5.4",
+  "page": 84,
+  "title": "Spherical characters occurring on compactly supported functions occur in automorphic representations",
+  "summary": "For quasi-split reductive H over a function field and a fixed open compact level, finitely supported functions on the double quotient are finitely generated over one spherical Hecke algebra. A joint character of Hecke operators and central elements comes from an automorphic form, and an irreducible automorphic subquotient, exactly when it passes an annihilator test.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations",
+   "foundations"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "automorphic-forms",
+   "hecke-algebras",
+   "smooth-representations",
+   "commutative-algebra"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [
+   "4.4"
+  ],
+  "sources": [
+   64,
+   109
+  ],
+  "words": [
+   439,
+   1783
+  ],
+  "lean": []
+ },
+ {
+  "id": "5.5",
+  "page": 86,
+  "title": "Hecke matrix data force automorphy and cuspidality on quasi-split groups",
+  "summary": "A level-invariant function on a quasi-split group, annihilated by powers of Hecke operators attached to a parameter through finitely many representations, is automorphic. Its smallest nonzero constant terms give Levi parameters matching those representations, so absence of such Levi parameters forces cuspidality; for even orthogonal and GSpin groups parameters are recovered up to one outer involution.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "hecke-algebras",
+   "satake-parameters",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "4.1",
+   "5.4"
+  ],
+  "sources": [
+   64,
+   76,
+   109,
+   110,
+   118
+  ],
+  "words": [
+   619,
+   2874
+  ],
+  "lean": []
+ },
+ {
+  "id": "5.6",
+  "page": 90,
+  "title": "Elliptic parameters for non-split even orthogonal and spin groups occur generically",
+  "summary": "For quasi-split SO, GSpin or Spin of even rank with a quadratic splitting field over a function field, in every characteristic, an elliptic parameter occurs in a globally generic cuspidal representation, hyperspecial with matching Satake classes at all places where the parameter is unramified.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "4.4",
+   "4.11",
+   "5.3",
+   "5.5"
+  ],
+  "sources": [
+   21,
+   64,
+   69,
+   76,
+   110,
+   118,
+   120,
+   129,
+   130,
+   162
+  ],
+  "words": [
+   477,
+   7203
+  ],
+  "lean": []
+ }
+]

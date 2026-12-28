@@ -1,0 +1,5 @@
+# Statements that must not change by accident. scripts/Check.lean hashes them, together with
+# every definition of this project they use, into .lake/check/interfaces.lock, and CI compares
+# this with scripts/interfaces.lock. Only a code owner may change either file.
+Functoriality.langlands_functoriality
+Functoriality.finite_compl_goodPlaces

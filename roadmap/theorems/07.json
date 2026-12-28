@@ -1,0 +1,164 @@
+[
+ {
+  "id": "7.1",
+  "page": 159,
+  "title": "Siegel residue of Eisenstein series on quasi-split even unitary groups",
+  "summary": "Given distinct conjugate self-dual cuspidals of GL over a quadratic extension whose Asai L-functions have poles, the Eisenstein series on U(2n) has a pole of exact order equal to the number of blocks. The residue is irreducible, square-integrable, has nonzero Whittaker-type Siegel coefficient and known local components.",
+  "area": "automorphic-forms",
+  "also": [
+   "weights",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "automorphic-forms",
+   "eisenstein-series",
+   "l-functions",
+   "smooth-representations",
+   "satake-parameters",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [
+   118,
+   120,
+   132,
+   178
+  ],
+  "words": [
+   898,
+   7935
+  ],
+  "lean": []
+ },
+ {
+  "id": "7.2",
+  "page": 168,
+  "title": "Weil representation and theta functional for even unitary Fourier–Jacobi coefficients",
+  "summary": "Over local function fields of any characteristic, including two, there is a unique smooth Weil representation of the quasi-split unitary group U(k,k) with prescribed Schrödinger-model formulas. Globally the restricted tensor product carries an invariant theta functional, supplying the input needed for Fourier–Jacobi descent.",
+  "area": "smooth-representations",
+  "also": [
+   "automorphic-forms"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "smooth-representations"
+  ],
+  "other": [
+   "Weil representation and Heisenberg group"
+  ],
+  "distance": "soon",
+  "milestone": "M2",
+  "cites": [
+   "6.10",
+   "6.11",
+   "6.13"
+  ],
+  "sources": [
+   182
+  ],
+  "words": [
+   897,
+   4456
+  ],
+  "lean": []
+ },
+ {
+  "id": "7.3",
+  "page": 173,
+  "title": "Generic cuspidal realization of elliptic unitary parameters in every characteristic",
+  "summary": "For quasi-split U(N) over a function field, every elliptic Weil parameter is realized by a globally generic cuspidal representation with matching Satake classes at all unramified places, exact stable base change to GL(N), and an occurrence in the matching excursion summand, including characteristic two.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "weil-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "3.4",
+   "6.4",
+   "6.7",
+   "6.10",
+   "6.14",
+   "7.1",
+   "7.2"
+  ],
+  "sources": [
+   129
+  ],
+  "words": [
+   646,
+   1190
+  ],
+  "lean": []
+ },
+ {
+  "id": "7.4",
+  "page": 175,
+  "title": "Elliptic SU(n) parameters are realized, with unitary restriction under scalar inertia",
+  "summary": "In every characteristic, an elliptic parameter for quasi-split SU(n) over a function field occurs as a cuspidal excursion eigenfunction hyperspecial at all unramified places. For n≥3, invariant parts of excursion spaces of U(n) lifts, with explicit inertia characters, restrict isomorphically onto the SU(n) space.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "4.3",
+   "6.4",
+   "6.5",
+   "6.6",
+   "6.9",
+   "6.14",
+   "7.3"
+  ],
+  "sources": [
+   129,
+   141,
+   162
+  ],
+  "words": [
+   832,
+   2374
+  ],
+  "lean": []
+ }
+]

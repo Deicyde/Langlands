@@ -1,0 +1,289 @@
+[
+ {
+  "id": "23.1",
+  "page": 1014,
+  "title": "Reducing wild split E₇ realization in characteristic three to stalk vanishing",
+  "summary": "For a split E₇ parameter ramified at finitely many points with arbitrary wild inertia, a construction over two valuation bases gives a level stack and a Hecke family with nonzero generic Whittaker supertrace. If certain noncube defect stalks vanish for the regular coefficient, a cuspidal eigenfunction of that parameter exists at sufficiently deep principal level.",
+  "area": "automorphic-forms",
+  "also": [
+   "stacks",
+   "geometric-langlands",
+   "parameters"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "galois-parameters",
+   "dual-group-l-group",
+   "level-structures",
+   "bun-g",
+   "hecke-eigensheaves",
+   "nearby-cycles",
+   "etale-sheaves",
+   "excursion-operators",
+   "whittaker",
+   "automorphic-forms",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "3.4",
+   "4.7",
+   "8.1",
+   "9.8",
+   "9.9",
+   "9.10",
+   "11.1",
+   "11.3",
+   "19.3",
+   "22.13"
+  ],
+  "sources": [
+   21,
+   98,
+   113,
+   118,
+   119,
+   165
+  ],
+  "words": [
+   928,
+   7566
+  ],
+  "lean": []
+ },
+ {
+  "id": "23.2",
+  "page": 1022,
+  "title": "Exterior products of detected self-extensions in the E₇ characteristic-three test",
+  "summary": "Assuming a nonzero old defect and a tensor-compatible eigen-local system of type E₇ Lie algebras, the self-extensions of the generic bundle family obtained from the parabolic cohomology of the dual local system, of dimension at least 266(g−1), satisfy that all products of distinct basis elements are linearly independent in higher Ext.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "hecke-eigensheaves",
+   "local-systems",
+   "dual-group-l-group",
+   "geometric-satake",
+   "nearby-cycles",
+   "intersection-theory",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "20.14",
+   "21.5",
+   "21.6",
+   "22.9"
+  ],
+  "sources": [
+   113,
+   164,
+   167
+  ],
+  "words": [
+   988,
+   3700
+  ],
+  "lean": []
+ },
+ {
+  "id": "23.3",
+  "page": 1027,
+  "title": "Lower bound at doubled legs for E₇ regular coefficient, any genus",
+  "summary": "For E₇ with the regular-representation coefficient of a finite group and two moving highest-coroot steps along a degree-three leg cover, the corrected line stalk on the doubled diagonal has total dimension at least (133²+138) times that of the old defect. So any upper bound of (133²+134) times it forces the defect to vanish.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "geometric-satake",
+   "dual-group-l-group",
+   "level-structures",
+   "finite-group-representations",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.6",
+   "21.6",
+   "22.12",
+   "22.13",
+   "23.2"
+  ],
+  "sources": [
+   113,
+   164,
+   167
+  ],
+  "words": [
+   859,
+   4625
+  ],
+  "lean": []
+ },
+ {
+  "id": "23.4",
+  "page": 1033,
+  "title": "Repeated pure endpoints for residual E₆ in characteristic two",
+  "summary": "For simply connected E₆ in characteristic two, repeatedly applying pure highest-coroot modifications keeps the residual field integral with alternating continued flags, and the critical flag varieties have explicit Poincaré polynomials. So if the endpoint defect is nonzero, the other lines must carry cohomology at least double or triple its size.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "root-data",
+   "chevalley-lie-algebras",
+   "affine-grassmannian",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "bun-g",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "19.2",
+   "20.6",
+   "20.7",
+   "21.7"
+  ],
+  "sources": [
+   102,
+   154
+  ],
+  "words": [
+   953,
+   6269
+  ],
+  "lean": []
+ },
+ {
+  "id": "23.5",
+  "page": 1040,
+  "title": "Superposed moving legs for the residual E₈ cut in characteristic three",
+  "summary": "For split E₈ in characteristic three with moving highest-coroot steps at several sites, the flags admitting integral modifications form explicit varieties with projective-space Poincaré polynomials. The resulting pushforward decomposes as a sum, over subsets of the sites, of iterated Hecke outputs of the pure defects, so each subset contributes a direct summand.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras",
+   "root-data",
+   "affine-grassmannian",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "11.3",
+   "19.3",
+   "20.4",
+   "20.6",
+   "20.10",
+   "23.4"
+  ],
+  "sources": [
+   113,
+   154
+  ],
+  "words": [
+   1370,
+   6234
+  ],
+  "lean": []
+ },
+ {
+  "id": "23.6",
+  "page": 1048,
+  "title": "Wild cuspidal realization for split E₇ in characteristic three, every genus",
+  "summary": "For a continuous parameter into adjoint E₇ unramified off a finite nonempty set of places, with reductive Zariski closure and finite centralizer, the required noncube stalks vanish. So there is a cuspidal excursion eigenfunction of that parameter, hyperspecial away from the set and of principal level at it.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "geometric-langlands",
+   "ramification"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "automorphic-forms",
+   "weil-group",
+   "galois-parameters",
+   "dual-group-l-group",
+   "excursion-operators",
+   "satake-parameters",
+   "level-structures",
+   "reductive-group-schemes"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "10.2",
+   "11.3",
+   "20.4",
+   "20.6",
+   "20.7",
+   "20.9",
+   "20.10",
+   "20.13",
+   "20.14",
+   "21.1",
+   "21.5",
+   "21.6",
+   "22.13",
+   "23.1",
+   "23.3",
+   "23.5"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   336,
+   9172
+  ],
+  "lean": []
+ }
+]

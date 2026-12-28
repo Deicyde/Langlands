@@ -1,0 +1,133 @@
+[
+ {
+  "id": "M0",
+  "title": "The statement",
+  "text": "Every definition in the main theorem, the theorem itself, and proofs that the definitions behave as intended: the data exist, Satake parameters are unique, all but finitely many places are good.",
+  "roots": [
+   "2.1"
+  ],
+  "theorems": 1,
+  "new": 1,
+  "cumulative": 1,
+  "share": 0.0016
+ },
+ {
+  "id": "M1",
+  "title": "The reduction",
+  "text": "The main theorem for every pair of groups, assuming the occurrence statement for each simple factor. This is the argument of the proof of Theorem 2.1 with Theorems 3.1–3.4, 4.1–4.3, 6.3 and 45.14.",
+  "roots": [
+   "3.1",
+   "3.2",
+   "3.3",
+   "3.4",
+   "4.1",
+   "4.2",
+   "4.3",
+   "6.3",
+   "45.14"
+  ],
+  "theorems": 28,
+  "new": 28,
+  "cumulative": 29,
+  "share": 0.0441
+ },
+ {
+  "id": "M2",
+  "title": "Classical groups",
+  "text": "Occurrence for split classical groups, unitary groups and even orthogonal groups in every characteristic, and for split exceptional groups when the characteristic is large. With M1 this gives unconditional functoriality for many pairs of groups.",
+  "roots": [
+   "6.3",
+   "8.2",
+   "7.4",
+   "5.6"
+  ],
+  "theorems": 44,
+  "new": 17,
+  "cumulative": 46,
+  "share": 0.0728
+ },
+ {
+  "id": "M3",
+  "title": "First exceptional cases",
+  "text": "G₂ in characteristic 2, F₄ in characteristic 3 and E₈ in characteristic 5.",
+  "roots": [
+   "11.1",
+   "9.13",
+   "10.5"
+  ],
+  "theorems": 36,
+  "new": 16,
+  "cumulative": 62,
+  "share": 0.1044
+ },
+ {
+  "id": "M4",
+  "title": "E₆ and triality",
+  "text": "Split E₆ in characteristic 3, the triality forms of D₄ in every characteristic and the outer forms of E₆ in odd characteristic.",
+  "roots": [
+   "13.5",
+   "9.1",
+   "12.9",
+   "17.6",
+   "18.1",
+   "16.12",
+   "18.4"
+  ],
+  "theorems": 135,
+  "new": 75,
+  "cumulative": 137,
+  "share": 0.2862
+ },
+ {
+  "id": "M5",
+  "title": "E₇ in characteristic 3",
+  "text": "E₇ in characteristic 3: first for parameters that are unramified everywhere (Theorem 22.13), then with wild ramification (Theorem 23.6).",
+  "roots": [
+   "23.6",
+   "22.13"
+  ],
+  "theorems": 153,
+  "new": 56,
+  "cumulative": 193,
+  "share": 0.4068
+ },
+ {
+  "id": "M6",
+  "title": "Characteristic 2, first part",
+  "text": "F₄, split E₆ and the outer forms of E₆ in characteristic 2.",
+  "roots": [
+   "29.4",
+   "34.11",
+   "35.1"
+  ],
+  "theorems": 333,
+  "new": 142,
+  "cumulative": 335,
+  "share": 0.7195
+ },
+ {
+  "id": "M7",
+  "title": "Characteristic 2, second part",
+  "text": "E₇ and E₈ in characteristic 2.",
+  "roots": [
+   "40.3",
+   "40.8"
+  ],
+  "theorems": 409,
+  "new": 76,
+  "cumulative": 411,
+  "share": 0.8779
+ },
+ {
+  "id": "M8",
+  "title": "E₈ in characteristic 3",
+  "text": "The last case. Its proof needs almost the whole paper.",
+  "roots": [
+   "45.13"
+  ],
+  "theorems": 477,
+  "new": 69,
+  "cumulative": 480,
+  "share": 0.9968
+ }
+]

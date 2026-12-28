@@ -1,0 +1,190 @@
+[
+ {
+  "id": "18.1",
+  "page": 724,
+  "title": "Wild triality realization in characteristic three for Spin8 at all prescribed places",
+  "summary": "A returning eigensheaf on the generic fibre of a characteristic-zero nodal degeneration extends and specializes with the same Whittaker coefficient cube. Consequently, for quasi-split Spin₈ with wildly ramified triality over a function field of characteristic three, every parameter with finite centralizer is realized cuspidally with level only on the boundary.",
+  "area": "automorphic-forms",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "ramification"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "bun-g",
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "galois-parameters",
+   "dual-group-l-group",
+   "excursion-operators",
+   "automorphic-forms",
+   "ramification-theory",
+   "bruhat-tits"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "6.5",
+   "11.5",
+   "11.13",
+   "12.4",
+   "12.5",
+   "14.9",
+   "15.8",
+   "17.1",
+   "17.4"
+  ],
+  "sources": [
+   42,
+   112,
+   113,
+   119,
+   195
+  ],
+  "words": [
+   1122,
+   5784
+  ],
+  "lean": []
+ },
+ {
+  "id": "18.2",
+  "page": 731,
+  "title": "A nodal triple-cover degeneration keeping the full arithmetic monodromy",
+  "summary": "For a curve of genus ≥ 2 over F_q with a reduced divisor and a quotient Q of π₁, there is a projective flat degree-three family of curves over W[[t]] whose special fibre glues three copies of a lift. It carries compatible Q-torsors with full geometric monodromy, and the first copy meets the rest in a reduced divisor.",
+  "area": "function-fields",
+  "also": [
+   "ramification",
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "valuation-rings",
+   "local-systems",
+   "galois-parameters",
+   "commutative-algebra"
+  ],
+  "other": [
+   "étale fundamental group and torsors on nodal curve families",
+   "pushouts of curves and formal smoothing of nodes"
+  ],
+  "distance": "soon",
+  "milestone": "M4",
+  "cites": [
+   "9.10"
+  ],
+  "sources": [
+   26,
+   37,
+   75
+  ],
+  "words": [
+   549,
+   1528
+  ],
+  "lean": []
+ },
+ {
+  "id": "18.3",
+  "page": 733,
+  "title": "Removing reduced split auxiliary level for quasi-split simply connected groups",
+  "summary": "For a parameter σ with reductive closure and finite centralizer, the cuspidal excursion space with extra exponent-one level at well-chosen split points equals the lower level space tensored with functions on finite flag sets B(κ_v)∖H(κ_v). So auxiliary level can be removed, including for D₄ at p = 2 and E₆ at p = 3.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations",
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "quasi-split-forms",
+   "bruhat-tits",
+   "automorphic-forms",
+   "excursion-operators",
+   "galois-parameters",
+   "dual-group-l-group",
+   "satake-parameters",
+   "smooth-representations",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4"
+  ],
+  "sources": [
+   75,
+   101,
+   103,
+   125,
+   130,
+   137,
+   149
+  ],
+  "words": [
+   580,
+   2973
+  ],
+  "lean": []
+ },
+ {
+  "id": "18.4",
+  "page": 737,
+  "title": "Removing the auxiliary place for unramified twisted D4 and E6 from one eigenobject",
+  "summary": "For an everywhere unramified parameter with finite centralizer for twisted Spin₈ or E₆ (p ≠ 2) on a curve of genus ≥ 2, a single eigensheaf with transverse line and compatible return on one characteristic-zero curve gives a cuspidal excursion eigenvector with all hyperspecial invariants. The existence of the return is not asserted.",
+  "area": "automorphic-forms",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "galois-parameters",
+   "dual-group-l-group",
+   "bun-g",
+   "perverse-sheaves",
+   "hecke-eigensheaves",
+   "singular-support",
+   "nearby-cycles",
+   "geometric-satake",
+   "excursion-operators",
+   "automorphic-forms",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "4.7",
+   "6.5",
+   "8.4",
+   "11.9",
+   "11.10",
+   "11.11",
+   "14.9",
+   "17.1",
+   "17.2",
+   "17.3",
+   "17.4",
+   "17.5",
+   "18.2",
+   "18.3"
+  ],
+  "sources": [],
+  "words": [
+   890,
+   8386
+  ],
+  "lean": []
+ }
+]

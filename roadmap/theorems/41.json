@@ -1,0 +1,565 @@
+[
+ {
+  "id": "41.1",
+  "page": 2278,
+  "title": "Compact-to-ordinary image on low positions for two overlapping matchings, E₈ characteristic three",
+  "summary": "For split E₈ with independently moving spherical blocks at sites subject to two matchings of pairs, one imposed identically and one only on a subvariety, restriction to low node-6 degrees is split injective and compact extension split surjective, with losses bounded by the matching sizes. The image is then the full proper tensor.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "dual-group-l-group",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "37.10",
+   "37.11",
+   "37.13",
+   "38.2",
+   "38.4",
+   "38.10",
+   "38.12",
+   "38.14"
+  ],
+  "sources": [],
+  "words": [
+   984,
+   3540
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.2",
+  "page": 2283,
+  "title": "A loss of one per forest edge at original sites in E₈ characteristic three",
+  "summary": "Generalising the matching case to two directed edge sets on the original legs, one a forest imposed identically and one transverse, with tensor-slot conditions on the highest weights, compact-to-ordinary detection on degrees at most N−s holds for s up to the number of edges. This covers large multiples of ϖ₆.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "dual-group-l-group",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "37.11",
+   "38.4",
+   "38.12",
+   "38.14",
+   "39.3",
+   "41.1"
+  ],
+  "sources": [],
+  "words": [
+   1022,
+   1545
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.3",
+  "page": 2286,
+  "title": "Exponential rank lower bounds from one fixed source at a closed E₈ collision",
+  "summary": "For E₈ in characteristic three with r pairs of blocks V, V* and one more V, projecting to each distribution of degrees among the pair summands of End V gives compact-to-ordinary rank at least the tensor dimension up to a polynomial factor in r. Exact exponential rates follow, plus a binomial bound for the adjoint.",
+  "area": "sheaf-theory",
+  "also": [
+   "weights",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "geometric-satake",
+   "dual-group-l-group",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "31.2",
+   "37.10",
+   "38.12",
+   "39.3",
+   "41.2"
+  ],
+  "sources": [],
+  "words": [
+   1002,
+   3735
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.4",
+  "page": 2291,
+  "title": "Transfer identity and near-full rank across node-6 degrees at one E₈ marking",
+  "summary": "For E₈ in characteristic three with f copies of the 3875-dimensional representation at fixed sites and v<f copies of its dual, coevaluation Gysin maps give an exact transfer identity and kernel equations. When f−v is proportional to f+v, all but an exponentially small share of the dimension lies in a bounded window of degrees.",
+  "area": "sheaf-theory",
+  "also": [
+   "finite-groups",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "geometric-satake",
+   "dual-group-l-group",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "37.10",
+   "38.12",
+   "39.3",
+   "39.4",
+   "41.2",
+   "41.3"
+  ],
+  "sources": [],
+  "words": [
+   1314,
+   2157
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.5",
+  "page": 2295,
+  "title": "Pushing forward a moving linear equation gives the defect with constrained classes",
+  "summary": "For a vector bundle H surjecting onto a trivial bundle of rank N over a scheme on a valuation base, pushing the nearby-cycle defect of a moving linear equation along restriction to rank-e subspaces gives the defect with classes constrained to them. For lines and hyperplanes this yields inverse projective transforms.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "fourier-transform",
+   "valuation-rings"
+  ],
+  "other": [
+   "Grassmannian projections and incidence correspondences"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "22.1"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   744,
+   2098
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.6",
+  "page": 2298,
+  "title": "Blowup model for the finite positive Hecke pole in E₆, characteristic two",
+  "summary": "For split simply connected E₆ at a nonsquare parameter, both original cuts on the finite positive pole of the resolved highest-coroot step are expressed as defects of explicit equations involving twenty paired variables. A blowup completion identifies the pushforward to one coordinate as the old defect plus a quadratic ramification term.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "root-data",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.7",
+   "10.2",
+   "19.2",
+   "20.6",
+   "20.8",
+   "20.10",
+   "21.9",
+   "21.13",
+   "33.14"
+  ],
+  "sources": [
+   102,
+   113,
+   165
+  ],
+  "words": [
+   1313,
+   6208
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.7",
+  "page": 2306,
+  "title": "Reduced positive pole as the standard S₃ part of an ordered cubic cover, E₆",
+  "summary": "In the E₆ characteristic-two model, the reduced finite-pole complexes are isomorphic to the two-dimensional S₃ isotypic part of the defect on a degree-six cover ordering three roots of a cubic. They are compared, in stalks, supports and vanishing cycles, with simpler tests of dimension two less.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "relative-perversity",
+   "singular-support",
+   "bun-g",
+   "hecke-stacks"
+  ],
+  "other": [
+   "S₃ cover of ordered roots of a depressed cubic"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.9",
+   "21.9",
+   "33.14",
+   "34.1",
+   "41.6"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1072,
+   3293
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.8",
+  "page": 2310,
+  "title": "Comparing tame character twists through vertical nearby cycles, preserved under restrictions",
+  "summary": "In positive characteristic, over an algebraically closed base, classes that differ by pushforwards of tame rank-one twists minus untwisted versions, possibly after valuation-ring nearby cycles, have equal Euler characteristics after any pullback. After further operations they have equal Swan conductors, wild ramification and characteristic cycles. It applies to the E₆ cubic-cover model.",
+  "area": "ramification",
+  "also": [
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "ramification-theory",
+   "valuation-rings",
+   "local-systems",
+   "singular-support"
+  ],
+  "other": [
+   "characteristic cycles of ℓ-adic complexes",
+   "Swan conductors"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "41.7"
+  ],
+  "sources": [
+   49,
+   113,
+   123,
+   124,
+   170,
+   190
+  ],
+  "words": [
+   595,
+   3789
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.9",
+  "page": 2315,
+  "title": "Forced wild singularities of the E₆ cut tests in characteristic two",
+  "summary": "If the residual perverse sheaf of an E₆ eigencoefficient is nonzero, then a pencil of Fourier transforms of the two cut tests has, at each of h points on a determinant hypersurface, inertia of rank and Swan conductor at least 2^{h−2} times the old generic rank, with h = 8(g−1)+1.",
+  "area": "sheaf-theory",
+  "also": [
+   "ramification",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "perverse-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "fourier-transform",
+   "ramification-theory",
+   "bun-g",
+   "hecke-eigensheaves",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.9",
+   "21.9",
+   "27.1",
+   "33.14",
+   "34.1",
+   "41.8"
+  ],
+  "sources": [
+   113,
+   169
+  ],
+  "words": [
+   1076,
+   4174
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.10",
+  "page": 2321,
+  "title": "Separating the punctured family in the E₆ pencil and moving the input direction",
+  "summary": "In the E₆ pencil test, the contribution of each primitive cubic inertia eigenvalue has dimension and Swan conductor exactly 2^{h−2} times the residual rank, and the eigenvalue-one part plus the smaller test at least that. Both line complexes can be computed by letting the extension direction move before nearby cycles.",
+  "area": "sheaf-theory",
+  "also": [
+   "ramification",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "perverse-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "fourier-transform",
+   "ramification-theory",
+   "bun-g",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "21.9",
+   "27.1",
+   "41.8",
+   "41.9"
+  ],
+  "sources": [],
+  "words": [
+   931,
+   3902
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.11",
+  "page": 2326,
+  "title": "Fourier integral equals vanishing cycles under scalar isomorphisms, applied to E₆",
+  "summary": "If a complex on X×A¹ is isomorphic to each of its rescalings in the line coordinate, then compact pushforward after tensoring with the Artin–Schreier sheaf is isomorphic, noncanonically, to its shifted vanishing cycles along that coordinate. Hence the E₆ direction computation needs only iterated vanishing cycles, with the same lower bounds.",
+  "area": "sheaf-theory",
+  "also": [
+   "ramification"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "fourier-transform",
+   "ramification-theory",
+   "bun-g",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "21.9",
+   "34.1",
+   "41.8",
+   "41.9",
+   "41.10"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   769,
+   3379
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.12",
+  "page": 2330,
+  "title": "Vertical nearby cycles in normal coordinates give the universal hyperplane defect",
+  "summary": "For a locally acyclic complex A and a map v to affine space over a valuation ring, the Fourier transform of the vertical nearby cycles on the degeneration to v=rw is the defect on the universal hyperplane, up to shift and twist. Scalar-invariant complexes have Fourier transform commuting with vanishing cycles. This applies to the E₆ cuts.",
+  "area": "sheaf-theory",
+  "also": [
+   "ramification",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "perverse-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "fourier-transform",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.9",
+   "21.9",
+   "34.1",
+   "41.5",
+   "41.8",
+   "41.9",
+   "41.10",
+   "41.11"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1005,
+   3163
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.13",
+  "page": 2334,
+  "title": "A perverse quotient constant in all dual directions on the E₈ graph of ratios",
+  "summary": "For E₈ in characteristic three with nonzero old defect, the nearby cycles on the moving graph α(v)=−f₀ζ have a perverse quotient pulled back from the base along every dual direction. Over degree-rw Picard points its multiplicity grows at least like Rᵐr^{−125w}, giving a lower bound on iterated vanishing cycles.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "fourier-transform",
+   "hecke-eigensheaves",
+   "singular-support",
+   "curves-divisors",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.9",
+   "33.2",
+   "33.12",
+   "34.3",
+   "34.7",
+   "34.8",
+   "37.3",
+   "37.4",
+   "41.12"
+  ],
+  "sources": [],
+  "words": [
+   1042,
+   1502
+  ],
+  "lean": []
+ },
+ {
+  "id": "41.14",
+  "page": 2337,
+  "title": "Exponentially many hyperplane constituents at a generic Picard class for E₈",
+  "summary": "Over a geometric generic line class of degree m, each list of distinct multiplicities n_j prime to 3 summing to m gives g!∏n_j² distinct hyperplanes, each occurring in the top perverse cohomology with multiplicity at least b∏l_{n_j}. A single generic affine line then has many points with large total vanishing cycles.",
+  "area": "sheaf-theory",
+  "also": [
+   "function-fields",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "curves-divisors",
+   "dual-group-l-group",
+   "singular-support"
+  ],
+  "other": [
+   "Lie superalgebra presented by quadratic relations"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "34.8",
+   "37.3",
+   "37.4",
+   "41.13"
+  ],
+  "sources": [],
+  "words": [
+   845,
+   1582
+  ],
+  "lean": []
+ }
+]

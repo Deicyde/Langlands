@@ -1,0 +1,20 @@
+# Changes of these files need the approval of a maintainer. scripts/review_gate.py reads this file too, and
+# everybody named here counts as a maintainer. Only patterns of the form /file and /dir/.
+
+# The statement of the main theorem and the definitions it rests on
+/Functoriality/Main.lean @Deicyde
+/Functoriality/Statement.lean @Deicyde
+/scripts/interfaces.txt @Deicyde
+/scripts/interfaces.lock @Deicyde
+/scripts/statement-changes.txt @Deicyde
+
+# Versions, checks, automation, and the rules
+/lakefile.toml @Deicyde
+/lake-manifest.json @Deicyde
+/lean-toolchain @Deicyde
+/scripts/ @Deicyde
+/.github/ @Deicyde
+/AGENTS.md @Deicyde
+/REVIEWING.md @Deicyde
+/LICENSE @Deicyde
+/NOTICE @Deicyde

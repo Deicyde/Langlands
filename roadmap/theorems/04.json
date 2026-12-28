@@ -1,0 +1,522 @@
+[
+ {
+  "id": "4.1",
+  "page": 20,
+  "title": "Cuspidal representations yield pure Galois parameters in a Levi of the target group",
+  "summary": "For a cuspidal representation of G over a function field and an L-homomorphism to a quasi-split H, Lafforgue's parameter composed with it, after an everywhere unramified degree twist, matches the transferred Frobenius classes. It factors through a Levi of H as a central twist times an irreducible weight-zero parameter with finite centralizer modulo the Levi centre.",
+  "area": "parameters",
+  "also": [
+   "shtukas",
+   "weights",
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "excursion-operators",
+   "galois-parameters",
+   "weil-group",
+   "dual-group-l-group",
+   "satake-parameters",
+   "weights-purity",
+   "reductive-group-schemes"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "3.1",
+   "3.4"
+  ],
+  "sources": [],
+  "words": [
+   727,
+   2729
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.2",
+  "page": 24,
+  "title": "Cuspidal excursion decompositions agree under restriction of scalars",
+  "summary": "For H quasi-split semisimple over a finite separable extension L of a function field F and G its Weil restriction, the cuspidal function spaces over all locally trivial inner forms coincide. Their decompositions by Lafforgue's excursion operators correspond under Shapiro's lemma, compatibly with any compact level invariance.",
+  "area": "shtukas",
+  "also": [
+   "parameters",
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   130,
+   136,
+   188
+  ],
+  "words": [
+   398,
+   2828
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.3",
+  "page": 27,
+  "title": "Descending cusp forms from simple factors to quasi-split groups at prescribed level",
+  "summary": "For quasi-split M over a function field and a parameter with finite image on the cocentre, the excursion space of M, taken in invariants under a finite character group, restricts isomorphically onto that of the simply connected derived cover, preserving integral level. Hence nonzero spherical vectors on each absolutely simple factor give one ordinary cusp form on M with the prescribed Frobenius classes.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "automorphic-forms",
+   "excursion-operators",
+   "dual-group-l-group",
+   "galois-parameters",
+   "satake-parameters",
+   "weil-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "3.4",
+   "4.2"
+  ],
+  "sources": [
+   67,
+   74,
+   109,
+   118,
+   130,
+   180
+  ],
+  "words": [
+   1193,
+   6932
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.4",
+  "page": 35,
+  "title": "Hecke eigencharacters in automorphic forms give irreducible automorphic quotients",
+  "summary": "For a reductive group over any global field and a character χ of the spherical Hecke algebra away from finitely many places, several conditions on an automorphic form are equivalent, among them an annihilator condition, a common χ-eigenvector in its Hecke span, and an irreducible automorphic quotient with character χ. A finite-dimensional compactness statement handles infinitely many places.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations",
+   "foundations"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "automorphic-forms",
+   "hecke-algebras",
+   "smooth-representations",
+   "reductive-group-schemes",
+   "commutative-algebra"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   64,
+   106
+  ],
+  "words": [
+   540,
+   1722
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.5",
+  "page": 38,
+  "title": "Lifting Galois representations of local function fields with finite wild image",
+  "summary": "Given finitely many continuous surjections from absolute Galois groups of Laurent series fields k((z)) onto profinite groups with finite wild inertia image, one finite totally ramified extension R of the Witt vectors works for all. Each lifts to the fundamental group of the complement of a finite flat divisor in Spec R_k[[z]], restricting correctly on the vertical field.",
+  "area": "ramification",
+  "also": [
+   "foundations"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "ramification-theory",
+   "valuation-rings",
+   "commutative-algebra"
+  ],
+  "other": [
+   "Witt vectors",
+   "fundamental group of the complement of a divisor"
+  ],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   119
+  ],
+  "words": [
+   218,
+   3811
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.6",
+  "page": 42,
+  "title": "Elliptic parameters occur for split simply connected groups, p prime to |W|",
+  "summary": "Take a split, simply connected, semisimple H over a function field whose characteristic p is prime to the Weyl group order. A reductive-closure parameter with finite centralizer, unramified outside a nonempty finite set, occurs as the excursion eigenvalues of a nonzero cusp form of some level there, hence spherically at all other places.",
+  "area": "shtukas",
+  "also": [
+   "parameters",
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "level-structures",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   21,
+   118,
+   119
+  ],
+  "words": [
+   232,
+   3882
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.7",
+  "page": 46,
+  "title": "Vanishing of nearby cycles from a single isolated point of a correspondence",
+  "summary": "Over a rank-one valuation ring that is absolutely integrally closed, for a smooth correspondence with compatible universally locally acyclic complexes, suppose a point is isolated in the relevant critical fibre and the vanishing cone of the pushed-forward sheaf vanishes nearby. Then the vanishing cone of the source sheaf on the zero locus of the function vanishes at the image point.",
+  "area": "sheaf-theory",
+  "also": [
+   "foundations"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "valuation-rings",
+   "relative-perversity"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   119,
+   167
+  ],
+  "words": [
+   255,
+   2065
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.8",
+  "page": 48,
+  "title": "Equivalent forms of p not dividing the Weyl group order for reductive Lie algebras",
+  "summary": "Three conditions on a connected reductive group in characteristic p (algebraically closed base field) are equivalent: p does not divide the Weyl group order; the Lie algebra has an invariant form nondegenerate on the centre of every Levi Lie algebra; and the four characteristic hypotheses of a restricted geometric Langlands equivalence hold.",
+  "area": "reductive-groups",
+  "also": [
+   "exceptional-algebra"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "reductive-group-schemes",
+   "root-data",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "now",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   13,
+   118,
+   119,
+   158
+  ],
+  "words": [
+   204,
+   1655
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.9",
+  "page": 50,
+  "title": "Occurrence of elliptic parameters for E6, E7, E8 in characteristics 5 and 7",
+  "summary": "For split simply connected E6 with p=5, E7 with p=5 or 7, and E8 with p=7, an elliptic parameter with abelian wild inertia images, or satisfying a local lifting hypothesis, occurs as excursion eigenvalues of a nonzero cusp form of some level. It gives a cuspidal representation spherical with matching Satake classes at all other places.",
+  "area": "shtukas",
+  "also": [
+   "parameters",
+   "exceptional-algebra",
+   "ramification"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "galois-parameters",
+   "ramification-theory",
+   "automorphic-forms",
+   "excursion-operators",
+   "level-structures",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "4.6",
+   "4.7",
+   "4.8"
+  ],
+  "sources": [
+   21,
+   98,
+   118,
+   119,
+   152,
+   166
+  ],
+  "words": [
+   427,
+   8167
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.10",
+  "page": 59,
+  "title": "Assembling cusp forms on a split reductive group from its simple factors",
+  "summary": "For split connected reductive M over a function field and a parameter unramified on a cofinite set, assume each simply connected simple factor carries a nonzero cusp form with the projected excursion parameter, hyperspecial there. Then M has one with the given parameter, hyperspecial at those places, with central character from class field theory, in every characteristic.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   118,
+   130,
+   180
+  ],
+  "words": [
+   405,
+   1918
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.11",
+  "page": 61,
+  "title": "Occurrence of elliptic parameters for split groups of classical type, any characteristic",
+  "summary": "Let H be split connected reductive over a function field with derived simple factors of types A to D. A continuous dual-group parameter with reductive closure and finite centralizer modulo the centre occurs as the excursion eigenvalues of a smooth cusp form, hyperspecial at every place where the parameter is unramified.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "4.10"
+  ],
+  "sources": [
+   21,
+   69,
+   118,
+   120,
+   129,
+   130,
+   162
+  ],
+  "words": [
+   256,
+   5135
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.12",
+  "page": 67,
+  "title": "Restricting cusp forms along a split central isogeny with exact level control",
+  "summary": "For a central isogeny D → H of split semisimple groups over a function field, restriction identifies the invariant part of an H-excursion space with the D-excursion space of the projected parameter, and the needed level at each place is determined by a class field theory character. If the D-parameter is everywhere unramified, irreducible and the characteristic is good, the resulting space is one-dimensional.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "reductive-groups",
+   "parameters"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "level-structures",
+   "satake-parameters",
+   "weil-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "4.4",
+   "4.10"
+  ],
+  "sources": [
+   13,
+   15,
+   98,
+   118,
+   130,
+   134,
+   158
+  ],
+  "words": [
+   743,
+   2779
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.13",
+  "page": 70,
+  "title": "Residue forms realizing twisted spherical data induced from a Levi, any reductive group",
+  "summary": "Given an automorphic spherical eigenform φ on a proper Levi of a reductive group over a function field and any unramified character λ₀, the first nonzero Laurent coefficient of an Eisenstein series gives a nonzero noncuspidal form with Satake data of φ twisted by λ₀, the same level and the twisted central characters.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "automorphic-forms",
+   "eisenstein-series",
+   "satake-parameters",
+   "hecke-algebras"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [
+   "4.4"
+  ],
+  "sources": [
+   64,
+   109
+  ],
+  "words": [
+   441,
+   1646
+  ],
+  "lean": []
+ },
+ {
+  "id": "4.14",
+  "page": 73,
+  "title": "Realizing a Weil parameter on split H under a Levi characteristic bound",
+  "summary": "For a split group H over a function field and a reductive-closure Weil parameter, take a minimal Levi M containing it. If p does not divide the Weyl order of M, or suitable simple factors carry cusp forms, an automorphic representation of H has the parameter's Satake classes everywhere; under a weaker bound, outside a finite set.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "curves-divisors",
+   "reductive-group-schemes",
+   "weil-group",
+   "galois-parameters",
+   "satake-parameters",
+   "automorphic-forms",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "3.4",
+   "4.4",
+   "4.6",
+   "4.8",
+   "4.10",
+   "4.12",
+   "4.13"
+  ],
+  "sources": [
+   98,
+   118,
+   158
+  ],
+  "words": [
+   592,
+   1703
+  ],
+  "lean": []
+ }
+]

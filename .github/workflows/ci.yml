@@ -1,0 +1,181 @@
+name: CI
+
+# `quick` checks everything that needs no Lean build. `build` compiles the project and runs
+# scripts/check.sh. On a pull request, `proof-only` succeeds if the change only adds proofs, and
+# then no review is needed (scripts/classify_pr.py). On main, `publish` stores the open goals and
+# the hashes of all statements in the release `check-main`, and syncs the task issues.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# A new push to a pull request replaces its running CI. On main, a waiting run is replaced by a
+# newer one, and the running one goes on.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  quick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: No axioms, kernel bypasses or compile-time code
+        run: scripts/check-sources.sh
+      - name: The roadmap is consistent
+        run: python3 scripts/roadmap.py check
+      - name: Tests of the scripts
+        run: python3 scripts/test_scripts.py
+
+  build:
+    needs: quick
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LAKE_ARTIFACT_CACHE: "true"
+      MATHLIB_NO_CACHE_ON_UPDATE: "1"
+    outputs:
+      proof_only: ${{ steps.classify.outputs.proof_only }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2 # the merge commit and its parents, for scripts/classify_pr.py
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - name: Install elan
+        run: |
+          curl -sSfL --retry 5 --retry-all-errors https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Test the Lean checker
+        run: scripts/test-check.sh
+
+      - name: Fetch Mathlib
+        timeout-minutes: 30
+        run: lake exe cache get 2>&1 | tr '\r' '\n' | tail -3
+
+      - name: Fetch the list of TauCeti's compiled files
+        timeout-minutes: 15
+        run: lake cache get --package=TauCeti --mappings-only
+
+      - name: Restore the project's compiled files
+        uses: actions/cache/restore@v6
+        with:
+          path: .lake/build
+          key: project-${{ github.sha }}
+          restore-keys: project-
+
+      - name: Build
+        run: |
+          set -o pipefail
+          lake build 2>&1 | grep -vE '^(✔|ℹ) |^trace: '
+          df -h /
+
+      # The state of the commit of main that this pull request is merged with, or the newest one.
+      - name: Fetch the state of main
+        run: |
+          mkdir -p /tmp/main
+          base="$(git rev-parse HEAD^1 2>/dev/null || true)"
+          for name in "check-$base.tar.gz" check.tar.gz; do
+            if gh release download check-main --pattern "$name" --output - 2>/dev/null | tar -xzf - -C /tmp/main; then
+              echo "state of main: $name, commit $(cat /tmp/main/main.sha)"; break
+            fi
+          done
+
+      - name: Checks
+        run: scripts/check.sh ${{ github.event_name == 'pull_request' && '/tmp/main/tasks.lock' || '' }}
+
+      - name: Does this pull request need a review?
+        id: classify
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/classify_pr.py /tmp/main .lake/check | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: check
+          path: .lake/check
+          include-hidden-files: true
+          retention-days: 14
+
+      - name: Save the project's compiled files
+        if: github.ref == 'refs/heads/main'
+        uses: actions/cache/save@v6
+        with:
+          path: .lake/build
+          key: project-${{ github.sha }}
+
+  # scripts/review_gate.py looks for the success of this job.
+  proof-only:
+    needs: build
+    if: github.event_name == 'pull_request' && needs.build.outputs.proof_only == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "No existing statement or definition changed, and no open goal was added."
+
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: check
+          path: .lake/check
+
+      - name: Publish the state of this commit
+        run: |
+          if ! gh release view check-main >/dev/null 2>&1; then
+            gh release create check-main --prerelease --title "State of main" \
+              --notes "Open goals and hashes of all statements on main, written by CI."
+          fi
+          echo "$GITHUB_SHA" > .lake/check/main.sha
+          tar -czf check.tar.gz -C .lake/check tasks.lock decls.lock main.sha
+          cp check.tar.gz "check-$GITHUB_SHA.tar.gz"
+          gh release upload check-main "check-$GITHUB_SHA.tar.gz" --clobber
+          gh release view check-main --json assets --jq '[.assets[] | select(.name | startswith("check-"))]
+              | sort_by(.createdAt) | reverse | .[60:][].name' \
+            | while read -r old; do gh release delete-asset check-main "$old" --yes; done
+
+      # A slow run for an older commit must not overwrite newer results.
+      - name: Is this commit newer than the published one?
+        id: newer
+        run: |
+          if gh release download check-main --pattern check.tar.gz --output - 2>/dev/null \
+              | tar -xzOf - main.sha > /tmp/published; then
+            state="$(gh api "repos/$GITHUB_REPOSITORY/compare/$(cat /tmp/published)...$GITHUB_SHA" --jq .status || echo ahead)"
+          else
+            state=ahead
+          fi
+          echo "compared with the published commit: $state"
+          echo "state=$state" >> "$GITHUB_OUTPUT"
+
+      - name: Publish the open goals of main
+        if: steps.newer.outputs.state != 'behind'
+        run: |
+          gh release download check-main --pattern history.json --dir .lake/check 2>/dev/null || true
+          python3 scripts/history.py .lake/check/history.json "$GITHUB_SHA"
+          gh release upload check-main check.tar.gz .lake/check/sorries.json .lake/check/decls.json \
+            .lake/check/history.json --clobber
+
+      - name: Sync the task issues
+        if: steps.newer.outputs.state != 'behind' && vars.ISSUES == 'true'
+        run: python3 scripts/sync_issues.py .lake/check/sorries.json "$GITHUB_SHA"

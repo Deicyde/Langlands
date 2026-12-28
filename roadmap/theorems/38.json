@@ -1,0 +1,542 @@
+[
+ {
+  "id": "38.1",
+  "page": 2089,
+  "title": "Propagation of losses in E8 using only node-6 blocks",
+  "summary": "Once evaluation is nonzero on d₆ ≤ M with M below the node-6 weight degree, appending l > 2D copies of the ϖ₆ representation keeps it nonzero on d₆ ≤ M+6l−1. If the initial stalk T is nonzero, words of two 3875 blocks and many such copies realise arbitrarily large losses d.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "intersection-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "23.5",
+   "30.12",
+   "33.11",
+   "37.10",
+   "37.11",
+   "37.12",
+   "37.13",
+   "37.14"
+  ],
+  "sources": [],
+  "words": [
+   824,
+   4240
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.2",
+  "page": 2094,
+  "title": "E8 collision test: nonvanishing compact pushforward map away from codimension two",
+  "summary": "For an old word followed by one ϖ₃ block and many ϖ₆ blocks, a linear functional satisfying a nonvanishing condition with the dual-basis tensor gives a nonzero map from compactly supported direct image below the degree bound to a shifted constant sheaf, even after deleting codimension two in the site base.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "37.10",
+   "37.13",
+   "37.14",
+   "38.1"
+  ],
+  "sources": [],
+  "words": [
+   909,
+   2016
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.3",
+  "page": 2097,
+  "title": "Two blocks suffice in the E8 characteristic-three degree test",
+  "summary": "For old words with total bound ϖ₃+nϖ₆ or ϖ₅+nϖ₆ followed by a 3875 block and any number of ϖ₆ blocks, restriction of central-fibre cohomology to the open below the degree bound is injective on the whole tensor, and along a ramified ray the extraordinary comparison is surjective.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "37.10",
+   "37.11",
+   "37.13",
+   "37.14",
+   "38.2"
+  ],
+  "sources": [],
+  "words": [
+   786,
+   2437
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.4",
+  "page": 2101,
+  "title": "Linear loss at the closed E8 collision after arbitrary earlier positions",
+  "summary": "Appending two blocks, of weight τ with 3 not dividing (ϖ₆,τ) and of weight ϖ₃ or ϖ₅ plus bϖ₆, gives at total collision a kernel inclusion for restriction to d₆ below bound, losing one degree per pair. Hence restriction is injective on all cohomology for explicit repeated pairs.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "33.11",
+   "37.10",
+   "37.11",
+   "37.13",
+   "37.14",
+   "38.1",
+   "38.2",
+   "38.3"
+  ],
+  "sources": [],
+  "words": [
+   631,
+   5081
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.5",
+  "page": 2107,
+  "title": "Even minuscule collisions and detection on a line for E7 in characteristic two",
+  "summary": "For minuscule modifications of the 56-dimensional label and a D4-type field, the collided coefficient at the top position is supported on an explicit root-subgroup family, where nontrivial isotypic evaluation can be pushed off a dense open. For two legs, one projective line of positions detects the whole adjoint summand of Sym²V.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "19.2",
+   "21.10",
+   "27.10",
+   "30.2",
+   "31.3",
+   "35.4"
+  ],
+  "sources": [
+   102,
+   113,
+   164
+  ],
+  "words": [
+   801,
+   5932
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.6",
+  "page": 2114,
+  "title": "Degree obstruction for two moving blocks at the nonsquare E7 field",
+  "summary": "In mixed characteristic (0,2) for adjoint or enlarged E7, take two blocks with labels aϖ₆+3221210 and bϖ₆+3221210. Evaluation of the Cartan summand remains injective on an open where some node 3, 5 or 6 degree drops below maximum, reducing residual occurrence to a vanishing test there.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "19.2",
+   "21.7",
+   "23.4",
+   "32.14",
+   "35.4",
+   "35.5",
+   "37.11",
+   "38.5"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   737,
+   4013
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.7",
+  "page": 2119,
+  "title": "Adjoint auxiliary operator on moving final positions for E7 in characteristic two",
+  "summary": "With the same E7 field, an added adjoint block has a direct summand on the pure section giving its full pushforward. For any old word there is an endomorphism inducing 36 times the sum of dual-basis tensors, which vanishes at points whose unipotent representatives preserve the field, killing nontrivial isotypes there.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "19.2",
+   "35.4",
+   "37.11",
+   "38.5",
+   "38.6"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   735,
+   3298
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.8",
+  "page": 2123,
+  "title": "Injectivity for moving 3875 blocks in E8 with linearly lowered bound",
+  "summary": "For the E8 characteristic-three family with all sites moving, restriction of the full tensor cohomology for m copies of the 3875 representation to d₆ ≤ 3m+1 is injective. Variants treat highest-vector lines with extra ϖ₆ blocks, and a kernel inclusion governs appending one block of weight ϖ₃ or ϖ₆.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "30.2",
+   "33.7",
+   "37.10",
+   "37.11",
+   "37.12",
+   "37.13",
+   "37.14",
+   "38.1",
+   "38.2",
+   "38.3",
+   "38.7"
+  ],
+  "sources": [],
+  "words": [
+   708,
+   3399
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.9",
+  "page": 2128,
+  "title": "Stability of compactly supported images for every degree loss in E8",
+  "summary": "Images of compactly supported cohomology below a node-6 bound are stable under appending a block, after applying a shifted dual-basis operator. For k₀+s copies of the 3875 with 3 not dividing k₀, the image at bound 4m−s is everything, detectable on configurations with no more than s coincidences among sites.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "37.10",
+   "38.2",
+   "38.3",
+   "38.8"
+  ],
+  "sources": [],
+  "words": [
+   826,
+   1795
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.10",
+  "page": 2131,
+  "title": "Compact surjection on closed low positions in the E8 collision test",
+  "summary": "For pairs of blocks of weight τ, with 3 not dividing (ϖ₆,τ), and ϖ₃ or ϖ₅ plus bϖ₆, compactly supported cohomology of the extraordinary restriction on low positions surjects onto the whole tensor, for plane or transverse curve site tests. Dually, restriction to the closed complement is zero.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "37.10",
+   "37.11",
+   "38.4",
+   "38.9"
+  ],
+  "sources": [],
+  "words": [
+   942,
+   2971
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.11",
+  "page": 2135,
+  "title": "Total collision of E8 3875 blocks: forced positions and injectivity",
+  "summary": "First, for integral lattices under a disc field in E8 characteristic three, certain dominant Cartan positions are forced to be 2ϖ₃ or an explicit weight depending on height mod 3. Second, for appended block lists, injectivity and compact surjectivity hold at total collision, for instance n copies of 3875 with bound 4n−⌊n/5⌋.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "root-data",
+   "affine-grassmannian",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "11.3",
+   "30.12",
+   "37.10",
+   "37.11",
+   "37.13",
+   "38.3",
+   "38.4",
+   "38.10"
+  ],
+  "sources": [],
+  "words": [
+   901,
+   3955
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.12",
+  "page": 2140,
+  "title": "Upper bound on the section Gysin at a closed E8 collision",
+  "summary": "For a alternating-labelled pairs of blocks with transverse site curves, the Gysin map from ordinary to extraordinary central restriction, on the locus d₆ ≥ N−t₀, factors through eigenspaces of pair operators involving at most t₀ special slots. This gives rank bounds and vanishing on characters with many sign changes.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "intersection-theory",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "30.3",
+   "37.9",
+   "37.10",
+   "37.11",
+   "37.13",
+   "38.4",
+   "38.10"
+  ],
+  "sources": [],
+  "words": [
+   938,
+   3806
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.13",
+  "page": 2145,
+  "title": "Invariant top residues of minuscule E6 collisions as dual Lie words",
+  "summary": "In characteristic zero, for V the 27-dimensional E6 module, the symmetric-group invariants of the common residue kernel on n tensor slots with edge forms are dual to degree n of the Lie superalgebra on odd V* modulo the Cartan relation. Its bracket from Λ² of degree two to degree four is an isomorphism.",
+  "area": "exceptional-algebra",
+  "also": [
+   "foundations"
+  ],
+  "kind": "finite-check",
+  "needs": [
+   "chevalley-lie-algebras",
+   "highest-weight-modules",
+   "commutative-algebra"
+  ],
+  "other": [],
+  "distance": "now",
+  "milestone": "M7",
+  "cites": [
+   "27.9",
+   "30.3",
+   "36.14"
+  ],
+  "sources": [],
+  "words": [
+   364,
+   2116
+  ],
+  "lean": []
+ },
+ {
+  "id": "38.14",
+  "page": 2147,
+  "title": "Permutation bound and recursive comparison for the E8 site Gysin",
+  "summary": "For n copies of the representation ϖ₃ or ϖ₅ plus bϖ₆, the site Gysin map on d₆ ≥ N−t₀ vanishes on symmetric-group types lacking suitable invariants when t₀ < n/2. Pairing slots gives recursive rank inequalities and an exact identity with constants 2/15 and 13/15 relating it to fewer blocks.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "intersection-theory",
+   "hecke-eigensheaves",
+   "finite-group-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "22.2",
+   "30.3",
+   "37.10",
+   "37.13",
+   "38.12",
+   "38.13"
+  ],
+  "sources": [],
+  "words": [
+   997,
+   2874
+  ],
+  "lean": []
+ }
+]

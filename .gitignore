@@ -1,0 +1,9 @@
+/.lake/
+/_site/
+/check.tar.gz
+/check-*.tar.gz
+__pycache__/
+*.olean
+*.ilean
+*.pdf
+.DS_Store

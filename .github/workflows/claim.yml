@@ -1,0 +1,33 @@
+name: Claim
+
+# /claim and /release comments on task issues; see scripts/claim.py.
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+jobs:
+  claim:
+    if: >-
+      !github.event.issue.pull_request &&
+      (startsWith(github.event.comment.body, '/claim') ||
+       startsWith(github.event.comment.body, '/release'))
+    # One job at a time answers all comments that wait, so a newer one may replace a
+    # waiting one. On the job, not the workflow: a skipped run must not do that.
+    concurrency:
+      group: claim
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Handle /claim and /release
+        run: python3 scripts/claim.py

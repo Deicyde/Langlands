@@ -1,0 +1,643 @@
+[
+ {
+  "id": "25.1",
+  "page": 1120,
+  "title": "Paired lattice flags improve the specialization rank bound to 12ⁿ",
+  "summary": "The nearby-cycle statement for bounded SL₂ endpoints at n colliding sites in characteristic two holds with rank bound 12ⁿ in place of 22ⁿ. The underlying fibre of l successive index-one bounds over an endpoint of index d has free even cohomology of rank equal to a trinomial coefficient.",
+  "area": "affine-grassmannians",
+  "also": [
+   "sheaf-theory",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "curves-divisors",
+   "finite-group-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "24.11",
+   "24.13"
+  ],
+  "sources": [],
+  "words": [
+   341,
+   1376
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.2",
+  "page": 1122,
+  "title": "F₄ at two: nonzero defect forces interpolation of flag coordinates",
+  "summary": "For split F₄ in characteristic two and Hecke identities involving a 26-dimensional orthogonal local system, if more than 17(2g−2) nonidentity legs carry a nonzero corrected defect, their flag coordinates must be interpolated by a nonzero section of ω⁴ and sections with controlled poles. This holds for all cubic auxiliary parameters; interpolating tuples are not excluded.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "whittaker",
+   "finite-group-representations",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "24.3",
+   "24.6",
+   "24.7",
+   "24.8",
+   "24.9",
+   "24.11",
+   "24.12",
+   "24.13",
+   "24.14",
+   "25.1"
+  ],
+  "sources": [],
+  "words": [
+   735,
+   4645
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.3",
+  "page": 1128,
+  "title": "First-jet criterion and identity filtration for the projected F₄ coefficient",
+  "summary": "For split F₄ in characteristic two, the corrected defect stalk vanishes whenever no nonzero global section of the dual Lie bundle twisted by ω has vanishing value and first derivative at the nonidentity legs. In general it is filtered by reduced stalks indexed by subsets of identity legs, with degree bounds independent of their number.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "24.3",
+   "24.4",
+   "24.6",
+   "24.7",
+   "24.8",
+   "24.9",
+   "24.11",
+   "24.12",
+   "25.2"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   736,
+   5055
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.4",
+  "page": 1133,
+  "title": "F₄ at two: nonvanishing requires a global section with dominating critical locus",
+  "summary": "For split F₄ in characteristic two, adding auxiliary identity legs presents each reduced defect stalk as the cohomology of a complex on projective space supported on classes of exceptional sections, those whose critical flags dominate the curve. So a nonzero corrected defect requires a nonzero exceptional section; sufficiency is not claimed.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "24.4",
+   "24.6",
+   "24.7",
+   "24.8",
+   "24.9",
+   "24.14",
+   "25.2",
+   "25.3"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   775,
+   6069
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.5",
+  "page": 1140,
+  "title": "E8 in characteristic three: critical scheme and smoothness with moving modifications",
+  "summary": "For split E₈ over a curve on a rank-one valuation base with residue characteristic three, the relative critical scheme of m moving highest-coroot modifications gets explicit polynomial equations in flag coordinates. Smoothness at a special point is equivalent to a surjectivity of sections of ω³⁰ onto doubled leg points, and a quadratic obstruction prevents compensating added legs by varying old data.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "valuation-rings",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "level-structures"
+  ],
+  "other": [
+   "relative critical scheme of a function"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "19.3",
+   "20.4",
+   "20.5",
+   "20.10",
+   "20.14",
+   "23.5"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   1145,
+   5566
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.6",
+  "page": 1147,
+  "title": "E8 in characteristic three: contact parabolic comparison recovering the Hecke complex",
+  "summary": "For split E₈ over a curve in residue characteristic three and a universally locally acyclic family satisfying one-leg Hecke identities, a morphism compares the iterated Hecke output with a projective integral over critical flags. Cone and correction vanish with enough pure legs; otherwise they sit in degrees 4r plus bounded error with polynomially bounded Betti numbers, and the correction is filtered by strata involving a quadratic Kummer sheaf.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [
+   "nontrivial quadratic Kummer sheaf",
+   "weighted projective bundle of critical flags"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "19.3",
+   "20.2",
+   "20.6",
+   "20.10",
+   "20.12",
+   "21.3",
+   "21.13",
+   "23.5",
+   "24.3",
+   "25.5"
+  ],
+  "sources": [
+   113,
+   165,
+   171,
+   186
+  ],
+  "words": [
+   1556,
+   7802
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.7",
+  "page": 1157,
+  "title": "E8 in characteristic three: rank-twelve stabilizer and vanishing of corrected defects",
+  "summary": "In the E₈ contact setting, a smooth subgroup of rank twelve preserving the field is constructed. Outside an explicit exceptional set of flag coordinates of bounded dimension, more than 30(2g−2) moving modifications are submersive onto torsors for it, the critical scheme is smooth, and corrected defects vanish when an identity leg is present or on an auxiliary axis.",
+  "area": "geometric-langlands",
+  "also": [
+   "stacks",
+   "exceptional-algebra",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "valuation-rings",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "relative critical scheme of a function"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "19.3",
+   "20.4",
+   "20.7",
+   "20.14",
+   "21.1",
+   "22.10",
+   "24.4",
+   "24.6",
+   "25.5",
+   "25.6"
+  ],
+  "sources": [],
+  "words": [
+   1330,
+   6668
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.8",
+  "page": 1165,
+  "title": "E8 in characteristic three: moving critical flags and a determinantal singularity",
+  "summary": "For E₈ in residue characteristic three, the moving critical flags form a weighted projective hypersurface given by a binary cubic, smooth away from a line. Along that line the defining function is a sum of squares plus a symmetric 3×3 determinant. Adding an identity leg then multiplies the old stalk by E ⊕ E[−1](−1), shifted and twisted, on the line and gives zero elsewhere.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "weighted projective space",
+   "critical scheme of a function"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "20.4",
+   "20.7",
+   "20.14",
+   "24.6",
+   "25.6",
+   "25.7"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1041,
+   7262
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.9",
+  "page": 1174,
+  "title": "E8 characteristic three: restricting further Hecke flags after two sign integrations",
+  "summary": "In the E₈ test setting with more than 30(2g−2) generic old legs, after compact integration and sign projections the old complex is supported where central coordinates interpolate by a section of ω²⁹. Further legs contribute a filtration with local system factors, may be computed by restricting to a hyperplane in their flags, and satisfy a star extension property over the plane of flags.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [
+   "weighted projective critical flags"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "20.6",
+   "20.7",
+   "20.10",
+   "21.2",
+   "24.6",
+   "24.9",
+   "25.6",
+   "25.7",
+   "25.8"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1261,
+   7251
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.10",
+  "page": 1183,
+  "title": "E8 characteristic three: pure line positions must carry the exponential Betti growth",
+  "summary": "In the same E₈ test, the total Betti number of the n-leg projection is at most a sum over subsets D of 5 to the power n−|D| times Betti numbers built only from pure positions. If the old term is nonzero and Hecke transforms have rank 248, those pure terms grow at exponential rate at least 243.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems"
+  ],
+  "other": [
+   "compactly supported Betti numbers"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "21.2",
+   "25.7",
+   "25.8",
+   "25.9"
+  ],
+  "sources": [],
+  "words": [
+   1158,
+   10240
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.11",
+  "page": 1194,
+  "title": "E8 characteristic three: compact projection vanishes with many pure positions",
+  "summary": "For the E₈ contact comparison with flags in the negative cell, if more than 30(2g−2) positions are pure and no nonzero section tuple satisfies a double-vanishing interpolation condition at those sites, the compactly projected complex vanishes. The projective comparison integral is correspondingly reduced to strata with few nonidentities, few pure sites or explicit interpolation conditions.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [
+   "interpolation conditions on tuples of sections of powers of the canonical bundle"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "21.2",
+   "25.6",
+   "25.7",
+   "25.9",
+   "25.10"
+  ],
+  "sources": [],
+  "words": [
+   1072,
+   4688
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.12",
+  "page": 1200,
+  "title": "E8 characteristic three: uniform Betti bound for finite nonzero poles",
+  "summary": "For the E₈ setting over sites where the interpolation system has only the zero solution, and at most p₀ pure positions, the restricted m-leg defect has compactly supported Betti sum at most C₀(1+m)^C₀·65^m. Hence the corresponding terms of the projective comparison are negligible compared with 248^m.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "compactly supported Betti numbers"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "21.2",
+   "21.3",
+   "25.6",
+   "25.7",
+   "25.9",
+   "25.10",
+   "25.11"
+  ],
+  "sources": [
+   171,
+   186
+  ],
+  "words": [
+   913,
+   7222
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.13",
+  "page": 1208,
+  "title": "E8 characteristic three: enlarged mixed chart and vanishing on polar flag cells",
+  "summary": "In the E₈ test, the smooth chart is enlarged by variables for the nonpositive cohomology directions of a rank-twelve Lie bundle. The signed defect at the split vertex equals a shift of the original stalk tensored with compactly supported cohomology of Gₘ, and with flags in two polar cells it vanishes unless every flag is the base point.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "torus-equivariant chart enlargement",
+   "relative critical scheme"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "19.3",
+   "20.14",
+   "25.4",
+   "25.6",
+   "25.7",
+   "25.8",
+   "25.9",
+   "25.12"
+  ],
+  "sources": [],
+  "words": [
+   1014,
+   5036
+  ],
+  "lean": []
+ },
+ {
+  "id": "25.14",
+  "page": 1214,
+  "title": "E8 characteristic three: pure-position summand carrying the whole first Hecke output",
+  "summary": "For split E₈ in residue characteristic three with generic highest-coroot Hecke identities, the line complex over the base flag has the restriction to pure position as a direct summand carrying all of the proper pushforward, so iterated Hecke outputs appear as retracts. A commutator of a supported identity Gysin class yields a nonzero multiple of the transposed adjoint Lie bracket.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [
+   "spherical kernel on the contact flag variety"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "20.10",
+   "21.6",
+   "22.9",
+   "22.12",
+   "23.2",
+   "23.5"
+  ],
+  "sources": [
+   113,
+   164,
+   167
+  ],
+  "words": [
+   818,
+   5990
+  ],
+  "lean": []
+ }
+]

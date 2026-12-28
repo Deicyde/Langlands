@@ -1,0 +1,59 @@
+name: Maintenance
+
+# - Sets the `review` status of open pull requests (scripts/review_gate.py).
+# - Merges pull requests that are ready, and starts CI on main (scripts/merge_ready.py).
+# - Releases stale claims (scripts/stale_claims.py).
+# It runs the scripts of main. It never checks out or runs code from pull requests.
+# The schedule is switched on with the repository variable LIVE.
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  issue_comment: # a reviewer's verdict
+    types: [created, edited, deleted]
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  checks: read
+  contents: write
+  issues: write
+  pull-requests: write
+  statuses: write
+
+jobs:
+  maintenance:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'schedule' && vars.LIVE == 'true') ||
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.conclusion != 'skipped' &&
+       github.event.workflow_run.conclusion != 'cancelled') ||
+      (github.event_name == 'issue_comment' && github.event.issue.pull_request &&
+       (contains(github.event.comment.body, 'ff-review:v1') ||
+        contains(github.event.changes.body.from, 'ff-review:v1')))
+    # On the job, not the workflow: a skipped run must not displace a waiting one.
+    concurrency:
+      group: maintenance
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Update the review statuses
+        run: python3 scripts/review_gate.py
+      - name: Merge pull requests that are ready
+        if: always()
+        run: sleep 5; python3 scripts/merge_ready.py
+      - name: Release stale claims
+        if: always()
+        run: python3 scripts/stale_claims.py
+      - name: Requests left for the workflows' token
+        if: always()
+        run: gh api rate_limit --jq '.resources.core | "\(.remaining) of \(.limit), reset at \(.reset | todate)"'

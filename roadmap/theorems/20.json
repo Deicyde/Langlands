@@ -1,0 +1,607 @@
+[
+ {
+  "id": "20.1",
+  "page": 795,
+  "title": "Specialization defects with torus weights force divisibility and singular divisors",
+  "summary": "Over a henselian trait of residue characteristic p, the specialization defect of a G_m-equivariant ULA complex cut by a weighted equation has stalk Euler characteristics divisible by an integer a at suitable fixed points. Consequently its failure to be lisse on weighted parameter spaces has codimension one; this applies to the F₄, E₇, E₈ residual sheaves.",
+  "area": "sheaf-theory",
+  "also": [
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "valuation-rings",
+   "relative-perversity"
+  ],
+  "other": [
+   "weighted torus actions on affine schemes"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.9",
+   "12.2",
+   "19.3"
+  ],
+  "sources": [
+   113,
+   124
+  ],
+  "words": [
+   735,
+   1955
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.2",
+  "page": 798,
+  "title": "Projective-space formula for the residual defect when one simple coefficient vanishes",
+  "summary": "For F₄ at two and E₇, E₈ at three, setting one outside simple coefficient to zero gives two exact triangles for the residual defect. When two fixed-chart defects vanish, the residual complex is recovered as invariant cohomology of a complex on a weighted projective space, on which the hyperplane class acts as zero.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "stacks",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "root-data",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "relative-perversity",
+   "valuation-rings",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "11.3",
+   "19.3",
+   "20.1"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1083,
+   2673
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.3",
+  "page": 802,
+  "title": "A nonzero residual defect forces an extra support component at zero coefficient",
+  "summary": "Under the F₄, E₇, E₈ first-jet hypotheses, and assuming two chart defects vanish (automatic for the E₇ sign character), a nonzero residual perverse coefficient forces the total defect to have a support component of large dimension lying entirely over zero of the auxiliary parameter.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "relative-perversity",
+   "hecke-stacks",
+   "valuation-rings",
+   "perverse-sheaves",
+   "chevalley-lie-algebras",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.9",
+   "11.3",
+   "19.3",
+   "20.2"
+  ],
+  "sources": [
+   113,
+   165,
+   167
+  ],
+  "words": [
+   721,
+   3219
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.4",
+  "page": 806,
+  "title": "Boundary cone, split residues and a cycle test for the E7 sign defect",
+  "summary": "For E₇ in characteristic three and its nontrivial central character, the residual defect reduces to a quotient space with a closed boundary cone. Constant summands must appear in the boundary residue, the support has dimension above the cone, and a projective cycle-class identity bounds the required ranks.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "relative-perversity",
+   "hecke-stacks",
+   "valuation-rings",
+   "perverse-sheaves",
+   "intersection-theory",
+   "chevalley-lie-algebras"
+  ],
+  "other": [
+   "Chern class of the tautological line on a projective cone"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "11.3",
+   "19.3",
+   "20.2",
+   "20.3"
+  ],
+  "sources": [
+   165,
+   167
+  ],
+  "words": [
+   886,
+   4076
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.5",
+  "page": 811,
+  "title": "Quadratic normalization of the E7 characteristic-three degeneration and two boundary classes",
+  "summary": "Over an integral special curve with a non-cube parameter, the E₇ boundary cone is a translate space times the image of a quadratic map K/±1. The normalized graph is given by adjoining a square root of the parameter, and the restricted defect contains two split cohomology classes on the whole boundary.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "root-data",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "theta-characteristics",
+   "commutative-algebra"
+  ],
+  "other": [
+   "reduced graph closures and normalizations"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "11.3",
+   "19.3",
+   "20.3",
+   "20.4"
+  ],
+  "sources": [],
+  "words": [
+   605,
+   2258
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.6",
+  "page": 814,
+  "title": "Quasi-minuscule Hecke defect concentrates on one projective line",
+  "summary": "For a split simply connected group with the generic highest-root Hecke identity, over a curve of legs where the differential is regular generically, the cohomology of a single distinguished projective line contains the whole Hecke output on the defect plus a shifted copy of the input, at every leg.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7"
+  ],
+  "sources": [
+   113,
+   154,
+   167
+  ],
+  "words": [
+   688,
+   1934
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.7",
+  "page": 817,
+  "title": "Exceptional legs of the concentrated E7 Hecke transform in characteristic three",
+  "summary": "For a specific family of coadjoint differentials on E₇-bundles, a section Λ on a cubic cover controls the critical flags over each leg: a single point when Λ vanishes to order at most one, a conic for higher order. The corresponding extra cohomology of the Hecke defect is described by exact sequences.",
+  "area": "exceptional-algebra",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics",
+   "chevalley-lie-algebras",
+   "root-data",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles"
+  ],
+  "other": [
+   "coadjoint differentials on parabolically induced bundles"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "10.2",
+   "11.3",
+   "19.3",
+   "20.4",
+   "20.5",
+   "20.6"
+  ],
+  "sources": [],
+  "words": [
+   935,
+   5062
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.8",
+  "page": 823,
+  "title": "Explicit pole model for the E7 Hecke line with the input held fixed",
+  "summary": "Along a one-parameter family of chart points for the E₇ characteristic-three configuration, the defect on the canonical Hecke line is pulled back from an explicit two-chart hypersurface model. Its integral with the input fixed lies in a triangle with two shifted copies of the input defect.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "relative-perversity",
+   "hecke-stacks",
+   "valuation-rings",
+   "chevalley-lie-algebras",
+   "theta-characteristics"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "19.3",
+   "20.4",
+   "20.6",
+   "20.7"
+  ],
+  "sources": [
+   165,
+   167
+  ],
+  "words": [
+   737,
+   4871
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.9",
+  "page": 829,
+  "title": "All integral modifications and repeated pure endpoints for an E7 cut",
+  "summary": "At regular legs of the E₇ characteristic-three cut, the integral Hecke modifications of the differential are pure coweights times centralizer translations, and their global Higgs pairs are identified. Repeated endpoint steps cycle through three roots, each leaving a conic of critical flags, so nonzero endpoint defects persist.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "stacks",
+   "sheaf-theory"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics",
+   "chevalley-lie-algebras",
+   "root-data",
+   "affine-grassmannian",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "11.3",
+   "20.6",
+   "20.7",
+   "20.8"
+  ],
+  "sources": [],
+  "words": [
+   910,
+   2890
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.10",
+  "page": 832,
+  "title": "Identity divisor summand and perversity on the canonical Hecke line",
+  "summary": "For a split simply connected group whose principal covector orbit is open in the Borel-annihilating cone, the unprojected Hecke defect splits into a summand on the identity divisor and one on the distinguished projective line. The second is perverse with output in degrees −1 to 1.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "4.7",
+   "8.1",
+   "9.7",
+   "9.9",
+   "10.2",
+   "19.3",
+   "20.6",
+   "20.7"
+  ],
+  "sources": [
+   167
+  ],
+  "words": [
+   843,
+   3160
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.11",
+  "page": 836,
+  "title": "A test at simple and double zeros for the E7 Whittaker defect",
+  "summary": "For E₇ in characteristic three with nontrivial central character, projective integrals over the loci where the cubic section Λ vanishes to order one or two have total Betti numbers at least the gap between the Hecke output and the input defect, for example 132 times it for rank 133.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "stacks",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "relative-perversity",
+   "hecke-stacks",
+   "valuation-rings",
+   "chevalley-lie-algebras",
+   "root-data",
+   "perverse-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "19.3",
+   "20.2",
+   "20.3",
+   "20.4",
+   "20.5",
+   "20.7",
+   "20.8",
+   "20.9",
+   "20.10"
+  ],
+  "sources": [
+   165
+  ],
+  "words": [
+   942,
+   3616
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.12",
+  "page": 841,
+  "title": "Recovering the iterated Hecke output with many negative flags in the E7 test",
+  "summary": "In the E₇ characteristic-three sign test, using many legs with negative flags, a morphism from the iterated Hecke output to a projective integral has cone confined to a uniformly bounded degree window with linear Betti bounds, and is an isomorphism once enough legs carry the pure-leg structure.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "stacks",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "relative-perversity",
+   "hecke-stacks",
+   "valuation-rings",
+   "chevalley-lie-algebras",
+   "root-data",
+   "perverse-sheaves"
+  ],
+  "other": [
+   "configuration spaces of legs on a cubic cover"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.2",
+   "20.4",
+   "20.5",
+   "20.6",
+   "20.7",
+   "20.8",
+   "20.10",
+   "20.11"
+  ],
+  "sources": [
+   165
+  ],
+  "words": [
+   1177,
+   4766
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.13",
+  "page": 847,
+  "title": "A cubic SL2 in the E7 centralizer and all reduced integral modifications",
+  "summary": "For the E₇ field built from a non-cube c in characteristic three, a Weil restriction of SL₂ along the cubic cover embeds in the centralizer. Its affine Grassmannian identifies with the whole reduced locus of integral modifications, and the resulting global pairs are described by an extension space on the cubic curve.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "stacks",
+   "reductive-groups"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "affine-grassmannian",
+   "bun-g"
+  ],
+  "other": [
+   "Weil restriction along a purely inseparable cubic cover"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "11.3",
+   "20.5",
+   "20.7",
+   "20.9",
+   "20.12"
+  ],
+  "sources": [],
+  "words": [
+   966,
+   4479
+  ],
+  "lean": []
+ },
+ {
+  "id": "20.14",
+  "page": 853,
+  "title": "Smooth critical scheme for many moving highest-coroot modifications in E7",
+  "summary": "On the full E₇ Whittaker cut in mixed characteristic three, with at least 81(g−1) moving legs, the relative critical scheme near the special point is smooth: a product of moving cubic curves and free line positions, with Hessian of rank 33 per leg. Finite translations on the lines preserve the input pairs.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra",
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "valuation-rings"
+  ],
+  "other": [
+   "relative critical schemes"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "11.3",
+   "19.3",
+   "20.4",
+   "20.5",
+   "20.7",
+   "20.10",
+   "20.12",
+   "20.13"
+  ],
+  "sources": [],
+  "words": [
+   894,
+   4359
+  ],
+  "lean": []
+ }
+]

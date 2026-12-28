@@ -1,0 +1,34 @@
+"""What the scripts share: the repository, `gh`, and the pieces of issue texts that they read back."""
+import datetime as dt
+import json
+import os
+import re
+import subprocess
+
+REPO = os.environ.get("GITHUB_REPOSITORY", "Deicyde/function-field-functoriality")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# In issues for open goals: the file of the goal.
+WHERE = re.compile(r"\*\*Where:\*\* \[([^\]:]+):(\d+)\]")
+# In issues that sync_issues.py maintains: the open goal, or the file in roadmap/tasks.
+GOAL = re.compile(r"<!-- goal: (\S+) -->")
+TASK = re.compile(r"<!-- task: (\S+) -->")
+
+
+def gh(*args, stdin=None):
+    r = subprocess.run(["gh", *args], capture_output=True, text=True, input=stdin)
+    if r.returncode:
+        raise RuntimeError(f"gh {' '.join(args[:4])}: {r.stderr.strip()}")
+    return r.stdout
+
+
+def lines(path):
+    """All pages of a REST list, as a list."""
+    return [json.loads(l) for l in gh("api", "--paginate", path, "--jq", ".[]").splitlines() if l.strip()]
+
+
+def time_of(s):
+    return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+def now():
+    return dt.datetime.now(dt.timezone.utc)

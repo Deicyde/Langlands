@@ -1,0 +1,625 @@
+[
+ {
+  "id": "39.1",
+  "page": 2151,
+  "title": "Specialization at cubic flags of residual E6 in characteristic two",
+  "summary": "For E6 minuscule collisions with r cubic flags, the joint image of stalks in the field of fractions of the site variables is described inside T ⊗ W^{⊗r} with an edge algebra, W the 56-dimensional E7 module. It satisfies residue identities, and E7 constituents with isolated roots are given by an explicit character.",
+  "area": "geometric-langlands",
+  "also": [
+   "exceptional-algebra",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "geometric-satake",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "30.3",
+   "30.5",
+   "31.13",
+   "32.1",
+   "32.11",
+   "32.12",
+   "32.13"
+  ],
+  "sources": [],
+  "words": [
+   1084,
+   3583
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.2",
+  "page": 2157,
+  "title": "Symmetric cubic of residual E6 minuscule legs in characteristic two",
+  "summary": "Three collided E6 minuscule legs give a permutation-invariant complex on the weighted plane P(1,1,3) that splits into a star extension of T, a vertex term with the 3003 module, and a boundary part mapping to adjoint and 650 pieces. Stalk Betti formulas and relations between residue components are given.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "26.7",
+   "26.12",
+   "31.3",
+   "31.13",
+   "32.1",
+   "32.3",
+   "32.4",
+   "32.6",
+   "32.8",
+   "32.11",
+   "32.13",
+   "39.1"
+  ],
+  "sources": [],
+  "words": [
+   1038,
+   4474
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.3",
+  "page": 2162,
+  "title": "Reduction to boundedly many single weights near maximal node-6 degree in E8",
+  "summary": "For n copies of ϖ₃ or ϖ₅ plus bϖ₆, the site Gysin on d₆ ≥ N−d factors via finitely many one-block maps, summed, with constrained dominant weights, whose number is subexponential when d = o(n). At d = 0 one weight suffices, with an explicit scalar identity.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "intersection-theory",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "37.10",
+   "38.12",
+   "38.13",
+   "38.14",
+   "39.2"
+  ],
+  "sources": [],
+  "words": [
+   894,
+   3005
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.4",
+  "page": 2167,
+  "title": "Four 3875 copies remove the resonance at a closed E8 collision",
+  "summary": "For n copies of the 3875 representation at total collision, closed detection and compact surjectivity in E8 improve to a loss of ⌊n/4⌋ on d₆. The section Gysin near the maximal degree, also for the label ϖ₅, factors through few single-weight maps.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "intersection-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "30.12",
+   "37.10",
+   "37.11",
+   "37.13",
+   "38.4",
+   "38.10",
+   "38.11",
+   "38.12",
+   "38.14",
+   "39.3"
+  ],
+  "sources": [],
+  "words": [
+   992,
+   4588
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.5",
+  "page": 2172,
+  "title": "Split E8, characteristic three, any ramification: reduction to collision images",
+  "summary": "For a parameter σ with reductive closure and finite centralizer on a characteristic-three curve, with any wild ramification, cuspidal occurrence holds when unramified in genus ≤ 1. Otherwise a lifted E8 test is built; failure forces a nonzero stalk, and an o(3875^N) bound on certain compact-to-ordinary images would give occurrence.",
+  "area": "automorphic-forms",
+  "also": [
+   "geometric-langlands",
+   "ramification",
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "dual-group-l-group",
+   "weil-group",
+   "level-structures",
+   "hecke-eigensheaves",
+   "nearby-cycles",
+   "geometric-satake"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "4.7",
+   "8.1",
+   "8.4",
+   "9.5",
+   "9.7",
+   "9.8",
+   "9.9",
+   "9.10",
+   "11.1",
+   "11.3",
+   "16.12",
+   "18.2",
+   "18.3",
+   "19.3",
+   "33.5",
+   "35.5",
+   "37.8",
+   "39.4"
+  ],
+  "sources": [
+   21,
+   98,
+   113,
+   118,
+   119,
+   165
+  ],
+  "words": [
+   1186,
+   9308
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.6",
+  "page": 2183,
+  "title": "Split E8 at two: nonzero cut stalk on two rational parabolic loci",
+  "summary": "For split E8 in characteristic two with wild or empty level, occurrence for σ holds in low genus without ramification; otherwise a lifted family is constructed where failure forces a nonzero stalk on explicit coefficient loci with rational E7 or D7 parabolic, with a projective comparison giving 248^m total Betti growth.",
+  "area": "automorphic-forms",
+  "also": [
+   "geometric-langlands",
+   "ramification",
+   "exceptional-algebra"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "dual-group-l-group",
+   "level-structures",
+   "bun-g",
+   "hecke-eigensheaves",
+   "nearby-cycles",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "3.4",
+   "4.7",
+   "8.1",
+   "8.4",
+   "9.5",
+   "9.7",
+   "9.8",
+   "9.9",
+   "9.10",
+   "11.1",
+   "12.7",
+   "16.12",
+   "18.2",
+   "18.3",
+   "19.2",
+   "19.3",
+   "29.4",
+   "35.5",
+   "36.8",
+   "39.5"
+  ],
+  "sources": [
+   21,
+   98,
+   113,
+   118,
+   119,
+   165
+  ],
+  "words": [
+   1388,
+   6942
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.7",
+  "page": 2192,
+  "title": "E7, E8 contact groups at two as SL2 bundles with explicit conductor",
+  "summary": "The smooth rank-eight contact subgroup H, with level along a possibly thick divisor D, maps injectively to SL2 with image cut out by explicit jet conditions. On perfect test schemes its torsors are rank-two bundles with jet reductions, and the conductor is 3 div(dh) + 4D.",
+  "area": "reductive-groups",
+  "also": [
+   "stacks",
+   "ramification",
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "level-structures",
+   "bruhat-tits",
+   "algebraic-stacks"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M7",
+  "cites": [
+   "35.5",
+   "35.6",
+   "35.14",
+   "36.3",
+   "36.5",
+   "36.7"
+  ],
+  "sources": [
+   181
+  ],
+  "words": [
+   867,
+   3253
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.8",
+  "page": 2196,
+  "title": "Projected D4 contact group at two as SL2 on a split ribbon",
+  "summary": "For E7 (and E8 with h = 0) in characteristic two, the rank-eight group centralizing a field splits as a radical by SL2, and on perfect schemes its level-D sections are determinant-one matrices on a first-order ribbon with explicit jet conditions, conductor div(di)+2D. Moving critical modifications become a ribbon orbit.",
+  "area": "reductive-groups",
+  "also": [
+   "affine-grassmannians",
+   "ramification",
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "level-structures",
+   "affine-grassmannian",
+   "bruhat-tits"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "35.5",
+   "35.6",
+   "35.8",
+   "35.14",
+   "36.3",
+   "36.5",
+   "36.7",
+   "39.7"
+  ],
+  "sources": [
+   181
+  ],
+  "words": [
+   1059,
+   3417
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.9",
+  "page": 2201,
+  "title": "Projected contact bound as a ribbon lattice bound for E7, E8 at two",
+  "summary": "Locally in characteristic two with a nonsquare coefficient, the reduced integral part of the closed θ∨ Schubert bound in the E7 or E8 affine Grassmannian, minus pure points over one projective plane, corresponds by universal homeomorphisms to the whole SL2 lattice bound over dual numbers. The critical locus is a weighted hypersurface.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "reductive-groups"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "affine-grassmannian",
+   "chevalley-lie-algebras",
+   "reductive-group-schemes",
+   "root-data",
+   "bruhat-tits"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "35.6",
+   "35.8",
+   "35.14",
+   "36.5",
+   "39.8"
+  ],
+  "sources": [],
+  "words": [
+   746,
+   3586
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.10",
+  "page": 2205,
+  "title": "Which pole positions survive on an enlarged E8 chart, characteristic three",
+  "summary": "On the E8 noncube test chart with a moving highest-coroot resolution, the signed defect stalk at a nonidentity position can be nonzero only over the flag [e₋θ], or over boundary-plane flags at the single infinite position. A local normal form with symmetric determinantal cones and a free coordinate is included.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.3",
+   "25.6",
+   "25.7",
+   "25.8",
+   "25.10",
+   "25.13"
+  ],
+  "sources": [],
+  "words": [
+   974,
+   4466
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.11",
+  "page": 2211,
+  "title": "Compact cohomology localizes to one line in the enlarged E₈ cut, characteristic three",
+  "summary": "For split E₈ over a degenerating curve family with special characteristic three, after inserting pure highest-coroot positions, compact cohomology of the defect on the nonidentity part of one further resolved step restricts isomorphically to the line over the lowest root. It also identifies the spherical term and compares the enlarged stalk with the original one.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "chevalley-lie-algebras",
+   "level-structures",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.3",
+   "20.14",
+   "23.5",
+   "25.6",
+   "25.7",
+   "25.8",
+   "25.13",
+   "26.1",
+   "39.10"
+  ],
+  "sources": [],
+  "words": [
+   1058,
+   2918
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.12",
+  "page": 2215,
+  "title": "Boundary cancellation for moving Hecke legs in two E₈ parabolics, characteristic two",
+  "summary": "For E₈ with parabolics omitting node 3 or 7 and any number of disjoint legs, the compact push of the corrected nearby-cycle coefficient vanishes unless each flag grade is −2 or 1. It decomposes as a direct sum over subsets of legs; the term with all flags at the lowest root is the spherical summand.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "root-data",
+   "level-structures",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "20.6",
+   "20.10",
+   "35.6",
+   "35.14",
+   "36.4",
+   "36.6",
+   "36.7",
+   "39.9",
+   "39.11"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1273,
+   4685
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.13",
+  "page": 2221,
+  "title": "The full adjoint tensor splits off at simultaneous pure positions, E₈ characteristic two",
+  "summary": "For split E₈ in either of two maximal parabolic presentations, with m disjoint legs and an eigencoefficient, the tensor of the defect stalk with m copies of the 248-dimensional adjoint system is a direct summand supported where all positions are pure. Restriction to that section is split injective, so compact cohomology from positions with a finite pole maps to zero.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "geometric-satake",
+   "local-systems",
+   "dual-group-l-group",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "20.6",
+   "20.10",
+   "25.14",
+   "33.5",
+   "33.6",
+   "33.12",
+   "36.4",
+   "36.6",
+   "36.8",
+   "39.6",
+   "39.12"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   1158,
+   3822
+  ],
+  "lean": []
+ },
+ {
+  "id": "39.14",
+  "page": 2226,
+  "title": "Ribbon lattice chains for E₇ and E₈ in characteristic two: distances and dimensions",
+  "summary": "On an SL₂ ribbon subgroup over k((s)) with dual numbers, in characteristic two, bounded G-relative position mλ is described by lattice inclusions, the bounded lattice variety has dimension 4m, and the minimal number of one-step moves to an endpoint with trivial reduction is given exactly by pole orders, sometimes three times the spherical bound.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "foundations"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "affine-grassmannian",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "valuation-rings"
+  ],
+  "other": [
+   "contact SL₂ ribbon subgroup over dual numbers"
+  ],
+  "distance": "soon",
+  "milestone": "M7",
+  "cites": [
+   "35.3",
+   "36.5",
+   "39.8",
+   "39.9"
+  ],
+  "sources": [],
+  "words": [
+   576,
+   4193
+  ],
+  "lean": []
+ }
+]

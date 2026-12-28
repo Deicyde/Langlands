@@ -1,0 +1,415 @@
+[
+ {
+  "id": "19.1",
+  "page": 747,
+  "title": "Nontoral parameters in genus one for E6/2 and E7/3",
+  "summary": "For genus one, adjoint E₆ in characteristic two or E₇ in characteristic three, and a finite-centralizer parameter whose geometric image lies in no torus, the identity component S of the geometric centralizer is a torus with Levi 2A₂ or 3A₁. Explicit examples show arithmetic extensions that action on Lie S cannot distinguish.",
+  "area": "exceptional-algebra",
+  "also": [
+   "parameters",
+   "finite-groups"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "dual-group-l-group",
+   "root-data",
+   "weil-group"
+  ],
+  "other": [
+   "étale fundamental group of a genus one curve",
+   "Levi subgroups as torus centralizers"
+  ],
+  "distance": "soon",
+  "milestone": "M5",
+  "cites": [
+   "16.11",
+   "16.12"
+  ],
+  "sources": [
+   81
+  ],
+  "words": [
+   385,
+   2043
+  ],
+  "lean": []
+ },
+ {
+  "id": "19.2",
+  "page": 749,
+  "title": "Regular nilpotent orbit, canonical parabolics and first jets for E groups, characteristic two",
+  "summary": "For E₆, E₇, E₈ in characteristic two, the orbit of the principal covector is described by explicit coordinates, with inseparable stabilizers of orders 2, 16, 128. Canonical rational parabolic types are classified and detected by a first-derivative test, and residual global sections on a curve where it vanishes are computed.",
+  "area": "exceptional-algebra",
+  "also": [
+   "reductive-groups",
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "finite-check",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "curves-divisors",
+   "bun-g",
+   "affine-grassmannian"
+  ],
+  "other": [
+   "coadjoint differentials and their annihilated Borels"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "8.1",
+   "9.5"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   1496,
+   5821
+  ],
+  "lean": []
+ },
+ {
+  "id": "19.3",
+  "page": 756,
+  "title": "Residual compact integral after the first-jet test for F4, E7, E8",
+  "summary": "For F₄ at two and E₇, E₈ at three, over a rank one or two valuation ring, the specialization defect of the Whittaker cube of a Hecke family is identified, for each central character, with compactly supported cohomology of an explicit perverse sheaf on a finite-dimensional affine space of residual nilpotent fields.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "stacks",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics",
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "relative-perversity",
+   "whittaker",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "4.7",
+   "8.1",
+   "9.7",
+   "9.8",
+   "9.9",
+   "10.4",
+   "11.3",
+   "12.1"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1360,
+   5179
+  ],
+  "lean": []
+ },
+ {
+  "id": "19.4",
+  "page": 763,
+  "title": "Full-level cuspidal realization on ordinary genus one curves in bad characteristic",
+  "summary": "For F₄, E₆, E₈ at two and E₇, E₈ at three with constant pinned forms, on an ordinary genus one curve over F_q, every everywhere unramified parameter with finite centralizer is realized by a cuspidal excursion eigenfunction at full level, with no torality assumption on geometric monodromy.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "automorphic-forms",
+   "galois-parameters",
+   "dual-group-l-group",
+   "excursion-operators",
+   "satake-parameters"
+  ],
+  "other": [
+   "ordinarity of a genus one curve"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "3.4",
+   "4.4",
+   "4.7",
+   "8.1",
+   "8.4",
+   "9.1",
+   "9.8",
+   "9.9",
+   "9.12",
+   "9.13",
+   "11.2",
+   "11.3",
+   "19.2",
+   "19.3"
+  ],
+  "sources": [
+   13,
+   98,
+   113,
+   118,
+   119,
+   130,
+   152,
+   165,
+   183
+  ],
+  "words": [
+   375,
+   7966
+  ],
+  "lean": []
+ },
+ {
+  "id": "19.5",
+  "page": 772,
+  "title": "Genus-one eigenfamilies indexed by a coefficient torus, matching Eisenstein induction",
+  "summary": "For a finite-monodromy system on a genus one curve in characteristic zero whose centralizer has torus identity component S, exact families of nilpotent sheaves on Bun_G and Bun_M, indexed by perfect complexes on a derived stack of S-data, satisfy Hecke identities and arithmetic returns. The vacuum member is degree-zero Eisenstein induction from M.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "parameters"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "dual-group-l-group",
+   "local-systems",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "singular-support",
+   "whittaker",
+   "geometric-eisenstein",
+   "hecke-eigensheaves",
+   "infinity-categories"
+  ],
+  "other": [
+   "derived stack of restricted local systems"
+  ],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.1",
+   "12.8",
+   "19.4"
+  ],
+  "sources": [
+   13,
+   98,
+   118,
+   119
+  ],
+  "words": [
+   751,
+   4519
+  ],
+  "lean": []
+ },
+ {
+  "id": "19.6",
+  "page": 778,
+  "title": "Degree-zero parabolic induction is compatible with genus-one Whittaker specialization",
+  "summary": "For a split simply connected group on a family of genus one curves over a mixed valuation base, the Whittaker cube of the degree-zero Eisenstein induction from a Levi M equals the Levi's cube up to shift and twist. Hence specialization is invertible for retracts of such inductions whose Levi coefficients specialize invertibly.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "etale-sheaves",
+   "geometric-eisenstein",
+   "whittaker",
+   "nearby-cycles",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.8",
+   "16.10",
+   "19.4"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   587,
+   2017
+  ],
+  "lean": []
+ },
+ {
+  "id": "19.7",
+  "page": 780,
+  "title": "Minuscule Hecke tests give genus-one specialization for E6 and E7 Levis",
+  "summary": "For the Levi of type 2A₂ in E₆ at p = 2 and 3A₁ in E₇ at p = 3, a universally locally acyclic family on Bun_M satisfying stated minuscule Hecke identities has invertible specialization of its genus-one Whittaker cube, for all central characters.",
+  "area": "geometric-langlands",
+  "also": [
+   "stacks",
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "root-data",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "whittaker",
+   "nearby-cycles",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "4.7",
+   "9.8",
+   "9.9",
+   "12.6",
+   "19.4",
+   "19.6"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   492,
+   4440
+  ],
+  "lean": []
+ },
+ {
+  "id": "19.8",
+  "page": 785,
+  "title": "Everywhere spherical functoriality and Weil realization over genus one, all characteristics",
+  "summary": "For a genus one curve over F_q and any quasi-split everywhere unramified H, unramified Satake classes from an automorphic representation via an L-homomorphism, or from a Weil parameter, are realized by an automorphic representation of H. For certain exceptional constant forms with finite centralizer it can be chosen cuspidal.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "automorphic-forms",
+   "satake-parameters",
+   "dual-group-l-group",
+   "weil-group",
+   "galois-parameters",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "3.4",
+   "4.4",
+   "8.4",
+   "9.1",
+   "9.3",
+   "9.8",
+   "9.13",
+   "16.12",
+   "19.1",
+   "19.4",
+   "19.5",
+   "19.6",
+   "19.7"
+  ],
+  "sources": [],
+  "words": [
+   501,
+   4557
+  ],
+  "lean": []
+ },
+ {
+  "id": "19.9",
+  "page": 791,
+  "title": "Spherical transfer over function fields under type conditions on exceptional factors",
+  "summary": "Unramified classes from an automorphic representation or Weil parameter transfer to quasi-split H when its simple factors are classical or G₂ (any odd characteristic adds F₄, E₆; p ≥ 5 allows all), or when genus is at most one. Remaining factors can be cleared by an adjoint-representation test or an assumed cuspidal eigenvector.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "weights",
+   "exceptional-algebra"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "quasi-split-forms",
+   "automorphic-forms",
+   "satake-parameters",
+   "dual-group-l-group",
+   "weil-group",
+   "galois-parameters",
+   "excursion-operators",
+   "l-functions",
+   "weights-purity",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "3.4",
+   "4.1",
+   "6.3",
+   "8.3",
+   "9.1",
+   "9.3",
+   "11.2",
+   "12.9",
+   "13.5",
+   "15.8",
+   "16.12",
+   "17.6",
+   "18.1",
+   "18.2",
+   "18.4",
+   "19.8"
+  ],
+  "sources": [
+   130
+  ],
+  "words": [
+   1505,
+   2939
+  ],
+  "lean": []
+ }
+]

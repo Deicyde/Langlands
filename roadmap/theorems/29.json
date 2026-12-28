@@ -1,0 +1,221 @@
+[
+ {
+  "id": "29.1",
+  "page": 1471,
+  "title": "Whittaker specialization for split F4 with deep level along a divisor, characteristic two",
+  "summary": "On a curve of any genus with line bundle ω(D) of positive degree, consider F4-bundles with a reduction over D to the torus times the non-simple unipotent roots. For ULA Hecke eigen-families indexed by a finite group, the defect on the Whittaker chart cut vanishes, so the simple-extension Whittaker cube specializes invertibly from characteristic zero to two.",
+  "area": "geometric-langlands",
+  "also": [
+   "stacks",
+   "ramification",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "reductive-group-schemes",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "whittaker",
+   "finite-group-representations",
+   "curves-divisors",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "4.7",
+   "8.1",
+   "9.7",
+   "9.8",
+   "9.9",
+   "11.1",
+   "11.3",
+   "19.3",
+   "20.10",
+   "24.3",
+   "24.4",
+   "24.6",
+   "24.7",
+   "24.8",
+   "24.9",
+   "24.11",
+   "24.12",
+   "24.13",
+   "24.14",
+   "25.1",
+   "25.2",
+   "25.3",
+   "25.4",
+   "26.2",
+   "27.11",
+   "27.12",
+   "27.14",
+   "28.1",
+   "28.10",
+   "28.11",
+   "28.12",
+   "28.13",
+   "28.14"
+  ],
+  "sources": [
+   113,
+   164,
+   165
+  ],
+  "words": [
+   531,
+   9530
+  ],
+  "lean": []
+ },
+ {
+  "id": "29.2",
+  "page": 1481,
+  "title": "F4 Whittaker specialization when the centralizer has a torus identity component",
+  "summary": "The split F4, characteristic two specialization theorem on a genus-above-one curve still holds when the identity component of the coefficient group is a torus acting on the 26-dimensional representation through the dual group. The entire specialization defect vanishes and the Whittaker cube specialization is invertible, with no multiplicity condition and no uniform degree bound over characters.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "parameters"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "reductive-group-schemes",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "whittaker",
+   "dual-group-l-group",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [
+   "disconnected reductive coefficient group with toral identity component"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "19.3",
+   "28.9",
+   "28.10",
+   "28.11",
+   "28.12",
+   "28.13"
+  ],
+  "sources": [],
+  "words": [
+   252,
+   1669
+  ],
+  "lean": []
+ },
+ {
+  "id": "29.3",
+  "page": 1483,
+  "title": "Everywhere unramified cuspidal realization of parameters for split F4, characteristic two",
+  "summary": "Over a function field of characteristic two, an everywhere unramified ℓ-adic parameter into dual F4 with reductive Zariski closure and finite centralizer is realized by a nonzero spherical cuspidal function on which all excursion operators act through the parameter. This gives a cuspidal automorphic representation with matching Satake classes at every place.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "automorphic-forms",
+   "excursion-operators",
+   "galois-parameters",
+   "weil-group",
+   "dual-group-l-group",
+   "satake-parameters",
+   "hecke-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "3.4",
+   "9.8",
+   "10.5",
+   "16.12",
+   "19.3",
+   "22.13",
+   "27.12",
+   "28.9",
+   "29.2"
+  ],
+  "sources": [
+   118
+  ],
+  "words": [
+   252,
+   3464
+  ],
+  "lean": []
+ },
+ {
+  "id": "29.4",
+  "page": 1488,
+  "title": "Occurrence of wildly ramified parameters for split F4 at p = 2",
+  "summary": "For any ℓ-adic Weil parameter into dual F4 unramified on an open U, with reductive closure and finite centralizer and no condition on wild inertia, some deep level at the bad places carries a nonzero cuspidal excursion eigenfunction with that parameter. It yields a cuspidal automorphic representation with the right Satake classes on U, extending a transfer criterion to F4 factors.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters",
+   "ramification"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "automorphic-forms",
+   "excursion-operators",
+   "galois-parameters",
+   "weil-group",
+   "dual-group-l-group",
+   "satake-parameters",
+   "level-structures",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "3.4",
+   "4.7",
+   "6.3",
+   "8.1",
+   "9.8",
+   "9.9",
+   "9.10",
+   "9.13",
+   "11.1",
+   "19.9",
+   "27.12",
+   "28.9",
+   "29.1",
+   "29.3"
+  ],
+  "sources": [
+   21,
+   98,
+   113,
+   118,
+   119,
+   165
+  ],
+  "words": [
+   496,
+   8765
+  ],
+  "lean": []
+ }
+]

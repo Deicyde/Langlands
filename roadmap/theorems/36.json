@@ -1,0 +1,587 @@
+[
+ {
+  "id": "36.1",
+  "page": 1937,
+  "title": "Absorbing new poles on the vertical moving-flag incidence for E7 at two",
+  "summary": "For split E7 on a curve in characteristic two with many general old sites carrying moving critical flags, the completed incidence after appending finitely many further modification steps is a product of the old one with five smooth and two square-zero parameters per step, and an automorphism identifies the new bundle and field with the old pullback.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "bun-g",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "hecke-stacks",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M7",
+  "cites": [
+   "35.6",
+   "35.7"
+  ],
+  "sources": [],
+  "words": [
+   724,
+   4323
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.2",
+  "page": 1942,
+  "title": "Adjoint E7: an identity step adds a split quadratic term formally",
+  "summary": "Over an unramified mixed (0,2) base with line bundle ω, adding one identity step to m ≥ 24(2g+17n) general old modifications gives, on completions over the input bundle stack, the old chart times 35 smooth variables, with the new function equal to the old plus P(Σ₁¹⁴XⱼYⱼ + w² + r y²).",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "algebraic-stacks",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "24.5",
+   "35.6",
+   "35.7",
+   "36.1"
+  ],
+  "sources": [],
+  "words": [
+   656,
+   8550
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.3",
+  "page": 1951,
+  "title": "Smooth rank-eight subgroup and deformation surjectivity for E8 contact incidence",
+  "summary": "Over ℤ₍₂₎ the singular-line incidence of the E8 contact quadric carries a smooth rank-eight subgroup, generically of type A2. On curves in characteristic two, many general flag modifications map smoothly to its torsor stack, with a lower bound on attainable tangent data and surjectivity onto H¹ of the polar modules.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra",
+   "reductive-groups"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "curves-divisors",
+   "bun-g",
+   "algebraic-stacks"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "35.6",
+   "35.14",
+   "36.1",
+   "36.2"
+  ],
+  "sources": [
+   9
+  ],
+  "words": [
+   882,
+   3693
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.4",
+  "page": 1956,
+  "title": "Projective recovery in all degrees for E7 and E8 contact cuts at two",
+  "summary": "For split E7 and E8 in residue characteristic two with a family satisfying one-leg Hecke identities, the restricted resolved defect for many moving legs is supported on moving critical flags, its compact pushforward over the positive automorphism factor vanishes, and a weighted projective integral recovers the iterated Hecke output in every degree.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "root-data",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "10.2",
+   "19.2",
+   "19.3",
+   "20.2",
+   "20.6",
+   "20.10",
+   "21.13",
+   "24.3",
+   "35.6",
+   "35.8",
+   "35.14",
+   "36.3"
+  ],
+  "sources": [
+   9,
+   113,
+   165
+  ],
+  "words": [
+   1237,
+   6290
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.5",
+  "page": 1964,
+  "title": "Rank-one reduction of E7, E8 contact modifications in characteristic two",
+  "summary": "For split simply connected E7 or E8 over k[[s]], k algebraically closed of characteristic two, the reduced integral locus in the affine Grassmannian fixing a contact-graded field is identified with SL2(K)/SL2(R) through a smooth rank-eight subgroup. Relative positions convert explicitly, and all moving critical flags are listed.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "reductive-groups"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "affine-grassmannian",
+   "bruhat-tits"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "24.7",
+   "35.6",
+   "35.8",
+   "35.14",
+   "36.3"
+  ],
+  "sources": [],
+  "words": [
+   760,
+   4009
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.6",
+  "page": 1968,
+  "title": "Contact comparison for E7, E8 in characteristic two with arbitrary residual coefficients",
+  "summary": "Extends the previous highest-coroot comparison over a mixed-characteristic valuation base, dropping the differential conditions on two slice coefficients h and i. If one differential is nonzero the compact projection still vanishes and output is recovered; if both vanish, an enlarged coefficient with Artin–Schreier factors gives exact recovery.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "relative-perversity",
+   "hecke-eigensheaves",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "19.2",
+   "24.3",
+   "35.6",
+   "35.8",
+   "35.14",
+   "36.4"
+  ],
+  "sources": [
+   9
+  ],
+  "words": [
+   935,
+   3901
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.7",
+  "page": 1973,
+  "title": "Highest-coroot output recovery at arbitrary thick level for E7, E8, characteristic two",
+  "summary": "On a curve family with possibly non-reduced level divisor, iterated highest-coroot Hecke output (for an enlarged E7 group, or E8 with a rational E7 parabolic) is recovered in all degrees as a projective integral of an explicit coefficient with vanishing compact projection. Failure of occurrence forces total Betti numbers 133^m·b in one E7 case.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "ramification"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "19.3",
+   "20.6",
+   "20.10",
+   "21.13",
+   "24.3",
+   "35.5",
+   "35.6",
+   "35.8",
+   "35.14",
+   "36.4",
+   "36.6"
+  ],
+  "sources": [
+   9,
+   113,
+   165
+  ],
+  "words": [
+   1348,
+   6367
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.8",
+  "page": 1981,
+  "title": "All-degree projective recovery for E8 in characteristic two via both rational parabolics",
+  "summary": "For split E8 bundles with level over a mixed-characteristic valuation base, and a field whose top jet vanishes, the output of m > 58n highest-coroot legs equals a projective integral of an explicit coefficient with zero compact projection. Using the E7 or D7 parabolic, the correction terms have polynomially bounded total Betti numbers.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "ramification"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "20.2",
+   "20.6",
+   "20.10",
+   "21.3",
+   "21.13",
+   "24.3",
+   "25.12",
+   "35.6",
+   "35.8",
+   "36.4",
+   "36.6",
+   "36.7"
+  ],
+  "sources": [
+   113,
+   165,
+   171,
+   186
+  ],
+  "words": [
+   1448,
+   7411
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.9",
+  "page": 1990,
+  "title": "Building a Hecke eigen-object from a nilpotent sheaf passing a test",
+  "summary": "On a curve family of genus above one, take a locally constructible nilpotent sheaf K on Bun_G and a functor T on which excursion traces act through a given lisse system up to nilpotence. There is an ind-object with nonzero T and one-leg Hecke isomorphisms for a representation ρ of the special fibre's fundamental group.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "parameters"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "singular-support",
+   "etale-sheaves",
+   "dual-group-l-group",
+   "local-systems",
+   "spectral-action"
+  ],
+  "other": [
+   "AGKRRV nilpotent sheaf category"
+  ],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "34.9"
+  ],
+  "sources": [
+   13,
+   19,
+   36
+  ],
+  "words": [
+   627,
+   3249
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.10",
+  "page": 1994,
+  "title": "Compact constant terms commute with excursion operators on characteristic-zero curves",
+  "summary": "For a nilpotent-singular-support sheaf on Bun_G, the functor q_!p^* to a Levi M intertwines G-excursion endomorphisms with M-excursions of restricted functions. Hence scalar excursions with reductive parameter σ and nonzero constant term force σ into the dual Levi; an E8 application kills two constant terms.",
+  "area": "geometric-langlands",
+  "also": [
+   "parameters",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "geometric-eisenstein",
+   "spectral-action",
+   "excursion-operators",
+   "singular-support",
+   "geometric-satake",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "33.12",
+   "34.4",
+   "34.9",
+   "36.9"
+  ],
+  "sources": [
+   58,
+   95,
+   98,
+   163,
+   195
+  ],
+  "words": [
+   681,
+   6061
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.11",
+  "page": 2002,
+  "title": "E7 noncube test in characteristic three: restriction to the pure point",
+  "summary": "For unramified split simply connected E7 over a mixed (0,3) valuation base, coefficients closed under one highest-coroot Hecke functor with generation by box products are tested on a noncube cut. Identity stalks vanish, the complex splits into clean Kummer extensions, and pure restriction recovers the Hecke transform, with no eigenfamily assumed.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "geometric-satake",
+   "theta-characteristics"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "20.10",
+   "20.14",
+   "21.1",
+   "21.2",
+   "21.4",
+   "21.6",
+   "22.10",
+   "22.11"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   790,
+   2438
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.12",
+  "page": 2005,
+  "title": "E7 noncube defect vanishes for ind-coefficients having a single Hecke eigenrelation",
+  "summary": "In characteristic three for split simply connected E7, suppose a filtered colimit of suitably generated coefficients admits a single isomorphism HP ≃ P ⊠ W over a nonempty open, with W a nonzero lisse system. Then the nearby-cycle defect stalk at the noncube test point is zero, also after resolved moving steps.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "infinity-categories",
+   "theta-characteristics"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "20.6",
+   "20.10",
+   "20.14",
+   "21.5",
+   "21.6",
+   "22.5",
+   "22.6",
+   "22.7",
+   "22.8",
+   "22.9",
+   "22.12",
+   "36.11"
+  ],
+  "sources": [
+   113,
+   164,
+   169
+  ],
+  "words": [
+   668,
+   6665
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.13",
+  "page": 2013,
+  "title": "High-order vanishing at quadratic characters in the pure E8 characteristic-three test",
+  "summary": "For the regular E8 coefficient, maps from the old defect stalk tensored with symmetrised adjoint sheaves on C^(n) to the Abel pushforward are studied at Artin deformations of a quadratic Jacobian character. The maps annihilate explicit symplectic-power pieces when a power of the maximal ideal vanishes, yet are injective at suitable finite-order characters.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "33.5",
+   "33.12",
+   "34.4",
+   "34.5"
+  ],
+  "sources": [],
+  "words": [
+   825,
+   2477
+  ],
+  "lean": []
+ },
+ {
+  "id": "36.14",
+  "page": 2016,
+  "title": "Exponential growth of scalar ranks in the E8 characteristic-three Picard test",
+  "summary": "For the E8 noncube test with a pure monodromy descent, the rank of the Kummer scalar map on Picard cohomology is at least dim Hⁱ(T)·w·bₙ, where bₙ counts a Lie superalgebra on adjoint letters modulo brackets with invariants and w = 2g−2. With a maximal torus in monodromy, growth is exponential.",
+  "area": "weights",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "weights-purity",
+   "highest-weight-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "33.4",
+   "33.12",
+   "34.3",
+   "34.4",
+   "34.7",
+   "36.13"
+  ],
+  "sources": [
+   78,
+   84
+  ],
+  "words": [
+   835,
+   4413
+  ],
+  "lean": []
+ }
+]

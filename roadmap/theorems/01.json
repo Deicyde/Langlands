@@ -1,0 +1,36 @@
+[
+ {
+  "id": "1.1",
+  "page": 2,
+  "title": "Langlands functoriality into quasi-split groups over function fields, every characteristic",
+  "summary": "For connected reductive G and H over a global function field, H quasi-split, and an admissible map of L-groups, every irreducible automorphic representation of G has an automorphic transfer to H. One single representation of H is spherical with the prescribed Satake parameters at all places of the good open set at once.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "weil-group",
+   "automorphic-forms",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "now",
+  "milestone": "M8",
+  "cites": [
+   "2.1"
+  ],
+  "sources": [],
+  "words": [
+   1101,
+   0
+  ],
+  "lean": [
+   "Functoriality.langlands_functoriality",
+   "Functoriality.finite_compl_goodPlaces"
+  ]
+ }
+]

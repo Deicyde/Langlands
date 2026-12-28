@@ -1,0 +1,327 @@
+[
+ {
+  "id": "17.1",
+  "page": 673,
+  "title": "Whittaker specialization for triality Spin8 across wild collisions in residue characteristic two",
+  "summary": "Over a complete discrete valuation ring of mixed characteristic with residue characteristic two, or in equal characteristic zero, a smooth affine level model is built for an enlargement of triality Spin8. For families on the generic bundle stack with stated minuscule and highest-root Hecke identities, the Whittaker coefficient along positive extensions specializes isomorphically.",
+  "area": "geometric-langlands",
+  "also": [
+   "stacks",
+   "sheaf-theory",
+   "reductive-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "bruhat-tits",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "relative-perversity",
+   "whittaker",
+   "level-structures",
+   "valuation-rings"
+  ],
+  "other": [
+   "dilatation of group schemes"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "4.7",
+   "9.7",
+   "9.9",
+   "11.8",
+   "12.5",
+   "12.6"
+  ],
+  "sources": [
+   42,
+   74,
+   112,
+   113,
+   154,
+   165
+  ],
+  "words": [
+   1324,
+   9328
+  ],
+  "lean": []
+ },
+ {
+  "id": "17.2",
+  "page": 684,
+  "title": "Reducing characteristic-two triality realization to one characteristic-zero Hecke family",
+  "summary": "For quasi-split Spin8 with geometric triality over a function field in characteristic two and a parameter σ with finite centralizer, a cuspidal excursion eigenvector realizing σ exists provided a suitable Hecke eigenfamily with arithmetic return exists on one characteristic-zero curve. In genus one with no boundary it is unconditional.",
+  "area": "automorphic-forms",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "parameters"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "galois-parameters",
+   "dual-group-l-group",
+   "excursion-operators",
+   "automorphic-forms",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "whittaker",
+   "bruhat-tits",
+   "satake-parameters"
+  ],
+  "other": [
+   "semilinear transport of bundle stacks"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "4.4",
+   "6.5",
+   "8.4",
+   "9.10",
+   "11.1",
+   "11.11",
+   "12.4",
+   "12.5",
+   "12.8",
+   "12.9",
+   "16.12",
+   "17.1"
+  ],
+  "sources": [
+   98,
+   113,
+   119,
+   130,
+   156,
+   165
+  ],
+  "words": [
+   1078,
+   8293
+  ],
+  "lean": []
+ },
+ {
+  "id": "17.3",
+  "page": 693,
+  "title": "Specialization and middle-curve reduction for outer E6 in characteristic three",
+  "summary": "For an enlargement of simply connected E₆ by a torus with opposition, families with stated one-leg Hecke identities have Whittaker coefficients that specialize isomorphically over a valuation ring. An explicit two-step degeneration, including ramified joins, then transports a nonzero trace to equivariantly framed bundles over finite fields of characteristic three.",
+  "area": "geometric-langlands",
+  "also": [
+   "stacks",
+   "sheaf-theory",
+   "ramification"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "quasi-split-forms",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "whittaker",
+   "valuation-rings",
+   "bruhat-tits"
+  ],
+  "other": [
+   "equivariant bundles on nodal double covers"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "4.7",
+   "9.7",
+   "9.9",
+   "9.10",
+   "11.3",
+   "11.4",
+   "11.11",
+   "13.1",
+   "13.2",
+   "13.4"
+  ],
+  "sources": [
+   112,
+   113,
+   130,
+   165,
+   183
+  ],
+  "words": [
+   1501,
+   9759
+  ],
+  "lean": []
+ },
+ {
+  "id": "17.4",
+  "page": 705,
+  "title": "An eigensheaf on the simply connected group gives the enlarged-group family",
+  "summary": "For twisted Spin₈ or E₆ on a characteristic-zero curve, a nilpotent perverse Hecke eigensheaf A with compatible return yields an eigensheaf F on the torus-enlarged group, restricting to A, with the same Whittaker coefficient cube. Assuming a transverse line or nonzero trace, this supplies the generic inputs for the characteristic two and three reductions.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "local-systems",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "perverse-sheaves",
+   "singular-support",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "6.5",
+   "14.3",
+   "14.9",
+   "14.11",
+   "17.1",
+   "17.2",
+   "17.3"
+  ],
+  "sources": [
+   22,
+   98,
+   150,
+   152
+  ],
+  "words": [
+   950,
+   5936
+  ],
+  "lean": []
+ },
+ {
+  "id": "17.5",
+  "page": 712,
+  "title": "Reducing outer E6 realization in characteristic three to a characteristic-zero family",
+  "summary": "For quasi-split E₆ with geometrically nonconstant outer action over a function field in characteristic three and σ with finite centralizer, a cuspidal excursion eigenvector realizing σ exists given a returning Hecke family, or a simply connected eigensheaf with one Whittaker line, on a characteristic-zero curve. Genus one without boundary is unconditional.",
+  "area": "automorphic-forms",
+  "also": [
+   "geometric-langlands",
+   "parameters",
+   "ramification"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "galois-parameters",
+   "dual-group-l-group",
+   "excursion-operators",
+   "automorphic-forms",
+   "bun-g",
+   "hecke-eigensheaves",
+   "whittaker",
+   "singular-support",
+   "geometric-satake",
+   "bruhat-tits",
+   "satake-parameters"
+  ],
+  "other": [
+   "semilinear transport of bundle stacks"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "4.4",
+   "6.5",
+   "8.4",
+   "9.10",
+   "13.5",
+   "14.3",
+   "14.9",
+   "14.11",
+   "16.11",
+   "17.2",
+   "17.3",
+   "17.4"
+  ],
+  "sources": [
+   36,
+   98,
+   113,
+   119,
+   130
+  ],
+  "words": [
+   1330,
+   5562
+  ],
+  "lean": []
+ },
+ {
+  "id": "17.6",
+  "page": 719,
+  "title": "Triality and outer E6 parameters realized cuspidally with level only on boundary",
+  "summary": "For quasi-split Spin8 with triality (tame at three) or E₆ with outer action (p odd) over a function field with nonempty boundary, every ℓ-adic parameter σ with finite centralizer and reductive closure is realized by a cuspidal excursion eigenfunction at some level supported on the boundary, hence by a cuspidal automorphic representation.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "level-structures",
+   "bruhat-tits",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "8.4",
+   "9.10",
+   "11.11",
+   "12.9",
+   "13.5",
+   "14.9",
+   "15.8",
+   "17.2",
+   "17.4",
+   "17.5"
+  ],
+  "sources": [
+   79,
+   130,
+   195
+  ],
+  "words": [
+   471,
+   3708
+  ],
+  "lean": []
+ }
+]

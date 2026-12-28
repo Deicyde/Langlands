@@ -1,0 +1,562 @@
+[
+ {
+  "id": "33.1",
+  "page": 1736,
+  "title": "Compact sheaves and compact eigenfamilies are perversely bounded below",
+  "summary": "In characteristic zero, compact locally bounded constructible sheaves on a stack with affine diagonal have a global perverse lower bound. For Bun_J with an additive family of compact Hecke eigensheaf pieces indexed by representations of a centralizer finite modulo the centre, they share one bound and assemble into an eigensheaf with ordinary eigenidentities.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "perverse-sheaves",
+   "etale-sheaves",
+   "algebraic-stacks",
+   "bun-g",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "local-systems",
+   "dual-group-l-group",
+   "infinity-categories"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.9",
+   "12.8"
+  ],
+  "sources": [],
+  "words": [
+   636,
+   1500
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.2",
+  "page": 1739,
+  "title": "Moving E8 test on Heisenberg extensions in characteristic three",
+  "summary": "For split E8 over a curve degenerating to characteristic three, the defect over moving divisors of degree m > 30(2g−2) is identified on extension charts with a smaller defect, filtered by the number of nonidentity positions, and its critical scheme over possibly nonreduced divisors is given by explicit equations with reduced dimension m + Σ⌊2N_v/3⌋.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "curves-divisors",
+   "root-data",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "8.1",
+   "9.7",
+   "11.3",
+   "19.3",
+   "20.6",
+   "20.10",
+   "21.14",
+   "22.1",
+   "25.5",
+   "25.6"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   2099,
+   6509
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.3",
+  "page": 1747,
+  "title": "Colliding dual-colour leg pairs test for vanishing of Whittaker defects",
+  "summary": "Over a henselian trait, for a Hecke eigenfamily with legs grouped in dual-colour pairs, the vanishing cycles of a product-of-parameters function on the intermediate extension of the multi-leg Whittaker defect are computed from the no-leg defect. If an extension with no such vanishing cycles exists, the corresponding no-leg defects vanish.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "parameters"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "whittaker",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "geometric-satake",
+   "dual-group-l-group",
+   "local-systems",
+   "bun-g",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.11",
+   "9.12"
+  ],
+  "sources": [
+   113,
+   142,
+   165
+  ],
+  "words": [
+   799,
+   2601
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.4",
+  "page": 1751,
+  "title": "Projective comparison at the moving section origin for E8 in characteristic three",
+  "summary": "Under the split E8 moving-section setup with m > 30(2g−2) and generic constant-term vanishing, the restriction along sections and extensions vanishes after compact pushforward, the simultaneous origin is described on Picard space by a punctured line-bundle pushforward, and compact-to-ordinary ranks are bounded by the rank of a degree −1 scalar coaction.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "bun-g",
+   "geometric-eisenstein",
+   "curves-divisors",
+   "etale-sheaves",
+   "hecke-stacks",
+   "algebraic-stacks",
+   "intersection-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "33.2"
+  ],
+  "sources": [],
+  "words": [
+   1161,
+   2741
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.5",
+  "page": 1755,
+  "title": "E8 at three: Poincaré-polynomial lower bounds at simple and double pure points",
+  "summary": "For split E8 with a regular eigenfamily for a finite group, the defect stalk at a pure position over a divisor with p simple and r double points has Poincaré polynomial at least 248ᵖ(30876+3876t)ʳ times that of the old stalk on the unordered chart, and at least 248ᵖ(61504+34504t)ʳ with ordered legs.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "dual-group-l-group",
+   "finite-group-representations",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "23.3",
+   "23.5",
+   "23.6",
+   "25.14",
+   "27.11",
+   "33.2"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   785,
+   5165
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.6",
+  "page": 1762,
+  "title": "Lie action and boundary detection on the second E8 flag",
+  "summary": "In the same E8 characteristic-three setting, the adjoint of the dual group acts as a Lie algebra on each cohomology group of the first pure stalk, and the isotypic parts of V⊗V other than the Cartan square and adjoint, tensored with the old stalk, are detected injectively over the boundary divisor of the second flag's big cell.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "dual-group-l-group",
+   "chevalley-lie-algebras",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "23.3",
+   "23.5",
+   "25.14",
+   "27.10",
+   "33.5"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   697,
+   3488
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.7",
+  "page": 1766,
+  "title": "Detection on affine graphs away from the identity in E8 characteristic three",
+  "summary": "For the second resolved E8 modification after a first pure step, the summands of V⊗V outside the Cartan square, adjoint and trivial pieces inject into cohomology of any proper graph of a linear functional over the translates of the lowest root line, avoiding the identity section, and already over a projective quadric cone of flags.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "root-data",
+   "chevalley-lie-algebras",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "10.2",
+   "23.5",
+   "25.8",
+   "28.3",
+   "33.5",
+   "33.6"
+  ],
+  "sources": [],
+  "words": [
+   697,
+   4131
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.8",
+  "page": 1771,
+  "title": "Two moving adjoints detected on a quadric cone and a projective line",
+  "summary": "For two highest-coroot E8 modifications colliding at one site, non-Cartan isotypic parts of V⊗V tensored with the old stalk restrict injectively to graphs over a weighted projective quadric cone and its boundary line, with the symmetric parts also detected on a smooth conic and a single line of positions, at least 3875 copies.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "hecke-stacks",
+   "bun-g",
+   "geometric-satake",
+   "affine-grassmannian",
+   "root-data",
+   "chevalley-lie-algebras",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "23.5",
+   "30.12",
+   "33.5",
+   "33.6",
+   "33.7"
+  ],
+  "sources": [],
+  "words": [
+   851,
+   2864
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.9",
+  "page": 1774,
+  "title": "Symmetric summand on products of quadric cones for E8 in characteristic three",
+  "summary": "With m colliding pairs of E8 highest-coroot legs, the swap-invariant complex has a direct summand on a product of quadric cones carrying the non-trivial part of Sym²V in every factor, and its 3875-type component restricts split injectively to universal hypersurface sections of any degrees.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "hecke-stacks",
+   "bun-g",
+   "geometric-satake",
+   "affine-grassmannian",
+   "perverse-sheaves",
+   "etale-sheaves",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "23.5",
+   "30.12",
+   "33.5",
+   "33.6",
+   "33.7",
+   "33.8"
+  ],
+  "sources": [],
+  "words": [
+   912,
+   3975
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.10",
+  "page": 1780,
+  "title": "Moving D7 chart along the second ruling for E8 in characteristic three",
+  "summary": "The swap-invariant two-step kernel along a projective line of E8 positions is computed by a chart built from a split 14-dimensional quadratic space and its Clifford group. It vanishes if the cut perturbation has nonzero first derivative, is otherwise given by a Pfaffian-type equation, and its attachment at the identity point is described.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "bun-g",
+   "perverse-sheaves",
+   "root-data",
+   "etale-sheaves",
+   "reductive-group-schemes"
+  ],
+  "other": [
+   "even Clifford group and Pfaffians"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "27.8",
+   "28.8",
+   "30.12",
+   "33.8",
+   "33.9"
+  ],
+  "sources": [
+   42,
+   74,
+   113
+  ],
+  "words": [
+   1442,
+   4932
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.11",
+  "page": 1786,
+  "title": "A single moving fundamental-coweight test giving the 3875 output for E8",
+  "summary": "For split E8 in characteristic three with one moving leg of coweight ϖ3 at each of m general sites, the restricted defect complex has a direct summand supported on a product of completed projective lines whose proper cohomology is the whole output, the old stalk tensored with m copies of the 3875-dimensional dual-group representation.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "hecke-stacks",
+   "bun-g",
+   "geometric-satake",
+   "affine-grassmannian",
+   "perverse-sheaves",
+   "dual-group-l-group",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "23.5",
+   "30.12",
+   "33.5",
+   "33.6",
+   "33.7",
+   "33.8",
+   "33.9",
+   "33.10"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   552,
+   2917
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.12",
+  "page": 1790,
+  "title": "Simultaneous pure-section summand over configuration space for E8",
+  "summary": "For split E8 in characteristic three with m independently moving highest-coroot legs, the old defect stalk tensored with m adjoint local systems is a split summand, equivariantly for the symmetric group, of the restriction to the simultaneous pure section over the space of distinct points, including compact-to-ordinary images.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "hecke-stacks",
+   "bun-g",
+   "geometric-satake",
+   "local-systems",
+   "etale-sheaves",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "23.5",
+   "33.5",
+   "33.6",
+   "33.7",
+   "33.11"
+  ],
+  "sources": [],
+  "words": [
+   622,
+   1974
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.13",
+  "page": 1793,
+  "title": "Compact-to-ordinary cohomology on unordered configurations of an affine curve",
+  "summary": "For a pure, geometrically semisimple local system V of rank d on an affine open of a curve over a finite field, the image from compactly supported to ordinary cohomology on m distinct points is the contraction-free part of B^⊗m, and in the unordered case is nonzero exactly up to an explicit integer R ≥ d(g−1), with binomial lower bounds.",
+  "area": "weights",
+  "also": [
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "local-systems",
+   "weights-purity",
+   "curves-divisors",
+   "finite-group-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "22.9"
+  ],
+  "sources": [
+   78
+  ],
+  "words": [
+   538,
+   2222
+  ],
+  "lean": []
+ },
+ {
+  "id": "33.14",
+  "page": 1795,
+  "title": "E6 at two: cubic-twist comparisons without auxiliary parameters force surviving classes",
+  "summary": "For defects on moving equations over rank one or two valuation rings in residue characteristic two, comparison triangles and support equalities are proved for cubic Kummer twists. For simply connected E6 a nonzero residual perverse sheaf then forces one of two alternatives, bigger support or a nonvanishing stalk, for the untwisted equations, detected on Hecke lines.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "relative-perversity",
+   "perverse-sheaves",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "valuation-rings",
+   "geometric-satake"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "9.9",
+   "10.2",
+   "12.2",
+   "20.1",
+   "20.6",
+   "20.10",
+   "21.9",
+   "21.13",
+   "27.1"
+  ],
+  "sources": [],
+  "words": [
+   1418,
+   6454
+  ],
+  "lean": []
+ }
+]

@@ -1,0 +1,658 @@
+[
+ {
+  "id": "31.1",
+  "page": 1573,
+  "title": "Pointwise detection along a Grassmannian Schubert variety at one F4 collision",
+  "summary": "For split F4 in residue characteristic two with n moving legs at a single site, tensors built from r disjoint pairs projected to the 26-dimensional summand are detected at every geometric point of an r-dimensional projective Schubert variety in the final fibre. For r below about n/2 they fill all but an exponentially small fraction of the tensor power.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "dual-group-l-group",
+   "highest-weight-modules",
+   "curves-divisors",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "11.3",
+   "20.10",
+   "22.2",
+   "24.2",
+   "24.5",
+   "24.8",
+   "26.3",
+   "27.11",
+   "27.12",
+   "28.8",
+   "28.9",
+   "30.14"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   674,
+   3789
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.2",
+  "page": 1578,
+  "title": "One E6 collision in characteristic two: detection along large projective families",
+  "summary": "In the residual E6 test with 3r+l moving minuscule legs, an explicit projective variety of positions, of dimension between r and 2r, detects, at every point, a complement of the common kernel of all contractions by r disjoint invariant cubics. That rank is nearly the whole tensor power once l is large compared with the square root of the total.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "dual-group-l-group",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "22.2",
+   "26.7",
+   "26.8",
+   "26.12",
+   "27.4",
+   "27.9",
+   "27.10",
+   "28.3",
+   "30.2",
+   "30.4",
+   "31.1"
+  ],
+  "sources": [],
+  "words": [
+   825,
+   3649
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.3",
+  "page": 1583,
+  "title": "Moving retractions for equal pairs and triples of E6 minuscule legs",
+  "summary": "In the residual E6 test at two, over explicit affine sections for pairs or triples of identical minuscule legs, the defect complex admits a map whose composite with evaluation is the invariant bilinear or cubic contraction on every cohomology sheaf. Hence those summands split with all pole parameters retained, and earlier rank statements hold in every degree.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "dual-group-l-group",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "26.7",
+   "26.8",
+   "26.12",
+   "27.4",
+   "27.9",
+   "27.10",
+   "28.4",
+   "28.9",
+   "30.2",
+   "30.4",
+   "31.2"
+  ],
+  "sources": [],
+  "words": [
+   789,
+   3340
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.4",
+  "page": 1587,
+  "title": "Residual E6: polynomial pole families detect tensors modulo diagonal Lie images",
+  "summary": "For words of minuscule E6 letters at several centres, a family of lattices parametrized by polynomials of degree linear in the word length detects, split injectively, the quotient of the tensor product by the diagonal Lie images at each centre. In arithmetic setups this yields an explicit supertrace that must be nonzero if cuspidal occurrence fails.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "dual-group-l-group",
+   "curves-divisors"
+  ],
+  "other": [
+   "geometric return action on compact cohomology"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "26.5",
+   "26.6",
+   "26.7",
+   "26.8",
+   "26.9",
+   "26.12",
+   "27.4",
+   "27.9",
+   "27.10",
+   "30.2",
+   "30.7",
+   "30.8",
+   "30.9",
+   "30.10",
+   "31.2",
+   "31.3"
+  ],
+  "sources": [],
+  "words": [
+   871,
+   4910
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.5",
+  "page": 1593,
+  "title": "Disjoint cubics and pairings span almost all invariant tensors of the E6 27",
+  "summary": "For E6 and its 27-dimensional module in characteristic zero, invariant tensors become spanned by disjoint invariant cubics and dual pairings after multiplying by enough volume forms. As the number of slots grows, the dimension of this span differs from that of all invariants by an exponentially small relative amount.",
+  "area": "exceptional-algebra",
+  "also": [
+   "finite-groups"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "highest-weight-modules",
+   "chevalley-lie-algebras"
+  ],
+  "other": [
+   "E6 27-dimensional module with invariant cubic"
+  ],
+  "distance": "soon",
+  "milestone": "M6",
+  "cites": [
+   "27.9",
+   "27.10",
+   "30.5",
+   "31.2",
+   "31.4"
+  ],
+  "sources": [],
+  "words": [
+   500,
+   2490
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.6",
+  "page": 1596,
+  "title": "Critical scheme of E6 unipotent-radical extensions on a curve, characteristic two",
+  "summary": "For split adjoint E6 on a curve of genus at least two in characteristic two, the critical equations on the unipotent radical extension chart over a chosen secant point cut out affine r-space with an explicit product of local thickenings. When all secant weights are nonzero, the extension map is smooth modulo one line at each reduced point.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra",
+   "geometric-langlands",
+   "function-fields"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "bun-g",
+   "reductive-group-schemes",
+   "algebraic-stacks",
+   "curves-divisors",
+   "theta-characteristics",
+   "chevalley-lie-algebras",
+   "root-data"
+  ],
+  "other": [
+   "Higgs fields and their critical scheme",
+   "secant functional on sections of a line bundle"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "22.1"
+  ],
+  "sources": [],
+  "words": [
+   863,
+   3145
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.7",
+  "page": 1600,
+  "title": "Higgs pairs on projective lines of an E6 exterior-square test, characteristic two",
+  "summary": "For a family of modifications of an E6 Higgs bundle parametrized by projective lines, isomorphism classes of the resulting pairs are determined by which flags vanish, their weights and an additive polynomial invariant in a first cohomology group. For general data and more than 24(g−1) pair sites the fibres are affine spaces, and this threshold is strict.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra",
+   "function-fields"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "bun-g",
+   "reductive-group-schemes",
+   "algebraic-stacks",
+   "curves-divisors",
+   "hecke-stacks",
+   "chevalley-lie-algebras",
+   "root-data"
+  ],
+  "other": [
+   "G-Higgs pairs on a curve",
+   "additive polynomial maps",
+   "spectral double cover in characteristic two"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "19.2",
+   "21.7",
+   "21.11",
+   "22.2",
+   "26.8"
+  ],
+  "sources": [],
+  "words": [
+   748,
+   3723
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.8",
+  "page": 1605,
+  "title": "Moving critical scheme of equal E6 minuscule pairs: equations, length and rigidity",
+  "summary": "For many independently moving pairs of one minuscule E6 type on a curve in characteristic two, the relative critical scheme over BunG is computed by explicit local equations with smooth reduction. Its transverse length is about 2 to the number of spare pairs, and stable isomorphism of the critical rings determines the squared velocities over weights up to a scalar.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "bun-g",
+   "reductive-group-schemes",
+   "algebraic-stacks",
+   "hecke-stacks",
+   "curves-divisors",
+   "theta-characteristics",
+   "chevalley-lie-algebras",
+   "commutative-algebra"
+  ],
+  "other": [
+   "relative critical scheme of a function on modifications",
+   "Higgs fields"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.7",
+   "21.8",
+   "21.10",
+   "21.11",
+   "22.1",
+   "26.11",
+   "31.6",
+   "31.7"
+  ],
+  "sources": [],
+  "words": [
+   1076,
+   5397
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.9",
+  "page": 1612,
+  "title": "Stabilization of symmetric E6 minuscule stalks via a cubic algebra description",
+  "summary": "In the mixed-characteristic E6 setting with level divisor, stalks at full-dimensional pole positions for symmetric blocks of three times r legs have Betti numbers independent of the data once the sum of the r exceeds nine times the line bundle degree. The comparison uses invertible modules over a cubic algebra on the curve.",
+  "area": "geometric-langlands",
+  "also": [
+   "stacks",
+   "exceptional-algebra",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "reductive-group-schemes",
+   "hecke-stacks",
+   "level-structures",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "affine-grassmannian",
+   "curves-divisors",
+   "local-systems"
+  ],
+  "other": [
+   "finite free cubic spectral algebra",
+   "bundles with unipotent-type level"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.1",
+   "21.10",
+   "22.2",
+   "24.6",
+   "26.6",
+   "26.8",
+   "27.4",
+   "30.4",
+   "30.11",
+   "31.2",
+   "31.3",
+   "31.8"
+  ],
+  "sources": [],
+  "words": [
+   1152,
+   6100
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.10",
+  "page": 1620,
+  "title": "Complementary divisors in symmetric E6 stalks, reducing to the opposite arm",
+  "summary": "Once the total order of the pole data is large, a symmetric block of 3r−l letters at pole order r has the same stalk dimensions as a pure block of l letters on the opposite arm. In particular each nonzero affine-top equal pair contributes exactly a factor of 27.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "reductive-group-schemes",
+   "hecke-stacks",
+   "level-structures",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "affine-grassmannian",
+   "curves-divisors",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "22.2",
+   "26.12",
+   "30.11",
+   "31.2",
+   "31.3",
+   "31.8",
+   "31.9"
+  ],
+  "sources": [],
+  "words": [
+   721,
+   5780
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.11",
+  "page": 1626,
+  "title": "Factorial lower bounds on an affine space inside an ordered F4 collision",
+  "summary": "For split F4 in residue characteristic two with n ordered legs at one site, every point of an explicit affine space of dimension ⌊n/2⌋ in the final fibre has stalk Poincaré series bounded below by a product of factors (1+jz) times projected pair invariants. For tensor-power stalks this is factorial growth.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "dual-group-l-group",
+   "highest-weight-modules",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "20.10",
+   "22.3",
+   "24.2",
+   "26.3",
+   "27.11",
+   "27.12",
+   "28.8",
+   "28.9",
+   "30.14",
+   "31.1"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   831,
+   4448
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.12",
+  "page": 1632,
+  "title": "Stalk classes on affine spaces from simultaneous pair and triple evaluations in E6",
+  "summary": "With 2m+s minuscule E6 legs colliding in residue characteristic two, every point of an affine (m+s)-space has stalk bounded below by a tensor-contraction rank times factors (1+jz) times the unmodified stalk. The rank is at least a polynomial fraction, and often almost all, of the full tensor power.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "dual-group-l-group",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "22.3",
+   "26.7",
+   "26.8",
+   "26.12",
+   "27.4",
+   "30.4",
+   "31.2",
+   "31.3",
+   "31.11"
+  ],
+  "sources": [],
+  "words": [
+   613,
+   3001
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.13",
+  "page": 1636,
+  "title": "Complementary divisors with no degree bound and exact symmetric pair complexes",
+  "summary": "In the mixed-characteristic E6 setting, replacing a symmetric block at pole order r by a shorter pure block on the opposite arm preserves all stalk dimensions, with no size condition. A single symmetric pair has its complex on a projective line computed explicitly in terms of the Cartan component and the cubic contraction.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "reductive-group-schemes",
+   "hecke-stacks",
+   "level-structures",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "affine-grassmannian",
+   "highest-weight-modules",
+   "dual-group-l-group",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "22.2",
+   "26.12",
+   "30.2",
+   "30.4",
+   "30.11",
+   "31.2",
+   "31.3",
+   "31.9",
+   "31.10",
+   "31.12"
+  ],
+  "sources": [],
+  "words": [
+   969,
+   4044
+  ],
+  "lean": []
+ },
+ {
+  "id": "31.14",
+  "page": 1641,
+  "title": "Maximal conic poles detect almost all invariant tensors in residual E6",
+  "summary": "With m pairs of opposite minuscule legs at each centre, a family of lattices with pole order m detects the functionals spanned by disjoint pairings and cubics, which are nearly all invariants for large m. In arithmetic setups the image has an explicit supertrace with determinant-submodule multiplicities.",
+  "area": "geometric-langlands",
+  "also": [
+   "exceptional-algebra",
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "dual-group-l-group",
+   "curves-divisors"
+  ],
+  "other": [
+   "geometric return action and supertrace"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "26.5",
+   "26.7",
+   "26.8",
+   "26.9",
+   "26.12",
+   "27.4",
+   "27.8",
+   "27.9",
+   "27.10",
+   "28.4",
+   "30.2",
+   "30.4",
+   "30.7",
+   "30.8",
+   "30.10",
+   "31.2",
+   "31.3",
+   "31.4",
+   "31.5"
+  ],
+  "sources": [],
+  "words": [
+   973,
+   3905
+  ],
+  "lean": []
+ }
+]

@@ -1,0 +1,73 @@
+/-
+Copyright (c) 2026 The function-field-functoriality contributors. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+-/
+module
+
+public import Functoriality.Automorphic.Admissible
+public import Functoriality.Statement
+
+/-!
+# All but finitely many places are good
+
+The main theorem gives information at the good places of `r` and `π`. This file is about the claim that their complement
+is finite, so that the good places are the closed points of a nonempty open subscheme of the curve. This claim is part
+of Theorem 2.1 of the paper, and Theorem 3.1 proves it.
+
+The claim is reduced to three independent statements, on the groups, on the L-homomorphism, and on the automorphic
+representation.
+-/
+
+@[expose] public section
+
+open TauCeti CategoryTheory
+open scoped PlaceCompletionExtension TauCeti.PointTopology SemidirectProduct
+
+namespace Functoriality
+
+variable {k F : Type} [Field k] [Field F] [Algebra k F] [IsGlobalFunctionField k F]
+  {G H : FiniteTypeCommHopfAlgCat.{0, 0} F} {ι X Y ι' X' Y' : Type}
+  [AddCommGroup X] [AddCommGroup Y] [AddCommGroup X'] [AddCommGroup Y']
+  {D : AbsoluteRootData G ι X Y} {D' : AbsoluteRootData H ι' X' Y'} {Gd : DualGroup D} {Hd : DualGroup D'}
+  {V : Type} [AddCommGroup V] [Module ℂ V] {π : Representation ℂ (Points G (Adele k F)) V}
+
+/-- A connected reductive group over a global function field is unramified at all but finitely many places.
+
+*Proof idea.* The group has a smooth reductive model over the complement of finitely many places. Over the integers of
+`F_v` such a model has a Borel subgroup, because its reduction over the finite residue field has one. The action on the
+based root datum factors through a finite Galois extension, and such an extension is unramified at almost all places. -/
+theorem finite_setOf_not_isUnramifiedAt (D : AbsoluteRootData G ι X Y) :
+    {v : Place k F | ¬ IsUnramifiedAt D v}.Finite := by
+  sorry
+
+/-- An L-homomorphism is trivial on inertia at all but finitely many places.
+
+*Proof idea.* The group `Ĥ(ℂ)` has a neighbourhood of `1` that contains no nontrivial subgroup. So the cocycle of `r` is
+trivial on an open subgroup of the geometric Galois group, and such a subgroup contains the inertia groups at almost all
+places. -/
+theorem LHom.finite_setOf_ramified (r : LHom k Gd Hd) :
+    {v : Place k F | ¬ ∀ w, IsInertiaElement v w →
+      r.toMonoidHom (SemidirectProduct.inr w) = SemidirectProduct.inr w}.Finite := by
+  sorry
+
+/-- A nonzero smooth representation of `G(𝔸)` has a nonzero vector fixed by a hyperspecial subgroup of `G(F_v)` at all
+but finitely many places `v`.
+
+*Proof idea.* A nonzero vector is fixed by an open subgroup of `G(𝔸)`. For a reductive model of `G` over the complement
+of finitely many places, this open subgroup contains the integral points of the model at almost all places. -/
+theorem finite_setOf_not_exists_fixed (hG : reductiveCommHopfAlgProperty F G) [Nontrivial V] (hπ : π.IsSmooth) :
+    {v : Place k F | ¬ ∃ K : Subgroup (Points G v.Completion), IsHyperspecial G v K ∧
+      ∃ x ≠ 0, ∀ g ∈ K, π (Points.ofLocal G v g) x = x}.Finite := by
+  sorry
+
+/-- **All but finitely many places are good** for an L-homomorphism and an automorphic representation. -/
+theorem finite_compl_goodPlaces (r : LHom k Gd Hd) (hπ : IsAutomorphic π) : (goodPlaces r π)ᶜ.Finite := by
+  have hsmooth := hπ.isAdmissible.toIsSmooth
+  have := hπ.nontrivial
+  refine (((finite_setOf_not_isUnramifiedAt (k := k) D).union (finite_setOf_not_isUnramifiedAt (k := k) D')).union
+    (r.finite_setOf_ramified.union (finite_setOf_not_exists_fixed D.reductive hsmooth))).subset fun v hv ↦ ?_
+  by_contra h
+  simp only [Set.mem_union, Set.mem_ofPred_eq, not_or, not_not] at h
+  exact hv ⟨h.1.1, h.1.2, h.2.1, h.2.2⟩
+
+end Functoriality

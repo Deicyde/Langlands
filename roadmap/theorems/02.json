@@ -1,0 +1,77 @@
+[
+ {
+  "id": "2.1",
+  "page": 4,
+  "title": "Main functoriality theorem with all normalizations, at every good place, any characteristic",
+  "summary": "The precise form of the headline result: for an admissible Weil-form L-homomorphism r from G to a quasi-split H over a function field, and any irreducible automorphic π, one automorphic Π of H(A) has a nonzero vector of full level at all places where the data are unramified, and its Satake classes there are the r-images of those of π. No restriction on types, isogenies, wild ramification elsewhere or nonunitary twists.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "weil-group",
+   "automorphic-forms",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "now",
+  "milestone": "M0",
+  "cites": [
+   "3.1",
+   "3.2",
+   "3.3",
+   "3.4",
+   "4.1",
+   "4.2",
+   "4.3",
+   "5.6",
+   "6.3",
+   "7.4",
+   "8.2",
+   "8.3",
+   "8.4",
+   "9.1",
+   "9.13",
+   "10.5",
+   "11.1",
+   "11.2",
+   "12.9",
+   "13.5",
+   "15.8",
+   "16.12",
+   "17.6",
+   "18.1",
+   "18.2",
+   "18.4",
+   "19.9",
+   "22.13",
+   "23.6",
+   "24.1",
+   "29.4",
+   "34.11",
+   "35.1",
+   "35.2",
+   "40.3",
+   "40.8",
+   "45.13",
+   "45.14"
+  ],
+  "sources": [
+   64
+  ],
+  "words": [
+   513,
+   3463
+  ],
+  "lean": [
+   "Functoriality.langlands_functoriality",
+   "Functoriality.finite_compl_goodPlaces"
+  ]
+ }
+]

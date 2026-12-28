@@ -1,0 +1,240 @@
+[
+ {
+  "id": "13.1",
+  "page": 417,
+  "title": "Whittaker specialization for framed regular embeddings of E6 in characteristic three",
+  "summary": "For (E6 × Z)/μ3 with a split torus Z, on smooth or nodal degenerations with possibly thick level, a universally locally acyclic family satisfying generic Hecke identities for minuscule, central and highest-coroot labels has invertible specialization of its Whittaker cube, with matching vanishing on a smooth chart, compatibly with constant opposition.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "reductive-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "whittaker",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "4.7",
+   "9.7",
+   "9.9",
+   "11.1",
+   "11.3",
+   "11.4",
+   "12.6"
+  ],
+  "sources": [
+   112,
+   113,
+   154,
+   165
+  ],
+  "words": [
+   1058,
+   7733
+  ],
+  "lean": []
+ },
+ {
+  "id": "13.2",
+  "page": 425,
+  "title": "Cuspidal eigenfunction on E6 from a family on its enlargement in characteristic three",
+  "summary": "Given a family of complexes on the special-fibre bundle stack for the enlargement of split or opposition-twisted E6, satisfying Hecke and arithmetic-transport identities with nonzero Whittaker supertrace, its Frobenius trace pulled back to G is a nonzero cuspidal function. It is an excursion eigenfunction whose parameter is the given one twisted by an involution.",
+  "area": "shtukas",
+  "also": [
+   "automorphic-forms",
+   "parameters",
+   "sheaf-theory"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "quasi-split-forms",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "4.4",
+   "8.4",
+   "9.1",
+   "12.9"
+  ],
+  "sources": [
+   118,
+   130,
+   135,
+   183
+  ],
+  "words": [
+   1186,
+   3790
+  ],
+  "lean": []
+ },
+ {
+  "id": "13.3",
+  "page": 431,
+  "title": "Generic Hecke family for outer-twisted regular enlargements of E6 and D4",
+  "summary": "The analogue of Theorem 12.8 with a constant pinned diagram automorphism, including opposition on E6 and triality on D4: a transported local system gives a family of nilpotent sheaves with Hecke and covariance identities and nonzero twisted supertraces. Such inputs are constructed for any finite-field parameter with finite centralizer.",
+  "area": "geometric-langlands",
+  "also": [
+   "parameters",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "local-systems",
+   "bun-g",
+   "hecke-eigensheaves",
+   "spectral-action",
+   "whittaker",
+   "singular-support",
+   "weights-purity"
+  ],
+  "other": [
+   "stacks of local systems with restricted variation"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "6.5",
+   "9.1",
+   "9.10",
+   "11.1",
+   "12.7",
+   "12.8"
+  ],
+  "sources": [
+   13,
+   29,
+   36,
+   98,
+   118,
+   119,
+   156,
+   195
+  ],
+  "words": [
+   1272,
+   7365
+  ],
+  "lean": []
+ },
+ {
+  "id": "13.4",
+  "page": 440,
+  "title": "Middle gluing operation preserves nonzero trace for split and outer E6 at three",
+  "summary": "For the E6 enlargement by G_m on a reducible curve, gluing to a fixed bundle on one piece transfers sheaf families to level bundles on the other, preserving Hecke identities and multiplying the Whittaker supertrace by an explicit nonzero power of q and factors q^k−1. Combined with two specialization steps this gives a rational point with nonzero trace.",
+  "area": "geometric-langlands",
+  "also": [
+   "stacks",
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "weights-purity",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "11.1",
+   "12.7",
+   "12.8",
+   "13.1",
+   "13.3"
+  ],
+  "sources": [
+   113,
+   183
+  ],
+  "words": [
+   1128,
+   3658
+  ],
+  "lean": []
+ },
+ {
+  "id": "13.5",
+  "page": 445,
+  "title": "Cuspidal eigenfunctions for split and outer E6 in characteristic three",
+  "summary": "For simply connected E6 over a characteristic-three function field, split or twisted by constant opposition, every continuous parameter with reductive closure and finite centralizer, wild or not, unramified on an open U, is realized by a cuspidal excursion eigenfunction. The level outside U can be taken from a torus times nonsimple positive roots.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "9.10",
+   "11.1",
+   "12.8",
+   "12.9",
+   "13.1",
+   "13.2",
+   "13.3",
+   "13.4"
+  ],
+  "sources": [
+   98,
+   113,
+   118,
+   119
+  ],
+  "words": [
+   427,
+   3826
+  ],
+  "lean": []
+ }
+]

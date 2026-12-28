@@ -1,0 +1,541 @@
+[
+ {
+  "id": "9.1",
+  "page": 200,
+  "title": "Occurrence of ramified elliptic parameters for constant groups in very good odd characteristic",
+  "summary": "For a simply connected group over a function field coming from the finite constant field, with p odd and very good, every elliptic parameter unramified outside a finite set occurs as excursion eigenvalues of a nonzero cusp form of some level there, with no condition on wild ramification.",
+  "area": "shtukas",
+  "also": [
+   "parameters",
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "level-structures",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "4.4",
+   "4.5",
+   "4.6",
+   "4.7",
+   "4.9",
+   "6.1",
+   "8.4"
+  ],
+  "sources": [
+   10,
+   13,
+   98,
+   118,
+   119,
+   130,
+   159,
+   166
+  ],
+  "words": [
+   384,
+   9973
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.2",
+  "page": 211,
+  "title": "Triality parameters described by a rank-eight similitude parameter over a cubic field",
+  "summary": "An elliptic parameter for quasi-split triality-twisted Spin(8) over a function field is realized, over the cubic extension, by a GO(8) parameter whose exterior square is the adjoint representation and whose tensor induction decomposes explicitly. Dense image gives a cuspidal GSpin(8) representation, and a criterion says which parameters descend.",
+  "area": "parameters",
+  "also": [
+   "automorphic-forms",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "highest-weight-modules",
+   "l-functions",
+   "automorphic-forms",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M4",
+  "cites": [
+   "3.4",
+   "4.11",
+   "5.6",
+   "6.5"
+  ],
+  "sources": [
+   70,
+   83,
+   129,
+   130
+  ],
+  "words": [
+   812,
+   3746
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.3",
+  "page": 215,
+  "title": "All-place transfer to mixed quasi-split targets, detecting full components by L-function poles",
+  "summary": "Over a function field, transfer to quasi-split H holds at all good places for components that are classical without triality, exceptional in good characteristic, or constant triality and outer E6. Pole orders of partial Euler products built from the spherical classes detect which simple components survive fully in the minimal Levi.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas",
+   "weights"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "weil-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "l-functions",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.3",
+   "3.4",
+   "6.3",
+   "8.3",
+   "9.1",
+   "9.2"
+  ],
+  "sources": [
+   30,
+   83
+  ],
+  "words": [
+   1747,
+   3002
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.4",
+  "page": 220,
+  "title": "Nilpotent cone at the Whittaker point has excess dimension for E8/5 and G2/2",
+  "summary": "For E8 in characteristic 5 and G2 in characteristic 2, the regular covector has stabilizer αp in the positive unipotent group, with explicit orbit coordinates and tangent weights. Consequently on Bun_G over a Gorenstein curve of genus g the nilpotent-regularity locus at that point has dimension at least 48(g−1), respectively 6(g−1).",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "curves-divisors",
+   "theta-characteristics",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "8.1"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   572,
+   3275
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.5",
+  "page": 224,
+  "title": "Rational curves in coadjoint modification loci and converse to isolated Hecke testing",
+  "summary": "In the affine Grassmannian of a split simply connected group, the locus where an integral coadjoint arc A stays regular is studied in every characteristic. With nilpotent constant term, no nonidentity point is isolated; for regular nilpotent constant term it has explicit triangular equations, and nontrivial points exist exactly when A₁(e₋ϑ)=0.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "8.1"
+  ],
+  "sources": [
+   108
+  ],
+  "words": [
+   501,
+   1883
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.6",
+  "page": 227,
+  "title": "Inseparable Borel coordinate and integral Hecke test for E8/5 and G2/2",
+  "summary": "For these bad-characteristic cases, the Borels annihilating covectors in the regular nilpotent orbit form a purely inseparable degree-p cover z^p=c. An arc's liftability order is determined by the derivative of c, only the identity modification passes the test exactly when that order is one, and consequences for Higgs fields follow.",
+  "area": "exceptional-algebra",
+  "also": [
+   "affine-grassmannians",
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "affine-grassmannian",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "8.1",
+   "9.4"
+  ],
+  "sources": [
+   102,
+   108
+  ],
+  "words": [
+   898,
+   4158
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.7",
+  "page": 232,
+  "title": "Vanishing cycles of Hecke eigenfamilies vanish at regular nilpotent Higgs points",
+  "summary": "Over a rank-one valuation ring, take a universally locally acyclic family on Bun_G satisfying one-leg Hecke eigen-identities. At a point whose test covector comes from a Higgs field that at some leg is regular nilpotent with A₁(e₋ϑ)≠0, the vanishing cycles along the test function vanish, using the quasi-minuscule Hecke operator.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "relative-perversity",
+   "geometric-satake",
+   "valuation-rings",
+   "chevalley-lie-algebras",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "9.5",
+   "9.6"
+  ],
+  "sources": [
+   113,
+   119,
+   154
+  ],
+  "words": [
+   609,
+   3518
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.8",
+  "page": 236,
+  "title": "Vacuum Whittaker comparison reducing the defect to the special curve's normalization",
+  "summary": "For a degenerating family of curves and a sheaf family on Bun_G, an iterated cofiber over an affine-space section matches the generic vacuum Whittaker coefficient, with defect one vanishing-cycle stalk. For G2/2 and E8/5 with Hecke identities the defect reduces to cohomology on a space controlled by the normalization.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "singular-support",
+   "whittaker",
+   "hecke-eigensheaves",
+   "valuation-rings",
+   "relative-perversity"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "4.7",
+   "8.1",
+   "9.4",
+   "9.7"
+  ],
+  "sources": [
+   97,
+   113,
+   119,
+   152,
+   165
+  ],
+  "words": [
+   1247,
+   6304
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.9",
+  "page": 244,
+  "title": "Perverse exactness of restriction defects; Whittaker vanishing for G2/2, E8/5",
+  "summary": "First, for a closed immersion with affine complement over a rank-one or two valuation ring, the shifted restriction defect is perverse t-exact. Second, for G2 in characteristic 2 and E8 in characteristic 5, when Frobenius is injective on the normalization quotient, the defect vanishes, so Whittaker cubes specialize isomorphically.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "perverse-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "valuation-rings",
+   "bun-g",
+   "curves-divisors",
+   "hecke-stacks",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "9.8"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   551,
+   2125
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.10",
+  "page": 247,
+  "title": "Lifting a ramified monodromy group to a degenerating tame orbicurve",
+  "summary": "Given a continuous surjection from the fundamental group of an open curve onto a compact ℓ-adic group with tame finite quotient, one builds a tame Deligne–Mumford curve over R[[ε]] with smooth lift generically and glued copies at ε=0. Its smooth locus carries compatible torsors recovering the original system with full geometric monodromy.",
+  "area": "stacks",
+  "also": [
+   "ramification",
+   "weights",
+   "function-fields"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "algebraic-stacks",
+   "ramification-theory",
+   "local-systems",
+   "valuation-rings",
+   "galois-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "4.5"
+  ],
+  "sources": [
+   83,
+   119,
+   156
+  ],
+  "words": [
+   648,
+   5450
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.11",
+  "page": 253,
+  "title": "Relative Whittaker integrals at moving points equal vacuum integrals after Hecke action",
+  "summary": "For split simply connected H on a family of curves, the integral of a sheaf over unipotent torsors twisted by labelled coweights at distinct moving points is, up to shift and twist, the untwisted integral of the corresponding Hecke transform by dual representations, functorially and compatibly with base change and permutations.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "whittaker",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [],
+  "sources": [
+   91,
+   98,
+   113,
+   119,
+   130,
+   165
+  ],
+  "words": [
+   844,
+   4092
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.12",
+  "page": 258,
+  "title": "Whittaker coefficients of eigenfamilies and monodromy tests for specialization",
+  "summary": "For a sheaf family with Hecke eigen-identities and known characteristic-zero vacuum coefficients, moving Whittaker coefficients are computed generically. Specialization is an isomorphism if a monodromy type is absent from the defect, and a nonzero Frobenius stalk supertrace follows; a special-fibre multiplicity test also suffices.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-eigensheaves",
+   "whittaker",
+   "geometric-satake",
+   "local-systems",
+   "nearby-cycles",
+   "etale-sheaves",
+   "singular-support",
+   "spectral-action",
+   "valuation-rings",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "9.11"
+  ],
+  "sources": [
+   119,
+   152,
+   183
+  ],
+  "words": [
+   1320,
+   2687
+  ],
+  "lean": []
+ },
+ {
+  "id": "9.13",
+  "page": 262,
+  "title": "Occurrence of tame elliptic parameters in the cases G2/2 and E8/5",
+  "summary": "For split simply connected G2 in characteristic 2 or E8 in characteristic 5, an elliptic parameter trivial on wild inertia occurs as excursion eigenvalues of a nonzero cusp form, hyperspecial at all unramified places and of first congruence level elsewhere, including everywhere unramified parameters.",
+  "area": "shtukas",
+  "also": [
+   "exceptional-algebra",
+   "automorphic-forms",
+   "geometric-langlands"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "galois-parameters",
+   "ramification-theory",
+   "automorphic-forms",
+   "excursion-operators",
+   "level-structures",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "4.5",
+   "4.7",
+   "8.1",
+   "8.2",
+   "9.7",
+   "9.8",
+   "9.9",
+   "9.10",
+   "9.12"
+  ],
+  "sources": [
+   21,
+   45,
+   98,
+   118,
+   119,
+   152,
+   156
+  ],
+  "words": [
+   293,
+   7393
+  ],
+  "lean": []
+ }
+]

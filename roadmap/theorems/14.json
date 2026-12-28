@@ -1,0 +1,614 @@
+[
+ {
+  "id": "14.1",
+  "page": 449,
+  "title": "Nodal degenerations splitting a prescribed diagram torsor, including noncyclic triality",
+  "summary": "A complex marked curve with an étale torsor under a subgroup of S3 degenerates to a nodal curve with chosen dual graph, on whose components the torsor is trivial, exactly when the graph has enough independent cycles for the monodromy. The resulting descriptions of bundle stacks and Betti local systems on the twisted nodal curve are given.",
+  "area": "function-fields",
+  "also": [
+   "stacks",
+   "reductive-groups",
+   "parameters"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "algebraic-stacks",
+   "bun-g",
+   "local-systems",
+   "hecke-stacks"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [],
+  "sources": [
+   5,
+   6,
+   38,
+   68,
+   100,
+   151
+  ],
+  "words": [
+   954,
+   3995
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.2",
+  "page": 454,
+  "title": "Branches of the global nilpotent cone when gluing principal logarithmic fields",
+  "summary": "On a twisted nodal degeneration of complex curves, at a specific covector built from principal nilpotent data on each component, the relative global nilpotent cone near generic gluing parameters is a union of |W|^(number of edges) smooth branches. Their central-torsor labels are exactly the image of the dual graph cohomology, each occurring equally often.",
+  "area": "geometric-langlands",
+  "also": [
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "algebraic-stacks",
+   "bun-g",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.1"
+  ],
+  "sources": [
+   112,
+   151,
+   166
+  ],
+  "words": [
+   955,
+   5164
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.3",
+  "page": 460,
+  "title": "Whittaker and Eisenstein tests and Hecke operators in families with varying diagram",
+  "summary": "In smooth families of complex curves with a diagram torsor, an isotropic lift of the nilpotent cone defines a category of Betti sheaves on the relative bundle stack. On each fibre the Whittaker functional agrees with a Morse functional and is nonzero on an Eisenstein sheaf, and spherical Hecke operators preserve the category.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "chevalley-lie-algebras",
+   "bun-g",
+   "singular-support",
+   "whittaker",
+   "geometric-eisenstein",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "infinity-categories"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.2"
+  ],
+  "sources": [
+   95,
+   112,
+   150,
+   151,
+   152,
+   153,
+   155,
+   166
+  ],
+  "words": [
+   929,
+   8588
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.4",
+  "page": 470,
+  "title": "Generic opers for systems with varying diagram, bounded apparent singularities",
+  "summary": "On a complex curve cover, every equivariant principal bundle with a twisted connection admits an equivariant Borel reduction of controlled degree, which is a generic oper when no proper parabolic reduction is horizontal. Hence each irreducible twisted local system is an oper away from finitely many apparent singularities, with a bound independent of the system.",
+  "area": "d-modules",
+  "also": [
+   "parameters",
+   "reductive-groups",
+   "function-fields"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "root-data",
+   "quasi-split-forms",
+   "opers",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M4",
+  "cites": [],
+  "sources": [
+   12,
+   105
+  ],
+  "words": [
+   800,
+   4588
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.5",
+  "page": 476,
+  "title": "Opers with apparent singularities: finite flatness and a filtered D-module Whittaker criterion",
+  "summary": "On a complex curve with a diagram torsor, the scheme of opers with prescribed apparent singularities and trivial monodromy is finite free over polynomial parameters, with explicit graded dimension. Given a filtered differential module with right action by this algebra and stated symbol properties, specialization has vanishing higher Tor and Whittaker vanishing cycles equal to the quotient algebra.",
+  "area": "d-modules",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "opers",
+   "root-data",
+   "highest-weight-modules",
+   "quasi-split-forms",
+   "bun-g",
+   "d-modules",
+   "commutative-algebra",
+   "nearby-cycles",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3",
+   "14.4"
+  ],
+  "sources": [
+   40,
+   86,
+   89,
+   117,
+   145,
+   166
+  ],
+  "words": [
+   1050,
+   4515
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.6",
+  "page": 482,
+  "title": "Critical-level localization on a diagram-twisted curve with apparent singularities",
+  "summary": "For simply laced simply connected G twisted by a diagram torsor over a complex curve, the critical-level induced D-module on Bun_G with highest-weight insertions carries a right action of the apparent oper ring. All its Tor specializations have nilpotent characteristic varieties, and their Whittaker vanishing cycles reproduce the module in degree zero.",
+  "area": "d-modules",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "bun-g",
+   "d-modules",
+   "opers",
+   "kac-moody",
+   "highest-weight-modules",
+   "singular-support",
+   "nearby-cycles",
+   "theta-characteristics"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3",
+   "14.4",
+   "14.5"
+  ],
+  "sources": [
+   40,
+   61,
+   90,
+   92,
+   93,
+   117,
+   133,
+   195,
+   196
+  ],
+  "words": [
+   950,
+   7045
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.7",
+  "page": 490,
+  "title": "Hecke eigen-identity for localized D-modules over apparent opers, diagram-twisted groups",
+  "summary": "The localized D-module of Theorem 14.6 satisfies a one-leg Hecke eigen-identity linear over the apparent oper ring. On finite quotients with vanishing higher Tor this gives perverse Hecke eigensheaves with full leg compatibilities and Whittaker module equal to the quotient, including a one-line Betti eigensheaf at smooth oper points.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "bun-g",
+   "d-modules",
+   "opers",
+   "hecke-stacks",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "whittaker",
+   "perverse-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3",
+   "14.4",
+   "14.5",
+   "14.6"
+  ],
+  "sources": [
+   16,
+   22,
+   61,
+   79,
+   92,
+   117,
+   128,
+   150,
+   155,
+   195
+  ],
+  "words": [
+   873,
+   6432
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.8",
+  "page": 498,
+  "title": "Higher Tor vanishing and Betti Hecke eigensheaves for a diagram twist",
+  "summary": "If a twisted dual local system has no trivial constituent in its adjoint representation, the higher Tor of the apparent localization vanishes at that oper character. With connected diagram torsor this yields a perverse Hecke eigensheaf with nilpotent singular support and one Whittaker line, plus an operator detecting regular nilpotent singular support.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "local-systems",
+   "bun-g",
+   "d-modules",
+   "opers",
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3",
+   "14.4",
+   "14.5",
+   "14.6",
+   "14.7"
+  ],
+  "sources": [
+   11,
+   61,
+   66,
+   86,
+   117,
+   145,
+   150,
+   151,
+   195
+  ],
+  "words": [
+   601,
+   6224
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.9",
+  "page": 506,
+  "title": "Étale realization of Betti eigensheaves from individual moving Hecke identities",
+  "summary": "On a complex curve with a diagram torsor, moving Hecke transforms with no singularity along the curve force nilpotent singular support. Betti perverse eigensheaves with étale eigenvalues then come from étale ones, with matching vanishing cycles, giving an étale eigensheaf with one transverse line for every étale parameter with finite centralizer.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "singular-support",
+   "nearby-cycles",
+   "geometric-satake",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "9.10",
+   "11.11",
+   "14.3",
+   "14.6",
+   "14.7",
+   "14.8"
+  ],
+  "sources": [
+   13,
+   58,
+   79,
+   98,
+   112,
+   145,
+   163,
+   195
+  ],
+  "words": [
+   569,
+   5364
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.10",
+  "page": 512,
+  "title": "Exact obstruction to returning the Whittaker line under transport, varying diagram",
+  "summary": "For D4 or E6 eigensheaves with finite centralizer Z and a transport fixing the parameter, the Whittaker line lives on a canonical simple eigen-subquotient. Whether it returns compatibly under transport is decided by the trace of an explicit operator built from one Hecke label, which is either zero or d divided by a subgroup order.",
+  "area": "geometric-langlands",
+  "also": [
+   "finite-groups",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "galois-parameters",
+   "bun-g",
+   "perverse-sheaves",
+   "hecke-stacks",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "singular-support",
+   "whittaker",
+   "finite-group-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "9.10",
+   "11.11",
+   "14.3",
+   "14.7",
+   "14.8",
+   "14.9"
+  ],
+  "sources": [],
+  "words": [
+   1131,
+   5812
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.11",
+  "page": 520,
+  "title": "Central isogeny descent of Hecke eigensheaves for outer E6 or triality D4",
+  "summary": "For the central enlargement-quotient J of G × Z twisted by a connected diagram torsor, and a specified lift of the parameter to the dual of J, pullback along the finite étale torsor of bundle stacks is an equivalence of perverse eigencategories. Compatible transport isomorphisms descend uniquely.",
+  "area": "geometric-langlands",
+  "also": [
+   "reductive-groups",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "local-systems",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "perverse-sheaves",
+   "singular-support",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3"
+  ],
+  "sources": [
+   98,
+   150,
+   195
+  ],
+  "words": [
+   649,
+   5601
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.12",
+  "page": 526,
+  "title": "One fixed-point Hecke functor detects a Kostant lift, varying opposition or triality",
+  "summary": "For twisted E6 or D4 on a complex curve, any perverse sheaf whose singular support is nilpotent and includes a generically regular Higgs field has nonzero Whittaker vanishing cycles after applying a suitable spherical Hecke functor at any point, for any chosen Kostant lift. On eigencategories with suitable parameters, the Whittaker functor is exact and faithful.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "chevalley-lie-algebras",
+   "highest-weight-modules",
+   "bun-g",
+   "perverse-sheaves",
+   "singular-support",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3",
+   "14.6",
+   "14.8",
+   "14.11"
+  ],
+  "sources": [
+   13,
+   94,
+   147,
+   150,
+   195
+  ],
+  "words": [
+   721,
+   7830
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.13",
+  "page": 535,
+  "title": "Simple constituents detect Hecke comparisons, including irregular differential realizations",
+  "summary": "For twisted E6 or D4, perverse eigenobjects at a parameter with finite centralizer have finite length, and simple ones have length at most the centralizer order. Differential realizations, possibly irregular, sharing one simple constituent have parameters conjugate in the dual group, are isomorphic, and are regular together.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "local-systems",
+   "bun-g",
+   "d-modules",
+   "perverse-sheaves",
+   "hecke-eigensheaves",
+   "singular-support",
+   "opers",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3",
+   "14.6",
+   "14.7",
+   "14.8",
+   "14.10",
+   "14.12"
+  ],
+  "sources": [
+   117
+  ],
+  "words": [
+   616,
+   2365
+  ],
+  "lean": []
+ },
+ {
+  "id": "14.14",
+  "page": 539,
+  "title": "A finite Hecke functor cutting apparent D-modules down to finitely many characters",
+  "summary": "A single functor built from finitely many moving Hecke operations, depending only on a parameter ρ, sends each apparent localization to its derived tensor with a perfect complex supported at finitely many oper characters with adjoint system isomorphic to that of ρ. Characters in this support satisfy uniform monic polynomial equations as the marks move.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "parameters"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "local-systems",
+   "bun-g",
+   "d-modules",
+   "opers",
+   "hecke-stacks",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "perverse-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.5",
+   "14.6",
+   "14.7",
+   "14.8"
+  ],
+  "sources": [
+   61,
+   117,
+   173,
+   195
+  ],
+  "words": [
+   786,
+   5104
+  ],
+  "lean": []
+ }
+]

@@ -1,0 +1,361 @@
+[
+ {
+  "id": "15.1",
+  "page": 545,
+  "title": "Apparent localizations generate perverse Hecke eigenobjects for twisted E6 and D4",
+  "summary": "Every simple eigen-subquotient of a nonzero perverse Hecke eigenobject, at a parameter with finite centralizer, is realized by the Riemann–Hilbert correspondence as some apparent-oper localization of the critical-level module. Hence each eigenobject receives a nonzero map from one, and one-line eigenobjects get split maps to and from their line-carrying summand.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "local-systems",
+   "bun-g",
+   "d-modules",
+   "opers",
+   "perverse-sheaves",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3",
+   "14.5",
+   "14.6",
+   "14.7",
+   "14.8",
+   "14.10",
+   "14.13",
+   "14.14"
+  ],
+  "sources": [
+   117,
+   155
+  ],
+  "words": [
+   556,
+   5797
+  ],
+  "lean": []
+ },
+ {
+  "id": "15.2",
+  "page": 552,
+  "title": "Marked localizations along a complete curve of generic oper flags are isomorphic",
+  "summary": "For twisted E6 or D4 on a complex curve, varying the generic oper flag of a fixed flat bundle over a smooth projective parameter curve gives isomorphic eigensheaves from the corresponding marked localizations, compatibly with the Whittaker line. Labels of colliding marks are bounded by tensor products of the separate representations.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "bun-g",
+   "d-modules",
+   "opers",
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "highest-weight-modules",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3",
+   "14.5",
+   "14.6",
+   "14.7",
+   "14.8",
+   "14.12"
+  ],
+  "sources": [
+   42,
+   61,
+   117,
+   128,
+   145
+  ],
+  "words": [
+   622,
+   7428
+  ],
+  "lean": []
+ },
+ {
+  "id": "15.3",
+  "page": 560,
+  "title": "Symplectic form on moving opers in E6 and D4, with a rank test",
+  "summary": "For twisted adjoint E6 or D4 on a complex curve, the Goldman symplectic form pulls back to apparent opers as a sum of residue-coefficient and position pairs. Reducible families have form rank at most 2g·d, with d=36 or 10, so a rank test decides when an oper family dominates irreducible flat bundles.",
+  "area": "d-modules",
+  "also": [
+   "stacks",
+   "parameters",
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "opers",
+   "local-systems",
+   "algebraic-stacks",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.4",
+   "14.5"
+  ],
+  "sources": [
+   112,
+   155,
+   173
+  ],
+  "words": [
+   730,
+   4091
+  ],
+  "lean": []
+ },
+ {
+  "id": "15.4",
+  "page": 565,
+  "title": "Marked compactification of moving minuscule apparent opers and a connectedness test",
+  "summary": "For twisted E6 or D4, the family of apparent opers with moving minuscule marks over the irreducible locus of flat bundles has a proper closure whose boundary flags are opers with smaller dominant labels at collisions. Under stated irreducibility, rank and covering inputs, the fibres of its normalization over that locus are connected.",
+  "area": "d-modules",
+  "also": [
+   "stacks",
+   "parameters"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "opers",
+   "local-systems",
+   "algebraic-stacks",
+   "root-data",
+   "highest-weight-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.4",
+   "14.5",
+   "14.6",
+   "14.7",
+   "15.3"
+  ],
+  "sources": [
+   42,
+   155
+  ],
+  "words": [
+   1382,
+   5714
+  ],
+  "lean": []
+ },
+ {
+  "id": "15.5",
+  "page": 572,
+  "title": "Leading algebra, geometric integrality and symplectic rank for moving minuscule opers",
+  "summary": "The scheme of twisted E6 or D4 apparent opers with marked points is finite free over positions and holomorphic parameters, its associated graded splitting into minuscule weight sheets. With n minuscule marks the total space (dimension N+n, N = dim Bun_G) is geometrically integral, and once n exceeds N it is normal with symplectic form of rank 2N.",
+  "area": "d-modules",
+  "also": [
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "opers",
+   "chevalley-lie-algebras",
+   "highest-weight-modules",
+   "root-data",
+   "commutative-algebra"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.5",
+   "14.6",
+   "15.3"
+  ],
+  "sources": [
+   27,
+   33,
+   39,
+   41,
+   51,
+   161,
+   166
+  ],
+  "words": [
+   907,
+   7546
+  ],
+  "lean": []
+ },
+ {
+  "id": "15.6",
+  "page": 581,
+  "title": "Étale π1 of irreducible twisted E6 and D4 flat bundles is finite abelian",
+  "summary": "For adjoint E6 or D4 with a connected diagram torsor, the stack of relatively irreducible flat bundles is smooth and connected, and its étale fundamental group is H¹ of the twisted centre, namely (Z/3) to the power 2g−2 or (Z/2) to the power 4g−4, realized by lifts to the simply connected group and by moving minuscule opers.",
+  "area": "parameters",
+  "also": [
+   "stacks",
+   "finite-groups",
+   "d-modules"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "local-systems",
+   "algebraic-stacks",
+   "opers",
+   "root-data",
+   "finite-group-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3",
+   "14.4",
+   "14.5",
+   "14.6",
+   "15.3",
+   "15.4"
+  ],
+  "sources": [
+   25,
+   116,
+   155,
+   195
+  ],
+  "words": [
+   847,
+   7555
+  ],
+  "lean": []
+ },
+ {
+  "id": "15.7",
+  "page": 590,
+  "title": "Colliding apparent opers for types D4 and E6 have tensor-product labels",
+  "summary": "On a complex curve of genus ≥ 2, with twisted pinned dual groups of type D₄ or E₆, limits of apparent opers as marked points merge are exactly the apparent opers whose labels occur in the tensor product of the colliding labels. Induced D-modules specialize accordingly, and with minuscule labels every identified flag is reached using enough marks.",
+  "area": "d-modules",
+  "also": [
+   "geometric-langlands",
+   "stacks",
+   "reductive-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "opers",
+   "highest-weight-modules",
+   "bun-g",
+   "d-modules",
+   "kac-moody",
+   "local-systems",
+   "hecke-eigensheaves"
+  ],
+  "other": [
+   "jets of oper coefficients",
+   "determinant-Quot compactification"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.4",
+   "14.5",
+   "14.6",
+   "15.2",
+   "15.3",
+   "15.4"
+  ],
+  "sources": [
+   20,
+   42,
+   84
+  ],
+  "words": [
+   1056,
+   5053
+  ],
+  "lean": []
+ },
+ {
+  "id": "15.8",
+  "page": 596,
+  "title": "Unique eigensheaf with Frobenius-type return for twisted D4 and E6, characteristic zero",
+  "summary": "For twisted simply connected D₄ or E₆ on a curve of genus ≥ 2 and an L-parameter with reductive closure and finite centralizer Z, there is a unique simple perverse eigensheaf. Its endomorphisms form the group algebra k[Z], its constituents correspond to irreducible Z-representations, and any transport preserving the parameter lifts to it, uniquely up to scalar.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "parameters",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "local-systems",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "perverse-sheaves",
+   "singular-support",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "finite-group-representations"
+  ],
+  "other": [
+   "Kostant point and its vanishing-cycle functor"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.3",
+   "14.6",
+   "14.7",
+   "14.8",
+   "14.9",
+   "14.10",
+   "14.12",
+   "14.13",
+   "15.1",
+   "15.2",
+   "15.4",
+   "15.5",
+   "15.6",
+   "15.7"
+  ],
+  "sources": [
+   98,
+   173
+  ],
+  "words": [
+   885,
+   2808
+  ],
+  "lean": []
+ }
+]

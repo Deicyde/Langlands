@@ -1,0 +1,398 @@
+#!/usr/bin/env python3
+"""Tests of the coordination scripts. No network, no Lean: GitHub is faked.
+
+    python3 scripts/test_scripts.py
+
+Partly adapted from AnabLab/section-conjecture (Apache-2.0).
+"""
+import datetime as dt
+import json
+import os
+import re
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import claim
+import classify_pr
+import common
+import compare_tasks
+import contributors
+import merge_ready
+import my_work
+import review_gate
+import review_queue
+import roadmap
+import stale_claims
+import sync_issues
+import tasks
+import upstream
+
+HEAD, OLD = "a" * 40, "b" * 40
+GREEN = dict.fromkeys(review_gate.RUBRICS, "green")
+
+
+def at(minutes):
+    return (dt.datetime(2027, 1, 1, tzinfo=dt.timezone.utc) + dt.timedelta(minutes=minutes)).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def comment(login, verdict, when=0, head=HEAD, rubrics=GREEN, **extra):
+    body = "text <!-- ff-review:v1 " + json.dumps({"head": head, "verdict": verdict, "rubrics": rubrics}) + " -->"
+    return {"user": {"login": login}, "body": body, "updated_at": at(when), "created_at": at(when), "html_url": "url", **extra}
+
+
+class Trusting(unittest.TestCase):
+    """Tests in which `owner` is the maintainer, and `ann` and `bob` are trusted."""
+
+    def setUp(self):
+        for target, value in ((contributors, "owners"), (contributors, "trusted_logins"), (review_gate, "owners")):
+            names = {"owner"} if value == "owners" else {"ann", "bob"}
+            p = mock.patch.object(target, value, lambda *a, n=names: n)
+            p.start()
+            self.addCleanup(p.stop)
+        review_gate._change.clear()
+
+
+class Locks(unittest.TestCase):
+    def test_statements_of_open_goals_are_frozen(self):
+        base = {"f": ("1", "theorem", "10", "2:5"), "g": ("2", "theorem", "20", "2:6")}
+        self.assertEqual(compare_tasks.errors(base, dict(base)), [])
+        self.assertEqual(compare_tasks.errors(base, {"f": base["f"]}, names={"g"}), [], "g was proved")
+        self.assertIn("deleted", compare_tasks.errors(base, {"f": base["f"]}, names=set())[0])
+        self.assertIn("statement", compare_tasks.errors(base, {**base, "g": ("3", "theorem", "20", "2:7")})[0])
+        self.assertIn("definition used by", compare_tasks.errors(base, {**base, "g": ("2", "theorem", "21", "2:7")})[0])
+        self.assertEqual(compare_tasks.errors(base, {**base, "g": ("3", "theorem", "9", "2:7")}, allow={"g"}), [])
+        self.assertIn("definition with sorry", compare_tasks.errors({}, {"d": ("1", "definition", "1", "2:1")})[0])
+
+    def test_proof_only(self):
+        base = {"T": ("Functoriality.A", "theorem", "1", "2:1"), "d": ("Functoriality.B", "definition", "2", "2:2")}
+
+        def why(files, pr, goals=(), new=(), moved=()):
+            return classify_pr.reasons(files, set(moved), base, pr, set(goals), set(new), ["/scripts/", "/Functoriality/Main.lean"])
+        a = ["Functoriality/A.lean"]
+        self.assertEqual(why(a, dict(base)), [])
+        self.assertEqual(why(a, {**base, "new": ("Functoriality.A", "theorem", "7", "2:7")}, goals={"T"}), [], "T was proved")
+        self.assertEqual(why(a + ["roadmap/notes/x.md"], dict(base)), [])
+        self.assertIn("changes theorem T", why(a, {**base, "T": ("Functoriality.A", "theorem", "3", "2:3")}))
+        self.assertIn("removes definition d", why(a, {"T": base["T"]}))
+        self.assertIn("adds the open goal n", why(a, {**base, "n": ("Functoriality.A", "theorem", "7", "2:7")}, new={"n"}))
+        self.assertTrue(why(["scripts/check.sh"], dict(base)))
+        self.assertTrue(why(["roadmap/goals.json"], dict(base)))
+        self.assertTrue(why(["Functoriality/Main.lean"], dict(base)))
+        self.assertTrue(why(a, dict(base), moved=a))
+
+
+class Review(Trusting):
+    def verdict(self, comments, reviews=(), author="ann", head=HEAD):
+        return {u: v for u, (v, _) in review_gate.verdicts(comments, head, author, list(reviews)).items()}
+
+    def test_who_and_what_counts(self):
+        self.assertEqual(self.verdict([comment("bob", "approve")]), {"bob": "approve"})
+        self.assertEqual(self.verdict([comment("ann", "approve")]), {}, "not the author")
+        self.assertEqual(self.verdict([comment("eve", "approve"), comment("eve", "block")]), {}, "not trusted")
+        self.assertEqual(self.verdict([comment("bob", "approve", rubrics={**GREEN, "style": "red"})]), {})
+        self.assertEqual(self.verdict([comment("bob", "approve", rubrics={**GREEN, "reuse": "na"})]), {"bob": "approve"})
+        self.assertEqual(self.verdict([comment("bob", "request_changes"), comment("bob", "approve", 5)]), {"bob": "approve"})
+        self.assertEqual(self.verdict([comment("bob", "approve"), comment("bob", "block", 5)]), {"bob": "block"})
+        review = {"state": "APPROVED", "user": {"login": "owner"}, "submitted_at": at(1), "html_url": "u", "commit_id": HEAD}
+        self.assertEqual(self.verdict([], [review]), {"owner": "approve"})
+
+    def test_new_commits(self):
+        with mock.patch.object(review_gate, "change_at", {HEAD: ["x"], OLD: ["x"], "c": ["y"]}.get):
+            self.assertEqual(self.verdict([comment("bob", "approve", head=OLD)]), {"bob": "approve"}, "same change")
+            self.assertEqual(self.verdict([comment("bob", "approve", head="c")]), {}, "another change")
+            self.assertEqual(self.verdict([comment("bob", "approve", head=OLD), comment("owner", "request_changes", 3, head="c")]), {})
+
+    def test_change_ignores_a_merge_of_main(self):
+        diff = "diff --git a/F.lean b/F.lean\nindex 1..2 100644\n--- a/F.lean\n+++ b/F.lean\n@@ -{0},3 +{0},4 @@ theorem\n a\n+new\n b\n"
+        self.assertEqual(review_gate.change(diff.format(10)), review_gate.change(diff.format(90)))
+        self.assertNotEqual(review_gate.change(diff.format(10)), review_gate.change(diff.format(10).replace("+new", "+other")))
+
+    def gate(self, files, comments=(), author="ann", reviews=(), runs=()):
+        pr = {"number": 7, "state": "open", "head": {"sha": HEAD}, "user": {"login": author}, "html_url": "pr"}
+
+        def gh(*args, stdin=None):
+            if "/check-runs" in args[1]:
+                return json.dumps({"check_runs": list(runs)})
+            return json.dumps(pr)
+
+        def lines(path):
+            return [{"filename": f} for f in files] if "/files" in path else list(reviews) if "/reviews" in path else list(comments)
+        rules = [("/scripts/", {"owner"}), ("/Functoriality/Main.lean", {"owner"})]
+        with mock.patch.multiple(review_gate, gh=gh, lines=lines, owner_rules=lambda: rules):
+            return review_gate.gate(7)[1:3]
+
+    def test_gate(self):
+        lean, free = ["Functoriality/A.lean"], {"id": 1, "conclusion": "success", "html_url": "u", "app": {"slug": "github-actions"}}
+        self.assertEqual(self.gate(lean)[0], "pending")
+        self.assertEqual(self.gate(lean, [comment("bob", "approve")])[0], "success")
+        self.assertEqual(self.gate(lean, [comment("bob", "approve"), comment("owner", "block")])[0], "failure")
+        self.assertEqual(self.gate(lean, runs=[free])[0], "success", "proof-only")
+        self.assertEqual(self.gate(lean, author="eve", runs=[free])[0], "pending", "the author is not trusted")
+        self.assertEqual(self.gate(lean, runs=[{**free, "app": {"slug": "somebody"}}])[0], "pending")
+        self.assertEqual(self.gate([*lean, "scripts/check.sh"], runs=[free])[0], "pending", "changes CI")
+        self.assertIn("code owner", self.gate(["scripts/check.sh"], [comment("bob", "approve")])[1])
+        ok = {"state": "APPROVED", "user": {"login": "owner"}, "submitted_at": at(1), "html_url": "u", "commit_id": HEAD}
+        self.assertEqual(self.gate(["scripts/check.sh"], reviews=[ok])[0], "success")
+        self.assertEqual(self.gate(["scripts/check.sh"], author="owner")[0], "success", "a maintainer's upkeep")
+        self.assertEqual(self.gate(["Functoriality/Main.lean"], author="owner")[0], "pending", "Lean needs a review")
+
+    def test_review_queue(self):
+        when = common.time_of(at(60))
+        mark = {"user": {"login": "bob"}, "body": f'<!-- ff-reviewing:v1 {{"head": "{HEAD}"}} -->', "created_at": at(0)}
+        with mock.patch.object(review_queue, "is_trusted", lambda l: l == "bob"):
+            self.assertTrue(review_queue.taken([mark], HEAD, "ann", "x", when))
+            self.assertFalse(review_queue.taken([mark], HEAD, "ann", "x", when + dt.timedelta(hours=3)), "expired")
+            self.assertFalse(review_queue.taken([mark], OLD, "ann", "x", when))
+            self.assertTrue(review_queue.taken([comment("ann", "approve")], HEAD, "ann", "x", when), "done already")
+
+
+class Claims(Trusting):
+    def setUp(self):
+        super().setUp()
+        self.issues = {n: {"file": f, "labels": set(l), "holders": h} for n, f, l, h in (
+            (1, "A", ["available"], []), (2, "A", ["available"], []), (3, "A", ["available", "large"], []),
+            (4, "B", ["claimed"], ["bob"]), (5, None, ["reserved"], []), (6, None, ["shared"], []))}
+        self.log = []
+        for name, value in dict(open_tasks=lambda: self.issues, ensure_label=lambda l: None, finished=lambda l: set(),
+                                hold=self.hold, drop=self.drop, first_holder=lambda n: self.issues[n]["holders"][0]).items():
+            p = mock.patch.object(claim, name, value)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def hold(self, n, login):
+        self.issues[n]["holders"].append(login)
+        self.log.append((n, login))
+
+    def drop(self, n, login, free=True):
+        self.issues[n]["holders"].remove(login)
+        self.log.append((n, None))
+
+    def say(self, body, login="ann", issue=1):
+        return claim.respond(issue, login, body, sleep=lambda s: None)
+
+    def test_claim(self):
+        self.assertIn("Claimed by ann: #1.", self.say("/claim"))
+        self.assertIn("already hold", self.say("/claim"))
+        self.assertIn("already claimed by ann", self.say("/claim", "owner"))
+        self.assertIn("not on the list", self.say("/claim", "eve"))
+        self.assertIsNone(self.say("I would like to claim this"))
+        self.assertIn("reserved", self.say("/claim", issue=5))
+        self.assertIn("needs no claim", self.say("/claim", issue=6))
+        self.assertIn("not an open task", self.say("/claim #99", issue=2))
+
+    def test_claim_file(self):
+        self.assertIn("#1, #2.", self.say("/claim file"))
+        self.assertEqual(self.issues[3]["holders"], [], "large goals are claimed one by one")
+
+    def test_same_moment(self):
+        with mock.patch.object(claim, "first_holder", lambda n: "bob"):
+            self.assertIn("bob claimed it at the same moment", self.say("/claim"))
+        self.assertEqual(self.issues[1]["holders"], [])
+
+    def test_limit(self):
+        with mock.patch.object(claim, "MAX_TASKS", 1):
+            self.assertIn("more than 1 tasks", self.say("/claim #2"))
+        self.assertEqual(self.issues[2]["holders"], [])
+
+    def test_release(self):
+        self.assertIn("Released by bob: #4", self.say("/release", "bob", 4))
+        self.assertIn("you don't hold it", self.say("/release", "bob", 1))
+        self.assertIn("holds no tasks", self.say("/release all", "bob"))
+
+    def test_waiting(self):
+        def c(i, body, kind="User", role="NONE", url="https://github.com/o/r/issues/1#c"):
+            return {"id": i, "issue_url": "x/issues/1", "html_url": url, "body": body, "user": {"type": kind}, "author_association": role}
+        found = claim.waiting([c(1, "/claim"), c(2, "Claimed <!-- answers 1 -->", "Bot"), c(3, "/release"),
+                               c(4, "<!-- answers 3 -->"), c(5, "/claim", url="https://github.com/o/r/pull/1#c"), c(6, "/claims")])
+        self.assertEqual([x["id"] for _, x in found], [3], "a stranger can't answer for the bot")
+
+    def test_stale(self):
+        when = common.time_of(at(60 * 30))
+        pr = {"title": "x", "body": "closes #4", "isDraft": True, "updatedAt": at(60 * 20), "author": {"login": "Bob"}, "number": 9}
+        early = lambda: common.time_of(at(0))
+        self.assertIsNone(stale_claims.stale(4, "bob", early, [pr], when))
+        self.assertIn("within 24 hours", stale_claims.stale(4, "bob", early, [], when))
+        self.assertIn("no activity", stale_claims.stale(4, "bob", early, [{**pr, "updatedAt": at(-60 * 40)}], when))
+        self.assertIsNone(stale_claims.stale(4, "bob", lambda: when, [], when))
+        self.assertFalse(stale_claims.mentions({"title": "", "body": "see #45"}, 4))
+        prs = [{**pr, "body": "Closes #1, closes #5, closes #6"}, {**pr, "number": 10, "author": {"login": "eve"}, "body": "fixes #2"}]
+        self.assertEqual(stale_claims.unclaimed(prs, self.issues, contributors.is_trusted, when), [(1, "bob")])
+
+
+class Sync(unittest.TestCase):
+    def setUp(self):
+        self.R = roadmap.load()
+        self.goal = {"name": "Functoriality.x", "file": "Functoriality/Nowhere.lean", "line": 3, "kind": "theorem", "doc": "Says x."}
+
+    def issue(self, spec, n=1, state="OPEN", closed=None, **change):
+        return {"number": n, "title": spec["title"], "body": spec["body"], "state": state, "closedAt": closed,
+                "labels": [{"name": l} for l in [*spec["labels"], "available"]], **change}
+
+    def actions(self, specs, issues, since=at(10)):
+        return [a for a, _, _ in sync_issues.plan(specs, issues, since)]
+
+    def test_plan(self):
+        spec = sync_issues.goal_spec(self.R, self.goal, "c1")
+        specs, i = {spec["mark"]: spec}, self.issue(spec)
+        self.assertEqual(self.actions(specs, []), ["create"])
+        self.assertEqual(self.actions(specs, [i]), [])
+        moved = sync_issues.goal_spec(self.R, {**self.goal, "line": 40}, "c2")
+        self.assertEqual(self.actions({spec["mark"]: moved}, [i]), [], "a new line number changes nothing")
+        other = sync_issues.goal_spec(self.R, {**self.goal, "doc": "Says y."}, "c2")
+        self.assertEqual(self.actions({spec["mark"]: other}, [i]), ["update"])
+        self.assertEqual(self.actions({}, [i]), ["close"])
+        self.assertEqual(self.actions(specs, [self.issue(spec, state="CLOSED", closed=at(20))]), [], "closed after this commit")
+        self.assertEqual(self.actions(specs, [self.issue(spec, state="CLOSED", closed=at(5))]), ["reopen"])
+        self.assertEqual(self.actions({}, [{**i, "body": "somebody's own issue"}]), [])
+
+    def test_labels(self):
+        self.assertEqual(sync_issues.label_changes({"task", "M1"}, {"task", "M0", "claimed", "by:ann"}), (["M1"], ["M0"]))
+        self.assertIn("reserved", sync_issues.goal_spec(self.R, {**self.goal, "kind": "definition"}, "c")["labels"])
+
+    def test_task_files(self):
+        t = {"id": "x", "file": "roadmap/tasks/x.md", "title": "T", "kind": "definition", "level": "large", "area": "stacks",
+             "milestone": "M1", "status": "open", "theorems": ["4.8"], "sources": ["64"], "needs": [],
+             "body": "See [a file](Functoriality/Main.lean) and [a page](https://example.org).\n\n**Done when** done."}
+        spec = sync_issues.task_spec(self.R, t)
+        self.assertEqual(spec["labels"], {"task", "M1", "area:stacks", "definition", "large"})
+        self.assertIn("](https://github.com/", spec["body"].split("a page")[0])
+        self.assertIn("(https://example.org)", spec["body"])
+        self.assertEqual(sync_issues.mark_of(spec["body"]), ("task", "x"))
+
+    def test_only_tasks_that_can_start(self):
+        a, b = (dict(id=i, needs=n, status="open") for i, n in (("a", []), ("b", ["a"])))
+        self.R.tasks = {"a": a, "b": b}
+        self.assertTrue(self.R.task_ready(a) and not self.R.task_ready(b))
+        a["status"] = "done"
+        self.assertTrue(self.R.task_ready(b) and not self.R.task_ready(a))
+
+
+class Merge(unittest.TestCase):
+    ok = {"quick": "success", "build": "success"}
+
+    def test_main_state(self):
+        self.assertEqual(merge_ready.main_state(self.ok), "ok")
+        self.assertEqual(merge_ready.main_state({}), "missing")
+        self.assertEqual(merge_ready.main_state({"quick": "success"}), "running")
+        self.assertEqual(merge_ready.main_state({**self.ok, "build": None}), "running")
+        self.assertEqual(merge_ready.main_state({**self.ok, "build": "failure"}), "failed")
+
+    def test_ready(self):
+        pr = {"draft": False, "mergeable": True}
+        self.assertIsNone(merge_ready.ready(pr, self.ok, "success"))
+        for p, c, r in (({**pr, "draft": True}, self.ok, "success"), (pr, {**self.ok, "build": "failure"}, "success"),
+                        (pr, {"build": "success"}, "success"), (pr, self.ok, "pending"), (pr, self.ok, None),
+                        ({**pr, "mergeable": False}, self.ok, "success"), ({**pr, "mergeable": None}, self.ok, "success")):
+            self.assertIsNotNone(merge_ready.ready(p, c, r))
+
+    def test_choose(self):
+        self.assertEqual(merge_ready.choose([(1, False), (2, True), (3, True)]), [2, 3])
+        self.assertEqual(merge_ready.choose([(1, False), (4, False)]), [1])
+        self.assertEqual(merge_ready.choose([]), [])
+
+    def test_review_must_come_from_the_bot(self):
+        status = {"context": "review", "state": "success", "creator": {"login": "eve"}}
+        with mock.patch.object(merge_ready, "gh", lambda *a: json.dumps({"statuses": [status]})):
+            self.assertNotEqual(merge_ready.review_of(HEAD), "success")
+        status["creator"]["login"] = "github-actions[bot]"
+        with mock.patch.object(merge_ready, "gh", lambda *a: json.dumps({"statuses": [status]})):
+            self.assertEqual(merge_ready.review_of(HEAD), "success")
+
+
+class Lists(unittest.TestCase):
+    def test_tasks(self):
+        def i(n, body, *labels, assignees=()):
+            return {"number": n, "title": f"t{n}", "body": body, "labels": [{"name": l} for l in labels], "assignees": list(assignees)}
+        where = "**Where:** [Functoriality/A.lean:3](u)"
+        issues = [i(1, where, "M8"), i(2, where, "M0", "starter"), i(3, "", "audit", "M1"), i(4, "", "M0", "reserved"),
+                  i(5, "", "M0", assignees=[{"login": "x"}])]
+        self.assertEqual([(g, [n for _, n, _ in t]) for g, t in tasks.groups_of(issues)], [("Functoriality/A.lean", [2, 1]), ("audit", [3])])
+        self.assertEqual([[n for _, n, _ in t] for _, t in tasks.groups_of(issues, ["starter"])], [[2]])
+
+    def test_my_work(self):
+        def pr(checks=(), draft=False, state="CLEAN"):
+            return {"commits": {"nodes": [{"commit": {"statusCheckRollup": {"contexts": {"nodes": list(checks)}}}}]},
+                    "mergeStateStatus": state, "isDraft": draft}
+        self.assertEqual(my_work.actions(pr()), [])
+        self.assertIn("draft", my_work.actions(pr(draft=True))[0])
+        self.assertIn("conflicts", my_work.actions(pr(state="DIRTY"))[0])
+        self.assertIn("failed", my_work.actions(pr([{"__typename": "CheckRun", "name": "build", "conclusion": "FAILURE"}]))[0])
+
+    def test_contributors(self):
+        text = "# comment\nzoe\nAnn\n"
+        self.assertEqual(contributors.parse(text), ["zoe", "Ann"])
+        self.assertEqual(contributors.with_added(text, ["ann", "bob"]), "# comment\nAnn\nbob\nzoe\n")
+        rules = [("/scripts/", {"a"}), ("/scripts/x.py", {"b"})]
+        self.assertEqual([contributors.owners_of(p, rules) for p in ("scripts/y.py", "scripts/x.py", "x")], [{"a"}, {"b"}, None])
+
+
+class TheRoadmap(unittest.TestCase):
+    def test_circles_are_found(self):
+        R = roadmap.load()
+        self.assertIsNone(R.cycle({"a": ["b", "c"], "b": ["c"], "c": []}))
+        self.assertIsNotNone(R.cycle({"a": ["b"], "b": ["c"], "c": ["a"]}))
+
+    def test_mistakes_are_found(self):
+        R = roadmap.load()
+        R.theorems["4.8"]["cites"] = ["99.1"]
+        R.theorems["4.8"]["needs"] = ["nonsense"]
+        next(iter(R.tasks.values()))["needs"] = ["nonsense"]
+        problems = "\n".join(R.check())
+        self.assertIn("unknown theorem 99.1", problems)
+        self.assertIn("unknown concept nonsense", problems)
+        self.assertIn("unknown task nonsense", problems)
+
+    def test_states(self):
+        R = roadmap.load()
+        R.decls = {"a": {"state": "done"}, "b": {"state": "reduced"}, "c": {"state": "open"}}
+        self.assertEqual([R.lean_state(n) for n in ([], ["a"], ["a", "b"], ["b", "c"], ["missing"])],
+                         ["", "proved", "reduced", "stated", "stated"])
+
+    def test_paths_are_in_reading_order(self):
+        R = roadmap.load()
+        order = roadmap.path(R, "2.1")
+        self.assertEqual(len(order), 482)
+        place = {i: n for n, i in enumerate(order)}
+        self.assertTrue(all(place[c] < place[i] for i in order for c in R.theorems[i]["cites"]))
+
+    def test_task_files_need_front_matter(self):
+        R = roadmap.load()
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "x.md")
+            with open(path, "w") as f:
+                f.write("---\ntitle: a: b\nneeds: p, q\ncolour: red\n---\ntext\n")
+            t = R.read_task(path)
+        self.assertEqual((t["title"], t["needs"], t["body"]), ("a: b", ["p", "q"], "text"))
+        self.assertIn("colour", R.problems[-1])
+
+
+class Upstream(unittest.TestCase):
+    def test_parse(self):
+        page = ('<!--tauceti-status:v1 {"roadmap":"X","ts":"2026-12-26T16:54:09Z"}-->\n<!--tauceti-coverage:v1 {"layers":'
+                '[{"id":"0","state":"done"},{"id":"1","state":"partial"},{"id":"2","state":"new"}]}-->\ntext')
+        self.assertEqual(upstream.parse(page), {"done": 1, "partial": 1, "untouched": 0, "unassessed": 1, "date": "2026-12-26"})
+        self.assertIsNone(upstream.parse("no table"))
+
+
+class Documents(unittest.TestCase):
+    def test_links_in_the_guides(self):
+        """Relative links in the Markdown files lead somewhere, seen from the file they are in."""
+        broken = []
+        for folder, dirs, files in os.walk(common.ROOT):
+            dirs[:] = [d for d in dirs if d not in (".git", ".lake", "tasks", "node_modules", "_site")]
+            for name in files:
+                if name.endswith(".md"):
+                    with open(os.path.join(folder, name), encoding="utf-8") as f:
+                        text = re.sub(r"```.*?```", "", f.read(), flags=re.S)
+                    for link in re.findall(r"\]\(([^)\s]+)\)", text):
+                        if not re.match(r"https?://|#|mailto:|\.\./\.\./", link) and not os.path.exists(
+                                os.path.join(folder, link.split("#")[0])):
+                            broken.append(f"{name}: {link}")
+        self.assertEqual(broken, [])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=1)

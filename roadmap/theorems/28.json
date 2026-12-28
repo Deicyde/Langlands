@@ -1,0 +1,653 @@
+[
+ {
+  "id": "28.1",
+  "page": 1404,
+  "title": "Last-step triangle and lisse ordered projections for the F4 conic test, characteristic two",
+  "summary": "In the split F4, residue characteristic two test on a smooth curve of genus above one, appending m moving highest-coroot steps gives complexes linked by an exact triangle for each new step. Their projections to the leg space are lisse through all collisions, so a nonzero starting stalk forces exponentially large permutation representations, with Euler characteristic computed by (V−1)^⊗m.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "local-systems",
+   "hecke-eigensheaves",
+   "finite-group-representations",
+   "root-data"
+  ],
+  "other": [
+   "resolved highest-coroot modification chains"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "24.4",
+   "24.7",
+   "24.8",
+   "24.9",
+   "24.11",
+   "24.12",
+   "25.2",
+   "25.3",
+   "25.4",
+   "26.2",
+   "27.13",
+   "27.14"
+  ],
+  "sources": [],
+  "words": [
+   722,
+   4885
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.2",
+  "page": 1410,
+  "title": "Quadratic relation with supports among flag operations in the split F4 conic test",
+  "summary": "In the same split F4, characteristic two setting with three moving legs, the flag hyperplane-class operations on the intersection output, composed with the map to the resolved conic projection, satisfy an explicit identity with supports on two diagonals. It involves the transported third operation, which squares to zero, and correction terms with coefficient four from diagonal divisor classes.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "intersection-theory"
+  ],
+  "other": [
+   "local cohomology with support on diagonals"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "25.3",
+   "26.2",
+   "26.3",
+   "27.11",
+   "27.12",
+   "28.1"
+  ],
+  "sources": [
+   113,
+   164,
+   165
+  ],
+  "words": [
+   568,
+   4042
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.3",
+  "page": 1414,
+  "title": "E6 in characteristic two: a highest-root direct summand after two resolutions",
+  "summary": "For the residual E6 test at two with two moving adjoint steps, the resolved defect complex has a direct summand carrying the product of the two highest-root lines with the defect stalk. It is unaffected by the term supported on the identity divisor, and a flag Chern class acts on it by ±2 after a purely inseparable double cover of the leg.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "root-data",
+   "chevalley-lie-algebras"
+  ],
+  "other": [
+   "resolved adjoint Schubert modification",
+   "purely inseparable double cover of the leg trait"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "20.6",
+   "21.6",
+   "23.4",
+   "25.14",
+   "26.7",
+   "26.12",
+   "27.10"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   734,
+   4911
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.4",
+  "page": 1420,
+  "title": "Determinant deformation and position bounds for symmetric moving minuscule collisions in E6",
+  "summary": "For split adjoint E6 in residue characteristic two, n minuscule legs collide after a base function on the leg divisor is added to the cut. Nonzero defect stalks force an integrality condition and a stationarity congruence, equivalent to invariance under explicit determinant deformations. When the perturbation is quadratic, this bounds the possible dominant positions from above.",
+  "area": "geometric-langlands",
+  "also": [
+   "exceptional-algebra",
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "valuation-rings",
+   "chevalley-lie-algebras",
+   "root-data",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "27.7",
+   "27.8"
+  ],
+  "sources": [
+   42,
+   74,
+   113
+  ],
+  "words": [
+   937,
+   6954
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.5",
+  "page": 1428,
+  "title": "Exact strata of integral modifications at two outside coweights of E6, characteristic two",
+  "summary": "For split adjoint E6 over k[[t]] with k of characteristic two and a specific regular-type element with one weight-six term, the locus of integral modifications in each affine Grassmannian orbit for coweights aλ+bν is stratified into explicit affine-space products, giving its dimension ⌊(4a+5b)/3⌋ when b≥2. All other dominant positions satisfy that bound up to an additive 42.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "affine-grassmannian",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data"
+  ],
+  "other": [
+   "affine Springer-type fibre",
+   "Weil restriction along a square root of the coefficient"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "27.8",
+   "28.4"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   480,
+   2861
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.6",
+  "page": 1432,
+  "title": "Two detectors for the Cartan square at a double adjoint collision in E6",
+  "summary": "In the residual E6 test at two, two moving adjoint legs collide and the swap-invariant defect complex lives on a quadric surface. An endomorphism projects onto the Cartan component of the symmetric square of the adjoint, and classes in that component restrict injectively to two distinguished points and to every nonempty open of a line on the quadric.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "20.6",
+   "20.10",
+   "21.6",
+   "21.11",
+   "23.4",
+   "26.7",
+   "26.12",
+   "27.4",
+   "27.10",
+   "28.5"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   625,
+   6559
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.7",
+  "page": 1439,
+  "title": "A constant Cartan summand on the affine line of an E6 double adjoint collision",
+  "summary": "Continuing the residual E6 double adjoint collision in characteristic two, the Cartan component tensored with the defect stalk splits off as a constant complex on an affine line in the support. The adjunction map at the missing point is split surjective on the stalk, and its boundary agrees up to ±2 with a residue defined by moving one leg.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "20.6",
+   "27.10",
+   "28.3",
+   "28.6"
+  ],
+  "sources": [],
+  "words": [
+   768,
+   2304
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.8",
+  "page": 1443,
+  "title": "One projective line detects the symmetric or exterior square in the F4 test",
+  "summary": "For split simply connected F4 in residue characteristic two, with two moving highest-coroot intersection steps, the swap-invariant complex has vanishing stalks along a whole second family of points. Consequently the earlier detector reduces to a single projective line, on which the relevant summand of the symmetric or exterior square restricts split injectively and lifts to cohomology with support.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "root-data",
+   "chevalley-lie-algebras",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "26.3",
+   "27.8",
+   "27.12"
+  ],
+  "sources": [
+   42,
+   74,
+   113,
+   164
+  ],
+  "words": [
+   475,
+   3334
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.9",
+  "page": 1446,
+  "title": "The 26-dimensional summand splits on the affine pole line of an F4 collision",
+  "summary": "In the split F4 characteristic two test with two moving legs at one site, the 26-dimensional fundamental summand of the symmetric square is a direct summand of the complex on an entire affine line, including its identity point. At the missing point the adjunction map is surjective on stalk cohomology, and a moving residue equals ±14 times the boundary map.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "dual-group-l-group",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "26.3",
+   "27.11",
+   "27.12",
+   "28.7",
+   "28.8"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   630,
+   3305
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.10",
+  "page": 1451,
+  "title": "Vanishing of the F4 projective stalk for finite or repeated coefficient types",
+  "summary": "For split F4 in residue characteristic two with semisimple leg monodromy, a top-degree inequality bounds the standard isotypic part of the three-leg stalk by the one- and two-leg dimensions. As a result the projective defect stalk vanishes when the coefficient group is finite, or when every simple type in the 26-dimensional representation occurs at least twice.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "local-systems",
+   "hecke-eigensheaves",
+   "finite-group-representations",
+   "dual-group-l-group"
+  ],
+  "other": [
+   "reductive disconnected coefficient group"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "22.12",
+   "24.14",
+   "25.2",
+   "25.4",
+   "26.2",
+   "26.3",
+   "27.11",
+   "27.12",
+   "28.1",
+   "28.2",
+   "28.9"
+  ],
+  "sources": [
+   113,
+   164,
+   169
+  ],
+  "words": [
+   422,
+   3217
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.11",
+  "page": 1455,
+  "title": "F4 auxiliary test: vanishing compact cohomology over flag positions away from identity",
+  "summary": "On a genus-above-one curve with more than 17(2g−2) legs, split F4 and an auxiliary cut involving cube roots, the defect complex on the pure-parameter fibre has vanishing compactly supported cohomology over the space of flag positions. Along the zero-position line it is the star extension of the all-pure stalk of the original cut, shifted and twisted.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "local-systems",
+   "hecke-eigensheaves",
+   "curves-divisors",
+   "theta-characteristics"
+  ],
+  "other": [
+   "cubic deck characters",
+   "auxiliary cut function"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "24.3",
+   "24.6",
+   "24.9",
+   "25.2",
+   "25.3",
+   "25.4",
+   "26.2",
+   "28.10"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   545,
+   2456
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.12",
+  "page": 1458,
+  "title": "Cancellation of the flag operation by the negative flag coordinate in F4",
+  "summary": "In the auxiliary split F4 characteristic two test with many marked legs and one further moving leg, cup product with the hyperplane class of a negative extreme flag coordinate gives an isomorphism onto the shifted cofiber comparing the two projections. Hence the flag hyperplane operation on the moving output is null-homotopic, also in the presence of an extra spectator leg.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "intersection-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "11.3",
+   "20.10",
+   "24.3",
+   "24.6",
+   "24.8",
+   "24.9",
+   "25.2",
+   "25.3",
+   "25.4",
+   "26.2",
+   "26.3",
+   "27.12",
+   "28.1",
+   "28.2",
+   "28.10"
+  ],
+  "sources": [
+   113,
+   164,
+   165,
+   169
+  ],
+  "words": [
+   756,
+   4764
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.13",
+  "page": 1463,
+  "title": "Whittaker specialization for split F4 in characteristic two with restricted coefficients",
+  "summary": "For a ULA Hecke eigen-family on Bun of split F4 over a curve of genus above one in mixed characteristic (0,2), with semisimple leg monodromy and a coefficient group that is finite or has each simple type at least twice, the specialization defect on the Whittaker cut vanishes. Hence specialization of the Whittaker cube of each coefficient is invertible.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "reductive-group-schemes",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "whittaker",
+   "dual-group-l-group",
+   "local-systems",
+   "valuation-rings",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "11.3",
+   "19.3",
+   "20.10",
+   "24.3",
+   "25.2",
+   "26.3",
+   "27.11",
+   "27.12",
+   "28.10",
+   "28.11",
+   "28.12"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   489,
+   3180
+  ],
+  "lean": []
+ },
+ {
+  "id": "28.14",
+  "page": 1467,
+  "title": "Conditional vanishing of the F4 conic stalk in every genus via four orders",
+  "summary": "Assume the uncut Hecke diagrams, a ULA family indexed by representations of a finite group with highest-coroot identities for split F4, and the conic comparison triangles for every ordering of up to three legs. Then the old defect stalk vanishes for every coefficient, with no genus bound and no monodromy semisimplicity on the leg open.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "finite-group-representations",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [
+   "conic comparison triangles as hypotheses"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "25.2",
+   "26.3",
+   "27.11",
+   "27.12",
+   "28.1",
+   "28.2",
+   "28.9",
+   "28.10",
+   "28.12"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   629,
+   3328
+  ],
+  "lean": []
+ }
+]

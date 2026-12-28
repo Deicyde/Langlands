@@ -1,0 +1,215 @@
+[
+ {
+  "id": "10.1",
+  "page": 270,
+  "title": "Nilpotent cone excess dimension at Whittaker points in bad exceptional characteristics",
+  "summary": "For G2 at 2, F4 at 2 or 3, E6, E7, E8 at 2 or 3, and E8 at 5, the pointwise nilpotent cone over Bun_H at the canonical regular point has dimension at least the chart dimension plus 2(g−1), so no differential graph meets it in an isolated point.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "8.1"
+  ],
+  "sources": [
+   166,
+   187,
+   189
+  ],
+  "words": [
+   419,
+   2940
+  ],
+  "lean": []
+ },
+ {
+  "id": "10.2",
+  "page": 273,
+  "title": "Exact dimensions of Borel-annihilating loci at the Whittaker section",
+  "summary": "In the same bad exceptional characteristics, the loci of Higgs covectors annihilating a rational, respectively global, Borel reduction near the canonical point have dimensions given by explicit formulas: a root-weight defect e>0 times 2(g−1) plus Frobenius corrections from the scheme stabilizer and curve singularities.",
+  "area": "stacks",
+  "also": [
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics",
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "bun-g",
+   "geometric-eisenstein"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "8.1",
+   "9.4",
+   "10.1"
+  ],
+  "sources": [
+   42,
+   166,
+   187,
+   189
+  ],
+  "words": [
+   746,
+   5316
+  ],
+  "lean": []
+ },
+ {
+  "id": "10.3",
+  "page": 279,
+  "title": "Coadjoint flag cover and first-jet test for split F4 in characteristic three",
+  "summary": "For split simply connected F4 in characteristic three and the covector ξ supported on the simple root directions, the theorem describes all Borel subalgebras annihilated by coadjoint translates of ξ: a finite radicial degree-3 cover of the orbit. It gives the exact jet order to which such a flag exists along a formal disc, and a first-order test on curves.",
+  "area": "exceptional-algebra",
+  "also": [
+   "reductive-groups",
+   "stacks",
+   "geometric-langlands"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M3",
+  "cites": [
+   "8.1",
+   "9.4",
+   "9.5",
+   "9.6",
+   "9.7",
+   "10.2"
+  ],
+  "sources": [
+   102,
+   166
+  ],
+  "words": [
+   451,
+   2007
+  ],
+  "lean": []
+ },
+ {
+  "id": "10.4",
+  "page": 282,
+  "title": "Vertical Whittaker comparison for split F4 in characteristic three, singular fibres included",
+  "summary": "With a base valuation ring (rank one or two, absolutely integrally closed) and Gorenstein curves degenerating from characteristic zero to three, sheaf families on Bun_G for F4 satisfying generic Hecke identities have their Whittaker vanishing cycles expressed by a residual cohomology over a space R of dimension equal to a Frobenius kernel. When Frobenius is injective, including nodal fibres, specialization of Whittaker coefficients is an isomorphism.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "4.7",
+   "8.1",
+   "9.7",
+   "9.8",
+   "9.9",
+   "10.3"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   828,
+   3368
+  ],
+  "lean": []
+ },
+ {
+  "id": "10.5",
+  "page": 286,
+  "title": "Tame cuspidal realization for split F4 in characteristic three, plus a Levi criterion",
+  "summary": "Over a function field, every tame elliptic parameter into the dual of split F4 in characteristic three, unramified on a given open, is realized by a cuspidal excursion eigenfunction with matching Satake classes at all places of that open. In any characteristic, a parameter into a split group whose minimal Levi factors pass type-dependent bounds on p gives an automorphic subquotient, with a consequence for functorial transfer.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "galois-parameters",
+   "weil-group",
+   "automorphic-forms",
+   "satake-parameters",
+   "excursion-operators",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "3.4",
+   "4.7",
+   "4.10",
+   "4.14",
+   "5.1",
+   "8.1",
+   "8.2",
+   "9.7",
+   "9.8",
+   "9.9",
+   "9.12",
+   "9.13",
+   "10.3",
+   "10.4"
+  ],
+  "sources": [
+   21,
+   98,
+   118,
+   119,
+   152
+  ],
+  "words": [
+   711,
+   4361
+  ],
+  "lean": []
+ }
+]

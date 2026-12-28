@@ -1,0 +1,590 @@
+[
+ {
+  "id": "45.1",
+  "page": 2532,
+  "title": "E₈ in characteristic three: compact Schubert-variety replacement for all q framed sites",
+  "summary": "At q sites the affine cells are replaced by a smooth proper family of relative dimension 57 over a Bott-Samelson resolution of a Schubert variety. After imposing the frame dual equations, boundary positions contribute nothing, and the compact integral reproduces the earlier inertia tests in every degree, operators included.",
+  "area": "affine-grassmannians",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "affine-grassmannian",
+   "hecke-stacks",
+   "fourier-transform",
+   "curves-divisors",
+   "geometric-satake",
+   "chevalley-lie-algebras"
+  ],
+  "other": [
+   "Bott-Samelson resolutions of Schubert varieties",
+   "Artin-Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.7",
+   "33.2",
+   "44.2",
+   "44.8",
+   "44.14"
+  ],
+  "sources": [],
+  "words": [
+   1005,
+   2023
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.2",
+  "page": 2536,
+  "title": "E₈ in characteristic three: arbitrarily many poles over a fixed initial degree",
+  "summary": "A proper model of one linear equation with q framed positions recovers the degree-m defect where all pairings at the sites are nonzero, the marked support being a single rigid point. Under a nonvanishing hypothesis on an old defect, exponential generic-rank and successive-inertia bounds follow for large m with the initial degree fixed.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "affine-grassmannian",
+   "hecke-stacks",
+   "fourier-transform",
+   "local-systems",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [
+   "Bott-Samelson resolutions of Schubert varieties",
+   "Artin-Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.7",
+   "25.5",
+   "25.6",
+   "33.2",
+   "37.3",
+   "42.11",
+   "44.2",
+   "44.8",
+   "45.1"
+  ],
+  "sources": [],
+  "words": [
+   1301,
+   3010
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.3",
+  "page": 2540,
+  "title": "E₈ in characteristic three: a fixed hyperplane kernel at one stationary leg",
+  "summary": "At one point with q successive highest-coroot modifications, the framed test with any generic kernel on the tower only sees that kernel near the pure tower. Taking the kernel to be the hyperplane y = 0 recovers the degree-m defect exactly, so rank and inertia lower bounds follow with the point fixed.",
+  "area": "affine-grassmannians",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "affine-grassmannian",
+   "hecke-stacks",
+   "fourier-transform",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "geometric-satake",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.7",
+   "33.2",
+   "42.11",
+   "44.2",
+   "44.8",
+   "45.1",
+   "45.2"
+  ],
+  "sources": [],
+  "words": [
+   1132,
+   2674
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.4",
+  "page": 2544,
+  "title": "E₈ in characteristic three: two spherical kernels select a root string end",
+  "summary": "On one disc, tensor the spherical intersection kernels for qθ∨ and for ν_j = qκ + jα₇∨, κ = ϖ₆∨, relative to a second lattice. After the framed defect and marking, j = 0 returns the degree-m extension defect up to a shift by 114q, while every j from 1 to q gives zero.",
+  "area": "affine-grassmannians",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "affine-grassmannian",
+   "geometric-satake",
+   "hecke-stacks",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.7",
+   "25.5",
+   "33.2",
+   "33.5",
+   "34.4",
+   "43.4",
+   "45.2",
+   "45.3"
+  ],
+  "sources": [],
+  "words": [
+   984,
+   3114
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.5",
+  "page": 2548,
+  "title": "E₈ in characteristic three: successive spherical kernels through a marked lattice",
+  "summary": "Inserting two kernels with labels [a,b] and [c,d], a+b+c+d = 2q, through an intermediate lattice, the marked defect vanishes unless a−b = c−d. Otherwise it is the extension by zero of the degree-m defect along an explicit affine space of lattices, up to shift and a constant inserted coefficient.",
+  "area": "affine-grassmannians",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "affine-grassmannian",
+   "geometric-satake",
+   "hecke-stacks",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "33.2",
+   "43.4",
+   "45.4"
+  ],
+  "sources": [],
+  "words": [
+   929,
+   3021
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.6",
+  "page": 2552,
+  "title": "E₈ in characteristic three: dependence on the first spherical kernel along one root line",
+  "summary": "For an arbitrary loop- and rotation-equivariant coefficient P with bounded adjoint pole order, the stationary test equals the degree-m defect tensored with the fibre of the map comparing P at two points of the α₆ root line. It therefore vanishes when P is constant on a support containing both.",
+  "area": "affine-grassmannians",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "affine-grassmannian",
+   "geometric-satake",
+   "hecke-stacks",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "19.3",
+   "20.2",
+   "25.5",
+   "33.2",
+   "43.4",
+   "45.3",
+   "45.4",
+   "45.5"
+  ],
+  "sources": [],
+  "words": [
+   846,
+   3098
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.7",
+  "page": 2556,
+  "title": "E₈ in characteristic three: extension defect supported on an explicit polynomial graph",
+  "summary": "The full moving defect in the node-7 extension chart is supported on a polynomial graph over two cohomology coordinates, at root heights 6 and 10, together with a rank-m kernel bundle in the central directions. Projection to these variables is lossless, with 3m − 15w retained extension dimensions, for arbitrary zero multiplicities.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "singular-support",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "theta-characteristics",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "19.3",
+   "25.6",
+   "33.2",
+   "45.2",
+   "45.6"
+  ],
+  "sources": [],
+  "words": [
+   1025,
+   1971
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.8",
+  "page": 2559,
+  "title": "Common fibres of two or three highest-root spheres in the E₈ affine Grassmannian",
+  "summary": "For two or three explicit reference lattices, the set of lattices within qθ of all of them is parametrized by colength-q lattices in Oⁿ containing tᵠOⁿ, n = 2 or 3, and tower fibres by adding full flags. Each intersection kernel is constant there, and combined kernels have stalk dimensions given by GLₙ weight multiplicities.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "affine-grassmannian",
+   "geometric-satake",
+   "root-data",
+   "perverse-sheaves",
+   "highest-weight-modules",
+   "reductive-group-schemes"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "45.4",
+   "45.6"
+  ],
+  "sources": [],
+  "words": [
+   623,
+   2880
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.9",
+  "page": 2563,
+  "title": "E₈ in characteristic three: compactifying high central jets by rank-two lattices",
+  "summary": "A proper integral over the scheme of colength-q rank-two lattices with prescribed determinant ideal, taken before the cut, has marked defect equal to the unshifted compact pushforward of the degree-m extension defect along the projection forgetting the high central directions. This holds through collisions of the auxiliary divisor, with no Hecke hypotheses.",
+  "area": "stacks",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "affine-grassmannian",
+   "hecke-stacks",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "33.2",
+   "44.8",
+   "45.2",
+   "45.3",
+   "45.6",
+   "45.7",
+   "45.8"
+  ],
+  "sources": [],
+  "words": [
+   935,
+   1681
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.10",
+  "page": 2566,
+  "title": "E₈ in characteristic three: moving spherical modifications compatible with the lattice integral",
+  "summary": "With any number of extra moving spherical blocks after the extension bundle, the defect is supported over the same polynomial graph, and the rank-two integral formed before the cut is its compactly supported pushforward along a closed immersion, equal to the ordinary one. The identification survives marking sites that collide with each other or with zeros.",
+  "area": "stacks",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "affine-grassmannian",
+   "geometric-satake",
+   "hecke-stacks",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "33.2",
+   "37.10",
+   "39.4",
+   "45.7",
+   "45.9"
+  ],
+  "sources": [],
+  "words": [
+   1359,
+   2741
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.11",
+  "page": 2570,
+  "title": "E₈ in characteristic three: a summand computing the rational Whittaker pairing",
+  "summary": "For a parameter δ with reductive closure and finite centralizer, a deep collision of blocks in the 3875-dimensional representation yields an explicit map from the marked defect whose trace on an image differs from a nonzero quantity by the rational pairing. Its nonvanishing gives cuspidal excursion occurrence, and the maps are realised by a second proper model.",
+  "area": "geometric-langlands",
+  "also": [
+   "shtukas",
+   "weights",
+   "stacks"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "galois-parameters",
+   "level-structures",
+   "excursion-operators",
+   "nearby-cycles",
+   "etale-sheaves",
+   "whittaker",
+   "automorphic-forms",
+   "dual-group-l-group",
+   "weights-purity"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.7",
+   "11.3",
+   "18.3",
+   "19.3",
+   "23.5",
+   "33.2",
+   "33.5",
+   "33.12",
+   "37.10",
+   "39.5",
+   "41.4",
+   "45.7",
+   "45.9",
+   "45.10"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   1925,
+   6858
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.12",
+  "page": 2579,
+  "title": "E₈ in characteristic three: all integral positions on the residual disc",
+  "summary": "For the field on a disc given by the negative simple sum plus c·e_{θ₆} with c of order one, the dominant positions of cosets where its conjugate stays integral are classified: those with (θ₆,κ) ≤ 1, ϖ₁+bθ, or ϖ₂. A further analysis bounds two invariants, and the ϖ₂ locus is 𝔾ₘ × 𝔸⁵.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "reductive-groups"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "affine-grassmannian",
+   "root-data",
+   "chevalley-lie-algebras",
+   "reductive-group-schemes",
+   "valuation-rings"
+  ],
+  "other": [
+   "Cartan and Borel-type decompositions of loop group points"
+  ],
+  "distance": "soon",
+  "milestone": "M8",
+  "cites": [
+   "10.2",
+   "11.3",
+   "23.5",
+   "30.12",
+   "37.10",
+   "37.13",
+   "38.11",
+   "39.4"
+  ],
+  "sources": [],
+  "words": [
+   358,
+   2821
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.13",
+  "page": 2583,
+  "title": "Split E₈ in characteristic three: cuspidal occurrence at arbitrary wild level",
+  "summary": "Over a function field of characteristic three, take any δ into the dual E₈ with reductive Zariski closure and finite centralizer, wild ramification allowed. The residual defect on the whole slice vanishes, and there is a nonzero cuspidal function at one deep level which is an excursion eigenvector with parameter δ and matching Satake classes.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters",
+   "geometric-langlands"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "automorphic-forms",
+   "excursion-operators",
+   "galois-parameters",
+   "dual-group-l-group",
+   "satake-parameters",
+   "bun-g",
+   "level-structures",
+   "nearby-cycles",
+   "etale-sheaves",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.7",
+   "18.3",
+   "33.5",
+   "37.10",
+   "37.11",
+   "39.5",
+   "40.2",
+   "40.3",
+   "40.7",
+   "45.11",
+   "45.12"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   582,
+   4893
+  ],
+  "lean": []
+ },
+ {
+  "id": "45.14",
+  "page": 2589,
+  "title": "Finite module of compact tests over a twist torus and singular specialization",
+  "summary": "For connected reductive J over a global function field, imposing finitely many families of twisted translation relations on all constant terms yields a finite module over the coordinate ring of a complex torus. Hence solutions share a denominator, unique generic solutions are rational, and Eisenstein series continue with automorphic Taylor coefficients at every point.",
+  "area": "automorphic-forms",
+  "also": [
+   "foundations",
+   "function-fields"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "eisenstein-series",
+   "function-field-places",
+   "reductive-group-schemes",
+   "commutative-algebra"
+  ],
+  "other": [
+   "Bernstein-Lapid compact truncations of cusp forms on parabolic quotients"
+  ],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   64
+  ],
+  "words": [
+   605,
+   1884
+  ],
+  "lean": []
+ }
+]

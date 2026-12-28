@@ -1,0 +1,588 @@
+[
+ {
+  "id": "22.1",
+  "page": 940,
+  "title": "Moving minuscule test on a linear system for adjoint E₆ and E₇",
+  "summary": "For adjoint E₆ (characteristic two) or E₇ (characteristic three), a single chart of vector bundle extensions for a minuscule parabolic has a defect whose restriction over simple divisors gives iterated Hecke expressions. Its complementary defect is supported on an explicit cohomology space of kernel bundles and fits into a triangle with a projective integral.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras",
+   "fourier-transform",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "10.2",
+   "11.3",
+   "19.2",
+   "19.3",
+   "20.2",
+   "20.7",
+   "21.8",
+   "21.9",
+   "21.13",
+   "21.14"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1399,
+   5236
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.2",
+  "page": 947,
+  "title": "Detecting the E₆ minuscule collision defect on rank-two affine Grassmannians",
+  "summary": "For adjoint E₆ in characteristic two with n colliding minuscule legs and a permutation-equivariant eigen-identity, the unperturbed defect's stalk components of high antisymmetry inject into cohomology over explicit GL₂ Schubert varieties of small dimension. This gives a lower bound on surviving classes; nothing is claimed to vanish.",
+  "area": "affine-grassmannians",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "chevalley-lie-algebras",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "19.2",
+   "21.8",
+   "21.10",
+   "21.11",
+   "21.12",
+   "22.1"
+  ],
+  "sources": [
+   113,
+   119
+  ],
+  "words": [
+   1045,
+   5758
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.3",
+  "page": 954,
+  "title": "Forest-indexed stalk classes at an ordered collision and superexponential growth",
+  "summary": "Given an equivariant proper pushforward decomposition over n colliding legs, with a suitable fixed point and section, the defect stalk at that point contains independent classes indexed by increasing forests, built from Kummer classes of leg differences. For the residual E₆ test in characteristic two, total Betti numbers then admit no uniform exponential bound.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "affine-grassmannians",
+   "foundations"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "local-systems",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "bun-g",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "21.10",
+   "22.2"
+  ],
+  "sources": [],
+  "words": [
+   858,
+   3408
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.4",
+  "page": 958,
+  "title": "Relative equation and pole-line defect at an E₇ double collision, characteristic three",
+  "summary": "For split E₇ in characteristic three with two further steps at one leg, the two-step chart has an étale local model adding a rank-32 hyperbolic quadratic form times one variable, plus a squared term. The corrected line defect near the identity splits into a quadratic Kummer extension by zero plus the cofiber of a restriction map.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "algebraic-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.7",
+   "20.14",
+   "21.1",
+   "21.5"
+  ],
+  "sources": [
+   167
+  ],
+  "words": [
+   791,
+   4543
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.5",
+  "page": 964,
+  "title": "Conic defect, tensor-unit residue and pure-pure point at an E₇ double collision",
+  "summary": "In the two-step E₇ setting in characteristic three, the corrected pushforward to the critical conic maps split surjectively onto the star extension of the constant old stalk from the punctured conic. At the continued flag, both ordinary and degree-one residue parts are detected inside the pure-pure stalk.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "hecke-eigensheaves",
+   "geometric-satake",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.6",
+   "20.10",
+   "20.14",
+   "21.2",
+   "21.4",
+   "21.5",
+   "21.6",
+   "22.4"
+  ],
+  "sources": [],
+  "words": [
+   816,
+   3298
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.6",
+  "page": 968,
+  "title": "Unit and adjoint Kummer residues at the pure-pure point, E₇ characteristic three",
+  "summary": "For the moving E₇ cut in characteristic three, moving the second new leg along the spectral cubic near the collision shows that the pure-pure stalk contains the full Hecke output in the same degree plus, one degree up, the unit and adjoint Satake summands, isomorphic to the zero-step and one-step stalks.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "affine-grassmannians",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "geometric-satake",
+   "dual-group-l-group",
+   "hecke-eigensheaves",
+   "whittaker",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.14",
+   "21.4",
+   "21.5",
+   "21.6",
+   "22.3",
+   "22.5"
+  ],
+  "sources": [
+   113,
+   164,
+   167
+  ],
+  "words": [
+   745,
+   3764
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.7",
+  "page": 973,
+  "title": "Varying the leg along the continued line, E₇ in characteristic three",
+  "summary": "In characteristic three, the cohomology of the continued-line cofiber maps injectively to the pure-pure stalk, with image exactly the leg-residue classes of the preceding analysis. On the trait of the moving leg it splits into a star extension of the low Satake part and a constant remaining part, so the pure stalk has it as a direct summand.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "whittaker",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "20.6",
+   "20.14",
+   "21.4",
+   "21.5",
+   "21.6",
+   "22.5",
+   "22.6"
+  ],
+  "sources": [
+   167
+  ],
+  "words": [
+   789,
+   2642
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.8",
+  "page": 976,
+  "title": "Fusion involution distinguishes the two kinds of residue for E₇",
+  "summary": "For E₇ in characteristic three, a fusion involution on the pure-pure stalk acts on leg residue classes by +1 on the unit part and −1 on the adjoint part. The flag residue sees only the unit part, so only bracket classes lift through the conic integral, and imposing equal legs beforehand kills exactly the low summands.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "geometric-satake",
+   "hecke-eigensheaves",
+   "categorical-trace",
+   "dual-group-l-group",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "20.6",
+   "20.14",
+   "21.4",
+   "21.5",
+   "21.6",
+   "22.4",
+   "22.5",
+   "22.6",
+   "22.7"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   763,
+   4368
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.9",
+  "page": 982,
+  "title": "Primitive adjoint operation as diagonal Gysin detecting self-extensions, E₇ characteristic three",
+  "summary": "For E₇ in characteristic three, an operation built from a degree-34 flag class on two moving steps factors through restriction and diagonal Gysin with image the adjoint summand. If the old defect is nonzero and the eigen-local system is Lie-compatible, the generic bundle family has self-extension space of dimension at least 266(g−1).",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "geometric-satake",
+   "local-systems",
+   "dual-group-l-group",
+   "intersection-theory",
+   "whittaker",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.6",
+   "20.7",
+   "20.14",
+   "21.4",
+   "21.5",
+   "21.6",
+   "22.5",
+   "22.7",
+   "22.8"
+  ],
+  "sources": [
+   113,
+   167,
+   169
+  ],
+  "words": [
+   1082,
+   4584
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.10",
+  "page": 988,
+  "title": "E₇ test: correcting by identity loci splits off the all-pure part",
+  "summary": "For E₇ in characteristic three with r moving legs, the defect on a product of projective lines, corrected by identity-divisor cofibres, vanishes at identities when enough positions are nonidentity. Its projection along any line gives the Hecke identity, and for r ≥ 81(g−1) its cohomology splits into the all-pure stalk and a boundary part.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "whittaker",
+   "curves-divisors",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.6",
+   "20.7",
+   "20.10",
+   "20.12",
+   "20.14",
+   "21.1",
+   "21.4",
+   "21.13"
+  ],
+  "sources": [
+   113,
+   167
+  ],
+  "words": [
+   802,
+   5618
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.11",
+  "page": 995,
+  "title": "All identity positions drop out at every length in the E₇ test",
+  "summary": "For E₇ in characteristic three with any number of general moving legs, the corrected defect on the product of projective lines has zero stalks wherever some leg sits at the identity. It splits into extensions by zero of quadratic Kummer strata, so the iterated Hecke output of the old defect equals the all-pure stalk.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "whittaker",
+   "local-systems",
+   "theta-characteristics",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "20.7",
+   "20.14",
+   "21.3",
+   "21.4",
+   "22.10"
+  ],
+  "sources": [
+   113,
+   164,
+   171,
+   186
+  ],
+  "words": [
+   547,
+   7394
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.12",
+  "page": 1002,
+  "title": "Vanishing of the noncube Whittaker test for split E₇ in characteristic three",
+  "summary": "For split E₇ over a curve with special fibre in characteristic three and a family with generic Hecke identities, the specialization defect at the noncube special point vanishes, also after any number of moving Hecke steps. Under the further hypotheses of an earlier theorem, the powered Whittaker cube then specializes isomorphically.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "whittaker",
+   "curves-divisors",
+   "theta-characteristics",
+   "geometric-eisenstein",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "9.7",
+   "19.3",
+   "20.10",
+   "20.14",
+   "21.5",
+   "21.6",
+   "22.5",
+   "22.6",
+   "22.7",
+   "22.8",
+   "22.9",
+   "22.11"
+  ],
+  "sources": [
+   113,
+   164,
+   169
+  ],
+  "words": [
+   614,
+   6317
+  ],
+  "lean": []
+ },
+ {
+  "id": "22.13",
+  "page": 1010,
+  "title": "Everywhere unramified cuspidal realization for split simply connected E₇, characteristic three",
+  "summary": "Over a global function field of characteristic three, take an everywhere unramified E-valued parameter into adjoint E₇ with reductive Zariski closure and finite centralizer. There is a nonzero compactly supported spherical cuspidal excursion eigenfunction with that parameter, hence a cuspidal automorphic representation with the matching Satake parameters at every place.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "automorphic-forms",
+   "weil-group",
+   "galois-parameters",
+   "dual-group-l-group",
+   "excursion-operators",
+   "satake-parameters",
+   "reductive-group-schemes"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "3.4",
+   "9.8",
+   "9.13",
+   "19.3",
+   "19.8",
+   "22.12"
+  ],
+  "sources": [
+   21,
+   98,
+   113,
+   118,
+   119
+  ],
+  "words": [
+   245,
+   3511
+  ],
+  "lean": []
+ }
+]

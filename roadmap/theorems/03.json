@@ -1,0 +1,145 @@
+[
+ {
+  "id": "3.1",
+  "page": 8,
+  "title": "Spherical Hecke algebra pullback along an L-homomorphism, with twisted branching formula",
+  "summary": "Over any global field, at each good place an admissible map of L-groups induces a unital homomorphism from the spherical Hecke algebra of H to that of G, given on basis elements by an explicit finite sum of twisted traces on multiplicity spaces. A representation of H has the transferred Satake parameters exactly when its spherical characters equal the pulled-back ones.",
+  "area": "smooth-representations",
+  "also": [
+   "parameters",
+   "automorphic-forms"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "dual-group-l-group",
+   "hecke-algebras",
+   "satake-parameters",
+   "highest-weight-modules",
+   "weil-group",
+   "reductive-group-schemes"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   73,
+   109,
+   110,
+   111,
+   138
+  ],
+  "words": [
+   554,
+   2503
+  ],
+  "lean": []
+ },
+ {
+  "id": "3.2",
+  "page": 12,
+  "title": "Induced cuspidal representations have all subquotients automorphic, even at poles",
+  "summary": "Let τ be an irreducible cuspidal automorphic representation of a Levi subgroup of a reductive group over a global function field, with any norm twist. At each open compact level, the invariants of the normalized parabolic induction form a subquotient of finitely many copies of the automorphic forms, so every irreducible subquotient of the induction is automorphic.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "automorphic-forms",
+   "eisenstein-series",
+   "smooth-representations",
+   "hecke-algebras"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   64,
+   131
+  ],
+  "words": [
+   194,
+   1618
+  ],
+  "lean": []
+ },
+ {
+  "id": "3.3",
+  "page": 13,
+  "title": "Reducing functoriality to unitary cuspidal sources on Levi subgroups, keeping all good places",
+  "summary": "Over any global field, an automorphic representation π of G is a constituent of induction from a twisted unitary cusp form on a Levi, with explicit Satake classes at all good places. Hence transferring that cusp form, either directly to H or to a suitable Levi of H followed by induction, transfers π without discarding places.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "weil-group",
+   "automorphic-forms",
+   "eisenstein-series",
+   "satake-parameters",
+   "smooth-representations",
+   "quasi-split-forms"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [
+   "3.1",
+   "3.2"
+  ],
+  "sources": [
+   64,
+   74,
+   110,
+   131,
+   176
+  ],
+  "words": [
+   806,
+   3827
+  ],
+  "lean": []
+ },
+ {
+  "id": "3.4",
+  "page": 18,
+  "title": "A Weil parameter splits into degree twist and pure Levi part",
+  "summary": "For an ℓ-adic representation of the Weil group of a curve over a finite field into D⋊Δ with reductive Zariski closure, the map is a central element raised to the degree times a parameter of π₁(U) that is pure of weight zero. After conjugation both are irreducible in a standard Levi subgroup, with centralizer identity component the central torus of that Levi.",
+  "area": "parameters",
+  "also": [
+   "weights",
+   "reductive-groups"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "curves-divisors",
+   "weil-group",
+   "galois-parameters",
+   "dual-group-l-group",
+   "weights-purity",
+   "reductive-group-schemes"
+  ],
+  "other": [
+   "étale fundamental group of a curve"
+  ],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   77
+  ],
+  "words": [
+   445,
+   1630
+  ],
+  "lean": []
+ }
+]

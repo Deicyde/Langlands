@@ -1,0 +1,605 @@
+[
+ {
+  "id": "44.1",
+  "page": 2477,
+  "title": "E₈ in characteristic three: Jordan blocks and tame inertia orders at infinity",
+  "summary": "For the stalk on the line varying the last simple-root coordinate, the inertia at infinity is studied on eigenvalues of order prime to three. Ranks of powers of the nilpotent part and numbers of long blocks are bounded below by generating-function coefficients; all sufficiently large orders occur, and blocks of length linear in m are exponentially numerous.",
+  "area": "weights",
+  "also": [
+   "ramification",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "perverse-sheaves",
+   "local-systems",
+   "ramification-theory",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [
+   "Lie superalgebra on the adjoint representation with odd generators, via its graded dimensions"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "34.9",
+   "37.3",
+   "37.4",
+   "42.9",
+   "42.10",
+   "42.11",
+   "42.12",
+   "43.6",
+   "43.12",
+   "43.14"
+  ],
+  "sources": [],
+  "words": [
+   1256,
+   4150
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.2",
+  "page": 2483,
+  "title": "E₈ in characteristic three: successive tame inertia operators on several coordinate divisors",
+  "summary": "Perturbing the class by simple poles at q sites, successive nearby cycles give commuting tame operators; the images of products of their nilpotent powers have rank bounded below by a product formula. The same applies to quotient pencils of one fixed rank-two bundle, with exponential growth even for linearly many sites.",
+  "area": "weights",
+  "also": [
+   "sheaf-theory",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "local-systems",
+   "ramification-theory",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "valuation-rings"
+  ],
+  "other": [
+   "Lie superalgebra graded dimensions entering the rank formula"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "37.4",
+   "42.10",
+   "42.11",
+   "42.12",
+   "42.14",
+   "43.5",
+   "44.1"
+  ],
+  "sources": [],
+  "words": [
+   1249,
+   4851
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.3",
+  "page": 2489,
+  "title": "E₈ in characteristic three: one extra cochain regularises the pencil at failed quotients",
+  "summary": "Adding one cochain term to the gluing gives a family over the whole parameter line of the quotient pencil, including the n points where surjectivity fails. Its tangent image along the deformation axis is the same lattice everywhere, and the resulting nearby-cycle test has Jordan blocks of length at least ⌊(m−g)/2⌋ for eigenvalue −1 at each bad point.",
+  "area": "stacks",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "perverse-sheaves",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "42.12",
+   "42.13",
+   "43.4",
+   "43.5",
+   "44.1",
+   "44.2"
+  ],
+  "sources": [],
+  "words": [
+   1546,
+   2482
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.4",
+  "page": 2493,
+  "title": "Compactly supported oscillatory integrals as exceptional restrictions for positive weights",
+  "summary": "On X × 𝔸ⁿ with positive 𝔾ₘ-weights in characteristic p, for an equivariant sheaf A and a function f of positive weight, compact pushforward commutes with nearby and vanishing cycles, and Rπ_!(A ⊗ Artin-Schreier(f)) is isomorphic to the !-restriction of the vanishing cycles of f to the zero section. No smoothness or isolated-singularity assumption is needed.",
+  "area": "sheaf-theory",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "fourier-transform",
+   "hyperbolic-localization"
+  ],
+  "other": [
+   "equivariant constructible complexes under a weighted torus action",
+   "Artin-Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "11.9",
+   "41.11",
+   "41.12"
+  ],
+  "sources": [],
+  "words": [
+   303,
+   1375
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.5",
+  "page": 2495,
+  "title": "E₈ in characteristic three: the pencil test as a single hyperplane defect",
+  "summary": "The nearby-cycle test through all failed quotients is shown equal to a compactly supported Fourier integral, equivalently an exceptional restriction of vanishing cycles, of the defect on one hyperplane family with independent coordinates, whose linear part is the simple trace. The earlier Jordan block bounds therefore apply to this local presentation.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "fourier-transform",
+   "hecke-stacks",
+   "perverse-sheaves",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "local-systems"
+  ],
+  "other": [
+   "Artin-Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "19.3",
+   "41.12",
+   "43.4",
+   "44.3",
+   "44.4"
+  ],
+  "sources": [],
+  "words": [
+   1079,
+   1260
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.6",
+  "page": 2498,
+  "title": "E₈ in characteristic three: eliminating the top root dual before the defect",
+  "summary": "In the E₈ extension chart, a partial Artin-Schreier integral of the nearby complex is shown supported where one block of coordinates vanishes. A hyperplane defect containing the extra multiplier is pulled back from the one without it, and vanishing cycles of the smaller object recover the original split restriction.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "fourier-transform",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "perverse-sheaves",
+   "valuation-rings"
+  ],
+  "other": [
+   "Artin-Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "19.3",
+   "33.2",
+   "41.12",
+   "43.4",
+   "44.3",
+   "44.4",
+   "44.5"
+  ],
+  "sources": [],
+  "words": [
+   878,
+   3442
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.7",
+  "page": 2502,
+  "title": "E₈ in characteristic three: normal-cone deformation in Hecke cells at r points",
+  "summary": "At r fixed points, opposite open cells are deformed to the normal cone of a cone of E₇ type inside the 56-dimensional grade-one space. The resulting test recovers the graph coefficient away from the coordinate axes, so long Jordan blocks and exponential successive inertia bounds hold while the initial degree stays fixed.",
+  "area": "stacks",
+  "also": [
+   "affine-grassmannians",
+   "exceptional-algebra",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "local-systems",
+   "perverse-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "19.3",
+   "33.2",
+   "41.12",
+   "43.4",
+   "43.5",
+   "44.1",
+   "44.2",
+   "44.4",
+   "44.6"
+  ],
+  "sources": [],
+  "words": [
+   1235,
+   2590
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.8",
+  "page": 2506,
+  "title": "E₈ in characteristic three: full affine Hecke cells at every tested pole",
+  "summary": "With q sites carrying full open cells in coordinates of total dimension 58q, the marked defect over the locus of nonzero pairings is supported at the origin. A compact Fourier integral of it maps to the split graph coefficient, inducing isomorphisms on successive nontrivial tame inertia tests, so the earlier exponential bounds hold.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "fourier-transform",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "geometric-satake",
+   "perverse-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.7",
+   "11.3",
+   "19.3",
+   "20.10",
+   "25.5",
+   "33.2",
+   "41.12",
+   "42.13",
+   "44.2",
+   "44.7"
+  ],
+  "sources": [],
+  "words": [
+   1023,
+   2285
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.9",
+  "page": 2510,
+  "title": "E₈ in characteristic three: contact moment-map equations and a moving frame",
+  "summary": "Imposing the E₇ moment map on the 56-space at every site gives an incidence equation whose defect, after marking and a vanishing-cycle test, recovers the answer of the r-site normal-cone test. A second, smaller model with one scalar coefficient per site gives the same open answer and remains regular through the coordinate axes.",
+  "area": "exceptional-algebra",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "highest-weight-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "33.2",
+   "41.12",
+   "44.4",
+   "44.6",
+   "44.7"
+  ],
+  "sources": [],
+  "words": [
+   1226,
+   1924
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.10",
+  "page": 2513,
+  "title": "E₈ in characteristic three: Fourier separation of the two extreme rays",
+  "summary": "For r sites and a multiplier whose kernel on the 56-space is spanned by the two extreme root lines, a compact Artin-Schreier integral of the moment-map defect, with characters chosen independently at each site, is isomorphic to a similar integral of a nearby-cycle complex on a product of nodes sharing one deformation parameter.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "fourier-transform",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "curves-divisors",
+   "chevalley-lie-algebras"
+  ],
+  "other": [
+   "Artin-Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "41.12",
+   "43.4",
+   "44.7",
+   "44.9"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   1141,
+   1984
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.11",
+  "page": 2516,
+  "title": "E₈ in characteristic three: tilted contact direction recovers the full node answer",
+  "summary": "Tilting the upper contact direction at each of r sites, two Fourier integrals, one from the moment-map equation and one from the nodal family, are isomorphic over all coordinate lines, axes included. Away from the axes both equal the full r-site graph coefficient before any inertia is taken.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "fourier-transform",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "curves-divisors",
+   "chevalley-lie-algebras"
+  ],
+  "other": [
+   "Artin-Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "19.3",
+   "33.2",
+   "41.12",
+   "42.13",
+   "43.4",
+   "43.5",
+   "44.6",
+   "44.7",
+   "44.9",
+   "44.10"
+  ],
+  "sources": [],
+  "words": [
+   1113,
+   4014
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.12",
+  "page": 2522,
+  "title": "E₈ in characteristic three: contact transform supported on products of ordinary crossings",
+  "summary": "Letting the contact multiplier vary with a parameter hᵢ at each site, the Fourier transform of the defect lives on the locus where every product hᵢtᵢ vanishes. It has an explicit nodal and finite-site formula on every stratum, is constant along transverse punctured axes, and its specializations are described by cones.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "fourier-transform",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "curves-divisors",
+   "chevalley-lie-algebras",
+   "hecke-eigensheaves"
+  ],
+  "other": [
+   "Artin-Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "41.12",
+   "44.7",
+   "44.9",
+   "44.10",
+   "44.11"
+  ],
+  "sources": [],
+  "words": [
+   1210,
+   1405
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.13",
+  "page": 2524,
+  "title": "E₈ in characteristic three: proper surface compactification for the mixed transform",
+  "summary": "With initial degree 55(g−1) and more than 5(g−1) sites, the mixed node and finite-site coefficient is computed as a proper pushforward from a product of explicit projective surface degenerations. Over all nonzero coordinates, the joint closed boundary contributes nothing to the y-integral, so the open part alone computes it.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "fourier-transform",
+   "curves-divisors",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "41.12",
+   "42.13",
+   "43.4",
+   "44.6",
+   "44.7",
+   "44.9",
+   "44.10",
+   "44.11",
+   "44.12"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   1147,
+   3044
+  ],
+  "lean": []
+ },
+ {
+  "id": "44.14",
+  "page": 2529,
+  "title": "E₈ in characteristic three: finite-site zeros and the Fourier support bound",
+  "summary": "The mixed-site integral is supported where the node coordinates aᵢ, dᵢ vanish, and its dependence on the extension class and unit parameters is only through a Fourier kernel indexed by sections of a line bundle. When that bundle has no sections, for instance with enough finite sites, the contribution is constant, which locates the possible inertia.",
+  "area": "sheaf-theory",
+  "also": [
+   "function-fields",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "bun-g",
+   "root-data",
+   "fourier-transform",
+   "curves-divisors",
+   "hecke-stacks",
+   "chevalley-lie-algebras",
+   "affine-grassmannian"
+  ],
+  "other": [
+   "Artin-Schreier sheaf"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "8.1",
+   "20.10",
+   "25.5",
+   "33.2",
+   "41.12",
+   "42.13",
+   "43.4",
+   "44.7",
+   "44.9",
+   "44.11",
+   "44.12",
+   "44.13"
+  ],
+  "sources": [],
+  "words": [
+   1005,
+   2529
+  ],
+  "lean": []
+ }
+]

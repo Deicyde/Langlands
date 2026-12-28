@@ -1,0 +1,6416 @@
+[
+ {
+  "ref": 1,
+  "authors": "R. P. Langlands",
+  "title": "Problems in the theory of automorphic forms",
+  "year": 1970,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 2,
+  "authors": "V. G. Drinfeld",
+  "title": "Langlands' conjecture for GL(2) over functional fields",
+  "year": 1980,
+  "url": "",
+  "area": "shtukas",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 3,
+  "authors": "G. Böckle, M. Harris, C. Khare, J. A. Thorne",
+  "title": "Ĝ-local systems on smooth projective curves are potentially automorphic",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1609.03491",
+  "area": "parameters",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 4,
+  "authors": "L. A. Lomelí",
+  "title": "Functoriality for the classical groups over function fields",
+  "year": 2009,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 5,
+  "authors": "D. Abramovich, A. Corti, A. Vistoli",
+  "title": "Twisted bundles and admissible covers",
+  "year": 2001,
+  "url": "https://arxiv.org/abs/math/0106211",
+  "area": "stacks",
+  "summary": "Moduli of admissible G-covers through twisted stable maps to the classifying stack, used to degenerate covers of curves.",
+  "results": [
+   {
+    "place": "Theorems 2.1.7 and 3.0.2, §2.2",
+    "what": "Stacks of twisted stable curves and covers, their properness and deformations, agreeing with ordinary covers over smooth curves.",
+    "used_by": [
+     "14.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 6,
+  "authors": "D. Abramovich, T. Graber, M. Olsson, H.-H. Tseng",
+  "title": "On the global quotient structure of the space of twisted stable maps to a quotient stack",
+  "year": 2006,
+  "url": "https://arxiv.org/abs/math/0502253",
+  "area": "stacks",
+  "summary": "Shows that moduli of twisted stable maps into a quotient stack are themselves global quotients, giving concrete presentations.",
+  "results": [
+   {
+    "place": "Theorem 1.0.2, Lemma 2.3.1, §§2.6–2.7",
+    "what": "The space of twisted stable maps is a quotient stack with quasi-projective atlas, built using connected groups of frames.",
+    "used_by": [
+     "14.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 7,
+  "authors": "P. N. Achar, J. Lourenço, T. Richarz, S. Riche",
+  "title": "Fixed points under pinning-preserving automorphisms of reductive group schemes",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2212.10182",
+  "area": "reductive-groups",
+  "summary": "Describes fixed-point group schemes of pinned automorphisms of reductive groups, with explicit root coordinates compatible with the automorphism.",
+  "results": [
+   {
+    "place": "§§3.3–3.5",
+    "what": "Classes of roots under a pinned automorphism, the corresponding commuting root blocks and their fixed points.",
+    "used_by": [
+     "26.4",
+     "26.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§§4.1, 4.3, Proposition 4.4",
+    "what": "Chevalley systems that are equivariant for the automorphism, including the absence of the exceptional root classes for E₆.",
+    "used_by": [
+     "26.4",
+     "26.6",
+     "26.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§§4.3.1, 5.2",
+    "what": "Root coordinates on the fixed group and its big open cell.",
+    "used_by": [
+     "26.4",
+     "26.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 8,
+  "authors": "A. Grothendieck, M. Raynaud et al.",
+  "title": "Revêtements étales et groupe fondamental (SGA 1)",
+  "year": 2004,
+  "url": "https://arxiv.org/abs/math/0206203",
+  "area": "ramification",
+  "summary": "The classical theory of the étale fundamental group, here for tame covers of punctured curves.",
+  "results": [
+   {
+    "place": "Exposé XIII, Corollary 2.12",
+    "what": "The tame prime-to-p fundamental group of a punctured proper smooth curve has the topological generators and relation of a surface group.",
+    "used_by": [
+     "16.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 9,
+  "authors": "J. Alper",
+  "title": "Stacks and Moduli",
+  "year": 2023,
+  "url": "https://sites.math.washington.edu/~jarod/moduli-versions/moduli-2-23-23.pdf",
+  "area": "function-fields",
+  "summary": "Draft textbook used for the basic duality theory of smooth projective curves.",
+  "results": [
+   {
+    "place": "Theorem 5.1.2, Remark 5.1.3",
+    "what": "Serre duality on a smooth projective curve.",
+    "used_by": [
+     "35.13",
+     "35.14",
+     "36.3",
+     "36.4",
+     "36.6",
+     "36.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 5.1.4",
+    "what": "Riemann–Roch formula for line and vector bundles on a smooth projective curve.",
+    "used_by": [
+     "35.14",
+     "36.3",
+     "36.4",
+     "36.6",
+     "36.7"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 10,
+  "authors": "J. Alper, J. Hall, D. Rydh",
+  "title": "The étale local structure of algebraic stacks",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/1912.06162",
+  "area": "stacks",
+  "summary": "Local structure theorems presenting algebraic stacks étale-locally as quotients of affine schemes by stabilizer groups.",
+  "results": [
+   {
+    "place": "Corollary 10.2",
+    "what": "An equivariant affine étale neighbourhood of a point under a group action, keeping the residue field and stabilizer.",
+    "used_by": [
+     "9.1",
+     "11.11",
+     "11.12"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 11,
+  "authors": "D. Arinkin, D. Gaitsgory",
+  "title": "Singular support of coherent sheaves, and the geometric Langlands conjecture",
+  "year": 2012,
+  "url": "https://arxiv.org/abs/1201.6343",
+  "area": "geometric-langlands",
+  "summary": "Defines singular support for coherent sheaves on quasi-smooth stacks and formulates the geometric Langlands equivalence with nilpotent singular support.",
+  "results": [
+   {
+    "place": "",
+    "what": "No locator is given; presumably the theory of coherent singular support and the nilpotent category on the spectral side.",
+    "used_by": [
+     "14.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 12,
+  "authors": "D. Arinkin",
+  "title": "Irreducible connections admit generic oper structures",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1602.08989",
+  "area": "d-modules",
+  "summary": "Shows that irreducible connections on a curve carry generic oper structures; its filtration techniques are reused.",
+  "results": [
+   {
+    "place": "§§3–6, §5.2, start of §5.3",
+    "what": "Harder–Narasimhan stratification of bundles over a curve and the positive filtration piece of ad(E) on the generic stratum.",
+    "used_by": [
+     "14.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 13,
+  "authors": "D. Arinkin, D. Gaitsgory, D. Kazhdan, S. Raskin, N. Rozenblyum, Y. Varshavsky",
+  "title": "The stack of local systems with restricted variation and geometric Langlands theory with nilpotent singular support",
+  "year": 2022,
+  "url": "https://arxiv.org/abs/2010.01906",
+  "area": "geometric-langlands",
+  "summary": "Builds the stack of restricted local systems and its spectral action on automorphic sheaves with nilpotent singular support, a central input throughout.",
+  "results": [
+   {
+    "place": "§§1–5, 7.1–7.9, 8, 12–13, §25",
+    "what": "Formal-affine presentation of restricted local systems: components, deformation theory, tangent complexes, finiteness, Frobenius fixed points and weights.",
+    "used_by": [
+     "6.1",
+     "6.2",
+     "12.8",
+     "13.3",
+     "16.1",
+     "16.2",
+     "16.3",
+     "16.6",
+     "16.9",
+     "35.1",
+     "35.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§9–11, 14, 19.4; Theorem 14.3.2, Corollary 12.8.4",
+    "what": "Spectral action of quasi-coherent sheaves compatible with Hecke functors, the Ran localization and the projector to nilpotent sheaves.",
+    "used_by": [
+     "6.1",
+     "9.1",
+     "12.8",
+     "13.3",
+     "16.2",
+     "19.4",
+     "34.9",
+     "35.1",
+     "35.5",
+     "36.9",
+     "37.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§19, Theorem 19.1.3, Proposition 19.4.2; Theorem 14.4.4",
+    "what": "Hecke-finite objects have nilpotent singular support, and the stack of restricted variation arguments extend to nilpotent categories.",
+    "used_by": [
+     "34.8",
+     "34.9",
+     "42.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 20.1.3, §§20.1, 20.4–5, Appendix F",
+    "what": "Singular support of ind-constructible sheaves on stacks: perverse completeness, point tests and lower estimates for direct images.",
+    "used_by": [
+     "14.9",
+     "14.12",
+     "42.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Appendix E, §§1.3.1, 8.4.9, F.6, H",
+    "what": "Ind-lisse categories, Betti comparison, generation of constructible categories, perverse truncations for fixed singular support and chart conventions.",
+    "used_by": [
+     "14.12",
+     "16.1",
+     "16.2",
+     "34.8",
+     "34.9",
+     "36.9",
+     "37.7",
+     "37.8",
+     "42.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§21, 24, Theorems 24.1.4, 24.1.6",
+    "what": "Coherent singular support on the spectral side and comparison of excursion operators with the spectral action.",
+    "used_by": [
+     "4.12",
+     "6.2",
+     "16.6",
+     "16.9"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Appendix D",
+    "what": "Rational parabolic subgroups attached to nilpotent elements over arbitrary fields in very good characteristic.",
+    "used_by": [
+     "4.8",
+     "12.8",
+     "13.3",
+     "35.1",
+     "35.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "",
+    "what": "The note for this use gives no locator; presumably the restricted spectral theory in general.",
+    "used_by": [
+     "19.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 14,
+  "authors": "D. Arinkin, D. Gaitsgory, D. Kazhdan, S. Raskin, N. Rozenblyum, Y. Varshavsky",
+  "title": "Duality for automorphic sheaves with nilpotent singular support",
+  "year": 2022,
+  "url": "https://arxiv.org/abs/2012.07665",
+  "area": "geometric-langlands",
+  "summary": "Establishes self-duality of the category of automorphic sheaves with nilpotent singular support.",
+  "results": [
+   {
+    "place": "§§3.1–3.2, Proposition 3.1.4, Theorem 3.2.2",
+    "what": "A compact pairing on nilpotent automorphic sheaves whose dual object is the projected diagonal sheaf.",
+    "used_by": [
+     "6.1"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 15,
+  "authors": "D. Arinkin, D. Gaitsgory, D. Kazhdan, S. Raskin, N. Rozenblyum, Y. Varshavsky",
+  "title": "Automorphic functions as the trace of Frobenius",
+  "year": 2022,
+  "url": "https://arxiv.org/abs/2102.07906",
+  "area": "shtukas",
+  "summary": "Recovers automorphic functions and shtuka cohomology as categorical traces of Frobenius on nilpotent sheaves.",
+  "results": [
+   {
+    "place": "§§1–4",
+    "what": "Properties of Hecke kernels with integral structure and of the Ran-space localization, leading to the trace computation over an algebraically closed base.",
+    "used_by": [
+     "6.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§3.2, 3.4, 4.1, 4.5",
+    "what": "Matching shtuka cohomology with legs to traces, including the partial Frobenius actions.",
+    "used_by": [
+     "4.12"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemma 2.2.2, §§2.2, 3.2–3.3",
+    "what": "Product decompositions for quasi-lisse sheaves involving a proper curve, and the Drinfeld functional in the split case.",
+    "used_by": [
+     "16.1"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 16,
+  "authors": "D. Arinkin, D. Beraldo, L. Chen, J. Færgeman, D. Gaitsgory, K. Lin, S. Raskin, N. Rozenblyum",
+  "title": "Proof of the geometric Langlands conjecture II: Kac-Moody localization and the FLE",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2405.03648",
+  "area": "d-modules",
+  "summary": "Part of the proof of geometric Langlands, consulted for the local theory of opers and the critical-level centre.",
+  "results": [
+   {
+    "place": "Part I, section on the Feigin–Frenkel isomorphism",
+    "what": "Local formulation of the Feigin–Frenkel isomorphism with its normalization and the space of opers, used as corroboration.",
+    "used_by": [
+     "14.7"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 17,
+  "authors": "S. Arkhipov, R. Bezrukavnikov, A. Braverman, D. Gaitsgory, I. Mirković",
+  "title": "Modules over the small quantum group and semi-infinite flag manifold",
+  "year": 2005,
+  "url": "https://arxiv.org/abs/math/0505280",
+  "area": "geometric-langlands",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 18,
+  "authors": "M. Artin, A. Grothendieck, J.-L. Verdier",
+  "title": "Théorie des topos et cohomologie étale des schémas, Tome 3",
+  "year": 1973,
+  "url": "https://grothendiecksga.com/read/sga4/en/XVI-4.html",
+  "area": "sheaf-theory",
+  "summary": "SGA 4, used for the comparison between étale and classical topology.",
+  "results": [
+   {
+    "place": "Exposé XVI, Theorem 4.1",
+    "what": "Artin's comparison: higher direct images of constructible torsion sheaves agree algebraically and analytically over the complex numbers.",
+    "used_by": [
+     "34.9"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 19,
+  "authors": "M. Artin, A. Grothendieck, J.-L. Verdier et al.",
+  "title": "Théorie des topos et cohomologie étale des schémas (SGA 4), Tome 3",
+  "year": 1973,
+  "url": "https://grothendiecksga.com/read/sga4/fr/XVI-4.html",
+  "area": "sheaf-theory",
+  "summary": "SGA 4, used for the comparison between étale and classical cohomology.",
+  "results": [
+   {
+    "place": "Exposé XVI, Theorem 4.1",
+    "what": "Over ℂ, étale higher direct images with constructible torsion coefficients match those of the analytic topology.",
+    "used_by": [
+     "36.9"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 20,
+  "authors": "I. V. Arzhantsev",
+  "title": "Invariant ideals and Matsushima's criterion",
+  "year": 2005,
+  "url": "https://arxiv.org/abs/math/0506430",
+  "area": "reductive-groups",
+  "summary": "Gives a proof of Matsushima's criterion on affineness of homogeneous spaces.",
+  "results": [
+   {
+    "place": "Proposition 2.2",
+    "what": "In characteristic zero, G/H is affine if G is an affine algebraic group and H a reductive subgroup.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 21,
+  "authors": "M. F. Atiyah",
+  "title": "Riemann surfaces and spin structures",
+  "year": 1971,
+  "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/atiyahspin.pdf",
+  "area": "function-fields",
+  "summary": "Source for the existence of theta characteristics defined over finite and similar base fields.",
+  "results": [
+   {
+    "place": "§5, Remark 2 after Proposition 5.2, p. 61",
+    "what": "If the ground field is finite with odd order, the canonical bundle of a curve admits a rational square root.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "4.11",
+     "5.6",
+     "6.6",
+     "6.9",
+     "8.2",
+     "22.13",
+     "23.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§5, Remark 2, p. 61",
+    "what": "The same argument gives a Galois-invariant geometric theta characteristic when the absolute Galois group is procyclic.",
+    "used_by": [
+     "9.13",
+     "10.5",
+     "11.1",
+     "29.4",
+     "39.5",
+     "39.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 22,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Étale Cohomology",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/03PL",
+  "area": "sheaf-theory",
+  "summary": "Standard facts on étale cohomology: base change and cohomology of curves.",
+  "results": [
+   {
+    "place": "Lemma 59.91.5",
+    "what": "For set-valued sheaves and a proper morphism, direct images commute with pullback.",
+    "used_by": [
+     "14.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Tags 03PL, 03RQ, 0AMB, 095T",
+    "what": "Kummer sequence, cohomology of smooth projective curves and the proper base change theorem.",
+    "used_by": [
+     "17.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 23,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Moduli of Curves",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0E6N",
+  "area": "function-fields",
+  "summary": "Reference for Serre duality on families of curves.",
+  "results": [
+   {
+    "place": "§109.19, Lemma 109.19.3",
+    "what": "The relative dualizing sheaf of a family of curves and the resulting Serre duality.",
+    "used_by": [
+     "26.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 24,
+  "authors": "The Stacks Project Authors",
+  "title": "Cohomology and base change, VI",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0A1G",
+  "area": "foundations",
+  "summary": "Perfectness and base change for cohomology of families.",
+  "results": [
+   {
+    "place": "Lemma 36.30.1",
+    "what": "For a flat proper family, derived pushforward of a flat finitely presented sheaf is perfect and commutes with any base change.",
+    "used_by": [
+     "27.3",
+     "27.4",
+     "35.1"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 25,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Purity of branch locus",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0BMB",
+  "area": "foundations",
+  "summary": "Purity of the branch locus, used to extend finite étale covers.",
+  "results": [
+   {
+    "place": "Lemma 58.21.4",
+    "what": "A normalization étale away from codimension two over a regular base is étale, so covers extend.",
+    "used_by": [
+     "15.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 26,
+  "authors": "The Stacks Project Authors",
+  "title": "Cohomology of Schemes: Grothendieck's existence theorem, I",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/087V",
+  "area": "foundations",
+  "summary": "Formal existence theorem comparing coherent sheaves with formal ones.",
+  "results": [
+   {
+    "place": "Lemma 30.24.3",
+    "what": "Over a complete Noetherian base, coherent sheaves on a projective scheme are equivalent to compatible systems on its thickenings.",
+    "used_by": [
+     "18.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 27,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project, Tag 031S",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/031S",
+  "area": "foundations",
+  "summary": "Serre's criterion, which characterizes normality of Noetherian rings.",
+  "results": [
+   {
+    "place": "Lemma 10.157.4",
+    "what": "A Noetherian ring is normal exactly when it satisfies conditions R1 and S2.",
+    "used_by": [
+     "15.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 28,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Purity of branch locus, Lemma 58.21.4",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0BMB",
+  "area": "foundations",
+  "summary": "Purity of the branch locus for extending covers.",
+  "results": [
+   {
+    "place": "Lemma 58.21.4",
+    "what": "Finite étale covers extend across a removed point of codimension at least two in a smooth scheme.",
+    "used_by": [
+     "34.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 29,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: More on Algebra",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0D2J",
+  "area": "foundations",
+  "summary": "Gluing of modules over fibre products of rings.",
+  "results": [
+   {
+    "place": "Situation 15.6.1, Lemma 15.6.9",
+    "what": "Finite projective modules over a fibre product of rings, one map surjective, are obtained by gluing modules on the factors.",
+    "used_by": [
+     "13.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 30,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: The Trace Formula, §64.20",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/03UY",
+  "area": "weights",
+  "summary": "The Grothendieck–Lefschetz trace formula for Frobenius over finite fields.",
+  "results": [
+   {
+    "place": "Theorem 64.20.5 (03V2)",
+    "what": "Point counts of traces over a finite field equal alternating traces of geometric Frobenius on compactly supported cohomology.",
+    "used_by": [
+     "9.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 31,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Grothendieck's existence theorem, I",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0885",
+  "area": "foundations",
+  "summary": "Formal existence theorem for coherent sheaves on projective schemes.",
+  "results": [
+   {
+    "place": "Lemma 30.24.3",
+    "what": "Compatible coherent sheaves on the formal thickenings of a projective scheme over a complete ring algebraize uniquely.",
+    "used_by": [
+     "27.4",
+     "35.1"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 32,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Algebraic Curves, Duality",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0E31",
+  "area": "function-fields",
+  "summary": "Serre duality theory on curves over a field.",
+  "results": [
+   {
+    "place": "Lemma 53.4.1(5),(6)",
+    "what": "Serre duality pairings on a smooth projective curve between cohomology of a sheaf and of its dual.",
+    "used_by": [
+     "21.7"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 33,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project, Tag 00NQ",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/00NQ",
+  "area": "foundations",
+  "summary": "A basic structural property of regular local rings.",
+  "results": [
+   {
+    "place": "Lemma 10.106.3",
+    "what": "A minimal system of generators of the maximal ideal in a regular local ring is a regular sequence with regular quotients.",
+    "used_by": [
+     "15.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 34,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project, Tag 04XV",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/04XV",
+  "area": "stacks",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 35,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Cohomology and base change VI",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0A1G",
+  "area": "foundations",
+  "summary": "Perfectness of derived direct images and their base change.",
+  "results": [
+   {
+    "place": "Lemma 36.30.1",
+    "what": "Derived pushforward along a proper flat family of a relatively flat sheaf is a perfect complex compatible with base change.",
+    "used_by": [
+     "11.8",
+     "11.12",
+     "42.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 36,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Fundamental Groups of Schemes",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0A48",
+  "area": "foundations",
+  "summary": "Behaviour of étale fundamental groups under specialization and in proper families.",
+  "results": [
+   {
+    "place": "Lemma 58.9.1",
+    "what": "Over a henselian local base, a proper scheme and its special fibre have equivalent categories of finite étale covers.",
+    "used_by": [
+     "12.8",
+     "13.3",
+     "17.5",
+     "34.9",
+     "36.9"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Proposition 58.15.2 (0C0J)",
+    "what": "Homotopy exact sequence of fundamental groups for a proper flat morphism with geometrically connected reduced fibres.",
+    "used_by": [
+     "17.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemma 58.30.1, Theorem 58.30.3",
+    "what": "Specialization maps of fundamental groups for smooth proper families, inducing isomorphisms on prime-to-p quotients.",
+    "used_by": [
+     "34.9",
+     "36.9"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 37,
+  "authors": "The Stacks Project Authors",
+  "title": "Fundamental Groups of Schemes: Finite étale covers of proper schemes",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0BQC",
+  "area": "foundations",
+  "summary": "Invariance of finite étale covers over henselian bases.",
+  "results": [
+   {
+    "place": "Lemma 58.9.1 (0A48)",
+    "what": "Finite étale covers of a proper scheme over a henselian local ring correspond to those of its closed fibre.",
+    "used_by": [
+     "18.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 38,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Bertini theorems",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0G4F",
+  "area": "foundations",
+  "summary": "A Bertini theorem on irreducibility of general sections.",
+  "results": [
+   {
+    "place": "Lemma 37.32.3",
+    "what": "General hyperplane-type sections of an irreducible variety stay irreducible when the base locus has codimension at least two.",
+    "used_by": [
+     "14.1"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 39,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project, Tag 00KW",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/00KW",
+  "area": "foundations",
+  "summary": "Dimension theory of Noetherian local rings under quotients.",
+  "results": [
+   {
+    "place": "Lemma 10.60.13",
+    "what": "Dividing a Noetherian local ring by one element of the maximal ideal lowers dimension by at most one.",
+    "used_by": [
+     "15.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 40,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Commutative Algebra",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/02JN",
+  "area": "foundations",
+  "summary": "Standard facts on Cohen–Macaulay and regular local rings.",
+  "results": [
+   {
+    "place": "Lemma 10.106.3",
+    "what": "Regular local rings are Cohen–Macaulay.",
+    "used_by": [
+     "14.5",
+     "14.6"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemma 10.104.2",
+    "what": "In a Cohen–Macaulay local ring, elements form a regular sequence precisely when the dimension drops by their number.",
+    "used_by": [
+     "14.5",
+     "14.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 41,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project, Tag 0A21",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0A21",
+  "area": "foundations",
+  "summary": "Dimension theory of schemes of finite type over a field.",
+  "results": [
+   {
+    "place": "Lemma 33.20.3",
+    "what": "Equivalent descriptions of dimension for algebraic schemes through local rings, closed points and transcendence degrees.",
+    "used_by": [
+     "15.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 42,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/",
+  "area": "foundations",
+  "summary": "General reference for many standard results in algebraic geometry and commutative algebra, cited by tag.",
+  "results": [
+   {
+    "place": "Lemmas 41.7.2 and 41.17.1",
+    "what": "Proper monomorphisms are closed immersions, and unramified morphisms are étale-locally closed immersions.",
+    "used_by": [
+     "27.8",
+     "28.4",
+     "28.8",
+     "30.12",
+     "30.13",
+     "33.10",
+     "35.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemma 36.30.1, Lemma 30.16.3, §109.19",
+    "what": "Perfect pushforward with base change, coherence of projective pushforward and duality for Gorenstein curves.",
+    "used_by": [
+     "15.2",
+     "17.1",
+     "18.1",
+     "26.4"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Tags 0AVB, 0AG0, 0EBJ, 0B3N",
+    "what": "Intersections in codimension one, factoriality of regular local rings and extension of vector bundles on regular surfaces.",
+    "used_by": [
+     "15.4",
+     "15.7",
+     "17.1",
+     "26.4"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§15.93",
+    "what": "Beauville–Laszlo gluing of flat modules.",
+    "used_by": [
+     "18.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemmas 44.6.7, 39.9.8, Proposition 37.67.3",
+    "what": "Picard varieties of curves, torsion in them and pushouts along conductors.",
+    "used_by": [
+     "10.2",
+     "15.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Tags 0BXR, 03GV, 054F, 00KQ, 00P0, 00P1, 03H0, 0BMB, 0G4F",
+    "what": "Normalization, traits, dimension theory, Stein factorization, purity and Bertini irreducibility.",
+    "used_by": [
+     "15.4",
+     "15.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemma 10.118.2, Lemma 10.119.13",
+    "what": "Generic freeness, and a discrete valuation ring with prescribed fraction field dominating a given local domain.",
+    "used_by": [
+     "15.2",
+     "34.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 59.51.3, Tag 02KH",
+    "what": "Étale cohomology commutes with limits along affine transition maps, and flat base change.",
+    "used_by": [
+     "15.4",
+     "34.1"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 43,
+  "authors": "The Stacks Project Authors",
+  "title": "Finite étale covers of proper schemes",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0BQC",
+  "area": "foundations",
+  "summary": "Argument for lifting and algebraizing finite étale covers.",
+  "results": [
+   {
+    "place": "§58.9, Lemma 58.9.1, Theorem 41.15.2",
+    "what": "Étale covers lift uniquely through nilpotent thickenings and then algebraize over complete bases.",
+    "used_by": [
+     "27.4",
+     "35.1"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 44,
+  "authors": "The Stacks Project Authors",
+  "title": "The dualizing sheaf",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0E6N",
+  "area": "function-fields",
+  "summary": "Relative duality theory for flat families of curves.",
+  "results": [
+   {
+    "place": "§109.19, Lemma 109.19.3",
+    "what": "Dualizing sheaf of a flat family of Gorenstein curves and its relative duality property.",
+    "used_by": [
+     "27.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 45,
+  "authors": "The Stacks Project Authors",
+  "title": "Grothendieck's algebraization theorem",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/089A",
+  "area": "foundations",
+  "summary": "Algebraization of formal schemes carrying an ample bundle.",
+  "results": [
+   {
+    "place": "Theorem 30.28.4",
+    "what": "A proper formal scheme with a compatible ample line bundle over a complete base comes from a projective scheme.",
+    "used_by": [
+     "9.13"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 46,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: Section 53.4, Duality",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0E31",
+  "area": "function-fields",
+  "summary": "Functorial Serre duality on curves over a field.",
+  "results": [
+   {
+    "place": "Lemma 53.4.1(4)–(6)",
+    "what": "Serre duality on a smooth projective curve, natural in the sheaf and compatible with exact triangles.",
+    "used_by": [
+     "26.8",
+     "26.9",
+     "26.11",
+     "26.14"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 47,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project, Tag 03V2",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/03V2",
+  "area": "weights",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 48,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project: The relative dualizing sheaf",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0E6N",
+  "area": "function-fields",
+  "summary": "Relative duality for smooth projective families of curves.",
+  "results": [
+   {
+    "place": "§109.19 opening, Lemma 109.19.3",
+    "what": "Duality property of the relative dualizing sheaf, compatible with base change, for smooth projective curve families.",
+    "used_by": [
+     "11.8",
+     "11.12"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 49,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project, Lemma 10.119.13",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/00PH",
+  "area": "foundations",
+  "summary": "Existence of discrete valuation rings dominating local domains.",
+  "results": [
+   {
+    "place": "Lemma 10.119.13",
+    "what": "A Noetherian local domain is dominated by a discrete valuation ring in any finitely generated extension of its fraction field.",
+    "used_by": [
+     "41.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 50,
+  "authors": "The Stacks Project Authors",
+  "title": "The relative dualizing sheaf",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0E6N",
+  "area": "function-fields",
+  "summary": "Relative duality theory for flat families of curves.",
+  "results": [
+   {
+    "place": "§109.19, Lemma 109.19.3",
+    "what": "Relative dualizing sheaf of a curve family and the corresponding duality.",
+    "used_by": [
+     "27.4",
+     "35.1"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 51,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project, Tag 01V9",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/01V9",
+  "area": "foundations",
+  "summary": "Fibrewise criterion for smoothness of a scheme morphism.",
+  "results": [
+   {
+    "place": "Lemma 29.35.14(1)–(2)",
+    "what": "A locally finitely presented morphism flat at a point with smooth fibre there is smooth near that point.",
+    "used_by": [
+     "15.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 52,
+  "authors": "The Stacks Project Authors",
+  "title": "The Trace Formula",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/03V2",
+  "area": "weights",
+  "summary": "Trace formulas for Frobenius with finite and adic coefficients.",
+  "results": [
+   {
+    "place": "Theorems 20.4, 20.5 (03V3, 03V2)",
+    "what": "Grothendieck–Lefschetz trace formula for constructible sheaves with finite and with ℓ-adic coefficients.",
+    "used_by": [
+     "42.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 53,
+  "authors": "The Stacks Project Authors",
+  "title": "Purity of branch locus",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0BMB",
+  "area": "foundations",
+  "summary": "Purity of the branch locus, for extending covers.",
+  "results": [
+   {
+    "place": "Lemma 58.21.4",
+    "what": "Lisse sheaves extend over a point of codimension at least two, since finite étale covers do.",
+    "used_by": [
+     "42.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 54,
+  "authors": "The Stacks Project Authors",
+  "title": "Algebraic multiplicities and computing intersection multiplicities",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0AZU",
+  "area": "foundations",
+  "summary": "Multiplicities and intersection theory over Noetherian local rings.",
+  "results": [
+   {
+    "place": "§§43.15.1, 43.15.3, 43.15.5, 43.16.2",
+    "what": "Hilbert–Samuel multiplicities, their computation by Koszul complex lengths and the associated top-dimensional cycles.",
+    "used_by": [
+     "42.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 55,
+  "authors": "The Stacks Project Authors",
+  "title": "Homotopy exact sequence",
+  "year": null,
+  "url": "https://stacks.math.columbia.edu/tag/0C0J",
+  "area": "foundations",
+  "summary": "The homotopy exact sequence for étale fundamental groups.",
+  "results": [
+   {
+    "place": "Proposition 58.15.2",
+    "what": "Exactness relating fundamental groups of a geometric fibre, total space and base of a proper flat family.",
+    "used_by": [
+     "6.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 56,
+  "authors": "The Stacks Project Authors",
+  "title": "Abelian varieties",
+  "year": 2026,
+  "url": "https://stacks.math.columbia.edu/tag/0BF9",
+  "area": "foundations",
+  "summary": "Basic facts on abelian varieties and their isogenies.",
+  "results": [
+   {
+    "place": "§39.9, Lemmas 39.9.8–9",
+    "what": "Multiplication by a nonzero integer on an abelian variety is finite flat of known degree, étale if invertible.",
+    "used_by": [
+     "42.7"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 57,
+  "authors": "The Stacks Project Authors",
+  "title": "Čech cohomology and cohomology",
+  "year": null,
+  "url": "https://stacks.math.columbia.edu/tag/03AZ",
+  "area": "foundations",
+  "summary": "Comparison between Čech cohomology and derived sheaf cohomology.",
+  "results": [
+   {
+    "place": "Lemma 21.10.6",
+    "what": "Spectral sequence from Čech cohomology of a covering converging to sheaf cohomology.",
+    "used_by": [
+     "6.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 58,
+  "authors": "O. Barrett",
+  "title": "The singular support of an ℓ-adic sheaf",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2309.02587",
+  "area": "sheaf-theory",
+  "summary": "Extends Beilinson's theory of singular support to ℓ-adic coefficients.",
+  "results": [
+   {
+    "place": "Theorem 1.5(i), (v)–(viii), §§1.2–1.4",
+    "what": "ℓ-adic singular support exists, has the expected dimension, agrees with the weak version and controls perverse constituents.",
+    "used_by": [
+     "14.9",
+     "30.1",
+     "36.10",
+     "42.7",
+     "42.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§1.3–1.4, Proposition 3.6",
+    "what": "Characterizations by universal local acyclicity on test pairs and equivalent criteria.",
+    "used_by": [
+     "14.9",
+     "30.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§2, 4.3–4.4",
+    "what": "Perverse lattices for adic sheaves, behaviour of support under pushforward and a criterion for lisseness.",
+    "used_by": [
+     "36.10",
+     "42.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 59,
+  "authors": "P. Baumann, S. Riche",
+  "title": "Notes on the geometric Satake equivalence",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/1703.07288",
+  "area": "affine-grassmannians",
+  "summary": "Expository account of geometric Satake, used for restriction to Levi or subgroup data.",
+  "results": [
+   {
+    "place": "Lemma 15.1, Propositions 15.2–3, (15.2)–(15.4)",
+    "what": "The restriction functor on spherical perverse sheaves and its compatibility with tensor structure through two-point fusion.",
+    "used_by": [
+     "34.9"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 60,
+  "authors": "A. Beilinson",
+  "title": "Constructible sheaves are holonomic",
+  "year": 2017,
+  "url": "https://arxiv.org/abs/1505.06768",
+  "area": "sheaf-theory",
+  "summary": "Defines singular support of étale sheaves and proves its basic dimension property.",
+  "results": [
+   {
+    "place": "§§1.1–1.3, theorem of §1.3(i),(ii)",
+    "what": "With finite coefficients, singular support of a constructible sheaf exists, with each component of dimension equal to that of the variety.",
+    "used_by": [
+     "42.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 61,
+  "authors": "A. Beilinson, V. Drinfeld",
+  "title": "Quantization of Hitchin's integrable system and Hecke eigensheaves",
+  "year": null,
+  "url": "https://math.uchicago.edu/~drinfeld/langlands/QuantizationHitchin.pdf",
+  "area": "d-modules",
+  "summary": "Foundational construction of Hecke eigen-D-modules from opers via critical-level localization, with fusion-based geometric Satake.",
+  "results": [
+   {
+    "place": "§1.1",
+    "what": "Conventions for D-modules on stacks through smooth charts, taken as background.",
+    "used_by": [
+     "14.6"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§1.2, 2.4–5, 3.1–3.7, Theorem 3.7.13",
+    "what": "Local normalizations, critical-level action and description of the centre by opers, including uniqueness.",
+    "used_by": [
+     "14.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§4.4–6, 5.3–5, Theorems 5.4.8, 5.4.11, 5.5.3",
+    "what": "Localization at critical level, the local Hecke theorem for the vacuum module and convolution with spherical D-modules.",
+    "used_by": [
+     "14.7",
+     "15.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§5.3.5–17, (269)",
+    "what": "Geometric Satake with its symmetric constraint obtained by fusion, compared with convolution, and iterated modifications over curve powers.",
+    "used_by": [
+     "14.7",
+     "14.8",
+     "14.14"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§7.8–7.9, 7.11.17–18, 7.14",
+    "what": "Equivariant localization over chain complexes, group actions on vacuum localization, also with extra parameters.",
+    "used_by": [
+     "14.7",
+     "15.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 62,
+  "authors": "D. Ben-Zvi, D. Nadler",
+  "title": "Elliptic Springer theory",
+  "year": 2013,
+  "url": "https://arxiv.org/abs/1302.7053",
+  "area": "geometric-langlands",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 63,
+  "authors": "I. N. Bernstein, A. V. Zelevinsky",
+  "title": "Induced representations of reductive p-adic groups. I",
+  "year": 1977,
+  "url": "https://www.numdam.org/item/ASENS_1977_4_10_4_441_0/",
+  "area": "smooth-representations",
+  "summary": "Basic theory of parabolic induction and Jacquet functors for p-adic groups, especially GL(n) and the mirabolic subgroup.",
+  "results": [
+   {
+    "place": "§§1–4, Lemma 4.5, Corollary 4.14(c)",
+    "what": "Exactness and transitivity of induction functors, the mirabolic derivative filtration, Leibniz rule and an irreducibility criterion.",
+    "used_by": [
+     "6.12"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 64,
+  "authors": "J. Bernstein, E. Lapid",
+  "title": "On the meromorphic continuation of Eisenstein series",
+  "year": 2022,
+  "url": "https://arxiv.org/abs/1911.02342",
+  "area": "automorphic-forms",
+  "summary": "Proves meromorphic continuation of Eisenstein series by uniqueness of solutions to linear systems, including conventions for function fields.",
+  "results": [
+   {
+    "place": "§§2.1, 6.2, 9.1",
+    "what": "Spaces of automorphic and cusp forms over function fields, heights and degree lattices of split centres.",
+    "used_by": [
+     "2.1",
+     "3.3",
+     "4.4",
+     "5.4",
+     "5.5",
+     "6.3",
+     "6.4"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§9.1–9.2, (9.1)–(9.3)",
+    "what": "Automorphic forms are detected by their cuspidal constant terms; bounded support and finite-dimensionality of cusp forms at fixed level.",
+    "used_by": [
+     "3.3",
+     "4.4",
+     "5.4",
+     "5.5",
+     "6.3",
+     "6.4",
+     "45.14"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 2.3, Theorem 3.2",
+    "what": "Meromorphic, over function fields rational, continuation of Eisenstein series with a common denominator.",
+    "used_by": [
+     "2.1",
+     "3.2",
+     "4.13",
+     "5.6"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§9.3–9.6, (9.4)–(9.5), Lemma 9.1",
+    "what": "Difference equations satisfied by all parabolic constant terms, with their uniqueness, generic injectivity and test functions.",
+    "used_by": [
+     "3.2",
+     "4.13",
+     "45.14"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§6.7, 6.9–6.10, 8.5, 9.5, (6.17)–(6.18)",
+    "what": "Intertwining operators, constant terms of series induced from cuspidal data and convergence.",
+    "used_by": [
+     "4.13",
+     "5.6",
+     "45.14"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§2.1",
+    "what": "Choice of a maximal compact subgroup in good position relative to a minimal Levi.",
+    "used_by": [
+     "16.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 65,
+  "authors": "R. Bezrukavnikov",
+  "title": "Koszul property and Frobenius splitting of Schubert varieties",
+  "year": 1995,
+  "url": "https://arxiv.org/abs/alg-geom/9502021",
+  "area": "reductive-groups",
+  "summary": "Uses Frobenius splitting to prove Koszulness of coordinate algebras of flag and Schubert varieties.",
+  "results": [
+   {
+    "place": "Introduction, Corollary 1.7, Theorem 2.2(a)",
+    "what": "The homogeneous coordinate (Cartan) algebra of a flag variety is Koszul, with related vanishing for positive twists.",
+    "used_by": [
+     "34.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 66,
+  "authors": "R. Bezrukavnikov, M. Finkelberg",
+  "title": "Equivariant Satake category and Kostant-Whittaker reduction",
+  "year": 2007,
+  "url": "https://arxiv.org/abs/0707.3799",
+  "area": "affine-grassmannians",
+  "summary": "Derived version of geometric Satake describing the equivariant spherical category on the dual side.",
+  "results": [
+   {
+    "place": "Theorem 5",
+    "what": "Monoidal equivalence between equivariant spherical sheaves on a disc and perfect equivariant dg modules over the dual Lie algebra.",
+    "used_by": [
+     "14.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 67,
+  "authors": "C. Birkbeck",
+  "title": "On the p-adic Langlands correspondence for algebraic tori",
+  "year": 2020,
+  "url": "https://doi.org/10.5802/jtnb.1114",
+  "area": "parameters",
+  "summary": "Langlands correspondence for tori over local and global fields.",
+  "results": [
+   {
+    "place": "Proposition 2.8 diagram (A), Propositions 2.18–2.19",
+    "what": "Compatibility diagrams from the proofs, giving Tate–Nakayama duality facts and openness of the norm map.",
+    "used_by": [
+     "4.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 68,
+  "authors": "M. Boggi",
+  "title": "The congruence subgroup property for the hyperelliptic modular group: the open surface case",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/0803.3841",
+  "area": "stacks",
+  "summary": "Consulted for monodromy of covers over moduli of pointed curves.",
+  "results": [
+   {
+    "place": "§1, pp. 1–2",
+    "what": "Teichmüller covering and the universal topological monodromy over moduli of smooth curves with ordered points.",
+    "used_by": [
+     "14.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 69,
+  "authors": "W. Casselman, J. Shalika",
+  "title": "The unramified principal series of p-adic groups II. The Whittaker function",
+  "year": 1980,
+  "url": "https://numdam.org/item/CM_1980__41_2_207_0.pdf",
+  "area": "smooth-representations",
+  "summary": "The Casselman–Shalika formula for spherical Whittaker functions of unramified groups.",
+  "results": [
+   {
+    "place": "Theorem 5.4, Corollary 1.8, §§2–4",
+    "what": "Explicit formula for the spherical Whittaker function, implying it is nonzero at the identity for unramified unitary principal series.",
+    "used_by": [
+     "4.11",
+     "5.6",
+     "6.6",
+     "6.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorems 1.4, 1.6, pp. 216–220",
+    "what": "Whittaker functionals on principal series form a one-dimensional space, via rank-one filtrations.",
+    "used_by": [
+     "6.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 70,
+  "authors": "G. Chenevier, W. T. Gan",
+  "title": "Triality and Functoriality",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2510.21169",
+  "area": "exceptional-algebra",
+  "summary": "Treats triality for Spin(8) and its consequences for functoriality.",
+  "results": [
+   {
+    "place": "§§2.1–2.4, §6.4 (6.14)",
+    "what": "Vector and spin representations of Spin(8) and the group stabilizing the para-octonion trilinear form, in characteristic zero.",
+    "used_by": [
+     "9.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 71,
+  "authors": "R. Chirivì, X. Fang, P. Littelmann",
+  "title": "LS Algebras, Valuations and Schubert Varieties",
+  "year": 2022,
+  "url": "https://arxiv.org/abs/2203.12992",
+  "area": "reductive-groups",
+  "summary": "Framework of LS algebras giving standard monomial theory for Schubert varieties.",
+  "results": [
+   {
+    "place": "Definitions 2.2, 3.1, Proposition 2.3, §§2.3, 7, Theorem 7.1",
+    "what": "Straightening relations and a standard monomial basis for the multicone coordinate (Cartan) algebra.",
+    "used_by": [
+     "37.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 72,
+  "authors": "A. R. Choudhury, K. V. Shuddhodan",
+  "title": "Artin vanishing along the ℓ-adic tower of an abelian variety",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2609.35404",
+  "area": "sheaf-theory",
+  "summary": "Generic vanishing for perverse sheaves on abelian varieties in any characteristic.",
+  "results": [
+   {
+    "place": "Corollary 1.6(2), §§1.3, 5.2",
+    "what": "For any perverse sheaf on an abelian variety, a generic character twist has cohomology only in degree zero, so Euler characteristic is nonnegative.",
+    "used_by": [
+     "34.2",
+     "34.3",
+     "34.7",
+     "42.5",
+     "42.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 73,
+  "authors": "B. Conrad",
+  "title": "Smooth representations and Hecke algebras for p-adic groups (Lecture 2)",
+  "year": 2013,
+  "url": "https://virtualmath1.stanford.edu/~conrad/JLseminar/Notes/L2.pdf",
+  "area": "reductive-groups",
+  "summary": "Seminar notes used for integral models of reductive groups.",
+  "results": [
+   {
+    "place": "§2, Theorem 2.6",
+    "what": "A reductive group over a global field spreads out, having reductive integral models at all but finitely many places.",
+    "used_by": [
+     "3.1"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 74,
+  "authors": "B. Conrad",
+  "title": "Reductive group schemes",
+  "year": 2014,
+  "url": "https://math.stanford.edu/~conrad/papers/luminysga3smf.pdf",
+  "area": "reductive-groups",
+  "summary": "The SGA 3 based account of reductive group schemes: open cells, root data, isomorphism theorems, isogenies and Clifford groups.",
+  "results": [
+   {
+    "place": "Theorem 5.1.13, Proposition 5.1.14, 6.3.4–5",
+    "what": "Open cell of a split group over a base, product decomposition in any root order and commutator relations of root subgroups.",
+    "used_by": [
+     "11.6",
+     "11.8",
+     "17.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 5.3.5",
+    "what": "An adjoint semisimple group scheme embeds by its adjoint representation as a closed subgroup of GL of its Lie algebra.",
+    "used_by": [
+     "28.4",
+     "30.12",
+     "30.13",
+     "35.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorems 6.1.16–17",
+    "what": "Isomorphism and isogeny theorems for split pinned groups in terms of root data.",
+    "used_by": [
+     "4.3",
+     "6.3",
+     "27.8",
+     "28.4",
+     "28.8",
+     "33.10"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§5.2–5.4, Theorems 5.3.1, 7.2.16",
+    "what": "Parabolic subgroups, hyperspecial models, derived groups, central isogenies and conjugacy over local rings, with Lang's theorem.",
+    "used_by": [
+     "3.3",
+     "4.3"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Proposition 7.2.11–12",
+    "what": "Construction and uniqueness of the quasi-split inner form of a reductive group over a field.",
+    "used_by": [
+     "6.3"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§C.4, Lemma C.4.1, Propositions C.2.8, C.4.6, C.4.10",
+    "what": "Even and odd Clifford groups, Clifford norm and spin groups with their central isogenies in all characteristics.",
+    "used_by": [
+     "27.8",
+     "28.8",
+     "33.10"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Corollary 3.3.5, Example 5.1.7",
+    "what": "Quotients by central multiplicative subgroups, applied to a split Levi.",
+    "used_by": [
+     "28.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 75,
+  "authors": "B. Conrad",
+  "title": "Math 248A. Dirichlet density for global fields",
+  "year": null,
+  "url": "https://virtualmath1.stanford.edu/~conrad/248APage/handouts/dirdensity.pdf",
+  "area": "function-fields",
+  "summary": "Course handout on density theorems for global fields.",
+  "results": [
+   {
+    "place": "Theorem 3.2, Corollary 3.3",
+    "what": "The Chebotarev theorem for Galois extensions of number and function fields, giving infinitely many completely split places.",
+    "used_by": [
+     "6.7",
+     "18.2",
+     "18.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 76,
+  "authors": "B. Conrad",
+  "title": "Dirichlet density for global fields",
+  "year": null,
+  "url": "https://math.stanford.edu/~conrad/676Page/handouts/dirdensity.pdf",
+  "area": "function-fields",
+  "summary": "Course handout on Chebotarev density for global fields.",
+  "results": [
+   {
+    "place": "Theorem 3.2",
+    "what": "Frobenius classes in a finite Galois extension of global fields are equidistributed by Dirichlet density.",
+    "used_by": [
+     "5.5",
+     "5.6",
+     "6.2",
+     "6.4",
+     "6.9",
+     "6.14"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 3.5",
+    "what": "Consequently Frobenius elements are dense in the Galois group of an almost everywhere unramified extension.",
+    "used_by": [
+     "5.5",
+     "5.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 77,
+  "authors": "M. D'Addezio",
+  "title": "The monodromy groups of lisse sheaves and overconvergent F-isocrystals",
+  "year": 2020,
+  "url": "https://arxiv.org/abs/1711.06669",
+  "area": "weights",
+  "summary": "Structure results on monodromy groups of lisse sheaves on varieties over finite fields.",
+  "results": [
+   {
+    "place": "§§2.2, 3.1–3.2, Corollary 3.4.5",
+    "what": "Arithmetic and geometric monodromy groups and properties of the geometric one, such as semisimplicity.",
+    "used_by": [
+     "3.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Theorems 3.6.1(i)–(iii), 3.6.2",
+    "what": "L. Lafforgue's theorem on curves: irreducible lisse sheaves with finite determinant are pure, algebraic and have compatible companions away from p.",
+    "used_by": [
+     "3.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 78,
+  "authors": "P. Deligne",
+  "title": "La conjecture de Weil. II",
+  "year": 1980,
+  "url": "https://publications.ias.edu/sites/default/files/Number40.pdf",
+  "area": "weights",
+  "summary": "Deligne's theory of weights for ℓ-adic sheaves over finite fields.",
+  "results": [
+   {
+    "place": "§§1.1.1–1.1.13, 1.4.5",
+    "what": "Formalism of torsion and adic sheaves and their operations, and Weil sheaves with their Ext groups.",
+    "used_by": [
+     "11.10",
+     "16.3",
+     "16.12"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Corollaries 3.3.4–3.3.6, 3.3.10",
+    "what": "Weight bounds for cohomology, and purity for pure sheaves on proper smooth varieties and for images of compact cohomology.",
+    "used_by": [
+     "16.3",
+     "33.13",
+     "36.14",
+     "37.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§3.4.1–3.4.4",
+    "what": "Geometric semisimplicity of pure lisse sheaves.",
+    "used_by": [
+     "16.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 79,
+  "authors": "P. Deligne, J. S. Milne",
+  "title": "Tannakian Categories",
+  "year": 2022,
+  "url": "https://www.jmilne.org/math/xnotes/tc2022.pdf",
+  "area": "foundations",
+  "summary": "Tannakian reconstruction of affine group schemes and torsors.",
+  "results": [
+   {
+    "place": "Proposition 2.8, Corollary 2.9, Theorem 3.2",
+    "what": "A group is recovered as tensor automorphisms of the forgetful functor, and fibre functors correspond to torsors.",
+    "used_by": [
+     "14.7",
+     "14.9",
+     "17.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 80,
+  "authors": "C. Demarche, D. Harari",
+  "title": "Artin–Mazur–Milne duality for fppf cohomology",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1804.03941",
+  "area": "function-fields",
+  "summary": "Arithmetic duality for finite flat group schemes, including function fields.",
+  "results": [
+   {
+    "place": "Theorem 1.1, Proposition 2.1(1), Lemma 4.1, Corollary 4.9",
+    "what": "Cup-product duality for finite flat group cohomology and a long exact sequence for compact support using completed local fields.",
+    "used_by": [
+     "6.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 81,
+  "authors": "F. Digne, J. Michel",
+  "title": "Quasi-semisimple elements",
+  "year": 2017,
+  "url": "https://arxiv.org/abs/1707.01328",
+  "area": "reductive-groups",
+  "summary": "Studies centralizers of quasi-semisimple elements in disconnected reductive groups.",
+  "results": [
+   {
+    "place": "Propositions 1.14, 2.4(2), 2.5(2), 3.17–18, Remark 3.19",
+    "what": "Centralizers of finite-order semisimple elements, connected in simply connected groups, classified by points of an alcove.",
+    "used_by": [
+     "16.12",
+     "19.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Proposition 1.11, p. 27",
+    "what": "Connectedness of centralizers in certain outer (twisted) types.",
+    "used_by": [
+     "16.12"
+    ],
+    "sure": false
+   },
+   {
+    "place": "",
+    "what": "No locator is given; presumably the same theory of quasi-semisimple elements and their centralizers.",
+    "used_by": [
+     "16.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 82,
+  "authors": "V. Drinfeld, D. Gaitsgory",
+  "title": "Compact generation of the category of D-modules on the stack of G-bundles on a curve",
+  "year": 2015,
+  "url": "https://arxiv.org/abs/1112.2402",
+  "area": "stacks",
+  "summary": "Shows Bun_G is exhausted by co-truncative quasi-compact opens, using Harder–Narasimhan contraction.",
+  "results": [
+   {
+    "place": "§§7.1.6, 7.4, Theorem 7.4.3, Corollary 7.4.5",
+    "what": "Reduction theory for G-bundles: Harder–Narasimhan strata and quasi-compact open truncations of Bun_G.",
+    "used_by": [
+     "34.9",
+     "34.10"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Proposition 9.2.2, §9.3",
+    "what": "Contracting behaviour of the unstable strata, making large open substacks co-truncative.",
+    "used_by": [
+     "34.9"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 83,
+  "authors": "H. Esnault, M. Kerz",
+  "title": "A finiteness theorem for Galois representations of function fields over finite fields (after Deligne)",
+  "year": 2012,
+  "url": "https://arxiv.org/abs/1208.0128",
+  "area": "weights",
+  "summary": "Exposition of Deligne's finiteness theorem, with uniform point-count estimates for pure sheaves.",
+  "results": [
+   {
+    "place": "Claim 5.4 in the proof of Lemma 5.3",
+    "what": "Estimates for point sums of trace pairings of irreducible pure lisse sheaves, giving points of all large degrees.",
+    "used_by": [
+     "9.2",
+     "9.3",
+     "9.10",
+     "11.13",
+     "16.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§2, 3.1–3.2, Proposition 3.5",
+    "what": "Bounds on cohomology dimensions in terms of rank and Swan conductor.",
+    "used_by": [
+     "9.3"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 2.1, Definitions 3.3–4, §4.3",
+    "what": "Finiteness of Weil systems on a curve with bounded ramification and rank, up to twist.",
+    "used_by": [
+     "16.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 84,
+  "authors": "P. Etingof",
+  "title": "Lie Groups and Lie Algebras I & II",
+  "year": 2024,
+  "url": "https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/mit18_755_s24_lec_full.pdf",
+  "area": "foundations",
+  "summary": "Lecture notes on semisimple Lie algebras and their representations.",
+  "results": [
+   {
+    "place": "Theorem 18.9",
+    "what": "Weyl's theorem: finite-dimensional representations of semisimple Lie algebras in characteristic zero are completely reducible.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§26.3, Theorem 26.4, Corollary 26.5",
+    "what": "Weyl character formula and Weyl denominator formula.",
+    "used_by": [
+     "36.14"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 85,
+  "authors": "P. Etingof",
+  "title": "Lie Groups and Lie Algebras I & II, 18.755 Spring 2024",
+  "year": 2024,
+  "url": "https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/mit18_755_s24_lec_full.pdf",
+  "area": "foundations",
+  "summary": "Lecture notes used for representation theory of semisimple Lie algebras.",
+  "results": [
+   {
+    "place": "§26.5, Proposition 26.8",
+    "what": "Weyl dimension formula for irreducible highest weight representations.",
+    "used_by": [
+     "37.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 86,
+  "authors": "P. Etingof",
+  "title": "Lie Groups and Lie Algebras",
+  "year": 2024,
+  "url": "https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/mit18_755_s24_lec_full.pdf",
+  "area": "foundations",
+  "summary": "Lecture notes on semisimple Lie algebras and representations.",
+  "results": [
+   {
+    "place": "§26.5, Proposition 26.8",
+    "what": "The dimension of an irreducible representation as a product over positive roots.",
+    "used_by": [
+     "14.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 18.9",
+    "what": "Complete reducibility of finite-dimensional representations of semisimple Lie algebras.",
+    "used_by": [
+     "14.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 87,
+  "authors": "P. Etingof",
+  "title": "Lie Groups and Lie Algebras I & II (MIT 18.755, Spring 2024)",
+  "year": 2024,
+  "url": "",
+  "area": "foundations",
+  "summary": "Lecture notes used for complete reducibility of representations.",
+  "results": [
+   {
+    "place": "Theorem 18.9",
+    "what": "Weyl complete reducibility in characteristic zero.",
+    "used_by": [
+     "30.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 88,
+  "authors": "P. Etingof",
+  "title": "Lie Groups and Lie Algebras I & II, MIT 18.755 Spring 2024 lecture notes",
+  "year": 2024,
+  "url": "https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/mit18_755_s24_lec_full.pdf",
+  "area": "foundations",
+  "summary": "Lecture notes on representations of semisimple Lie algebras.",
+  "results": [
+   {
+    "place": "Theorem 18.9",
+    "what": "Finite-dimensional representations split into irreducibles in characteristic zero.",
+    "used_by": [
+     "30.3"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Proposition 26.8",
+    "what": "Weyl's formula for dimensions of irreducible representations.",
+    "used_by": [
+     "30.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 89,
+  "authors": "B. Feigin, E. Frenkel, L. Rybnikov",
+  "title": "Opers with irregular singularity and spectra of the shift of argument subalgebra",
+  "year": 2008,
+  "url": "https://arxiv.org/abs/0712.1183",
+  "area": "d-modules",
+  "summary": "Relates spectra of shift of argument subalgebras to opers with irregular singularity; used as motivation.",
+  "results": [
+   {
+    "place": "§§2–4, Theorem 1 and cyclicity corollary",
+    "what": "For a principal nilpotent shift, the subalgebra acts cyclically on finite-dimensional representations; background only.",
+    "used_by": [
+     "14.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 90,
+  "authors": "B. Feigin, E. Frenkel, V. Toledano Laredo",
+  "title": "Gaudin models with irregular singularities",
+  "year": 2009,
+  "url": "https://arxiv.org/abs/math/0612798",
+  "area": "d-modules",
+  "summary": "Describes Gaudin algebras with irregular singularities through the Feigin–Frenkel centre and opers.",
+  "results": [
+   {
+    "place": "Theorems 5.1, 5.4, Lemma 5.2, Proposition 5.3, (5.7)",
+    "what": "Local Feigin–Frenkel isomorphisms with level structure, identifying centre quotients with opers, including symbols and normalizations.",
+    "used_by": [
+     "14.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 91,
+  "authors": "E. Frenkel, D. Gaitsgory, K. Vilonen",
+  "title": "Whittaker patterns in the geometry of moduli spaces of bundles on curves",
+  "year": 2000,
+  "url": "https://arxiv.org/abs/math/9907133",
+  "area": "geometric-langlands",
+  "summary": "Geometric construction of Whittaker categories on moduli of bundles and their local vanishing.",
+  "results": [
+   {
+    "place": "Theorem 1, §§1.2.7, 2, 5, 7, 8",
+    "what": "Vanishing of the local Whittaker convolution outside the expected range, together with the geometry of the relevant orbits.",
+    "used_by": [
+     "9.11"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 92,
+  "authors": "E. Frenkel",
+  "title": "Lectures on Wakimoto modules, opers and the center at the critical level",
+  "year": 2002,
+  "url": "https://arxiv.org/abs/math/0210029",
+  "area": "d-modules",
+  "summary": "Lectures constructing Wakimoto modules and describing the critical-level centre by opers.",
+  "results": [
+   {
+    "place": "§§1.5, 4.1, 5.1, Theorems 4.3, 5.1",
+    "what": "Vertex operator conventions and explicit Wakimoto free field formulas.",
+    "used_by": [
+     "14.6"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§11–12, Theorems 11.3–11.4",
+    "what": "Centre at critical level matches opers via the Miura transformation, compatibly with Poisson brackets, Drinfeld–Sokolov reduction and symbols.",
+    "used_by": [
+     "14.6",
+     "14.7"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 93,
+  "authors": "E. Frenkel, D. Gaitsgory",
+  "title": "Weyl modules and opers without monodromy",
+  "year": 2007,
+  "url": "https://arxiv.org/abs/0706.3725",
+  "area": "d-modules",
+  "summary": "Identifies endomorphisms of critical-level Weyl modules with opers without monodromy.",
+  "results": [
+   {
+    "place": "Theorem 1, §§1–2",
+    "what": "The centre acts on a critical Weyl module through functions on the scheme of monodromy-free opers with given residue.",
+    "used_by": [
+     "14.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 94,
+  "authors": "J. Færgeman, S. Raskin",
+  "title": "Non-vanishing of geometric Whittaker coefficients for reductive groups",
+  "year": 2022,
+  "url": "https://arxiv.org/abs/2207.02955",
+  "area": "geometric-langlands",
+  "summary": "Shows tempered nilpotent automorphic sheaves have nonzero Whittaker coefficients; used for motivation and conventions.",
+  "results": [
+   {
+    "place": "§§2.5.2–5, 9.2–3, Proposition 9.2.4.1",
+    "what": "Conventions for discrepancy strata and Hecke modification arguments isolating Whittaker coefficients; the twisted versions are reproved.",
+    "used_by": [
+     "14.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 95,
+  "authors": "J. Færgeman, M. Kjærsgaard",
+  "title": "Local constancy of the Betti automorphic category over the moduli of curves",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.12384",
+  "area": "geometric-langlands",
+  "summary": "Shows the Betti nilpotent automorphic category varies locally constantly with the curve.",
+  "results": [
+   {
+    "place": "§§2.0.5, 7.1.1, Proposition 7.1.2.10",
+    "what": "Vanishing cycle tests along Morse functions in smooth families form local systems.",
+    "used_by": [
+     "14.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Theorem 5.1.1.1, §§1.2, 2.0, 3.1.1, 5.1.1",
+    "what": "The compactly supported constant term functor in the Betti setting preserves nilpotent singular support.",
+    "used_by": [
+     "36.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 96,
+  "authors": "D. Gaitsgory, D. Kazhdan, N. Rozenblyum, Y. Varshavsky",
+  "title": "A toy model for the Drinfeld-Lafforgue shtuka construction",
+  "year": 2022,
+  "url": "https://arxiv.org/abs/1908.05420",
+  "area": "shtukas",
+  "summary": "Categorical trace model for shtuka cohomology and excursion operators.",
+  "results": [
+   {
+    "place": "Proposition-Construction B.2.3, §§B.3.4–8",
+    "what": "Constructs the action of the Satake category on sheaves on Bun_G from Mirković–Vilonen theory.",
+    "used_by": [
+     "35.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 97,
+  "authors": "D. Gaitsgory, S. Raskin",
+  "title": "Proof of the geometric Langlands conjecture I: construction of the functor",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2405.03599",
+  "area": "geometric-langlands",
+  "summary": "Constructs the Langlands functor in characteristic zero using the Whittaker coefficient and vacuum Poincaré sheaf.",
+  "results": [
+   {
+    "place": "§§3.3.1–7, (3.3)",
+    "what": "The Betti Poincaré (vacuum) sheaf before spectral projection, and its relation to semisimple rank.",
+    "used_by": [
+     "9.8",
+     "12.7",
+     "35.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Remark 1.1.6, §§1.3.2–4",
+    "what": "Distinguishing the half-twisted spectral action and the theta-twisted vacuum normalization.",
+    "used_by": [
+     "35.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 98,
+  "authors": "D. Gaitsgory, S. Raskin",
+  "title": "Geometric Langlands in positive characteristic from characteristic zero",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2508.02237",
+  "area": "geometric-langlands",
+  "summary": "Transfers geometric Langlands to positive characteristic by lifting over Witt vectors; supplies the spectral embedding and relative local Satake kernels.",
+  "results": [
+   {
+    "place": "Theorem 4.2.2, §§4.2.3, 6.1",
+    "what": "Local relative spherical Satake kernels over Witt-vector bases, universally locally acyclic, with known fibres and fusion for several legs.",
+    "used_by": [
+     "4.9",
+     "8.2",
+     "9.1",
+     "9.13",
+     "10.5",
+     "11.1",
+     "11.11",
+     "12.5",
+     "12.7",
+     "13.5",
+     "17.2",
+     "17.5",
+     "19.4",
+     "22.13",
+     "23.1",
+     "26.5",
+     "27.4",
+     "29.4",
+     "35.1",
+     "35.5",
+     "39.5",
+     "39.6"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Main Theorem 1.3.9, §§1.1–1.3, 7.1, Proposition 1.2.5",
+    "what": "Spectrally linear fully faithful functor in positive characteristic, characterized by the Whittaker coefficient, with the vacuum object.",
+    "used_by": [
+     "6.2",
+     "12.7",
+     "12.8",
+     "13.3",
+     "19.5",
+     "35.1",
+     "35.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Conjecture 1.3.10, Corollaries 1.5.6, 1.5.8, Remark 1.5.9, §§0.1.9, 0.2",
+    "what": "Consequences for automorphic functions compatible with excursion operators, including the cuspidal line for a parameter.",
+    "used_by": [
+     "4.12",
+     "4.14"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§2.2.1–5, 2.3.1",
+    "what": "Fully faithful étale-to-Betti comparison and algebraically closed field extension, compatible with functors and preserving nilpotence.",
+    "used_by": [
+     "12.7",
+     "12.8",
+     "13.3",
+     "14.9",
+     "14.11",
+     "15.8",
+     "17.4",
+     "19.5",
+     "35.1",
+     "35.5",
+     "36.10",
+     "43.10"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§8.4.10–11",
+    "what": "Conventions for the Kirillov kernel and the unprojected étale vacuum coefficient.",
+    "used_by": [
+     "9.11",
+     "12.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 1.1.7, Proposition 1.4.2, Theorem 1.4.6, §§9.1–9.3",
+    "what": "Characteristic-zero restricted equivalence, compactness and compatibility with Eisenstein series functors.",
+    "used_by": [
+     "19.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 99,
+  "authors": "D. Gaitsgory, K. Lin, W. Reeves",
+  "title": "On the excursion algebra",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2602.11343",
+  "area": "shtukas",
+  "summary": "Studies the structure of the excursion algebra; consulted only for motivation.",
+  "results": [
+   {
+    "place": "§§3.5–3.7",
+    "what": "Description of the degree-zero excursion algebra, motivating an argument the paper carries out independently.",
+    "used_by": [
+     "16.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 100,
+  "authors": "M. Galeotti",
+  "title": "Birational geometry of moduli of curves with an S3-cover",
+  "year": 2021,
+  "url": "https://arxiv.org/abs/1905.03487",
+  "area": "stacks",
+  "summary": "Studies moduli of curves with covers, including monodromy of admissible covers.",
+  "results": [
+   {
+    "place": "Proposition 2.3.1, Remark 2.3.2",
+    "what": "Monodromy description of admissible covers of a smooth pointed curve.",
+    "used_by": [
+     "14.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 101,
+  "authors": "W. T. Gan, M. Harris, W. Sawin",
+  "title": "Local parameters of supercuspidal representations",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2109.07737",
+  "area": "parameters",
+  "summary": "Uses globalization and weights to study Genestier–Lafforgue parameters of supercuspidals over function fields.",
+  "results": [
+   {
+    "place": "Definition 2.5, Theorem 7.1",
+    "what": "Pure supercuspidals compactly induced from suitable subgroups have ramified local parameters.",
+    "used_by": [
+     "18.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 102,
+  "authors": "M. Geck, A. Lang",
+  "title": "Canonical structure constants for simple Lie algebras",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2404.07652",
+  "area": "exceptional-algebra",
+  "summary": "Gives an explicit sign-fixed choice of Chevalley basis and formulas for structure constants.",
+  "results": [
+   {
+    "place": "§§1–2, 2.3–2.6",
+    "what": "Integral Chevalley basis brackets, root-string constants and the canonical signs, including opposite and simple root brackets.",
+    "used_by": [
+     "9.4",
+     "9.6",
+     "10.3",
+     "11.3",
+     "25.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§2.5–2.6, 3.2(a)–(d)",
+    "what": "In simply laced type, root strings are short and the bracket of root vectors with root sum has coefficient ±1.",
+    "used_by": [
+     "19.2",
+     "21.7",
+     "21.13",
+     "23.4",
+     "26.8",
+     "26.9",
+     "26.11",
+     "26.12",
+     "26.14",
+     "27.1",
+     "27.2",
+     "27.5",
+     "28.5",
+     "35.3",
+     "35.8",
+     "38.5",
+     "41.6",
+     "43.7",
+     "43.8",
+     "43.12",
+     "43.13",
+     "43.14"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 103,
+  "authors": "A. Genestier, V. Lafforgue",
+  "title": "Chtoucas restreints pour les groupes réductifs et paramétrisation de Langlands locale",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/1709.00978",
+  "area": "shtukas",
+  "summary": "Semisimple local Langlands parametrization in equal characteristic, built from restricted shtukas and compatible with the global parametrization.",
+  "results": [
+   {
+    "place": "Theorem 0.1",
+    "what": "Attaches semisimple local parameters to irreducible representations, compatibly with global excursion decompositions, and agreeing with class field theory for GL₁.",
+    "used_by": [
+     "18.3"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 9.1",
+    "what": "The local parametrization is compatible with normalized parabolic induction.",
+    "used_by": [
+     "18.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 104,
+  "authors": "F. Gispert",
+  "title": "Residues and duality",
+  "year": 2017,
+  "url": "https://fgispert.cat/assets/pdfs/conferencies/residuesdual.pdf",
+  "area": "function-fields",
+  "summary": "Notes on residues and duality for curves, comparing rational differentials with Weil differentials.",
+  "results": [
+   {
+    "place": "Theorem 6 and Corollary 7",
+    "what": "Identifies rational differentials with Weil differentials through residue duality, and determines the local conductor of the resulting characters.",
+    "used_by": [
+     "6.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 105,
+  "authors": "T. Graber, J. Harris, J. Starr",
+  "title": "Families of rationally connected varieties",
+  "year": 2001,
+  "url": "https://arxiv.org/abs/math/0109220",
+  "area": "foundations",
+  "summary": "Existence of sections for families of rationally connected varieties over curves.",
+  "results": [
+   {
+    "place": "",
+    "what": "In characteristic zero, a proper family over a smooth curve whose general fibre is rationally connected has a section.",
+    "used_by": [
+     "14.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 106,
+  "authors": "H. Grobner, S. Žunar",
+  "title": "On the notion of the parabolic and the cuspidal support of smooth-automorphic forms and smooth-automorphic representations",
+  "year": 2021,
+  "url": "https://arxiv.org/abs/2108.06369",
+  "area": "automorphic-forms",
+  "summary": "Framework for smooth automorphic forms and representations, including their parabolic and cuspidal supports.",
+  "results": [
+   {
+    "place": "Definition 2.6, Remark 2.7, Corollary 3.10 and Theorem 3.12",
+    "what": "Relates smooth automorphic representations to their algebraic spans, giving admissibility of the span and a smooth realization.",
+    "used_by": [
+     "4.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 107,
+  "authors": "Q. Guignard",
+  "title": "Geometric local epsilon factors",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1902.06523",
+  "area": "weights",
+  "summary": "A theory of local epsilon factors in positive characteristic over general perfect base fields, with the corresponding product formula.",
+  "results": [
+   {
+    "place": "Theorem 1.4, §7.2 and Proposition 9.5",
+    "what": "Product formula expressing the determinant of cohomology on a curve through local epsilon factors, with their behaviour under unramified twists.",
+    "used_by": [
+     "42.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 108,
+  "authors": "T. Haines, M. Rapoport",
+  "title": "On parahoric subgroups",
+  "year": 2008,
+  "url": "https://arxiv.org/abs/0804.3788",
+  "area": "reductive-groups",
+  "summary": "Basic facts on parahoric subgroups over strictly henselian discretely valued fields: their characterization through the Kottwitz homomorphism and the resulting double coset decompositions.",
+  "results": [
+   {
+    "place": "Definition 1, Propositions 3 and 8",
+    "what": "Characterizes parahoric subgroups and describes their double cosets by the Iwahori–Weyl group, giving Cartan and Iwahori–Bruhat decompositions.",
+    "used_by": [
+     "9.5",
+     "9.6",
+     "11.3",
+     "21.7",
+     "35.12",
+     "40.7"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemma 14",
+    "what": "Describes the length-zero subgroup of the Iwahori–Weyl group, which stabilizes the base alcove.",
+    "used_by": [
+     "16.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 109,
+  "authors": "T. J. Haines, S. Rostami",
+  "title": "The Satake isomorphism for special maximal parahoric Hecke algebras",
+  "year": 2010,
+  "url": "https://arxiv.org/abs/0907.4506",
+  "area": "smooth-representations",
+  "summary": "The Satake isomorphism for special maximal parahoric Hecke algebras, which the paper applies in hyperspecial cases.",
+  "results": [
+   {
+    "place": "Theorem 1.0.1 and equation (9.2.2)",
+    "what": "The normalized Satake transform identifies the special parahoric Hecke algebra with Weyl invariants; used at hyperspecial level.",
+    "used_by": [
+     "3.1",
+     "4.3",
+     "4.13",
+     "5.4",
+     "5.5",
+     "6.3",
+     "6.4",
+     "6.6",
+     "16.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Corollary 9.1.2",
+    "what": "Iwasawa decomposition underlying the constant term description of the Satake transform.",
+    "used_by": [
+     "4.13",
+     "6.6",
+     "16.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§11 and Corollary 11.1.2",
+    "what": "Describes the torus lattice that appears for unramified groups at hyperspecial level.",
+    "used_by": [
+     "4.3",
+     "4.13",
+     "6.3",
+     "16.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Compatibility with constant term homomorphisms",
+    "what": "The Satake isomorphism commutes with constant term maps to Levi subgroups.",
+    "used_by": [
+     "6.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 110,
+  "authors": "T. J. Haines",
+  "title": "On Satake parameters for representations with parahoric fixed vectors",
+  "year": 2014,
+  "url": "https://arxiv.org/abs/1402.3812",
+  "area": "parameters",
+  "summary": "Dual group description of Satake parameters for representations with parahoric fixed vectors, used for unramified groups.",
+  "results": [
+   {
+    "place": "Propositions 3.1, 5.1 and 6.1",
+    "what": "Describes the fixed-point dual group and the variety of twisted semisimple classes that parametrizes spherical characters.",
+    "used_by": [
+     "3.1",
+     "3.3",
+     "5.3",
+     "5.5",
+     "5.6",
+     "6.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Definition 6.2 and Theorem 7.1",
+    "what": "Defines the Satake parameter of a spherical representation and relates it to unramified principal series and the normalized Satake isomorphism.",
+    "used_by": [
+     "3.1",
+     "3.3",
+     "5.3",
+     "5.5",
+     "5.6",
+     "6.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 111,
+  "authors": "T. J. Haines",
+  "title": "Dualities for root systems with automorphisms and applications to non-split groups",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/1604.01468",
+  "area": "reductive-groups",
+  "summary": "Duality facts for root systems with automorphisms and their use for dual groups of non-split groups.",
+  "results": [
+   {
+    "place": "§7.1, Definition 7.3 and Lemma 7.4",
+    "what": "Traces on representations extended to include Frobenius, suitably normalized, form a basis of the ring of invariant functions.",
+    "used_by": [
+     "3.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 112,
+  "authors": "J. Hall, D. Rydh",
+  "title": "Coherent Tannaka duality and algebraicity of Hom-stacks",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1405.7680",
+  "area": "stacks",
+  "summary": "Algebraicity theorems for Hom stacks and stacks of sections, used to construct moduli of bundles and torsors.",
+  "results": [
+   {
+    "place": "Theorem 1.2",
+    "what": "Hom stacks from a proper flat source to a target with affine stabilizers are algebraic, locally finitely presented, with affine diagonal under suitable hypotheses.",
+    "used_by": [
+     "11.7",
+     "11.11",
+     "11.12",
+     "13.1",
+     "14.2",
+     "14.3",
+     "14.9",
+     "17.1",
+     "17.3",
+     "18.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 1.3",
+    "what": "Weil restriction of algebraic stacks along proper flat maps, hence stacks of sections, is algebraic with control of the diagonal.",
+    "used_by": [
+     "12.4",
+     "12.5",
+     "12.6",
+     "13.1",
+     "15.3",
+     "17.1",
+     "17.3",
+     "26.4",
+     "26.6",
+     "27.4",
+     "35.1",
+     "35.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 113,
+  "authors": "D. Hansen, P. Scholze",
+  "title": "Relative Perversity",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2109.06766",
+  "area": "sheaf-theory",
+  "summary": "The theory of universally locally acyclic and relatively perverse étale sheaves over a general base, above all extension from the generic fibre over valuation rings.",
+  "results": [
+   {
+    "place": "Theorem 4.1",
+    "what": "If the base is a valuation ring that is absolutely integrally closed, ULA complexes are equivalent to constructible complexes on the generic fibre, inverse given by star extension.",
+    "used_by": [
+     "9.7",
+     "9.8",
+     "9.9",
+     "9.11",
+     "10.4",
+     "11.1",
+     "11.4",
+     "11.9",
+     "12.1",
+     "12.2",
+     "12.3",
+     "12.4",
+     "12.5",
+     "12.6",
+     "13.1",
+     "13.4",
+     "13.5",
+     "17.1",
+     "17.2",
+     "17.3",
+     "17.5",
+     "18.1",
+     "19.3",
+     "19.4",
+     "19.6",
+     "19.7",
+     "20.1",
+     "20.2",
+     "20.3",
+     "20.6",
+     "21.4",
+     "21.6",
+     "21.9",
+     "21.11",
+     "21.12",
+     "21.13",
+     "22.1",
+     "22.2",
+     "22.6",
+     "22.8",
+     "22.9",
+     "22.10",
+     "22.11",
+     "22.12",
+     "22.13",
+     "23.1",
+     "23.2",
+     "23.3",
+     "23.5",
+     "23.6",
+     "24.3",
+     "24.6",
+     "24.8",
+     "24.13",
+     "25.3",
+     "25.4",
+     "25.6",
+     "25.8",
+     "25.9",
+     "25.14",
+     "26.2",
+     "26.3",
+     "26.4",
+     "26.5",
+     "26.6",
+     "27.1",
+     "27.4",
+     "27.7",
+     "27.8",
+     "27.9",
+     "27.10",
+     "27.11",
+     "27.12",
+     "27.13",
+     "27.14",
+     "28.2",
+     "28.3",
+     "28.4",
+     "28.6",
+     "28.8",
+     "28.9",
+     "28.10",
+     "28.11",
+     "28.12",
+     "28.13",
+     "28.14",
+     "29.1",
+     "29.4",
+     "30.1",
+     "30.4",
+     "30.11",
+     "30.12",
+     "30.13",
+     "30.14",
+     "31.1",
+     "31.11",
+     "33.2",
+     "33.3",
+     "33.5",
+     "33.6",
+     "33.10",
+     "33.11",
+     "34.1",
+     "34.4",
+     "35.1",
+     "35.4",
+     "35.5",
+     "35.8",
+     "36.4",
+     "36.7",
+     "36.8",
+     "36.11",
+     "36.12",
+     "37.7",
+     "37.8",
+     "37.10",
+     "37.11",
+     "37.12",
+     "38.5",
+     "38.6",
+     "38.7",
+     "39.5",
+     "39.6",
+     "39.12",
+     "39.13",
+     "40.1",
+     "40.2",
+     "40.3",
+     "40.4",
+     "40.5",
+     "40.6",
+     "40.8",
+     "41.5",
+     "41.6",
+     "41.7",
+     "41.8",
+     "41.11",
+     "41.12",
+     "42.1",
+     "42.2",
+     "43.8",
+     "43.9",
+     "43.10",
+     "43.12",
+     "43.14",
+     "44.10",
+     "44.13",
+     "45.11",
+     "45.13"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Corollary 4.2",
+    "what": "Consequences of that equivalence: constructibility of the extension and compatibility with exterior products and flat change of valuation ring.",
+    "used_by": [
+     "9.8",
+     "9.9",
+     "10.4",
+     "11.1",
+     "11.4",
+     "11.9",
+     "12.3",
+     "12.5",
+     "12.6",
+     "13.1",
+     "13.4",
+     "13.5",
+     "17.1",
+     "17.2",
+     "17.3",
+     "17.5",
+     "18.1",
+     "19.3",
+     "19.4",
+     "19.6",
+     "19.7",
+     "20.1",
+     "20.2",
+     "20.3",
+     "21.9",
+     "21.13",
+     "22.1",
+     "23.1",
+     "24.3",
+     "24.6",
+     "25.3",
+     "25.4",
+     "25.6",
+     "25.8",
+     "25.9",
+     "26.2",
+     "26.4",
+     "26.5",
+     "26.6",
+     "27.1",
+     "27.4",
+     "27.14",
+     "28.2",
+     "28.10",
+     "28.11",
+     "28.12",
+     "28.13",
+     "28.14",
+     "29.1",
+     "29.4",
+     "30.12",
+     "30.13",
+     "30.14",
+     "31.1",
+     "31.11",
+     "33.2",
+     "34.1",
+     "35.1",
+     "35.4",
+     "35.5",
+     "35.8",
+     "36.4",
+     "36.7",
+     "36.8",
+     "37.10",
+     "37.11",
+     "37.12",
+     "38.5",
+     "38.6",
+     "38.7",
+     "39.5",
+     "39.6",
+     "39.12",
+     "39.13",
+     "40.1",
+     "40.2",
+     "40.3",
+     "40.4",
+     "40.5",
+     "40.6",
+     "40.8",
+     "41.6",
+     "41.7",
+     "41.8",
+     "41.11",
+     "41.12",
+     "43.8",
+     "43.9",
+     "43.10",
+     "43.12",
+     "43.14",
+     "45.13"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorems 6.1 and 6.7",
+    "what": "Existence of the relative perverse t-structure, detected on geometric fibres, and preservation of ULA objects under its truncations.",
+    "used_by": [
+     "9.9",
+     "9.11",
+     "10.4",
+     "11.1",
+     "11.4",
+     "12.1",
+     "12.2",
+     "12.3",
+     "12.5",
+     "12.6",
+     "13.1",
+     "17.1",
+     "17.3",
+     "19.3",
+     "19.4",
+     "19.7",
+     "21.9",
+     "21.13",
+     "23.1",
+     "26.4",
+     "26.6",
+     "27.1",
+     "27.7",
+     "27.8",
+     "28.4",
+     "29.1",
+     "29.4",
+     "30.11",
+     "30.12",
+     "35.5",
+     "35.8",
+     "37.8",
+     "39.5",
+     "43.9",
+     "43.10"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 6.8(i)–(ii)",
+    "what": "Restriction to the generic fibre is exact and faithful on ULA relative perverse sheaves, giving uniqueness of extensions.",
+    "used_by": [
+     "27.7",
+     "27.8",
+     "28.4",
+     "30.11",
+     "30.12",
+     "35.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Proposition 6.5",
+    "what": "Artin vanishing: perverse bounds for pushforward along affine morphisms, in the relative setting and over geometric fields.",
+    "used_by": [
+     "9.9",
+     "12.1",
+     "12.2",
+     "19.3",
+     "30.1",
+     "30.4",
+     "41.9",
+     "41.12"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Proposition 3.4 and Corollary 3.10",
+    "what": "Tests for universal local acyclicity, through geometric specialization, duality and base change to valuation rings.",
+    "used_by": [
+     "9.11",
+     "24.13",
+     "27.4",
+     "27.7",
+     "27.8",
+     "27.9",
+     "27.13",
+     "28.4",
+     "29.1",
+     "29.4",
+     "30.1",
+     "30.11",
+     "34.1",
+     "35.1",
+     "35.5",
+     "41.8",
+     "41.11",
+     "41.12"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Proposition 3.7 and Corollary 1.12",
+    "what": "Arc-descent for ULA objects and stability of ULA perverse sheaves under perverse subquotients.",
+    "used_by": [
+     "9.11",
+     "11.9",
+     "13.5",
+     "17.5",
+     "26.5",
+     "27.4",
+     "34.1",
+     "35.1",
+     "35.5",
+     "41.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Corollary 2.4, Lemma 6.3 and Proposition 6.11",
+    "what": "Coefficient comparisons: constructible integral lattices, torsion-free perverse lattices, and t-exactness of geometric nearby cycles.",
+    "used_by": [
+     "11.9",
+     "11.10",
+     "12.3",
+     "29.1",
+     "29.4",
+     "33.3",
+     "34.1",
+     "41.8",
+     "42.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 114,
+  "authors": "R. Hardt, P. Lambrechts, V. Turchin, I. Volić",
+  "title": "Real homotopy theory of semi-algebraic sets",
+  "year": 2011,
+  "url": "https://arxiv.org/abs/0806.0476",
+  "area": "foundations",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 115,
+  "authors": "A. Hatcher",
+  "title": "Algebraic Topology",
+  "year": 2002,
+  "url": "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf",
+  "area": "foundations",
+  "summary": "Textbook source for computing the homology of finite CW complexes by cellular chains.",
+  "results": [
+   {
+    "place": "Theorem 2.35 and the Cellular Boundary Formula",
+    "what": "Homology of a CW complex is computed by its cellular chain complex, with boundary maps given by degrees of attaching maps.",
+    "used_by": [
+     "37.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 116,
+  "authors": "J. Heinloth",
+  "title": "Uniformization of G-bundles",
+  "year": 2009,
+  "url": "https://arxiv.org/abs/0711.4450",
+  "area": "stacks",
+  "summary": "Uniformization of bundles under parahoric group schemes over curves, including the description of the bundle stack.",
+  "results": [
+   {
+    "place": "Proposition 1, Proposition 4(2) and Theorem 4",
+    "what": "Smoothness and structure of the bundle stack, and étale-local uniformization by the affine Grassmannian for simply connected parahoric groups.",
+    "used_by": [
+     "15.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 117,
+  "authors": "R. Hotta, K. Takeuchi, T. Tanisaki",
+  "title": "D-Modules, Perverse Sheaves, and Representation Theory",
+  "year": 2008,
+  "url": "https://www.math.utah.edu/~ptrapa/math-library/hotta-kashiwara/hotta-kashiwara-book.pdf",
+  "area": "d-modules",
+  "summary": "Textbook background on algebraic D-modules: operations, holonomicity, the de Rham functor, Riemann–Hilbert and the decomposition theorem.",
+  "results": [
+   {
+    "place": "§§1.5–1.7, Theorems 1.6.1 and 2.5.1",
+    "what": "Inverse and direct images of D-modules, Kashiwara equivalence for closed embeddings, and preservation of coherence under proper pushforward.",
+    "used_by": [
+     "14.7",
+     "14.8",
+     "14.14",
+     "15.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§2.2–2.4, Theorems 2.2.1, 2.2.3, 2.4.6 and Corollary 2.3.2",
+    "what": "Characteristic varieties, the Bernstein dimension inequality, and noncharacteristic inverse images.",
+    "used_by": [
+     "14.5",
+     "14.6",
+     "14.13"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§3.1–3.2, Theorem 3.2.3",
+    "what": "Holonomic D-modules and their stability under inverse and direct images and duality.",
+    "used_by": [
+     "14.5",
+     "14.6",
+     "14.8",
+     "14.13",
+     "15.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§4.6–4.7, Theorems 4.6.6 and 4.7.7, Propositions 4.7.5–6",
+    "what": "Analytification and de Rham functor for holonomic modules: constructibility, perversity, comparison with operations, and characteristic cycles.",
+    "used_by": [
+     "14.5",
+     "14.6",
+     "14.7",
+     "14.8",
+     "14.13",
+     "14.14",
+     "15.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§6.1, §§7.1–7.2, Theorems 7.2.2 and 7.2.5",
+    "what": "Regular holonomic D-modules, their functorial stability, and the Riemann–Hilbert correspondence with perverse sheaves.",
+    "used_by": [
+     "14.7",
+     "14.8",
+     "14.13",
+     "14.14",
+     "15.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 8.2.26",
+    "what": "The decomposition theorem for proper pushforwards.",
+    "used_by": [
+     "14.7",
+     "15.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "other places",
+    "what": "General background on D-modules; no specific statement is indicated.",
+    "used_by": [
+     "15.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 118,
+  "authors": "B. Hu",
+  "title": "Automorphic realization of Langlands parameters for split groups over global function fields, I. Arithmetic foundations and the main theorems",
+  "year": 2026,
+  "url": "https://hexagonmath.org/pdf/2611.00398v1",
+  "area": "automorphic-forms",
+  "summary": "Arithmetic half of the split-group converse direction: Satake conventions, purity, level control and the passage from excursion data to cusp forms.",
+  "results": [
+   {
+    "place": "§3, (3.1)–(3.2)",
+    "what": "Sets up the two Satake normalizations, their relation by opposition, and behaviour under Levi restriction and central degree.",
+    "used_by": [
+     "9.1",
+     "12.8",
+     "13.2",
+     "13.3",
+     "13.5",
+     "19.4",
+     "19.5",
+     "35.1",
+     "35.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Lemma 4.1",
+    "what": "Compact arithmetic images are defined over finite coefficient fields, allowing work with compact coefficients.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "5.6",
+     "8.2",
+     "9.13",
+     "10.5",
+     "11.1",
+     "12.8",
+     "13.3",
+     "13.5",
+     "22.13",
+     "23.1",
+     "29.4",
+     "35.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Theorem 4.8",
+    "what": "Purity of weight zero for the arithmetic local systems attached to the parameters.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "4.11",
+     "5.6",
+     "8.2",
+     "9.13",
+     "10.5",
+     "11.1",
+     "29.4",
+     "39.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Lemma 4.4 and Lemma 4.11",
+    "what": "Control of monodromy, and complete reducibility of the admissible part of a unitary representation.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "4.10",
+     "4.11",
+     "5.6",
+     "8.2",
+     "9.13",
+     "10.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Proposition 5.10",
+    "what": "Recovers the prescribed level for the automorphic function constructed.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "8.2",
+     "9.13",
+     "10.5",
+     "11.1",
+     "22.13",
+     "23.1",
+     "29.4",
+     "39.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Proposition 8.10",
+    "what": "Converts pairing identities over the Weil group into a compactly supported cuspidal eigenvector for the excursion operators.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "8.2",
+     "9.13",
+     "10.5",
+     "11.1",
+     "22.13",
+     "23.1",
+     "29.4",
+     "39.5",
+     "39.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§9, Lemma 9.1",
+    "what": "Final passage from a nonzero excursion pairing to a cuspidal eigenfunction with the required parameter and Satake eigenvalues.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "4.11",
+     "5.6",
+     "6.8",
+     "7.1",
+     "8.2",
+     "9.13",
+     "10.5",
+     "11.1",
+     "22.13",
+     "23.1",
+     "29.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§§3.2–3.4, 6 and 10, Theorem 6.10, Lemmas 10.1, 10.4, 10.6 and Proposition 10.5",
+    "what": "The extension method for twists, central characters, isogenous groups and descent, adapted by the paper to non-split groups.",
+    "used_by": [
+     "4.3",
+     "4.10",
+     "4.11",
+     "4.12",
+     "6.8",
+     "22.13"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Remark 1.3",
+    "what": "Lists the primes dividing exceptional Weyl group orders.",
+    "used_by": [
+     "4.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Theorem A, Proposition 11.1, (11.4) and §13.1",
+    "what": "Existence at finite level under a weaker bound on the characteristic, via conjugacy of minimal Levi subgroups.",
+    "used_by": [
+     "4.14"
+    ],
+    "sure": false
+   },
+   {
+    "place": "other places",
+    "what": "Other statements used as models or without a stated locator.",
+    "used_by": [
+     "5.5",
+     "29.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 119,
+  "authors": "B. Hu",
+  "title": "Automorphic realization of Langlands parameters for split groups over global function fields, II. The geometric construction",
+  "year": 2026,
+  "url": "https://hexagonmath.org/pdf/2611.00399v1",
+  "area": "geometric-langlands",
+  "summary": "Geometric half of the split-group construction: lifting to characteristic zero, specializing eigensheaves, and comparing traces to obtain excursion identities that the paper adapts to other groups.",
+  "results": [
+   {
+    "place": "Setup 6.1, Lemmas 6.2 and 6.4–6.7, (6.2), Proposition 6.10",
+    "what": "Constructs the characteristic-zero spectral family of Hecke eigensheaves with nonzero determinant and Frobenius comparison.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "8.2",
+     "9.1",
+     "9.12",
+     "9.13",
+     "10.5",
+     "11.1",
+     "11.10",
+     "12.3",
+     "17.2",
+     "19.4",
+     "19.5",
+     "22.13",
+     "23.1",
+     "29.4",
+     "39.5",
+     "39.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Theorem 7.1, Lemmas 7.4 and 7.6, Corollary 7.5, Propositions 7.9–7.10",
+    "what": "Lifts the curve and local systems to characteristic zero by formal patching, root stacks and inertia reversal.",
+    "used_by": [
+     "4.5",
+     "4.6",
+     "4.9",
+     "8.2",
+     "9.1",
+     "9.10",
+     "9.13",
+     "10.5",
+     "11.5",
+     "11.13",
+     "13.3",
+     "17.2",
+     "19.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Lemmas 8.1–8.3",
+    "what": "Works over a base with two valuations: gluing finite torsors and lifting points over root stacks.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "8.2",
+     "9.10",
+     "9.13",
+     "11.1",
+     "11.13",
+     "12.8",
+     "13.3",
+     "29.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Lemmas 8.4–8.6, Proposition 8.7, Theorem 8.8",
+    "what": "Local Satake models over valuation rings, universally locally acyclic extension, and descent and extension of Hecke isomorphisms.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "8.2",
+     "9.7",
+     "9.13",
+     "11.1",
+     "11.11",
+     "12.3",
+     "12.5",
+     "13.5",
+     "17.2",
+     "17.5",
+     "18.1",
+     "19.4",
+     "22.13",
+     "23.1",
+     "26.5",
+     "27.4",
+     "29.4",
+     "35.1",
+     "39.5",
+     "39.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§9, Lemmas 9.6–9.7 and 9.13–9.14, Corollary 9.11, Proposition 9.12",
+    "what": "Hecke chart geometry: open orbit, transversality, principal weights and residue calculations.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "8.2",
+     "9.1",
+     "10.5",
+     "11.11",
+     "12.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Lemma 9.10",
+    "what": "Stabilization argument for a split conic, checked by the paper in further characteristics.",
+    "used_by": [
+     "9.7",
+     "21.12",
+     "22.2",
+     "30.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Lemmas 9.17–9.22 and Proposition 9.16",
+    "what": "Whittaker conventions and comparison of generic coefficients in characteristic zero and on the smooth curve.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "8.2",
+     "9.1",
+     "9.8",
+     "9.12",
+     "9.13",
+     "12.7",
+     "19.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§10, Lemmas 10.2–10.3, Theorems 10.4 and 10.7, Proposition 10.9",
+    "what": "Specialization triangle, microstalk and trace comparison, Frobenius compatibility and the inertia calculation.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "8.2",
+     "9.1",
+     "11.9",
+     "11.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§11, Setup 11.1, Theorem 11.2, Remark 11.3, Corollary 11.13",
+    "what": "Framed excursion pairing with its lattice, Hecke and Frobenius conventions, returning from the family to excursions.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "8.2",
+     "8.4",
+     "9.1",
+     "9.11",
+     "9.13",
+     "10.5",
+     "11.1",
+     "12.8",
+     "13.3",
+     "19.5",
+     "22.13",
+     "23.1",
+     "29.4",
+     "35.5",
+     "39.5",
+     "39.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Definition 11.8, Lemma 11.9 and Proposition 11.10",
+    "what": "Relative cohomological traces with a kernel, twisted matrix coefficients, their functorialities and partial Frobenius.",
+    "used_by": [
+     "8.4",
+     "16.4",
+     "16.7",
+     "16.11",
+     "16.12"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§12, Propositions 12.1 and 12.3, Theorem 12.2, Remark 12.5",
+    "what": "Gluing bundles, level calculation and normalization that assemble the global conclusion.",
+    "used_by": [
+     "4.6",
+     "4.9",
+     "8.2",
+     "9.1",
+     "9.13",
+     "10.5",
+     "11.1",
+     "11.11",
+     "19.4",
+     "19.5",
+     "22.13",
+     "23.1",
+     "29.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "other places",
+    "what": "Other items: specialization cones over valuation rings, invariant forms for semisimple groups, the tame discriminant, and unspecified uses.",
+    "used_by": [
+     "4.7",
+     "4.8",
+     "12.9"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 120,
+  "authors": "B. Hu",
+  "title": "Automorphic realization of Langlands parameters for split groups over global function fields III. Classical groups",
+  "year": 2026,
+  "url": "https://hexagonmath.org/pdf/2611.00402v1",
+  "area": "smooth-representations",
+  "summary": "Treatment of classical groups, supplying Jacquet module and Whittaker calculations for induced representations.",
+  "results": [
+   {
+    "place": "Input 1, §§4–6, Lemmas 5.4–5.10 and 6.1–6.4, Propositions 5.2, 5.6 and 6.6",
+    "what": "Jacquet module layers of induced representations and residue calculations on split augmented parameters.",
+    "used_by": [
+     "4.11",
+     "5.3",
+     "5.6",
+     "6.8",
+     "7.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§§7–8, Propositions 7.1 and 8.5, Proposition 9.4",
+    "what": "Coordinates, root formulas including characteristic two, generic endpoint and split-pair Jacquet computations.",
+    "used_by": [
+     "4.11",
+     "5.3",
+     "5.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Lemmas 5.4, 6.1 and 6.2",
+    "what": "Pole orders and Whittaker functionals for general linear groups.",
+    "used_by": [
+     "4.11",
+     "5.6",
+     "6.8",
+     "7.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§§10–12, Theorem 10.2 and Propositions 11.3, 11.5, 12.2, 12.4",
+    "what": "The global construction for classical groups assembled from these local inputs.",
+    "used_by": [
+     "4.11"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 121,
+  "authors": "J. Hundley, E. Sayag",
+  "title": "Descent Construction for GSpin Groups",
+  "year": 2012,
+  "url": "https://arxiv.org/abs/1110.6788",
+  "area": "automorphic-forms",
+  "summary": "Descent construction for GSpin groups, consulted only as motivation.",
+  "results": [
+   {
+    "place": "Appendix VI, §§20.0.11–21",
+    "what": "Indicates which two parabolic subgroups to consider; the paper gives its own characteristic-independent argument.",
+    "used_by": [
+     "5.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 122,
+  "authors": "L. Illusie",
+  "title": "Around the Thom-Sebastiani theorem",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1604.07004",
+  "area": "sheaf-theory",
+  "summary": "Survey of nearby cycles and the Thom–Sebastiani theorem in étale cohomology, including base change and local convolution.",
+  "results": [
+   {
+    "place": "Example 1.7(a)",
+    "what": "Behaviour of nearby cycles under a surjective change of base trait.",
+    "used_by": [
+     "11.9",
+     "11.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§§3.8–3.9, 4.2.1, Theorem 4.5, Remark 4.11(a), §§5.18–5.27",
+    "what": "Thom–Sebastiani isomorphism through local convolution, and its identification with tensor product in the tame case.",
+    "used_by": [
+     "11.9"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 123,
+  "authors": "H. Kato",
+  "title": "Wild Ramification and Restrictions to Curves",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1611.07642",
+  "area": "ramification",
+  "summary": "Criteria comparing the wild ramification of ℓ-adic sheaves through their restrictions to curves.",
+  "results": [
+   {
+    "place": "Definitions 2.5 and 4.4, Lemma 2.6 and Corollary 4.5",
+    "what": "Over a perfect field, universal equality of Euler characteristics is equivalent to universal equality of conductors.",
+    "used_by": [
+     "41.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 124,
+  "authors": "H. Kato",
+  "title": "Wild ramification, the nearby cycle complexes, and the characteristic cycles of ℓ-adic sheaves",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1911.04737",
+  "area": "ramification",
+  "summary": "Shows that sheaves with the same wild ramification have matching nearby cycles and characteristic cycles.",
+  "results": [
+   {
+    "place": "Theorem 7.2 with Definition 6.1 and Lemma 6.2",
+    "what": "Sheaves with equal wild ramification have equal rational Brauer traces on nearby cycle stalks over a strictly henselian trait.",
+    "used_by": [
+     "20.1",
+     "34.1",
+     "41.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Definitions 5.8 and 6.6, Lemmas 6.4–6.5, Theorem 6.8",
+    "what": "Valuative criterion for having the same wild ramification, its stability under pullback, and comparison with conductors.",
+    "used_by": [
+     "34.1",
+     "41.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 125,
+  "authors": "C. D. Keys",
+  "title": "On the decomposition of reducible principal series representations of p-adic Chevalley groups",
+  "year": 1982,
+  "url": "https://msp.org/pjm/1982/101-2/pjm-v101-n2-p07-p.pdf",
+  "area": "smooth-representations",
+  "summary": "Reducibility of unitary principal series of p-adic Chevalley groups via intertwining operators.",
+  "results": [
+   {
+    "place": "Ch. I, §§1–3, Theorems 1 and 2 and Corollary 1",
+    "what": "Normalized intertwining operators span the commuting algebra of a unitary principal series, governed by the R-group.",
+    "used_by": [
+     "18.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 126,
+  "authors": "A. A. Khan",
+  "title": "Absolute Poincaré duality in étale cohomology",
+  "year": 2021,
+  "url": "https://arxiv.org/abs/2111.02875",
+  "area": "sheaf-theory",
+  "summary": "Poincaré duality in étale cohomology in an absolute setting, with the associated trace maps.",
+  "results": [
+   {
+    "place": "Theorem A",
+    "what": "Trace maps giving duality, with their normalization and compatibility with transverse base change.",
+    "used_by": [
+     "37.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 127,
+  "authors": "L. Kindler, K. Rülling",
+  "title": "Introductory course on ℓ-adic sheaves and their ramification theory on curves",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1409.6899",
+  "area": "ramification",
+  "summary": "Introductory account of ℓ-adic sheaves on curves and their ramification.",
+  "results": [
+   {
+    "place": "Theorem 8.5, §10.1.1, Theorems 9.4 and 10.1, Lemma 10.8",
+    "what": "Representations of inertia and wild inertia, conductors, duality and the Euler characteristic formula on curves.",
+    "used_by": [
+     "16.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 128,
+  "authors": "J. Kollár",
+  "title": "Resolution of singularities – Seattle lecture",
+  "year": 2005,
+  "url": "https://arxiv.org/abs/math/0508332",
+  "area": "foundations",
+  "summary": "Lecture notes giving functorial resolution of singularities for varieties over fields of characteristic zero.",
+  "results": [
+   {
+    "place": "Theorem 27",
+    "what": "Over characteristic zero, quasi-projective varieties admit resolutions by projective birational maps that change nothing where the variety is already smooth.",
+    "used_by": [
+     "14.7",
+     "15.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 129,
+  "authors": "L. Lafforgue",
+  "title": "Chtoucas de Drinfeld et correspondance de Langlands",
+  "year": 2002,
+  "url": "https://www.laurentlafforgue.org/math/fulltext.pdf",
+  "area": "automorphic-forms",
+  "summary": "The global Langlands correspondence for GL_r over function fields, with its local compatibility and purity consequences.",
+  "results": [
+   {
+    "place": "Theorem VI.9(i)",
+    "what": "Bijection between cuspidal automorphic representations of GL_r with finite-order central character and irreducible ℓ-adic representations, matching unramified local data.",
+    "used_by": [
+     "4.11",
+     "5.6",
+     "6.8",
+     "6.9",
+     "6.14",
+     "7.3",
+     "7.4",
+     "9.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem VI.10(i)",
+    "what": "Purity of the Galois representations and temperedness of the cuspidal representations at unramified places.",
+    "used_by": [
+     "4.11",
+     "5.6",
+     "6.8",
+     "6.9",
+     "6.14",
+     "7.3",
+     "7.4"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Chapter I(d)",
+    "what": "Statement and normalization of the correspondence, including the rank one case.",
+    "used_by": [
+     "6.9",
+     "9.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 130,
+  "authors": "V. Lafforgue",
+  "title": "Chtoucas pour les groupes réductifs et paramétrisation de Langlands globale",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/1209.5352",
+  "area": "shtukas",
+  "summary": "The automorphic-to-Galois direction of global Langlands for reductive groups over function fields, via shtukas and excursion operators.",
+  "results": [
+   {
+    "place": "Theorems 0.1 and 12.3, Remarks 12.2 and 12.4",
+    "what": "Decomposes cusp forms at finite level by semisimple Langlands parameters via excursion operators, unramified places matching Satake parameters.",
+    "used_by": [
+     "4.2",
+     "4.3",
+     "4.10",
+     "4.11",
+     "4.12",
+     "5.6",
+     "6.1",
+     "6.2",
+     "6.3",
+     "6.4",
+     "6.8",
+     "6.9",
+     "8.4",
+     "9.1",
+     "9.2",
+     "11.11",
+     "12.5",
+     "12.9",
+     "13.2",
+     "16.3",
+     "16.4",
+     "16.6",
+     "16.8",
+     "16.12",
+     "17.2",
+     "17.5",
+     "18.3",
+     "19.4",
+     "35.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Proposition 12.5 and Remarks 8.21, 12.13",
+    "what": "Compatibility of the excursion decomposition with change of level and with pullback along group homomorphisms.",
+    "used_by": [
+     "4.3",
+     "4.10",
+     "4.11",
+     "4.12",
+     "5.6",
+     "6.8",
+     "6.9",
+     "13.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 12.16 and §§12.3.1–12.3.2",
+    "what": "Normalized twisted geometric Satake kernels and excursion operators for non-split groups, using the L-group.",
+    "used_by": [
+     "4.2",
+     "4.3",
+     "6.1",
+     "8.4",
+     "9.1",
+     "11.11",
+     "12.5",
+     "12.9",
+     "13.2",
+     "16.1",
+     "16.3",
+     "16.4",
+     "16.6",
+     "16.7",
+     "16.8",
+     "16.10",
+     "16.11",
+     "16.12",
+     "17.2",
+     "17.3",
+     "17.5",
+     "17.6",
+     "19.4",
+     "26.5",
+     "27.4",
+     "35.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§1, Definitions 1.2, 1.6, 1.12–1.13, Theorem 1.17, Remarks 1.18–1.19",
+    "what": "Satake sheaves on stacks of shtukas with bounded support, their normalization, fusion and relative position convention.",
+    "used_by": [
+     "4.2",
+     "4.3",
+     "6.1",
+     "6.2",
+     "8.4",
+     "9.1",
+     "9.11",
+     "11.11",
+     "12.5",
+     "12.9",
+     "13.2",
+     "16.1",
+     "16.3",
+     "16.4",
+     "16.6",
+     "16.7",
+     "16.8",
+     "16.10",
+     "16.11",
+     "16.12",
+     "17.2",
+     "17.3",
+     "17.5",
+     "17.6",
+     "19.4",
+     "26.5",
+     "27.4",
+     "35.1",
+     "35.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§2–4, Construction 2.20, §§8–9",
+    "what": "Partial Frobenius, coalescence, creation and annihilation, level changes and the construction of excursion operators.",
+    "used_by": [
+     "4.2",
+     "6.1",
+     "8.4",
+     "9.1",
+     "11.11",
+     "16.1",
+     "16.4",
+     "16.6",
+     "26.5",
+     "27.4",
+     "35.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§12.3.3–12.3.5, (12.15)–(12.16)",
+    "what": "The S = T relation: excursion operators at a place agree with the spherical Hecke action.",
+    "used_by": [
+     "4.2",
+     "4.3",
+     "6.1",
+     "6.2",
+     "8.4",
+     "12.9",
+     "16.1",
+     "16.3",
+     "16.4",
+     "16.6",
+     "16.7",
+     "16.8",
+     "16.11",
+     "17.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§11, Lemma 11.9",
+    "what": "Invariant theory of tuples: closed simultaneous conjugacy orbits correspond to semisimple parameters.",
+    "used_by": [
+     "6.2",
+     "16.3",
+     "16.5",
+     "16.6",
+     "16.9",
+     "16.11"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Chapter on GL_r",
+    "what": "Geometric Frobenius and normalization conventions comparing with the general linear correspondence.",
+    "used_by": [
+     "6.9",
+     "9.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "other places",
+    "what": "Model and Dynkin diagram conventions, extension to parahoric models, and other supporting points from §12.1.",
+    "used_by": [
+     "19.9"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 131,
+  "authors": "R. P. Langlands",
+  "title": "On the notion of an automorphic representation",
+  "year": 1979,
+  "url": "https://publications.ias.edu/sites/default/files/on-the-notion-of-an-automorphic-representation_rpl_6.pdf",
+  "area": "automorphic-forms",
+  "summary": "Relates automorphic representations to cuspidal data through parabolic induction; the paper reuses both the statement and the method of argument.",
+  "results": [
+   {
+    "place": "Lemmas 7–9",
+    "what": "Argument whose function-field analogue the paper proves itself, borrowing only the technique.",
+    "used_by": [
+     "3.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Lemma 1 and Proposition 2",
+    "what": "Compares irreducible automorphic subquotients with constituents of representations induced from cuspidal ones on Levi subgroups.",
+    "used_by": [
+     "3.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 132,
+  "authors": "E. Lapid, Z. Mao",
+  "title": "On Whittaker–Fourier coefficients of automorphic forms on unitary groups: reduction to a local identity",
+  "year": 2014,
+  "url": "https://arxiv.org/abs/1412.4886",
+  "area": "automorphic-forms",
+  "summary": "Supplies a normalisation convention for Whittaker–Fourier coefficients, which the paper re-establishes over function fields.",
+  "results": [
+   {
+    "place": "(2.2), §§4.4 and 7.2",
+    "what": "Normalisation of measures and Whittaker–Fourier coefficients; only the convention is taken and it is proved anew for function fields.",
+    "used_by": [
+     "7.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 133,
+  "authors": "Y. Laszlo, C. Sorger",
+  "title": "The line bundles on the stack of parabolic G-bundles over curves and their sections",
+  "year": 1996,
+  "url": "https://arxiv.org/abs/alg-geom/9507002",
+  "area": "stacks",
+  "summary": "Provides square roots of determinant-of-cohomology line bundles for families of orthogonal bundles.",
+  "results": [
+   {
+    "place": "Proposition 7.3",
+    "what": "For families of quadratic bundles twisted by the canonical bundle, the determinant of cohomology has a Pfaffian square root.",
+    "used_by": [
+     "14.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 134,
+  "authors": "Chao Li (notes of J. Rabinoff's course)",
+  "title": "Class field theory (J. Rabinoff's Math 223a, Fall 2012)",
+  "year": 2012,
+  "url": "https://www.math.columbia.edu/~chaoli/docs/ClassFieldTheory.html",
+  "area": "parameters",
+  "summary": "Lecture notes used as a reference for local and global class field theory.",
+  "results": [
+   {
+    "place": "Theorems 21, 26, 29",
+    "what": "Local and global Artin reciprocity, the matching of units with inertia, and local-global compatibility.",
+    "used_by": [
+     "4.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 135,
+  "authors": "Wen-Wei Li",
+  "title": "Contragredient representations over local fields of positive characteristic",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1802.08999",
+  "area": "shtukas",
+  "summary": "Gives the duality pairing on shtuka cohomology and the transpose formula for excursion operators used to treat contragredients.",
+  "results": [
+   {
+    "place": "Remark 2.2.3, Definition 3.1.1, (5.1)–(5.3), Lemma 5.3.3",
+    "what": "Finite-level pairing on cohomology of shtukas and the formula for the transpose of excursion operators for arbitrary tuples.",
+    "used_by": [
+     "13.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 136,
+  "authors": "S. D. Li-Huerta",
+  "title": "The plectic conjecture over function fields",
+  "year": 2021,
+  "url": "https://arxiv.org/abs/2106.05382",
+  "area": "stacks",
+  "summary": "Provides the constructions of parahoric level structures, bundle stacks and ordered Hecke stacks used for geometric coverings.",
+  "results": [
+   {
+    "place": "§§1.6–7, Proposition 5.1",
+    "what": "Parahoric group schemes, moduli of bundles and ordered Hecke stacks arranged so as to handle geometric covers.",
+    "used_by": [
+     "4.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 137,
+  "authors": "S. D. Li-Huerta",
+  "title": "Local-global compatibility over function fields",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2301.09711",
+  "area": "shtukas",
+  "summary": "Compares local Langlands parameters constructed by different methods with global parameters of cuspidal representations over function fields.",
+  "results": [
+   {
+    "place": "Theorems A and C, §§6.16 and 7.2",
+    "what": "Local-global compatibility of semisimple parameters, applied to cuspidal summands that actually occur.",
+    "used_by": [
+     "18.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 138,
+  "authors": "S. Lichtenbaum",
+  "title": "The Weil-étale topology for number rings",
+  "year": 2009,
+  "url": "https://arxiv.org/abs/math/0503604",
+  "area": "parameters",
+  "summary": "Gives a description of Weil groups as topological groups that the paper uses for maps on abelianisations.",
+  "results": [
+   {
+    "place": "Lemma 3.1 and Definition 4.1",
+    "what": "The inverse limit topology on the Weil group and the induced local maps between abelianisations.",
+    "used_by": [
+     "3.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 139,
+  "authors": "P. Littelmann",
+  "title": "A plactic algebra for semisimple Lie algebras",
+  "year": 2005,
+  "url": "https://www.mi.uni-koeln.de/~littelma/papers/Plactic.pdf",
+  "area": "exceptional-algebra",
+  "summary": "Supplies the Lakshmibai–Seshadri path model for bases and characters of highest weight representations.",
+  "results": [
+   {
+    "place": "Theorem 1(ii), Definition 5, Theorem 5",
+    "what": "LS paths, defined by saturated chains with integrality conditions, index a basis; their endpoints give the character formula.",
+    "used_by": [
+     "37.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 140,
+  "authors": "L. A. Lomelí",
+  "title": "On automorphic L-functions in positive characteristic",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1201.1585",
+  "area": "weights",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 141,
+  "authors": "L. A. Lomelí",
+  "title": "Ramanujan Conjecture and Riemann Hypothesis for the unitary groups over function fields",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.23985",
+  "area": "automorphic-forms",
+  "summary": "Provides stable base change from quasi-split unitary groups to general linear groups over function fields, with temperedness of generic cuspidal representations.",
+  "results": [
+   {
+    "place": "Theorems 5.4, 6.1 and 7.5, §§1–3, 5",
+    "what": "Strong stable base change of globally generic cuspidal representations, compatible at every place, with the resulting temperedness.",
+    "used_by": [
+     "6.6",
+     "6.9",
+     "6.14",
+     "7.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§1.2",
+    "what": "Conventions for the pinned Galois action defining quasi-split unitary groups.",
+    "used_by": [
+     "6.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Propositions 5.1–5.3, Definition 3.4, (7.2)",
+    "what": "Recursive description of local lifts, central characters, and the formula at split places.",
+    "used_by": [
+     "6.6",
+     "6.9",
+     "6.14"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 142,
+  "authors": "Qing Lu, Weizhe Zheng",
+  "title": "Duality and nearby cycles over general bases",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1712.10216",
+  "area": "sheaf-theory",
+  "summary": "Provides the formalism of nearby and vanishing cycles over general base schemes, including the canonical and variation triangles.",
+  "results": [
+   {
+    "place": "Definition 2.8, Remark 2.17, Lemma 3.4",
+    "what": "The two distinguished triangles relating nearby and vanishing cycles over a general base.",
+    "used_by": [
+     "33.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§§2.1–2.2, Definition 2.3, Remark 3.5, (3.13)–(3.14)",
+    "what": "Canonical and variation triangles over a henselised target, with a geometric interpretation of the Iwasawa twist.",
+    "used_by": [
+     "42.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 143,
+  "authors": "J. Lurie",
+  "title": "Spectral Algebraic Geometry",
+  "year": 2018,
+  "url": "https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf",
+  "area": "foundations",
+  "summary": "Supplies representability results in derived and spectral algebraic geometry.",
+  "results": [
+   {
+    "place": "Theorem 18.1.0.1, §§18.1.2–3",
+    "what": "Criterion lifting affineness or representability from the classical truncation to a functor with suitable deformation theory.",
+    "used_by": [
+     "16.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 144,
+  "authors": "M. Maculan",
+  "title": "Maximality of hyperspecial compact subgroups avoiding Bruhat–Tits theory",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1509.02449",
+  "area": "reductive-groups",
+  "summary": "Shows maximality of hyperspecial subgroups among bounded subgroups without using building theory.",
+  "results": [
+   {
+    "place": "Theorem 1.1",
+    "what": "The integral points of a reductive model form a maximal bounded subgroup, even after extending the valued field.",
+    "used_by": [
+     "6.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 145,
+  "authors": "L. G. Maxim, J. Schürmann",
+  "title": "Constructible sheaf complexes in complex geometry and applications",
+  "year": 2021,
+  "url": "https://people.math.wisc.edu/~lmaxim/handbook.pdf",
+  "area": "sheaf-theory",
+  "summary": "Survey used for complex-analytic facts on constructibility, microsupport, characteristic cycles and vanishing cycles.",
+  "results": [
+   {
+    "place": "Remark 3.44, (43), Theorem 3.56",
+    "what": "Characteristic cycles of holonomic D-modules via the de Rham functor, and their relation to supports of perverse sheaves.",
+    "used_by": [
+     "14.5",
+     "14.8",
+     "15.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Theorem 4.22 and Remark 4.23",
+    "what": "Microsupport of a perverse sheaf, the intersection formula, and perversity of suitably shifted vanishing cycles.",
+    "used_by": [
+     "14.5",
+     "14.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§3 (20), Proposition 4.11 (92)",
+    "what": "Conormals to Whitney strata, and the stalk of nearby cycles as cohomology of a compact Milnor fibre.",
+    "used_by": [
+     "14.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§§2–3, (20), Lemma 3.4",
+    "what": "Weak constructibility characterised by microsupport lying in the conormals of a Whitney stratification.",
+    "used_by": [
+     "43.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 146,
+  "authors": "J. S. Milne",
+  "title": "Reductive Groups",
+  "year": 2018,
+  "url": "https://www.jmilne.org/math/CourseNotes/RG.pdf",
+  "area": "reductive-groups",
+  "summary": "Course notes used for vanishing of Galois cohomology of simply connected groups over global fields.",
+  "results": [
+   {
+    "place": "§25.17",
+    "what": "Harder's theorem and relatives: over a global function field, H¹ of a simply connected semisimple group is trivial.",
+    "used_by": [
+     "11.11",
+     "12.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 147,
+  "authors": "I. Mirković, K. Vilonen",
+  "title": "Geometric Langlands duality and representations of algebraic groups over commutative rings",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/math/0401222",
+  "area": "affine-grassmannians",
+  "summary": "Gives the geometric Satake equivalence between spherical perverse sheaves and representations of the dual group.",
+  "results": [
+   {
+    "place": "§§2, 4, 7, Proposition 4.2, Lemma 4.4, Theorem 7.3",
+    "what": "Spherical Satake equivalence with characteristic zero coefficients: convolution product and labelling of simple objects by dominant coweights.",
+    "used_by": [
+     "14.12"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 148,
+  "authors": "L. E. Morris",
+  "title": "Eisenstein series for reductive groups over global function fields I. The cusp form case",
+  "year": 1982,
+  "url": "https://doi.org/10.4153/CJM-1982-009-2",
+  "area": "automorphic-forms",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 149,
+  "authors": "A. Moy, G. Prasad",
+  "title": "Jacquet functors and unrefined minimal K-types",
+  "year": 1996,
+  "url": "https://doi.org/10.1007/BF02566411",
+  "area": "smooth-representations",
+  "summary": "Provides the theory of depth-zero types and their behaviour under Jacquet functors.",
+  "results": [
+   {
+    "place": "§§3.1–3.5, 6.3–6.6, Theorem 6.11(2)",
+    "what": "Depth-zero minimal K-types correspond to types on a Levi subgroup, with representations described by compact induction there.",
+    "used_by": [
+     "18.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 150,
+  "authors": "D. Nadler, Z. Yun",
+  "title": "Spectral action in Betti Geometric Langlands",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1611.04078",
+  "area": "geometric-langlands",
+  "summary": "Shows Hecke functors preserve nilpotent singular support in the Betti setting and builds the resulting spectral action; the paper reuses its geometry and arguments.",
+  "results": [
+   {
+    "place": "§5.1.1–2, Proposition 6.3.2",
+    "what": "Microsupport estimates under smooth and proper maps and the product argument on charts giving local constancy in the leg.",
+    "used_by": [
+     "14.7",
+     "14.8",
+     "14.11",
+     "14.12",
+     "17.4"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§3.2, 4.4",
+    "what": "Moduli description of discs, bounds for Schubert varieties and relative positions in Hecke correspondences.",
+    "used_by": [
+     "14.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§6.3.1",
+    "what": "Conventions for geometric Satake with Betti sheaves.",
+    "used_by": [
+     "14.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§7.1, Proposition 7.2.5",
+    "what": "Construction of excursion data and reconstruction of a reductive tuple from a free group action.",
+    "used_by": [
+     "34.9"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 151,
+  "authors": "D. Nadler, Z. Yun",
+  "title": "Automorphic gluing functor in Betti Geometric Langlands",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2105.12318",
+  "area": "geometric-langlands",
+  "summary": "Provides twisted bubbling degenerations of curves with parahoric levels and a toolkit for microsupport of Betti sheaves on stacks.",
+  "results": [
+   {
+    "place": "§1.2, §§2.1–2.3, Proposition 3.1.5, Lemma 3.2.3",
+    "what": "Twisted cosimplicial bubbling of curves, with gerbes, parahoric level structures and their normalisation.",
+    "used_by": [
+     "14.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§§2.1.5, 2.3.4–5, 4.1.3",
+    "what": "Étale local charts of the twisted degeneration and identification of relative cotangent vectors with Higgs fields.",
+    "used_by": [
+     "14.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Appendices A and B",
+    "what": "Sheaf categories with conic singular support: including criteria by Morse functions, descent along smooth maps, passage to limits and bounds in families.",
+    "used_by": [
+     "14.3",
+     "14.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 152,
+  "authors": "D. Nadler, J. Taylor",
+  "title": "The Whittaker functional is a shifted microstalk",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2206.09216",
+  "area": "geometric-langlands",
+  "summary": "Identifies the Whittaker coefficient of nilpotent sheaves with a shifted microstalk, which yields its compatibility with Verdier duality.",
+  "results": [
+   {
+    "place": "§3.1, Theorem 3.3.4, (3.40)",
+    "what": "The shifted Whittaker functional on sheaves with nilpotent singular support is a microstalk, hence commutes with Verdier duality.",
+    "used_by": [
+     "4.9",
+     "8.2",
+     "9.8",
+     "9.12",
+     "9.13",
+     "10.5",
+     "12.7",
+     "19.4",
+     "35.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§2, Theorem 2.2.2, Propositions 2.3.1–2.3.2",
+    "what": "Singular support tested by local cohomology, monodromic attracting restriction, and clean transverse microstalks compatible with duality.",
+    "used_by": [
+     "9.12",
+     "12.7",
+     "14.3",
+     "17.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 153,
+  "authors": "D. Nadler, Z. Yun",
+  "title": "The global nilpotent cone for universal curves",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2603.01261",
+  "area": "geometric-langlands",
+  "summary": "Provides conventions for Hecke correspondences over families of curves.",
+  "results": [
+   {
+    "place": "§5.3",
+    "what": "Spherical Hecke correspondence in families, with kernels equivariant for changes of arcs and coordinates.",
+    "used_by": [
+     "14.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 154,
+  "authors": "B. C. Ngô, P. Polo",
+  "title": "Résolutions de Demazure affines et formule de Casselman–Shalika géométrique",
+  "year": 2000,
+  "url": "https://arxiv.org/abs/math/0005022",
+  "area": "affine-grassmannians",
+  "summary": "Studies resolutions of minuscule and quasi-minuscule affine Schubert varieties, used for Lefschetz-type rank computations.",
+  "results": [
+   {
+    "place": "Lemmas 7.1–7.3",
+    "what": "Geometry of the quasi-minuscule Schubert variety and its resolution by a line bundle over a partial flag variety.",
+    "used_by": [
+     "9.7",
+     "11.4",
+     "13.1",
+     "23.5",
+     "26.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemma 8.1 and Corollary 8.2",
+    "what": "Decomposition of the resolution pushforward; hard Lefschetz injectivity on the flag variety determines multiplicities of the point summands.",
+    "used_by": [
+     "9.7",
+     "11.4",
+     "13.1",
+     "17.1",
+     "20.6",
+     "23.4",
+     "23.5",
+     "24.8",
+     "26.8",
+     "40.1"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 155,
+  "authors": "N. Nitsure",
+  "title": "Construction of Hilbert and Quot Schemes",
+  "year": 2005,
+  "url": "https://arxiv.org/abs/math/0504590",
+  "area": "foundations",
+  "summary": "Exposition of Grothendieck's construction of Hilbert and Quot schemes and their projectivity.",
+  "results": [
+   {
+    "place": "Theorem 5.1 and its proof",
+    "what": "Quot schemes with fixed Hilbert polynomial on projective families over a noetherian base are projective, via embedding in Grassmannians.",
+    "used_by": [
+     "14.3",
+     "14.7",
+     "15.1",
+     "15.3",
+     "15.4",
+     "15.6"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 156,
+  "authors": "M. C. Olsson",
+  "title": "On proper coverings of Artin stacks",
+  "year": 2005,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0001870805000423",
+  "area": "stacks",
+  "summary": "Provides coherent finiteness and Grothendieck's existence theorem for proper Artin stacks.",
+  "results": [
+   {
+    "place": "Theorem 1.4",
+    "what": "Over a complete noetherian adic ring, compatible coherent sheaves on a proper Artin stack algebraise uniquely.",
+    "used_by": [
+     "9.10",
+     "9.13",
+     "11.13",
+     "13.3",
+     "17.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§1.2",
+    "what": "Finiteness of coherent cohomology for proper stacks.",
+    "used_by": [
+     "9.10",
+     "11.13"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 157,
+  "authors": "OpenAI",
+  "title": "Frobenius structures on tame Hecke eigensheaves",
+  "year": 2026,
+  "url": "https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints",
+  "area": "geometric-langlands",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 158,
+  "authors": "OpenAI",
+  "title": "The Restricted Geometric Langlands Equivalence in Positive Characteristic",
+  "year": 2026,
+  "url": "https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Restricted-Geometric-Langlands-Equivalence-in-Positive-Characteristic-September-24-2026/build",
+  "area": "geometric-langlands",
+  "summary": "Preprint giving the restricted geometric Langlands equivalence in positive characteristic under explicit hypotheses on the group and characteristic.",
+  "results": [
+   {
+    "place": "Hypotheses 1.1–1.2, Theorem 1.4, Corollaries 8.1–8.2",
+    "what": "In the first hypothesis regime, a componentwise equivalence between automorphic and spectral categories over the geometric field, with full support.",
+    "used_by": [
+     "4.12",
+     "4.14",
+     "6.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Hypothesis 1.1, Lemmas 3.2 and 3.4",
+    "what": "Arguments on root pairings and lattices under the standing assumption on the characteristic.",
+    "used_by": [
+     "4.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 159,
+  "authors": "OpenAI",
+  "title": "Rationality of the Canonical Unramified Arthur Filtration",
+  "year": 2026,
+  "url": "https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Rationality-of-the-Canonical-Unramified-Arthur-Filtration-September-24-2026/build",
+  "area": "parameters",
+  "summary": "Preprint providing theta data and the local geometry of spectral components used to study rationality of the unramified Arthur filtration.",
+  "results": [
+   {
+    "place": "§2 (theta normalisation)",
+    "what": "Existence of a rational theta pair and the associated normalisation.",
+    "used_by": [
+     "6.2",
+     "9.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§2 (component geometry)",
+    "what": "Geometry of a spectral component: a unique closed orbit, its framed formal neighbourhood and tangent space.",
+    "used_by": [
+     "6.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 160,
+  "authors": "F. Orgogozo, J. Riou",
+  "title": "Cycle caractéristique sur une puissance symétrique d'une courbe et déterminant de la cohomologie étale",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2312.07776",
+  "area": "sheaf-theory",
+  "summary": "Gives local acyclicity of symmetric powers of tame sheaves along the Abel map, following Deligne.",
+  "results": [
+   {
+    "place": "Theorems 2.1 and 2.3, Appendix A.1.3",
+    "what": "Symmetric tensor powers of tame sheaves are acyclic for the Abel map away from one Picard point, leaving one critical divisor to test.",
+    "used_by": [
+     "34.2",
+     "42.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 161,
+  "authors": "D. I. Panyushev",
+  "title": "Weight multiplicity free representations, g-endomorphism algebras, and Dynkin polynomials",
+  "year": 2002,
+  "url": "https://arxiv.org/abs/math/0112314",
+  "area": "exceptional-algebra",
+  "summary": "Relates weights of minuscule representations to degrees of basic invariants.",
+  "results": [
+   {
+    "place": "Propositions 3.3 and 3.7",
+    "what": "Product formula for the Dynkin polynomial of a minuscule representation in terms of invariant degrees; the paper also rederives it.",
+    "used_by": [
+     "15.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 162,
+  "authors": "B. Poonen",
+  "title": "A brief summary of the statements of class field theory",
+  "year": 2022,
+  "url": "https://math.mit.edu/~poonen/papers/cft.pdf",
+  "area": "parameters",
+  "summary": "Concise statement of local and global class field theory.",
+  "results": [
+   {
+    "place": "§§1.3, 2.4–2.7",
+    "what": "Local and global reciprocity maps and their compatibility, used for instance to extend a prescribed character of inertia.",
+    "used_by": [
+     "4.11",
+     "5.6",
+     "6.8",
+     "6.14",
+     "7.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 163,
+  "authors": "A. Rai",
+  "title": "Comparison of the two notions of characteristic cycles",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2312.09945",
+  "area": "sheaf-theory",
+  "summary": "Compares the algebraic (étale) and Betti versions of vanishing cycles and characteristic cycles over the complex numbers.",
+  "results": [
+   {
+    "place": "§2.5, Theorem 2.1",
+    "what": "Deligne's comparison (SGA 7 II, XIV 2.8) between algebraic and Betti vanishing cycles of a complex function.",
+    "used_by": [
+     "14.9"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 1.1, §5, Appendix B (Lemma B.1)",
+    "what": "Agreement of the two notions of characteristic cycle, including a comparison with work of Barrett.",
+    "used_by": [
+     "36.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 164,
+  "authors": "T. Richarz",
+  "title": "A new approach to the geometric Satake equivalence",
+  "year": 2012,
+  "url": "https://arxiv.org/abs/1207.5314",
+  "area": "affine-grassmannians",
+  "summary": "Proves geometric Satake with ℓ-adic coefficients over general fields, including convolution and fusion on global affine Grassmannians; the paper's main source for Satake kernels.",
+  "results": [
+   {
+    "place": "Theorem 0.1",
+    "what": "Spherical perverse sheaves form a neutral Tannakian category under convolution, equivalent over a separably closed field to representations of the dual group.",
+    "used_by": [
+     "21.4",
+     "21.6",
+     "22.6",
+     "22.8",
+     "22.11",
+     "22.12",
+     "23.2",
+     "23.3",
+     "25.14",
+     "26.3",
+     "27.10",
+     "27.11",
+     "27.12",
+     "28.2",
+     "28.8",
+     "28.9",
+     "28.10",
+     "28.12",
+     "28.13",
+     "28.14",
+     "29.1",
+     "30.13",
+     "30.14",
+     "31.1",
+     "31.11",
+     "33.11",
+     "34.4",
+     "35.4",
+     "36.12",
+     "38.5",
+     "38.6",
+     "38.7",
+     "39.13",
+     "40.2",
+     "40.3",
+     "40.8",
+     "43.8",
+     "45.13"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 2.1 and (2.1)",
+    "what": "The convolution diagram, and convolution of equivariant perverse sheaves on the affine Grassmannian remaining perverse.",
+    "used_by": [
+     "21.4",
+     "21.6",
+     "22.6",
+     "22.8",
+     "22.11",
+     "22.12",
+     "23.2",
+     "23.3",
+     "25.14",
+     "26.3",
+     "27.10",
+     "27.11",
+     "27.12",
+     "28.2",
+     "28.8",
+     "28.9",
+     "28.10",
+     "28.12",
+     "28.13",
+     "28.14",
+     "29.1",
+     "30.13",
+     "30.14",
+     "31.1",
+     "31.11",
+     "34.4",
+     "35.4",
+     "36.12",
+     "38.5",
+     "38.6",
+     "38.7",
+     "39.13",
+     "40.2",
+     "40.3",
+     "40.8",
+     "43.8",
+     "45.13"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Definition 2.13, Theorem 2.16",
+    "what": "Universal local acyclicity over the base and its use for moving-point versions of the convolution.",
+    "used_by": [
+     "23.2",
+     "23.3",
+     "25.14",
+     "26.3",
+     "27.11",
+     "27.12",
+     "28.2",
+     "28.8",
+     "28.9",
+     "28.10",
+     "28.12",
+     "28.13",
+     "28.14",
+     "29.1",
+     "30.13",
+     "30.14",
+     "31.1",
+     "31.11",
+     "34.4",
+     "39.13",
+     "40.2",
+     "40.3",
+     "40.8",
+     "43.8",
+     "45.13"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Lemma 2.20, Proposition 2.22, Theorem 2.24",
+    "what": "Fusion product on Beilinson–Drinfeld Grassmannians via intermediate extension, giving the symmetric monoidal structure.",
+    "used_by": [
+     "22.8",
+     "23.2",
+     "23.3",
+     "25.14",
+     "26.3",
+     "27.10",
+     "27.11",
+     "27.12",
+     "28.2",
+     "28.8",
+     "28.9",
+     "28.10",
+     "28.12",
+     "28.13",
+     "28.14",
+     "29.1",
+     "30.13",
+     "30.14",
+     "31.1",
+     "31.11",
+     "33.11",
+     "34.4",
+     "35.4",
+     "36.12",
+     "38.5",
+     "38.6",
+     "38.7",
+     "39.13",
+     "40.2",
+     "40.3",
+     "40.8",
+     "43.8",
+     "45.13"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Corollary 2.27",
+    "what": "Adjustment of the commutativity constraint by the parity of components so that the fibre functor is symmetric.",
+    "used_by": [
+     "22.8",
+     "23.2",
+     "23.3",
+     "25.14",
+     "26.3",
+     "27.10",
+     "27.11",
+     "27.12",
+     "28.2",
+     "28.8",
+     "28.9",
+     "28.10",
+     "28.12",
+     "28.13",
+     "28.14",
+     "29.1",
+     "30.13",
+     "30.14",
+     "31.1",
+     "31.11",
+     "33.11",
+     "34.4",
+     "35.4",
+     "36.12",
+     "38.5",
+     "38.6",
+     "38.7",
+     "39.13",
+     "40.2",
+     "40.3",
+     "40.8",
+     "43.8",
+     "45.13"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Sections 1, 3, 4",
+    "what": "Cartan stratification of the affine Grassmannian, also applied to Levi subgroups.",
+    "used_by": [
+     "22.8",
+     "40.3",
+     "40.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 165,
+  "authors": "T. Richarz",
+  "title": "Spaces with Gm-action, hyperbolic localization and nearby cycles",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/1611.01669",
+  "area": "sheaf-theory",
+  "summary": "Develops hyperbolic localization for spaces with multiplicative group action over general bases and its compatibility with base change and nearby cycles; used very widely.",
+  "results": [
+   {
+    "place": "Theorem 2.6",
+    "what": "Braden's theorem: for monodromic complexes the attracting and repelling hyperbolic restrictions are canonically isomorphic.",
+    "used_by": [
+     "9.8",
+     "9.9",
+     "10.4",
+     "11.1",
+     "11.4",
+     "11.10",
+     "12.1",
+     "12.5",
+     "12.6",
+     "13.1",
+     "17.1",
+     "17.3",
+     "19.3",
+     "19.4",
+     "19.7",
+     "20.2",
+     "20.3",
+     "20.8",
+     "20.11",
+     "20.12",
+     "21.11",
+     "21.13",
+     "22.1",
+     "23.1",
+     "24.3",
+     "24.6",
+     "24.12",
+     "25.3",
+     "25.4",
+     "25.6",
+     "25.8",
+     "25.9",
+     "26.2",
+     "26.4",
+     "26.6",
+     "27.4",
+     "27.14",
+     "28.2",
+     "28.11",
+     "28.12",
+     "29.1",
+     "29.4",
+     "33.2",
+     "34.10",
+     "35.1",
+     "35.5",
+     "36.4",
+     "36.7",
+     "36.8",
+     "37.8",
+     "39.5",
+     "39.6",
+     "39.12",
+     "40.4",
+     "40.5",
+     "40.6",
+     "41.5",
+     "41.6",
+     "41.7",
+     "41.12",
+     "42.4",
+     "42.6",
+     "42.7",
+     "43.13"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Proposition 3.1(i)(a),(iv) and Remark 3.2",
+    "what": "Hyperbolic localization commutes with pushforwards and pullbacks under base change, including direct image from the generic fibre.",
+    "used_by": [
+     "9.8",
+     "9.9",
+     "10.4",
+     "11.1",
+     "11.4",
+     "12.1",
+     "12.5",
+     "12.6",
+     "13.1",
+     "17.1",
+     "17.3",
+     "19.3",
+     "19.4",
+     "19.7",
+     "20.2",
+     "20.3",
+     "20.8",
+     "20.11",
+     "20.12",
+     "21.11",
+     "21.13",
+     "22.1",
+     "23.1",
+     "24.3",
+     "24.6",
+     "24.12",
+     "25.3",
+     "25.4",
+     "25.6",
+     "25.8",
+     "25.9",
+     "26.2",
+     "26.4",
+     "26.6",
+     "27.4",
+     "27.14",
+     "28.2",
+     "28.11",
+     "28.12",
+     "29.1",
+     "29.4",
+     "33.2",
+     "35.1",
+     "35.5",
+     "36.4",
+     "36.7",
+     "36.8",
+     "37.8",
+     "39.5",
+     "39.6",
+     "39.12",
+     "40.4",
+     "40.5",
+     "40.6",
+     "41.5",
+     "41.6",
+     "41.7",
+     "41.12",
+     "42.4",
+     "42.6",
+     "42.7",
+     "43.13"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemma 2.7, Corollaries 2.8–2.9",
+    "what": "Homotopy invariance along the affine line and contraction: pushforward to the fixed locus equals restriction to it.",
+    "used_by": [
+     "9.8",
+     "9.11",
+     "11.1",
+     "12.1",
+     "12.5",
+     "12.6",
+     "13.1",
+     "17.1",
+     "17.2",
+     "17.3",
+     "19.3",
+     "19.4",
+     "19.7",
+     "21.11",
+     "21.13",
+     "23.1",
+     "26.4",
+     "26.5",
+     "26.6",
+     "27.4",
+     "35.1",
+     "35.5",
+     "39.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 3.3",
+    "what": "Hyperbolic localization commutes with nearby cycles over a henselian discrete valuation ring, compatibly with the inertia action.",
+    "used_by": [
+     "33.3",
+     "42.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemma 2.19",
+    "what": "Contraction statement for equivariant complexes on a space such as a vector space with weights of one sign.",
+    "used_by": [
+     "20.3",
+     "20.4",
+     "21.13",
+     "43.13"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Definitions 2.1 and 2.3, §2.5",
+    "what": "Attractor and repeller diagrams and the notion of monodromic complex underlying the hyperbolic functors.",
+    "used_by": [
+     "11.10",
+     "20.3",
+     "33.3",
+     "37.8",
+     "41.5",
+     "41.12",
+     "42.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "",
+    "what": "Cited without a stated locator; presumably the general hyperbolic localization formalism.",
+    "used_by": [
+     "12.2",
+     "21.9"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 166,
+  "authors": "S. Riche",
+  "title": "Kostant section, universal centralizer, and a modular derived Satake equivalence",
+  "year": 2015,
+  "url": "https://arxiv.org/abs/1411.3112",
+  "area": "reductive-groups",
+  "summary": "Gives the Kostant section, regular elements and universal centraliser for reductive groups over integers and in positive characteristic.",
+  "results": [
+   {
+    "place": "§§4.2–4.4, Theorem 4.3.3, Propositions 4.3.4 and 4.4.1",
+    "what": "Integral Kostant section with smooth conjugation map and smooth commutative regular centraliser away from primes that are not very good.",
+    "used_by": [
+     "4.9",
+     "9.1",
+     "11.11"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§2.2–2.3, Lemma 3.1.1",
+    "what": "Regularity measured by dimension of the group centraliser, including the principal nilpotent, in arbitrary characteristic.",
+    "used_by": [
+     "10.1",
+     "10.2",
+     "10.3",
+     "11.3",
+     "14.2"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§3.1–3.3, Propositions 2.3.2, 3.2.1, Theorem 3.2.2",
+    "what": "The Kostant section maps isomorphically to the adjoint quotient, with a graded unipotent action on the slice; also for Levi subalgebras.",
+    "used_by": [
+     "14.2",
+     "14.3",
+     "14.5",
+     "15.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 167,
+  "authors": "J. Riou",
+  "title": "Exposé XVI. Classes de Chern, morphismes de Gysin, pureté absolue (Travaux de Gabber)",
+  "year": 2016,
+  "url": "https://www.cmls.polytechnique.fr/perso/orgogozo/travaux_de_Gabber/16-classes-de-Chern/gysin.pdf",
+  "area": "sheaf-theory",
+  "summary": "Supplies étale Chern classes with supports, Gysin morphisms and absolute purity.",
+  "results": [
+   {
+    "place": "§2.1, Definition 2.1.1",
+    "what": "Kummer construction of the first Chern class of a line bundle or Cartier divisor with support, compatible with forgetting supports and base change.",
+    "used_by": [
+     "20.4",
+     "20.6",
+     "20.8",
+     "20.10",
+     "21.6",
+     "22.4",
+     "22.6",
+     "22.7",
+     "22.9",
+     "22.10",
+     "23.2",
+     "23.3",
+     "25.14"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 3.1.1, Corollary 3.1.3",
+    "what": "Absolute purity: for regular schemes, cohomology with supports in a regular closed subscheme is a shifted, twisted constant sheaf.",
+    "used_by": [
+     "20.3",
+     "22.9",
+     "23.2",
+     "23.3",
+     "25.14"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Definitions 2.5.2–4, Theorem 2.5.12, Proposition 2.5.13",
+    "what": "Gysin morphisms and their compatibility with composition and with trace maps for flat morphisms.",
+    "used_by": [
+     "20.3",
+     "20.4"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorems 1.2, 1.3, Definition 2.3.1, Theorem 2.3.3, Remark 2.3.6",
+    "what": "Projective bundle formula and Chern classes, classes of regular immersions, pullback, self-intersection and composition.",
+    "used_by": [
+     "4.7",
+     "37.12"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 168,
+  "authors": "T. Saito",
+  "title": "Characteristic cycle of the exterior product of constructible sheaves",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1607.03157",
+  "area": "sheaf-theory",
+  "summary": "Computes microsupport and characteristic cycle of an exterior product of étale sheaves.",
+  "results": [
+   {
+    "place": "Theorem 2.2",
+    "what": "Singular support and characteristic cycle of an exterior product are bounded by, respectively equal to, the products of those of the factors.",
+    "used_by": [
+     "42.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 169,
+  "authors": "T. Saito",
+  "title": "The characteristic cycle and the singular support of a constructible sheaf",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1510.03018",
+  "area": "sheaf-theory",
+  "summary": "The theory of characteristic cycles of étale sheaves in positive characteristic, with the Milnor and index formulas.",
+  "results": [
+   {
+    "place": "Lemma 4.11(3), (4.18)–(4.19)",
+    "what": "Characteristic cycle of a constructible sheaf on a curve in terms of generic rank and Artin conductors.",
+    "used_by": [
+     "22.9",
+     "22.12",
+     "26.3",
+     "28.10",
+     "28.12",
+     "42.8",
+     "43.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 6.13",
+    "what": "Index formula: on a projective smooth variety, intersecting the characteristic cycle with the zero section gives the Euler characteristic.",
+    "used_by": [
+     "22.9",
+     "22.12",
+     "26.3",
+     "28.10",
+     "28.12",
+     "36.12",
+     "42.8",
+     "43.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Theorem 4.9, (4.15)",
+    "what": "Milnor formula: at an isolated characteristic point, a local intersection number gives the total dimension of the vanishing cycles.",
+    "used_by": [
+     "41.9",
+     "42.8",
+     "43.11"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemma 4.11(1)",
+    "what": "Characteristic cycle of a locally constant sheaf is a multiple of the zero section, giving the rank-based formulas.",
+    "used_by": [
+     "36.12",
+     "41.9",
+     "43.11"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Lemmas 3.2, 4.13, Proposition 4.14, Theorem 3.4",
+    "what": "Behaviour under proper pushforward, additivity, positivity for perverse sheaves and related basic properties.",
+    "used_by": [
+     "42.8",
+     "43.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Proposition 1.8, (1.17)",
+    "what": "Auxiliary statement feeding a torsion-coefficient input needed for a result of Hu.",
+    "used_by": [
+     "11.9"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 170,
+  "authors": "T. Saito, Y. Yatagawa",
+  "title": "Wild ramification determines the characteristic cycle",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1604.01513",
+  "area": "ramification",
+  "summary": "Shows that characteristic cycles depend only on wild ramification data.",
+  "results": [
+   {
+    "place": "Definition 3.1, Proposition 3.4",
+    "what": "If two sheaves satisfy the same Euler characteristic equalities universally, their characteristic cycles coincide.",
+    "used_by": [
+     "41.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 171,
+  "authors": "W. Sawin, A. Forey, J. Fresán, E. Kowalski",
+  "title": "Quantitative sheaf theory",
+  "year": 2022,
+  "url": "https://arxiv.org/abs/2101.00635",
+  "area": "sheaf-theory",
+  "summary": "Defines a complexity of ℓ-adic complexes and bounds it under the six operations, yielding uniform Betti number estimates.",
+  "results": [
+   {
+    "place": "Definitions 3.1–3.2, Theorem 5.1",
+    "what": "Complexity via generic linear sections; on projective space, total Betti numbers of tensor products are bounded by the complexities.",
+    "used_by": [
+     "21.3",
+     "21.4",
+     "22.11",
+     "25.6",
+     "25.12",
+     "36.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "Corollary 5.3",
+    "what": "Bounds for compactly supported tensor products after extension by zero.",
+    "used_by": [
+     "25.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 172,
+  "authors": "S. Schieder",
+  "title": "The Harder–Narasimhan stratification of the moduli stack of G-bundles via Drinfeld's compactifications",
+  "year": null,
+  "url": "https://arxiv.org/abs/1212.6814",
+  "area": "stacks",
+  "summary": "Provides the Harder–Narasimhan canonical reduction of G-bundles and its properties.",
+  "results": [
+   {
+    "place": "Propositions 3.2.5 and 5.1.4",
+    "what": "In characteristic zero, the canonical reduction induces the slope filtration on associated vector bundles.",
+    "used_by": [
+     "34.9",
+     "34.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 173,
+  "authors": "J.-P. Serre",
+  "title": "Géométrie algébrique et géométrie analytique",
+  "year": 1956,
+  "url": "https://www.numdam.org/article/AIF_1956__6__1_0.pdf",
+  "area": "foundations",
+  "summary": "The GAGA comparison between algebraic and analytic coherent sheaves on complex projective varieties.",
+  "results": [
+   {
+    "place": "§12, Théorèmes 1–3",
+    "what": "Analytification preserves coherent cohomology and is an equivalence, so analytic subsheaves and morphisms on projective varieties are algebraic.",
+    "used_by": [
+     "14.14",
+     "15.3",
+     "15.8"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§14",
+    "what": "Further consequences of the comparison, cited alongside full faithfulness.",
+    "used_by": [
+     "15.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 174,
+  "authors": "M. Solleveld",
+  "title": "Standard modules and intertwining operators for reductive p-adic groups",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2512.18685",
+  "area": "smooth-representations",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 175,
+  "authors": "D. I. Stewart",
+  "title": "On the minimal modules for exceptional Lie algebras: Jordan blocks and stabilisers",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/1508.02918",
+  "area": "exceptional-algebra",
+  "summary": "Lists nilpotent orbit representatives and stabilisers on minimal modules of exceptional Lie algebras, used as a comparison point.",
+  "results": [
+   {
+    "place": "Table 1, Theorem 3.2(i),(ii)",
+    "what": "Representatives for E7 on its minimal module and smoothness of stabilisers; the paper computes stabilisers independently and corrects some assertions.",
+    "used_by": [
+     "35.11"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 176,
+  "authors": "A. V. Sutherland",
+  "title": "18.785 Number Theory I, Lecture 26: The idele group, profinite groups, infinite Galois theory",
+  "year": 2017,
+  "url": "https://math.mit.edu/classes/18.785/2017fa/LectureNotes26.pdf",
+  "area": "function-fields",
+  "summary": "Lecture notes on the idele group of a global field.",
+  "results": [
+   {
+    "place": "Theorem 26.8",
+    "what": "For any global field, the multiplicative group is discrete and cocompact in the ideles of norm one.",
+    "used_by": [
+     "3.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 177,
+  "authors": "A. V. Sutherland",
+  "title": "The idele group, profinite groups, infinite Galois theory",
+  "year": 2017,
+  "url": "",
+  "area": "function-fields",
+  "summary": "Lecture notes on the idele group of a global field from an MIT number theory course.",
+  "results": [
+   {
+    "place": "Theorem 26.8",
+    "what": "The norm-one idele class group of a global field is compact.",
+    "used_by": [
+     "6.14"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 178,
+  "authors": "A. V. Sutherland",
+  "title": "18.785 Lecture 26. The idele group, profinite groups, infinite Galois theory",
+  "year": 2017,
+  "url": "https://math.mit.edu/classes/18.785/2017fa/LectureNotes26.pdf",
+  "area": "function-fields",
+  "summary": "Lecture notes on the idele group of a global field.",
+  "results": [
+   {
+    "place": "",
+    "what": "No locator is given; presumably compactness of the norm-one idele classes of a global field.",
+    "used_by": [
+     "7.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 179,
+  "authors": "A. Sutherland",
+  "title": "MIT 18.785 Fall 2019 Lecture 28",
+  "year": 2019,
+  "url": "",
+  "area": "parameters",
+  "summary": "Lecture notes on global class field theory and the Chebotarev density theorem.",
+  "results": [
+   {
+    "place": "§§28.2–4, Proposition 28.3, Theorems 28.7, 28.9, Remark 28.12",
+    "what": "Global Artin reciprocity for global fields and the Chebotarev density theorem.",
+    "used_by": [
+     "16.11",
+     "16.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 180,
+  "authors": "A. V. Sutherland",
+  "title": "Global class field theory, the Chebotarev density theorem",
+  "year": 2019,
+  "url": "https://math.mit.edu/classes/18.785/2019fa/LectureNotes28.pdf",
+  "area": "parameters",
+  "summary": "Lecture notes on global class field theory and the Chebotarev density theorem.",
+  "results": [
+   {
+    "place": "§§28.2–3, Proposition 28.3, Theorem 28.7",
+    "what": "Global reciprocity for finite abelian characters with its local compatibility and unramified local factors.",
+    "used_by": [
+     "4.3",
+     "4.10",
+     "16.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Theorem 28.9, Remark 28.12",
+    "what": "Chebotarev density theorem for global fields, including the function field case.",
+    "used_by": [
+     "4.3",
+     "16.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 181,
+  "authors": "The Stacks Project Authors",
+  "title": "The Stacks Project, Topological properties of étale morphisms",
+  "year": 2026,
+  "url": "",
+  "area": "foundations",
+  "summary": "Standard reference for properties of étale morphisms in positive characteristic.",
+  "results": [
+   {
+    "place": "Lemma 41.14.3, Tag 0EBS",
+    "what": "In positive characteristic, étale maps have invertible relative Frobenius.",
+    "used_by": [
+     "39.7",
+     "39.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 182,
+  "authors": "J. Tate",
+  "title": "Number theoretic background",
+  "year": 1979,
+  "url": "https://ncatlab.org/nlab/files/TateNumberTheory.pdf",
+  "area": "parameters",
+  "summary": "Survey of Weil groups and class field theory for local and global fields.",
+  "results": [
+   {
+    "place": "§§1.1, 1.2.3, 1.4, Proposition 1.6.1",
+    "what": "Weil groups with their reciprocity isomorphisms, norm compatibility, local-global compatibility and compactness of degree-zero idele classes.",
+    "used_by": [
+     "6.6",
+     "7.2"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 183,
+  "authors": "Y. Varshavsky",
+  "title": "Lefschetz–Verdier trace formula and a generalization of a theorem of Fujiwara",
+  "year": 2005,
+  "url": "https://arxiv.org/abs/math/0505564",
+  "area": "weights",
+  "summary": "Provides the Lefschetz–Verdier trace formula and vanishing of higher local contributions for contracting correspondences, after Fujiwara.",
+  "results": [
+   {
+    "place": "§0.2, Corollary 1.2.6, Definition 2.1.1, Theorem 2.1.3",
+    "what": "For correspondences contracting near fixed points, such as Frobenius-twisted ones, local terms are the naive traces over a general geometric base.",
+    "used_by": [
+     "9.12",
+     "13.2",
+     "13.4",
+     "17.3",
+     "19.4"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§2.2.2, Theorem 2.3.2(b),(c)",
+    "what": "Trace formula in the diagonal (Frobenius) case, including Weil complexes.",
+    "used_by": [
+     "11.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 184,
+  "authors": "J.-L. Verdier",
+  "title": "Spécialisation de faisceaux et monodromie modérée",
+  "year": 1983,
+  "url": "https://www.numdam.org/article/AST_1983__101-102__332_0.pdf",
+  "area": "sheaf-theory",
+  "summary": "The theory of specialisation of sheaves to the normal cone and tame monodromy.",
+  "results": [
+   {
+    "place": "Proposition 7.1(a), §§1, 3–5",
+    "what": "Describes nearby cycles of a function multiplied by an auxiliary coordinate, via specialisation and monodromic sheaves.",
+    "used_by": [
+     "11.9"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 185,
+  "authors": "J.-L. Waldspurger",
+  "title": "La formule de Plancherel pour les groupes p-adiques d'après Harish-Chandra",
+  "year": 2003,
+  "url": "https://doi.org/10.1017/S1474748003000082",
+  "area": "smooth-representations",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 186,
+  "authors": "Daqing Wan, Dingxin Zhang",
+  "title": "Betti number bounds for varieties and exponential sums",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2501.12623",
+  "area": "weights",
+  "summary": "Gives explicit bounds for total compactly supported Betti numbers of affine varieties defined by equations of bounded degree.",
+  "results": [
+   {
+    "place": "Corollary 4.2.4(ii)",
+    "what": "Total compact Betti number bound for affine varieties cut out by equations, mostly applied to a single hypersurface.",
+    "used_by": [
+     "21.3",
+     "21.4",
+     "22.11",
+     "25.6",
+     "25.12",
+     "36.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Theorem 4.2.1(ii)",
+    "what": "Version for affine intersections of expected dimension, with coefficients in any characteristic prime to ℓ.",
+    "used_by": [
+     "25.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 187,
+  "authors": "Ting Xue",
+  "title": "Nilpotent coadjoint orbits in small characteristic",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/1112.2399",
+  "area": "exceptional-algebra",
+  "summary": "Fixes representatives and root vector conventions for nilpotent coadjoint orbits in small characteristic.",
+  "results": [
+   {
+    "place": "§§7.3, 7.5, Table 2",
+    "what": "Convention for dual root vectors and coadjoint orbit representatives in type F4 in characteristic two.",
+    "used_by": [
+     "10.1",
+     "10.2",
+     "11.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 188,
+  "authors": "Cong Xue",
+  "title": "Smoothness of cohomology sheaves of stacks of shtukas",
+  "year": 2020,
+  "url": "https://arxiv.org/abs/2012.12833",
+  "area": "shtukas",
+  "summary": "Shows cohomology sheaves of shtukas are ind-smooth over the legs, giving actions of products of Weil groups.",
+  "results": [
+   {
+    "place": "§1.1, Theorem 6.0.12, Propositions 6.0.10, 6.0.13",
+    "what": "Ind-smoothness of the cohomology sheaves and the action of products of Weil groups, including nonsplit groups over the reductive locus.",
+    "used_by": [
+     "6.1",
+     "16.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§1.2.6–1.2.8",
+    "what": "Passing from the FWeil group action, with Frobenius corrections, to actions of the individual Weil groups.",
+    "used_by": [
+     "4.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "§§6.0.1–4",
+    "what": "Precise group scheme and integral model to which the nonsplit statements apply.",
+    "used_by": [
+     "16.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 189,
+  "authors": "Ting Xue",
+  "title": "Springer correspondence for exceptional Lie algebras and their duals in small characteristic",
+  "year": 2020,
+  "url": "https://arxiv.org/abs/1602.00340",
+  "area": "exceptional-algebra",
+  "summary": "Tabulates nilpotent orbits and centralisers for exceptional Lie algebras and their duals in bad characteristic.",
+  "results": [
+   {
+    "place": "§§2–3, Table 4 first row",
+    "what": "Dimension of the coadjoint stabiliser for the relevant orbit of F4 in characteristic two.",
+    "used_by": [
+     "10.1",
+     "10.2",
+     "11.3"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 190,
+  "authors": "Y. Yatagawa",
+  "title": "Having the same wild ramification is preserved by the direct image",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1611.01966",
+  "area": "ramification",
+  "summary": "Shows that the relation of having equal wild ramification is stable under compactly supported direct image.",
+  "results": [
+   {
+    "place": "Definitions 2.1, 2.3, 2.4, Lemma 2.2(i), Theorem 0.1",
+    "what": "Comparison of fixed-space dimensions on pro-p elements of inertia, and its preservation by shriek pushforward over a strictly henselian trait.",
+    "used_by": [
+     "41.8"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 191,
+  "authors": "Zhiwei Yun",
+  "title": "Rigidity in automorphic representations and local systems",
+  "year": 2014,
+  "url": "https://arxiv.org/abs/1405.3035",
+  "area": "geometric-langlands",
+  "summary": "Survey of rigid automorphic data, used for the geometric Kloosterman eigensheaf.",
+  "results": [
+   {
+    "place": "§3.1, §§4.2–4.7, Theorems 4.7.3 and 5.1.2(1), §5.2",
+    "what": "Construction of the Kloosterman Hecke eigensheaf, with its symmetric monoidal eigenstructure over moving legs.",
+    "used_by": [
+     "16.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 192,
+  "authors": "Zhiwei Yun",
+  "title": "Epipelagic representations and rigid local systems",
+  "year": 2015,
+  "url": "https://arxiv.org/abs/1401.7647",
+  "area": "geometric-langlands",
+  "summary": "Constructs rigid automorphic sheaves from stable functionals on Moy–Prasad quotients.",
+  "results": [
+   {
+    "place": "§§1.4, 2, 3.1–3.4, Lemma 3.4, Theorem 3.8",
+    "what": "Group data, Iwahori filtration and Birkhoff cells, the unit orbit, and the equivalence of the relevant sheaf category.",
+    "used_by": [
+     "16.4"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 193,
+  "authors": "A. V. Zelevinsky",
+  "title": "Induced representations of reductive p-adic groups II. On irreducible representations of GL(n)",
+  "year": 1980,
+  "url": "https://www.numdam.org/item/ASENS_1980_4_13_2_165_0/",
+  "area": "smooth-representations",
+  "summary": "Mentioned in the text only; no theorem names it as an input.",
+  "results": []
+ },
+ {
+  "ref": 194,
+  "authors": "Weizhe Zheng",
+  "title": "Companions on Artin stacks",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/1512.08929",
+  "area": "weights",
+  "summary": "Extends the theory of companions to Artin stacks over finite fields.",
+  "results": [
+   {
+    "place": "Proposition 4.6(1)",
+    "what": "A class in the Grothendieck group of sheaves is determined by its Frobenius traces over all finite extensions.",
+    "used_by": [
+     "42.5"
+    ],
+    "sure": true
+   }
+  ]
+ },
+ {
+  "ref": 195,
+  "authors": "Xinwen Zhu",
+  "title": "An introduction to affine Grassmannians and the geometric Satake equivalence",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1603.05593",
+  "area": "affine-grassmannians",
+  "summary": "Lecture notes used as a general reference for affine Grassmannians, Schubert varieties, Beilinson–Drinfeld fusion and geometric Satake.",
+  "results": [
+   {
+    "place": "§§5.1–5.2, Proposition 5.1.4, Theorem 5.2.9, Theorem 5.3.2",
+    "what": "Semisimple spherical category, monoidal fibre functor and identification of the Tannakian group with the dual group by highest weights.",
+    "used_by": [
+     "12.8",
+     "13.3",
+     "14.9",
+     "14.11",
+     "17.6",
+     "27.1",
+     "35.1",
+     "35.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§5.4, Proposition 5.4.2, Lemma 5.4.6, Fusion product subsection",
+    "what": "External convolution on moving points as an intermediate extension, behaviour on diagonals and permutations, and commutativity.",
+    "used_by": [
+     "12.8",
+     "13.3",
+     "14.7",
+     "14.8",
+     "14.9",
+     "14.11",
+     "14.14",
+     "17.6",
+     "18.1",
+     "35.1",
+     "35.5"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§5.3, 5.5 (5.3.9–5.3.23, 5.5.17, Remarks 5.5.8, 5.5.15)",
+    "what": "Weight functors, pinning of the dual group, grading, cyclotomic correction and half Tate twists.",
+    "used_by": [
+     "12.8",
+     "13.3",
+     "16.11",
+     "16.12",
+     "18.1",
+     "35.1",
+     "35.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Theorems 1.4.2–3, Corollary 1.4.5",
+    "what": "Beauville–Laszlo descent and uniformisation of modifications of bundles.",
+    "used_by": [
+     "14.6",
+     "14.12"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§1–2, (2.1.2), Propositions 2.1.4–5, Lemma 2.1.13, Theorem 2.1.21",
+    "what": "Schubert varieties: orbit dimensions, components, flag projections and normality in characteristic zero.",
+    "used_by": [
+     "14.7",
+     "14.8",
+     "14.11",
+     "14.12",
+     "15.6"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§3.1, Theorem 3.1.3, Proposition 3.1.9",
+    "what": "Global and convolution Grassmannians are ind-projective; disc gluing and bounded pieces as minuscule flag varieties.",
+    "used_by": [
+     "14.12",
+     "18.1"
+    ],
+    "sure": true
+   },
+   {
+    "place": "§§1–2 (determinant line, Picard group)",
+    "what": "Determinant line bundle on lattices and the Picard group of the affine Grassmannian and its rigidified version.",
+    "used_by": [
+     "14.7",
+     "14.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Theorem A.2.6, pp. 90–91",
+    "what": "Triangle from inertia invariants relating ordinary pushforward on the special fibre to nearby cycles.",
+    "used_by": [
+     "43.12",
+     "43.14"
+    ],
+    "sure": false
+   },
+   {
+    "place": "",
+    "what": "Cited without a stated locator; presumably general affine Grassmannian and Satake background.",
+    "used_by": [
+     "36.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 196,
+  "authors": "V. Zveryk",
+  "title": "Dynkin automorphism actions on Gaudin algebras",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2311.11872",
+  "area": "d-modules",
+  "summary": "Shows compatibility of the Feigin–Frenkel isomorphism with diagram automorphisms.",
+  "results": [
+   {
+    "place": "Theorem 6.2, Corollary 6.4",
+    "what": "The Feigin–Frenkel isomorphism between the critical-level centre and functions on opers is equivariant for Dynkin diagram automorphisms.",
+    "used_by": [
+     "14.6"
+    ],
+    "sure": true
+   }
+  ]
+ }
+]

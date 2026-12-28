@@ -1,0 +1,321 @@
+{
+ "columns": [
+  "2",
+  "3",
+  "5",
+  "7+"
+ ],
+ "rows": [
+  {
+   "id": "A",
+   "label": "Aₙ"
+  },
+  {
+   "id": "B",
+   "label": "Bₙ"
+  },
+  {
+   "id": "C",
+   "label": "Cₙ"
+  },
+  {
+   "id": "D",
+   "label": "Dₙ"
+  },
+  {
+   "id": "2A",
+   "label": "²Aₙ"
+  },
+  {
+   "id": "2D",
+   "label": "²Dₙ"
+  },
+  {
+   "id": "3D4",
+   "label": "³D₄, ⁶D₄"
+  },
+  {
+   "id": "G2",
+   "label": "G₂"
+  },
+  {
+   "id": "F4",
+   "label": "F₄"
+  },
+  {
+   "id": "E6",
+   "label": "E₆"
+  },
+  {
+   "id": "2E6",
+   "label": "²E₆"
+  },
+  {
+   "id": "E7",
+   "label": "E₇"
+  },
+  {
+   "id": "E8",
+   "label": "E₈"
+  }
+ ],
+ "cases": [
+  {
+   "id": "split-classical",
+   "title": "Split groups of types A, B, C and D, every characteristic",
+   "cells": [
+    "A:2",
+    "A:3",
+    "A:5",
+    "A:7+",
+    "B:2",
+    "B:3",
+    "B:5",
+    "B:7+",
+    "C:2",
+    "C:3",
+    "C:5",
+    "C:7+",
+    "D:2",
+    "D:3",
+    "D:5",
+    "D:7+"
+   ],
+   "roots": [
+    "6.3",
+    "8.2"
+   ],
+   "milestone": "M2",
+   "theorems": 29,
+   "share": 0.046
+  },
+  {
+   "id": "unitary",
+   "title": "Quasi-split unitary groups (type ²Aₙ), every characteristic",
+   "cells": [
+    "2A:2",
+    "2A:3",
+    "2A:5",
+    "2A:7+"
+   ],
+   "roots": [
+    "7.4"
+   ],
+   "milestone": "M2",
+   "theorems": 28,
+   "share": 0.0424
+  },
+  {
+   "id": "even-orthogonal",
+   "title": "Quasi-split even orthogonal groups (type ²Dₙ), every characteristic",
+   "cells": [
+    "2D:2",
+    "2D:3",
+    "2D:5",
+    "2D:7+"
+   ],
+   "roots": [
+    "5.6"
+   ],
+   "milestone": "M2",
+   "theorems": 10,
+   "share": 0.0147
+  },
+  {
+   "id": "exceptional-large",
+   "title": "Split exceptional groups in large characteristic",
+   "cells": [
+    "G2:3",
+    "G2:5",
+    "G2:7+",
+    "F4:5",
+    "F4:7+",
+    "E6:5",
+    "E6:7+",
+    "E7:5",
+    "E7:7+",
+    "E8:7+"
+   ],
+   "roots": [
+    "8.2"
+   ],
+   "milestone": "M2",
+   "theorems": 20,
+   "share": 0.0278
+  },
+  {
+   "id": "g2-2-e8-5",
+   "title": "G₂ in characteristic 2 and E₈ in characteristic 5",
+   "cells": [
+    "G2:2",
+    "E8:5"
+   ],
+   "roots": [
+    "11.1",
+    "9.13"
+   ],
+   "milestone": "M3",
+   "theorems": 36,
+   "share": 0.0594
+  },
+  {
+   "id": "f4-3",
+   "title": "F₄ in characteristic 3",
+   "cells": [
+    "F4:3"
+   ],
+   "roots": [
+    "11.1",
+    "10.5"
+   ],
+   "milestone": "M3",
+   "theorems": 36,
+   "share": 0.0594
+  },
+  {
+   "id": "e6-3",
+   "title": "Split E₆ in characteristic 3",
+   "cells": [
+    "E6:3"
+   ],
+   "roots": [
+    "13.5"
+   ],
+   "milestone": "M4",
+   "theorems": 69,
+   "share": 0.1282
+  },
+  {
+   "id": "triality",
+   "title": "Triality forms ³D₄ and ⁶D₄, every characteristic",
+   "cells": [
+    "3D4:2",
+    "3D4:3",
+    "3D4:5",
+    "3D4:7+"
+   ],
+   "roots": [
+    "9.1",
+    "12.9",
+    "17.6",
+    "18.1",
+    "16.12",
+    "18.4"
+   ],
+   "milestone": "M4",
+   "theorems": 135,
+   "share": 0.2836
+  },
+  {
+   "id": "outer-e6-odd",
+   "title": "Outer forms ²E₆ in odd characteristic",
+   "cells": [
+    "2E6:3",
+    "2E6:5",
+    "2E6:7+"
+   ],
+   "roots": [
+    "9.1",
+    "13.5",
+    "17.6",
+    "16.12",
+    "18.4"
+   ],
+   "milestone": "M4",
+   "theorems": 134,
+   "share": 0.2808
+  },
+  {
+   "id": "e7-3",
+   "title": "E₇ in characteristic 3",
+   "cells": [
+    "E7:3"
+   ],
+   "roots": [
+    "23.6",
+    "22.13"
+   ],
+   "milestone": "M5",
+   "theorems": 153,
+   "share": 0.3029
+  },
+  {
+   "id": "f4-2",
+   "title": "F₄ in characteristic 2",
+   "cells": [
+    "F4:2"
+   ],
+   "roots": [
+    "29.4"
+   ],
+   "milestone": "M6",
+   "theorems": 262,
+   "share": 0.5679
+  },
+  {
+   "id": "outer-e6-2",
+   "title": "Outer forms ²E₆ in characteristic 2",
+   "cells": [
+    "2E6:2"
+   ],
+   "roots": [
+    "34.11"
+   ],
+   "milestone": "M6",
+   "theorems": 268,
+   "share": 0.5784
+  },
+  {
+   "id": "e6-2",
+   "title": "Split E₆ in characteristic 2",
+   "cells": [
+    "E6:2"
+   ],
+   "roots": [
+    "35.1"
+   ],
+   "milestone": "M6",
+   "theorems": 300,
+   "share": 0.6469
+  },
+  {
+   "id": "e8-2",
+   "title": "E₈ in characteristic 2",
+   "cells": [
+    "E8:2"
+   ],
+   "roots": [
+    "40.3"
+   ],
+   "milestone": "M7",
+   "theorems": 404,
+   "share": 0.8643
+  },
+  {
+   "id": "e7-2",
+   "title": "E₇ in characteristic 2",
+   "cells": [
+    "E7:2"
+   ],
+   "roots": [
+    "40.8"
+   ],
+   "milestone": "M7",
+   "theorems": 409,
+   "share": 0.8753
+  },
+  {
+   "id": "e8-3",
+   "title": "E₈ in characteristic 3",
+   "cells": [
+    "E8:3"
+   ],
+   "roots": [
+    "45.13"
+   ],
+   "milestone": "M8",
+   "theorems": 477,
+   "share": 0.9914
+  }
+ ]
+}

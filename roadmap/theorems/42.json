@@ -1,0 +1,598 @@
+[
+ {
+  "id": "42.1",
+  "page": 2340,
+  "title": "A sign summand over configuration spaces and free Lie algebra rank bounds",
+  "summary": "For positions permuted by Sₘ on a curve over a valuation base, the sign-isotypic part of the nearby defect contains the derived extension of its restriction to distinct points as a summand. At multiple points this gives cohomology lower bounds from free Lie algebra dimensions, applied to minuscule E₆ and E₇ charts.",
+  "area": "sheaf-theory",
+  "also": [
+   "finite-groups",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "valuation-rings",
+   "finite-group-representations",
+   "local-systems",
+   "hecke-eigensheaves",
+   "bun-g",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.7",
+   "21.10",
+   "22.1",
+   "22.3"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   1318,
+   5810
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.2",
+  "page": 2347,
+  "title": "Secant varieties carry unavoidable singularities for minuscule E₆ and E₇ tests",
+  "summary": "For E₆ at characteristic two or E₇ at three, a test with extension classes constrained to a line has, along a general point of the r-th secant hypersurface of the curve, vanishing cycles containing the alternating part of the ordered Hecke cohomology. This forces failure of lisseness, with exterior-square multiplicity lower bounds.",
+  "area": "sheaf-theory",
+  "also": [
+   "function-fields",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "hecke-stacks",
+   "curves-divisors",
+   "local-systems",
+   "valuation-rings"
+  ],
+  "other": [
+   "secant varieties of an embedded curve"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "22.1",
+   "33.3",
+   "41.5",
+   "42.1"
+  ],
+  "sources": [
+   60,
+   113,
+   142,
+   165
+  ],
+  "words": [
+   1252,
+   3596
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.3",
+  "page": 2353,
+  "title": "Exponentially many distinct singularities on one dual pencil for E₈ characteristic three",
+  "summary": "For E₈ with nonzero old defect and degree m large, one generic affine line in the dual section space has, for each composition of m−g into parts ≥2 not congruent to 1 mod 3, many distinct points with large vanishing cycles. Both the number of singular points and their ranks grow exponentially.",
+  "area": "sheaf-theory",
+  "also": [
+   "function-fields",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "curves-divisors",
+   "dual-group-l-group",
+   "singular-support"
+  ],
+  "other": [
+   "Lie superalgebra presented by quadratic relations"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "37.3",
+   "37.4",
+   "41.12",
+   "41.13",
+   "41.14",
+   "42.2"
+  ],
+  "sources": [],
+  "words": [
+   769,
+   3072
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.4",
+  "page": 2357,
+  "title": "Section-space obstruction at coweight ϖ₃ for residual E₆, characteristic two",
+  "summary": "For adjoint E₆ or its enlarged form with level, at coweight ϖ₃, a section-space test gives a complex on the symmetric power of the curve whose scalar coaction has rank at least a binomial coefficient in the image dimension times the old defect. Under split vanishing the simultaneous origin cannot vanish.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "level-structures",
+   "local-systems",
+   "curves-divisors",
+   "perverse-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "22.1",
+   "22.9",
+   "26.6",
+   "26.12",
+   "27.3",
+   "27.4",
+   "32.1",
+   "33.2",
+   "33.4",
+   "33.13"
+  ],
+  "sources": [
+   35,
+   165
+  ],
+  "words": [
+   1265,
+   4353
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.5",
+  "page": 2363,
+  "title": "A point sheaf at the conductor divisor class in wild Abel pushforwards",
+  "summary": "Take a lisse sheaf of rank d, with an arithmeticity condition, on a curve in characteristic p whose genus g is at least 2. Then the Abel pushforward of its symmetric power in degree d(2g−2) plus the full conductor contains exactly one point sheaf, at the class of the canonical power twisted by the conductor.",
+  "area": "ramification",
+  "also": [
+   "weights",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "local-systems",
+   "ramification-theory",
+   "perverse-sheaves",
+   "etale-sheaves",
+   "curves-divisors",
+   "weights-purity",
+   "nearby-cycles"
+  ],
+  "other": [
+   "symmetric powers and Abel map to the Picard variety"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "34.2",
+   "34.3",
+   "42.4"
+  ],
+  "sources": [
+   52,
+   72,
+   107,
+   194
+  ],
+  "words": [
+   577,
+   2919
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.6",
+  "page": 2366,
+  "title": "The conductor Picard point on the one-tip E₆ chart, with colliding legs",
+  "summary": "For the enlarged E₆ group over F̄₂ and an eigencoefficient with arithmetic 27-dimensional leg system, the scalar coaction on the moving section-space test has a point sheaf at the conductor class with multiplicity at least 27ᵃ times kernel dimensions times the old rank, uniformly over collision strata of extra legs.",
+  "area": "sheaf-theory",
+  "also": [
+   "ramification",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "ramification-theory",
+   "level-structures",
+   "local-systems",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "9.9",
+   "27.3",
+   "27.4",
+   "30.2",
+   "30.3",
+   "32.1",
+   "34.2",
+   "34.3",
+   "42.4",
+   "42.5"
+  ],
+  "sources": [
+   160,
+   165
+  ],
+  "words": [
+   1773,
+   5418
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.7",
+  "page": 2374,
+  "title": "E₆ section test agrees with symmetric powers up to local systems",
+  "summary": "Assuming a condition on the singular support of the generic extension input, which off-level Hecke identities supply, the E₆ section-space test and the symmetric-power complex differ by a lisse term on the Picard variety. The conductor point bound of 27ᵃ times the old cohomology dimension then follows without constant-term hypotheses.",
+  "area": "sheaf-theory",
+  "also": [
+   "ramification",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "singular-support",
+   "perverse-sheaves",
+   "ramification-theory",
+   "level-structures",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "27.4",
+   "34.2",
+   "42.4",
+   "42.5",
+   "42.6"
+  ],
+  "sources": [
+   13,
+   56,
+   58,
+   165
+  ],
+  "words": [
+   1235,
+   4649
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.8",
+  "page": 2380,
+  "title": "Characteristic cycles of wild symmetric powers, their Abel images, and an E₆ divisor test",
+  "summary": "For any lisse sheaf of rank d on an open curve in positive characteristic, the graph intersection numbers of its symmetric powers in invariant cotangent directions are explicit products of binomial coefficients. At the critical degree the Abel image is a point sheaf plus a lisse part, extending the E₆ single-divisor test to wild systems.",
+  "area": "ramification",
+  "also": [
+   "sheaf-theory",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "local-systems",
+   "ramification-theory",
+   "perverse-sheaves",
+   "etale-sheaves",
+   "singular-support",
+   "nearby-cycles",
+   "curves-divisors"
+  ],
+  "other": [
+   "characteristic cycles",
+   "symmetric powers and Abel map"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "34.1",
+   "34.2",
+   "42.4",
+   "42.5",
+   "42.6",
+   "42.7"
+  ],
+  "sources": [
+   53,
+   54,
+   58,
+   72,
+   168,
+   169
+  ],
+  "words": [
+   756,
+   3912
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.9",
+  "page": 2385,
+  "title": "Symmetric weighted Abel fibres: hyperplane Euler series and an exponential Betti bound",
+  "summary": "For lisse systems V_d (d prime to 3) with ranks growing at most like Rᵈ on a genus-g curve, weighted Abel pushforwards over a generic line class are perverse on the linear system. Their Euler characteristics, also off a generic hyperplane, are coefficients of explicit series, and total Betti numbers are O((R+ε)ᵐ).",
+  "area": "weights",
+  "also": [
+   "sheaf-theory",
+   "function-fields"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "local-systems",
+   "perverse-sheaves",
+   "etale-sheaves",
+   "finite-group-representations"
+  ],
+  "other": [
+   "weighted Abel maps from curve powers",
+   "formal power series"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "34.2",
+   "34.3",
+   "34.6",
+   "37.2",
+   "41.14",
+   "42.8"
+  ],
+  "sources": [],
+  "words": [
+   432,
+   3405
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.10",
+  "page": 2389,
+  "title": "Stalk growth faster than adjoint tensor powers at a generic dual point, E₈",
+  "summary": "For E₈ in characteristic three with nonzero old defect, the stalk in one degree of the dual graph complex at a generic point grows at least like ρ^{−m}, where ρ solves a logarithmic-derivative equation for a product series from a quadratic Lie superalgebra. The rate exceeds 248.",
+  "area": "sheaf-theory",
+  "also": [
+   "weights",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "dual-group-l-group",
+   "curves-divisors",
+   "singular-support"
+  ],
+  "other": [
+   "Lie superalgebra presented by quadratic relations"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "33.4",
+   "34.4",
+   "37.3",
+   "37.4",
+   "41.12",
+   "41.13",
+   "41.14",
+   "42.3",
+   "42.9"
+  ],
+  "sources": [],
+  "words": [
+   629,
+   1277
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.11",
+  "page": 2391,
+  "title": "A range of exponential rates on affine slices of the E₈ dual graph",
+  "summary": "For slices of codimension about δm in the E₈ characteristic-three dual graph, compactly supported or restricted cohomology is bounded below by coefficients of an explicit series. The exponential rate exceeds 248 for every slope in (0,1) and its unique maximum exceeds 496.",
+  "area": "sheaf-theory",
+  "also": [
+   "weights",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "fourier-transform",
+   "dual-group-l-group",
+   "curves-divisors"
+  ],
+  "other": [
+   "Lie superalgebra presented by quadratic relations"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "37.3",
+   "37.4",
+   "41.12",
+   "41.13",
+   "41.14",
+   "42.9",
+   "42.10"
+  ],
+  "sources": [],
+  "words": [
+   844,
+   2454
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.12",
+  "page": 2395,
+  "title": "Replacing the high-degree extension chart by independent single-root equations on Hecke cells",
+  "summary": "For E₈ in characteristic three, taking a fixed output bundle of degree g−1 and a moving legs with one linear equation on each open highest-coroot cell reproduces the split restriction of the dual graph, up to Fourier transform. The exponential stalk lower bounds with rates above 248 and 496 follow.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "fourier-transform",
+   "curves-divisors",
+   "hecke-eigensheaves",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "33.2",
+   "41.12",
+   "41.13",
+   "42.10",
+   "42.11"
+  ],
+  "sources": [],
+  "words": [
+   1014,
+   1557
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.13",
+  "page": 2398,
+  "title": "Recovering the E₈ dual complex using only half the moving points",
+  "summary": "For E₈ in characteristic three, using only ⌈e/2⌉ moving simple points plus one stationary point of high multiplicity, then vanishing cycles of y+zλ₀ after vertical nearby cycles, recovers the split dual-graph complex on a dense open. The same exponential rank lower bounds therefore hold.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "hecke-eigensheaves",
+   "curves-divisors",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "33.2",
+   "41.11",
+   "41.12",
+   "41.13",
+   "42.10",
+   "42.11",
+   "42.12"
+  ],
+  "sources": [],
+  "words": [
+   1076,
+   1991
+  ],
+  "lean": []
+ },
+ {
+  "id": "42.14",
+  "page": 2401,
+  "title": "Exponential pencil growth with a fixed rank-two extension bundle in E₈",
+  "summary": "For E₈ in characteristic three, varying the surjection from a single rank-two extension with fixed determinant gives a pencil in the dual space with exponentially many singular points of exponentially large vanishing-cycle rank. So the complex does not descend to the bundle alone along that pencil.",
+  "area": "sheaf-theory",
+  "also": [
+   "function-fields",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "curves-divisors",
+   "dual-group-l-group",
+   "perverse-sheaves"
+  ],
+  "other": [
+   "extensions of line bundles on a curve"
+  ],
+  "distance": "far",
+  "milestone": "M8",
+  "cites": [
+   "37.3",
+   "41.14",
+   "42.3",
+   "42.10"
+  ],
+  "sources": [],
+  "words": [
+   839,
+   2968
+  ],
+  "lean": []
+ }
+]

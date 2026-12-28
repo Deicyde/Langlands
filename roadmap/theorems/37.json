@@ -1,0 +1,573 @@
+[
+ {
+  "id": "37.1",
+  "page": 2022,
+  "title": "Character bounds from bracket lifts in the E8 characteristic-three test",
+  "summary": "For the E8 noncube test with reductive pure monodromy H, scalar ranks in every large degree are bounded below by dim Hⁱ(T) times coefficients of an explicit super-product built from a Koszul-dual Lie superalgebra and its H-invariants. For positive-dimensional H with b₂ > 0 the full exponential rate R is attained.",
+  "area": "weights",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "weights-purity",
+   "highest-weight-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "33.4",
+   "33.5",
+   "33.12",
+   "33.13",
+   "34.4",
+   "36.14"
+  ],
+  "sources": [],
+  "words": [
+   678,
+   2998
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.2",
+  "page": 2026,
+  "title": "Configuration cohomology images over Artin characters, with sharp E8 rank bounds",
+  "summary": "For a semisimple pure lisse system W without H⁰ or H² and an Artin deformation of the trivial character, the image of compactly supported cohomology of ordered configurations in H^n(C^n) is a sum of contraction-filtration pieces times ideal powers. Applied to the E8 test, this gives sharp ranks near quadratic characters.",
+  "area": "weights",
+  "also": [
+   "geometric-langlands",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "local-systems",
+   "weights-purity",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "commutative-algebra"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "33.12",
+   "34.2",
+   "36.13"
+  ],
+  "sources": [
+   78
+  ],
+  "words": [
+   900,
+   3195
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.3",
+  "page": 2030,
+  "title": "Perverse subobject on symmetric powers and the multiple-point curve for E8",
+  "summary": "In the E8 characteristic-three test, the perverse cohomology of the defect on C^(n) contains a subobject tensored with stalk classes of T, filtered by pushforwards from weighted divisor maps of Lie superalgebra systems. This gives Jordan–Hölder lower bounds on Picard scalar images, including along the curve x ↦ O(nx).",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "33.4",
+   "33.12",
+   "34.2",
+   "34.4",
+   "34.5",
+   "34.7",
+   "34.8",
+   "36.13",
+   "36.14",
+   "37.2"
+  ],
+  "sources": [],
+  "words": [
+   920,
+   2837
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.4",
+  "page": 2034,
+  "title": "Full exponential rate at one canonical Picard point, and E8 Koszul-dual asymptotics",
+  "summary": "The Lie superalgebra L in the quadratic dual of the E8 adjoint has dim Lₐ ~ Rᵃ/a and invariant dimension ~ c·Rᵃ/a¹²⁵. In the characteristic-three test this yields multiplicities of the skyscraper at ω^k of order R^{kw}k^{-125w} in Picard scalar images, and rank bounds nearby.",
+  "area": "geometric-langlands",
+  "also": [
+   "exceptional-algebra",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "highest-weight-modules",
+   "curves-divisors",
+   "bun-g",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "34.4",
+   "34.8",
+   "36.14",
+   "37.3"
+  ],
+  "sources": [
+   139
+  ],
+  "words": [
+   699,
+   3259
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.5",
+  "page": 2038,
+  "title": "Supercyclic words with the Cartan square killed for the E8 adjoint",
+  "summary": "Let A be the tensor algebra on odd copies of the dual E8 adjoint modulo the dual of V_{2θ}, and cₙ the degree-n dimension of A modulo the span of supercommutators. With R the reciprocal convergence radius of the Koszul-dual series, R > 39 and Rⁿ/(5n) ≤ cₙ ≤ 9Rⁿ/(4n) for large n.",
+  "area": "exceptional-algebra",
+  "also": [
+   "foundations"
+  ],
+  "kind": "finite-check",
+  "needs": [
+   "chevalley-lie-algebras",
+   "highest-weight-modules",
+   "root-data",
+   "commutative-algebra"
+  ],
+  "other": [],
+  "distance": "now",
+  "milestone": "M7",
+  "cites": [
+   "34.4",
+   "37.4"
+  ],
+  "sources": [
+   71,
+   85,
+   115
+  ],
+  "words": [
+   180,
+   4341
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.6",
+  "page": 2043,
+  "title": "Cyclic-trace lower bounds in E8 scalar images for any reductive monodromy",
+  "summary": "In the E8 characteristic-three test, allowing trivial geometric monodromy H, scalar ranks sₙ are at least dim Hⁱ(T) times dimensions of a supersymmetric algebra quotient, hence at least coefficients of a power of the cyclic-word series. Asymptotically sₙ is bounded below by a constant times Rⁿ(log n)^{r−1}/n, with R > 39.",
+  "area": "weights",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "local-systems",
+   "weights-purity",
+   "highest-weight-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "33.4",
+   "33.13",
+   "34.4",
+   "36.14",
+   "37.1",
+   "37.5"
+  ],
+  "sources": [],
+  "words": [
+   668,
+   2286
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.7",
+  "page": 2046,
+  "title": "Split error vanishes at a noncube in the unramified E8 test",
+  "summary": "For the regular E8 coefficient on a mixed (0,3) curve family, in degrees m > max(30w, 29w+56), with w = 2g−2, the old split defect restricted to the special data is zero. Consequently the simultaneous ordinary origin model is isomorphic, compatibly with scalars, to the punctured-line model, so earlier rank inequalities apply to it.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "reductive-group-schemes"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.3",
+   "20.14",
+   "33.2",
+   "33.12",
+   "34.8",
+   "34.9",
+   "36.9",
+   "36.12",
+   "37.6"
+  ],
+  "sources": [
+   13,
+   113
+  ],
+  "words": [
+   670,
+   3690
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.8",
+  "page": 2051,
+  "title": "Vanishing of compact projections in residual E8 for both end deletions",
+  "summary": "For regular E8 data in characteristic three, nearby-cycle defects of compact constant terms to Levis of types {0,…,5} optionally with node 6 or 7, including all central twists, vanish on the multiplier cut. Hence residual compact projections vanish, and punctured-line conclusions hold for m > 30w without generic vanishing hypotheses.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "geometric-eisenstein",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "relative-perversity",
+   "nearby-cycles",
+   "hyperbolic-localization",
+   "hecke-eigensheaves",
+   "reductive-group-schemes"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "4.7",
+   "9.7",
+   "9.9",
+   "11.3",
+   "11.4",
+   "13.1",
+   "19.3",
+   "20.2",
+   "33.2",
+   "33.4",
+   "33.12",
+   "34.4",
+   "36.9",
+   "36.10",
+   "36.12",
+   "37.7"
+  ],
+  "sources": [
+   13,
+   113,
+   165
+  ],
+  "words": [
+   913,
+   8374
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.9",
+  "page": 2061,
+  "title": "Relating an E8 flag class to the 3875-dimensional Hecke kernel",
+  "summary": "For E8 in characteristic three, compare two moving adjoint legs, after taking defect, with one leg of the 3875-dimensional label. On a surface of positions there are maps between summands whose composite equals one fourteenth of cup product with a line-bundle Chern class, and the reverse composite vanishes after twisting.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "intersection-theory",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "23.5",
+   "30.12",
+   "33.5",
+   "33.6",
+   "33.7",
+   "33.8",
+   "33.9",
+   "33.11"
+  ],
+  "sources": [],
+  "words": [
+   793,
+   3122
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.10",
+  "page": 2065,
+  "title": "Sharp support bound on negative Borel degrees in the residual E8 test",
+  "summary": "For independently moving legs with preimposed dominant labels, a nonzero stalk of the E8 characteristic-three defect complex at a site has Borel cocharacter ζ ≤ γ minus an explicit combination of E6 simple coroots depending on γ mod 3. The bound is optimal for the integrality test and yields detection criteria.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "root-data",
+   "affine-grassmannian",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "11.3",
+   "30.12",
+   "33.5",
+   "33.8",
+   "33.11"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   842,
+   2454
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.11",
+  "page": 2068,
+  "title": "A determinant null on preimposed blocks and its crossing term in E8",
+  "summary": "For words of common-site spherical blocks in E8 characteristic three, the degree-two operation from the adjoint lattice determinant on the first block is zero on the final coefficient. Crossing old and new blocks gives a supported class built from the dual-basis tensor, but the determinant has degree 60 on one completed line.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "intersection-theory",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "23.5",
+   "25.14",
+   "33.5",
+   "33.11",
+   "37.9",
+   "37.10"
+  ],
+  "sources": [
+   113
+  ],
+  "words": [
+   942,
+   3018
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.12",
+  "page": 2072,
+  "title": "Secondary comparison of two determinant nulls for the first 3875 block",
+  "summary": "On the affine line of positions x_η(at)t^ν for a new 3875 block in E8 characteristic three, the difference between the global first-block null and the geometric null coming from a determinant frame equals minus one half of an explicit degree-one operation built from the cut h + z = 0.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "intersection-theory",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "4.7",
+   "9.7",
+   "23.5",
+   "30.12",
+   "33.10",
+   "33.11",
+   "37.9",
+   "37.10",
+   "37.11"
+  ],
+  "sources": [
+   113,
+   126,
+   167
+  ],
+  "words": [
+   900,
+   6384
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.13",
+  "page": 2080,
+  "title": "Extending E8 determinant flags across degree jumps in characteristic three",
+  "summary": "On an adapted disc for split E8, integral positions at node 3 or node 6 with maximal growth of the node-6 degree are determined by the residue of that degree mod 3, forming a three-cycle. A determinant section of the moving leading plane, rescaled by a power of u, extends without zeros.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "root-data",
+   "chevalley-lie-algebras",
+   "affine-grassmannian",
+   "hecke-stacks",
+   "reductive-group-schemes"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "11.3",
+   "23.5",
+   "30.12",
+   "32.14",
+   "33.10",
+   "37.10",
+   "37.11",
+   "37.12"
+  ],
+  "sources": [],
+  "words": [
+   891,
+   3354
+  ],
+  "lean": []
+ },
+ {
+  "id": "37.14",
+  "page": 2084,
+  "title": "A strict node-6 loss propagates after appending 3875 and node-6 blocks",
+  "summary": "For the E8 characteristic-three test, suppose evaluation on a highest vector of weight ρ is nonzero on positions with d₆ ≤ M and (ν,ρ) > 2M/3. Appending one block of weight ϖ₃ and l > 4D blocks of weight ϖ₆ keeps it nonzero below the new weight bound, with the deficit growing.",
+  "area": "geometric-langlands",
+  "also": [
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-stacks",
+   "geometric-satake",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "11.3",
+   "23.5",
+   "32.14",
+   "33.11",
+   "37.10",
+   "37.11",
+   "37.12",
+   "37.13"
+  ],
+  "sources": [],
+  "words": [
+   651,
+   3630
+  ],
+  "lean": []
+ }
+]

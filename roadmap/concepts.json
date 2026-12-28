@@ -1,0 +1,773 @@
+{
+ "areas": [
+  {
+   "id": "function-fields",
+   "title": "Function fields and curves",
+   "text": "Global function fields, places, adeles, curves, divisors, Picard groups, theta characteristics, Riemann–Roch."
+  },
+  {
+   "id": "reductive-groups",
+   "title": "Reductive groups",
+   "text": "Reductive groups over fields, rings and curves, quasi-split forms, isogenies, Bruhat–Tits theory, parahoric subgroups."
+  },
+  {
+   "id": "exceptional-algebra",
+   "title": "Exceptional groups, explicitly",
+   "text": "Explicit algebra of exceptional groups and Lie algebras: roots and weights, small representations, contact gradings, invariant forms, small characteristic."
+  },
+  {
+   "id": "finite-groups",
+   "title": "Finite groups",
+   "text": "Finite groups with their ordinary and modular representations and cohomology."
+  },
+  {
+   "id": "parameters",
+   "title": "L-groups and parameters",
+   "text": "Weil groups, dual groups, L-groups, Langlands parameters, semisimplification, ellipticity."
+  },
+  {
+   "id": "smooth-representations",
+   "title": "Representations of p-adic groups",
+   "text": "Smooth representations, Hecke algebras, the Satake isomorphism, types, induction, Jacquet modules."
+  },
+  {
+   "id": "automorphic-forms",
+   "title": "Automorphic forms",
+   "text": "Automorphic and cusp forms, Eisenstein series, constant terms, lifting between groups."
+  },
+  {
+   "id": "shtukas",
+   "title": "Shtukas and excursion operators",
+   "text": "Shtukas, excursion operators, V. Lafforgue's decomposition of the space of cusp forms."
+  },
+  {
+   "id": "weights",
+   "title": "Weights and L-functions",
+   "text": "ℓ-adic local systems, purity, trace formulas, companions, L-functions, monodromy groups."
+  },
+  {
+   "id": "ramification",
+   "title": "Ramification",
+   "text": "Tame and wild ramification, conductors, characteristic cycles, level structures at wild points."
+  },
+  {
+   "id": "stacks",
+   "title": "Stacks and bundles",
+   "text": "Algebraic stacks, moduli of G-bundles, modifications of bundles, deformation theory, dimensions of moduli."
+  },
+  {
+   "id": "affine-grassmannians",
+   "title": "Affine Grassmannians",
+   "text": "Loop groups, affine Grassmannians and flag varieties, Schubert varieties, geometric Satake."
+  },
+  {
+   "id": "sheaf-theory",
+   "title": "Étale and perverse sheaves",
+   "text": "Étale and perverse sheaves, relative perversity, local acyclicity, nearby cycles, hyperbolic localization, Fourier transform, singular support."
+  },
+  {
+   "id": "geometric-langlands",
+   "title": "Geometric Langlands",
+   "text": "Hecke eigensheaves, Whittaker coefficients, geometric Eisenstein series and constant terms, spectral action, categorical trace."
+  },
+  {
+   "id": "d-modules",
+   "title": "D-modules and opers",
+   "text": "D-modules, opers, Kac–Moody algebras at the critical level, quantized Hitchin systems, comparison with characteristic p."
+  },
+  {
+   "id": "foundations",
+   "title": "Foundations",
+   "text": "Commutative algebra, valuation rings, homological algebra, ∞-categories."
+  }
+ ],
+ "concepts": [
+  {
+   "id": "function-field-places",
+   "title": "Places of a global function field",
+   "area": "function-fields",
+   "status": "ready",
+   "have": [
+    "TauCeti/FieldTheory/FunctionField/Place",
+    "TauCeti/FieldTheory/FunctionField/ConstantExtension",
+    "Functoriality/FunctionField/Basic",
+    "Functoriality/FunctionField/Adele"
+   ],
+   "gap": "Places, completions, residue fields and the adele ring are available. Compactness and approximation theorems for the adele ring are not.",
+   "upstream": [
+    "FunctionFieldArithmetic",
+    "GlobalFields"
+   ]
+  },
+  {
+   "id": "curves-divisors",
+   "title": "Curves and divisors",
+   "area": "function-fields",
+   "status": "partial",
+   "have": [
+    "TauCeti/FieldTheory/FunctionField/Divisor",
+    "TauCeti/FieldTheory/FunctionField/RiemannRoch",
+    "TauCeti/AlgebraicGeometry/Curves",
+    "TauCeti/AlgebraicGeometry/PicardFunctor"
+   ],
+   "gap": "Riemann–Roch and divisors on one curve exist. Most theorems that use curves need families: relative divisors, symmetric powers and curves over a changing base.",
+   "upstream": [
+    "AlgebraicCurves",
+    "RelativeJacobiansAndIntegralCurveModels"
+   ]
+  },
+  {
+   "id": "theta-characteristics",
+   "title": "Theta characteristics",
+   "area": "function-fields",
+   "status": "missing",
+   "have": [
+    "TauCeti/FieldTheory/FunctionField/Differential"
+   ],
+   "gap": "Differentials and canonical divisors exist. A square root of the canonical bundle, its twists and its use as a pinning datum have to be defined.",
+   "upstream": [
+    "AlgebraicCurves"
+   ]
+  },
+  {
+   "id": "reductive-group-schemes",
+   "title": "Reductive group schemes",
+   "area": "reductive-groups",
+   "status": "partial",
+   "have": [
+    "TauCeti/Algebra/AlgebraicGroup/Reductive",
+    "TauCeti/Algebra/AlgebraicGroup/Pinning",
+    "TauCeti/Algebra/AlgebraicGroup/IntegralModel",
+    "TauCeti/Algebra/AlgebraicGroup/Parabolic"
+   ],
+   "gap": "Good theory over a field: maximal tori, Borel and parabolic subgroups, pinnings, smooth models over a valuation ring. No theory over a general base such as a curve, and no root datum attached to a general reductive group.",
+   "upstream": [
+    "ReductiveGroups",
+    "ReductiveGroupsPartII",
+    "ReductiveGroupsPartIII",
+    "GroupSchemesOverABase"
+   ]
+  },
+  {
+   "id": "quasi-split-forms",
+   "title": "Quasi-split and inner forms",
+   "area": "reductive-groups",
+   "status": "partial",
+   "have": [
+    "TauCeti/Algebra/AlgebraicGroup/PureInnerTwist",
+    "TauCeti/Algebra/AlgebraicGroup/Reductive/AbsoluteRootData",
+    "Functoriality/Group/PinnedForm"
+   ],
+   "gap": "This repository defines a pinned quasi-split form. Open: every quasi-split group has one, it is unique up to conjugation, and inner forms are classified.",
+   "upstream": [
+    "ReductiveGroupsPartII"
+   ]
+  },
+  {
+   "id": "bruhat-tits",
+   "title": "Bruhat–Tits theory",
+   "area": "reductive-groups",
+   "status": "partial",
+   "have": [
+    "TauCeti/GroupTheory/BruhatTits",
+    "TauCeti/AlgebraicTopology/TitsBuilding",
+    "TauCeti/RepresentationTheory/Iwahori",
+    "TauCeti/Algebra/AlgebraicGroup/IntegralModel"
+   ],
+   "gap": "Affine roots, apartments and parahoric subgroups of GLₙ exist, and hyperspecial subgroups can be defined through smooth models. The building of a general group and parahoric group schemes are open.",
+   "upstream": [
+    "ReductiveGroupsPartII"
+   ]
+  },
+  {
+   "id": "root-data",
+   "title": "Root systems and root data",
+   "area": "exceptional-algebra",
+   "status": "ready",
+   "have": [
+    "Mathlib/LinearAlgebra/RootSystem",
+    "TauCeti/LinearAlgebra/RootSystem"
+   ],
+   "gap": "Enough for every statement here. Numberings of the exceptional diagrams differ between sources: compare them before use.",
+   "upstream": [
+    "RootSystemsPartII"
+   ]
+  },
+  {
+   "id": "chevalley-lie-algebras",
+   "title": "Chevalley groups and Lie algebras",
+   "area": "exceptional-algebra",
+   "status": "partial",
+   "have": [
+    "TauCeti/Algebra/AlgebraicGroup/Chevalley",
+    "TauCeti/Algebra/Lie/Chevalley",
+    "TauCeti/Algebra/Lie/G2",
+    "TauCeti/Algebra/Lie/F4",
+    "TauCeti/Algebra/Lie/E6",
+    "TauCeti/Algebra/Lie/E7",
+    "TauCeti/Algebra/Lie/E8",
+    "TauCeti/Algebra/Lie/D4"
+   ],
+   "gap": "Exceptional Lie algebras and Chevalley groups exist. Open: the integral forms in the normalization used here, nilpotent orbits and centralizers in characteristics 2, 3 and 5.",
+   "upstream": [
+    "ChevalleyGroups",
+    "ReductiveGroupsPartIII"
+   ]
+  },
+  {
+   "id": "highest-weight-modules",
+   "title": "Highest weight and Weyl modules",
+   "area": "exceptional-algebra",
+   "status": "partial",
+   "have": [
+    "TauCeti/Algebra/Lie/HighestWeight",
+    "TauCeti/RepresentationTheory/ClassicalGroups"
+   ],
+   "gap": "Highest weight modules of Lie algebras and Weyl modules of classical groups exist. Weyl modules and minuscule representations of the exceptional groups over ℤ and in small characteristic are open.",
+   "upstream": [
+    "LieHighestWeightPartII",
+    "SchubertGeometry"
+   ]
+  },
+  {
+   "id": "finite-group-representations",
+   "title": "Representations of finite groups",
+   "area": "finite-groups",
+   "status": "ready",
+   "have": [
+    "Mathlib/RepresentationTheory",
+    "TauCeti/RepresentationTheory/CharacterTable"
+   ],
+   "gap": "Ordinary characters and group cohomology are available.",
+   "upstream": [
+    "RepresentationTheory"
+   ]
+  },
+  {
+   "id": "dual-group-l-group",
+   "title": "Dual groups and L-groups",
+   "area": "parameters",
+   "status": "partial",
+   "have": [
+    "TauCeti/RepresentationTheory/Langlands/LGroup",
+    "Functoriality/Dual/Basic",
+    "Functoriality/Dual/LGroup"
+   ],
+   "gap": "The L-group in Weil form and admissible homomorphisms are defined here for a given dual group. Open: existence and uniqueness of the dual group of a reductive group.",
+   "upstream": [
+    "LanglandsParametersAndPacketsDictionary"
+   ]
+  },
+  {
+   "id": "weil-group",
+   "title": "Weil groups",
+   "area": "parameters",
+   "status": "partial",
+   "have": [
+    "TauCeti/NumberTheory/ClassFieldTheory/WeilGroup",
+    "Functoriality/Weil/Global"
+   ],
+   "gap": "Local Weil groups come from TauCeti; the Weil group of a global function field is defined here. Open: density in the Galois group and the comparison of local and global Frobenius elements beyond the definition.",
+   "upstream": [
+    "ClassFieldTheory",
+    "FunctionFieldArithmetic"
+   ]
+  },
+  {
+   "id": "galois-parameters",
+   "title": "Langlands parameters",
+   "area": "parameters",
+   "status": "partial",
+   "have": [
+    "TauCeti/RepresentationTheory/Langlands/LParameter",
+    "TauCeti/RepresentationTheory/Langlands/AdmissibleParameter",
+    "TauCeti/RepresentationTheory/WeilDeligne",
+    "TauCeti/Algebra/AlgebraicGroup/Hopf/Pseudocharacter"
+   ],
+   "gap": "Local parameters and pseudocharacters with values in a group exist. Open: semisimple and elliptic global parameters over an ℓ-adic field with their twisting by central characters.",
+   "upstream": [
+    "LanglandsParametersAndPacketsDictionary",
+    "LanglandsParameterStacks"
+   ]
+  },
+  {
+   "id": "satake-parameters",
+   "title": "Satake parameters",
+   "area": "parameters",
+   "status": "partial",
+   "have": [
+    "TauCeti/NumberTheory/HeckeRing/GLn/HeckePolynomial/Satake",
+    "Functoriality/Local/Satake"
+   ],
+   "gap": "The relation between an unramified representation and its parameter is defined here through principal series. Open: existence, uniqueness and the Satake isomorphism for unramified groups.",
+   "upstream": [
+    "GlobalShtukasAndFunctionFieldLanglands"
+   ]
+  },
+  {
+   "id": "hecke-algebras",
+   "title": "Hecke algebras",
+   "area": "smooth-representations",
+   "status": "partial",
+   "have": [
+    "Mathlib/NumberTheory/HeckeRing",
+    "TauCeti/RepresentationTheory/Smooth/Hecke",
+    "TauCeti/NumberTheory/HeckeRing"
+   ],
+   "gap": "Hecke rings and the Hecke algebra of a compact open subgroup exist. Open: structure of the spherical and Iwahori–Hecke algebras of a general group.",
+   "upstream": [
+    "SmoothRepresentationsOfLocalGroups"
+   ]
+  },
+  {
+   "id": "smooth-representations",
+   "title": "Smooth representations",
+   "area": "smooth-representations",
+   "status": "partial",
+   "have": [
+    "TauCeti/RepresentationTheory/Smooth",
+    "TauCeti/RepresentationTheory/Tensor/Restricted",
+    "Functoriality/Local/PrincipalSeries"
+   ],
+   "gap": "Smooth and admissible representations, compact induction, Jacquet modules and restricted tensor products exist. Open: normalized parabolic induction in general, cuspidal support, types.",
+   "upstream": [
+    "SmoothRepresentationsOfLocalGroups",
+    "SmoothRepresentationsOfLocalGroupsPartII"
+   ]
+  },
+  {
+   "id": "automorphic-forms",
+   "title": "Automorphic forms",
+   "area": "automorphic-forms",
+   "status": "partial",
+   "have": [
+    "Functoriality/Automorphic/Basic",
+    "Functoriality/Automorphic/Admissible"
+   ],
+   "gap": "Automorphic forms and automorphic representations are defined here for function fields. Open: cusp forms, constant terms, Harder's finiteness theorem, decomposition into local components.",
+   "upstream": [
+    "AutomorphicFormsOnReductiveGroups",
+    "FunctionFieldArithmetic"
+   ]
+  },
+  {
+   "id": "eisenstein-series",
+   "title": "Eisenstein series",
+   "area": "automorphic-forms",
+   "status": "missing",
+   "have": [],
+   "gap": "Only classical Eisenstein series of modular forms exist. Adelic Eisenstein series, their continuation and functional equation over a function field are open.",
+   "upstream": [
+    "AutomorphicSpectralTheory"
+   ]
+  },
+  {
+   "id": "shtukas",
+   "title": "Shtukas",
+   "area": "shtukas",
+   "status": "partial",
+   "have": [
+    "TauCeti/AlgebraicGeometry/Shtuka"
+   ],
+   "gap": "Shtukas for GLᵣ without legs and with two legs exist. Open: shtukas for a general group with any legs, their moduli stacks and their cohomology.",
+   "upstream": [
+    "GlobalShtukasAndFunctionFieldLanglands",
+    "GlobalShtukasAndFunctionFieldLanglandsPartII"
+   ]
+  },
+  {
+   "id": "excursion-operators",
+   "title": "Excursion operators",
+   "area": "shtukas",
+   "status": "missing",
+   "have": [
+    "TauCeti/RingTheory/Pseudocharacter",
+    "TauCeti/Algebra/AlgebraicGroup/InvariantWord"
+   ],
+   "gap": "The algebra that turns excursion operators into parameters is partly there. The operators themselves need the cohomology of shtukas.",
+   "upstream": [
+    "GlobalShtukasAndFunctionFieldLanglands",
+    "ExcursionOperatorsAndSpectralActionPartII"
+   ]
+  },
+  {
+   "id": "local-systems",
+   "title": "ℓ-adic local systems",
+   "area": "weights",
+   "status": "partial",
+   "have": [
+    "TauCeti/AlgebraicGeometry/FiniteEtale/Galois",
+    "TauCeti/AlgebraicGeometry/Sites/Etale"
+   ],
+   "gap": "Étale fundamental groups and locally constant sheaves with finite coefficients exist. Open: ℓ-adic coefficients, monodromy groups, extension over a divisor.",
+   "upstream": [
+    "EtaleCohomologyFoundations"
+   ]
+  },
+  {
+   "id": "weights-purity",
+   "title": "Weights and purity",
+   "area": "weights",
+   "status": "missing",
+   "have": [
+    "TauCeti/NumberTheory/GaloisRepresentation/Purity"
+   ],
+   "gap": "Only the linear algebra of weights exists. Deligne's theorem and the decomposition theorem are open.",
+   "upstream": [
+    "DeligneWeightsAndPurity",
+    "DeligneWeightsAndPurityPartII",
+    "WeilConjectures"
+   ]
+  },
+  {
+   "id": "l-functions",
+   "title": "L-functions",
+   "area": "weights",
+   "status": "partial",
+   "have": [
+    "Mathlib/NumberTheory/LSeries",
+    "TauCeti/NumberTheory/LFunctions",
+    "TauCeti/FieldTheory/FunctionField/Zeta"
+   ],
+   "gap": "Dirichlet and Hecke L-functions exist. L-functions of ℓ-adic sheaves and of automorphic representations over a function field are open.",
+   "upstream": [
+    "AutomorphicLFunctionsAndLocalFactors"
+   ]
+  },
+  {
+   "id": "ramification-theory",
+   "title": "Ramification",
+   "area": "ramification",
+   "status": "partial",
+   "have": [
+    "TauCeti/NumberTheory/LocalField/Herbrand",
+    "TauCeti/RingTheory/LocalRing/RamificationGroup",
+    "TauCeti/RingTheory/Valuation/Ramification"
+   ],
+   "gap": "Ramification groups in upper and lower numbering and Artin conductors exist. Swan conductors of sheaves and characteristic cycles are open.",
+   "upstream": [
+    "LocalFieldsRamificationPartII"
+   ]
+  },
+  {
+   "id": "algebraic-stacks",
+   "title": "Algebraic stacks",
+   "area": "stacks",
+   "status": "partial",
+   "have": [
+    "Mathlib/CategoryTheory/Sites/Descent",
+    "TauCeti/AlgebraicGeometry/Stack",
+    "TauCeti/AlgebraicGeometry/AlgebraicSpace"
+   ],
+   "gap": "Algebraic and Deligne–Mumford stacks, gerbes and classifying stacks exist. Open: dimension, smoothness criteria, cotangent complex, sheaves on stacks.",
+   "upstream": [
+    "SchemeAndStackFoundations",
+    "StackPointsAndResidualGerbes"
+   ]
+  },
+  {
+   "id": "bun-g",
+   "title": "The stack of G-bundles",
+   "area": "stacks",
+   "status": "partial",
+   "have": [
+    "TauCeti/AlgebraicGeometry/Stack/PrincipalBundle",
+    "TauCeti/AlgebraicGeometry/Stack/VectorBundle",
+    "TauCeti/AlgebraicGeometry/Curves/CoherentSheaf/HarderNarasimhan"
+   ],
+   "gap": "Stacks of bundles are defined and the Harder–Narasimhan theory of sheaves on a curve exists. Open: the stack of G-bundles on a curve is algebraic and smooth, its strata, its points over a finite field.",
+   "upstream": [
+    "GlobalShtukasAndFunctionFieldLanglands"
+   ]
+  },
+  {
+   "id": "level-structures",
+   "title": "Level structures",
+   "area": "stacks",
+   "status": "missing",
+   "have": [
+    "TauCeti/AlgebraicGeometry/Stack/VectorBundle/Level"
+   ],
+   "gap": "Level structures on vector bundles exist. Parahoric, deeper and wild level structures on G-bundles are open.",
+   "upstream": [
+    "GlobalShtukasAndFunctionFieldLanglands"
+   ]
+  },
+  {
+   "id": "hecke-stacks",
+   "title": "Hecke stacks",
+   "area": "stacks",
+   "status": "missing",
+   "have": [],
+   "gap": "Modifications of G-bundles at moving points, with their projections and convolution, have to be defined.",
+   "upstream": [
+    "GlobalShtukasAndFunctionFieldLanglands"
+   ]
+  },
+  {
+   "id": "affine-grassmannian",
+   "title": "Loop groups and affine Grassmannians",
+   "area": "affine-grassmannians",
+   "status": "partial",
+   "have": [
+    "TauCeti/AlgebraicGeometry/AffineGrassmannian",
+    "TauCeti/Algebra/AlgebraicGroup/LoopGroup",
+    "TauCeti/RingTheory/AffineGrassmannian"
+   ],
+   "gap": "Loop groups and the affine Grassmannian of GLₙ through lattices exist, with Schubert bounds. Open: general groups, moving points, affine flag varieties, local models.",
+   "upstream": [
+    "GeometricSatakeAndFusion",
+    "GeometricSatakeAndFusionPartII"
+   ]
+  },
+  {
+   "id": "geometric-satake",
+   "title": "Geometric Satake",
+   "area": "affine-grassmannians",
+   "status": "missing",
+   "have": [],
+   "gap": "The equivalence between equivariant perverse sheaves and representations of the dual group is open in every form.",
+   "upstream": [
+    "GeometricSatakeAndFusion",
+    "GlobalShtukasAndFunctionFieldLanglands"
+   ]
+  },
+  {
+   "id": "etale-sheaves",
+   "title": "Étale sheaves",
+   "area": "sheaf-theory",
+   "status": "partial",
+   "have": [
+    "Mathlib/AlgebraicGeometry/Sites/Etale",
+    "Mathlib/AlgebraicGeometry/Sites/ElladicCohomology",
+    "TauCeti/AlgebraicGeometry/Sites/Etale"
+   ],
+   "gap": "The étale site, étale cohomology and constructible sheaves on schemes exist. Open: proper and smooth base change, compactly supported cohomology, duality, all operations on stacks.",
+   "upstream": [
+    "EtaleCohomologyFoundations",
+    "EtaleDualityAndPerverseSheaves"
+   ]
+  },
+  {
+   "id": "perverse-sheaves",
+   "title": "Perverse sheaves",
+   "area": "sheaf-theory",
+   "status": "missing",
+   "have": [
+    "Mathlib/CategoryTheory/Triangulated/TStructure",
+    "TauCeti/CategoryTheory/Triangulated/Recollement"
+   ],
+   "gap": "Abstract t-structures and gluing exist. Perverse sheaves on schemes and stacks are open.",
+   "upstream": [
+    "EtaleDualityAndPerverseSheaves"
+   ]
+  },
+  {
+   "id": "relative-perversity",
+   "title": "Relative perversity and local acyclicity",
+   "area": "sheaf-theory",
+   "status": "missing",
+   "have": [],
+   "gap": "Universally locally acyclic sheaves and the relative perverse t-structure of a family are open.",
+   "upstream": [
+    "EtaleDualityAndPerverseSheavesPartII"
+   ]
+  },
+  {
+   "id": "nearby-cycles",
+   "title": "Nearby and vanishing cycles",
+   "area": "sheaf-theory",
+   "status": "missing",
+   "have": [],
+   "gap": "Nearby cycles over a trait and over general bases, with the monodromy action, are open.",
+   "upstream": [
+    "LefschetzPencilsAndVanishingCycles"
+   ]
+  },
+  {
+   "id": "hyperbolic-localization",
+   "title": "Hyperbolic localization",
+   "area": "sheaf-theory",
+   "status": "missing",
+   "have": [
+    "TauCeti/Algebra/AlgebraicGroup/Dynamic"
+   ],
+   "gap": "Attractor subgroups of a cocharacter exist. Attractors of torus actions on spaces and Braden's theorem are open.",
+   "upstream": []
+  },
+  {
+   "id": "fourier-transform",
+   "title": "Fourier transform of sheaves",
+   "area": "sheaf-theory",
+   "status": "missing",
+   "have": [
+    "TauCeti/AlgebraicGeometry/Sites/Etale/ArtinSchreier"
+   ],
+   "gap": "Artin–Schreier theory on the étale site exists. The ℓ-adic Fourier transform and its properties are open.",
+   "upstream": [
+    "EtaleDualityAndPerverseSheaves"
+   ]
+  },
+  {
+   "id": "singular-support",
+   "title": "Singular support",
+   "area": "sheaf-theory",
+   "status": "missing",
+   "have": [],
+   "gap": "Singular support and characteristic cycle of an étale sheaf are open.",
+   "upstream": []
+  },
+  {
+   "id": "whittaker",
+   "title": "Whittaker coefficients",
+   "area": "geometric-langlands",
+   "status": "missing",
+   "have": [],
+   "gap": "Whittaker sheaves and coefficients, in the geometric and in the automorphic setting, are open.",
+   "upstream": []
+  },
+  {
+   "id": "geometric-eisenstein",
+   "title": "Geometric Eisenstein series",
+   "area": "geometric-langlands",
+   "status": "missing",
+   "have": [],
+   "gap": "Eisenstein series and constant term functors for sheaves on the stack of bundles are open.",
+   "upstream": []
+  },
+  {
+   "id": "hecke-eigensheaves",
+   "title": "Hecke eigensheaves",
+   "area": "geometric-langlands",
+   "status": "missing",
+   "have": [],
+   "gap": "Needs Hecke stacks and geometric Satake first.",
+   "upstream": [
+    "GeometricSatakeAndFusion"
+   ]
+  },
+  {
+   "id": "spectral-action",
+   "title": "Spectral action",
+   "area": "geometric-langlands",
+   "status": "missing",
+   "have": [],
+   "gap": "The action of sheaves on the stack of local systems on automorphic sheaves is open.",
+   "upstream": [
+    "ExcursionOperatorsAndSpectralActionPartII"
+   ]
+  },
+  {
+   "id": "categorical-trace",
+   "title": "Categorical trace",
+   "area": "geometric-langlands",
+   "status": "missing",
+   "have": [],
+   "gap": "The trace of Frobenius on a category of sheaves and its comparison with functions are open.",
+   "upstream": [
+    "RefinedTraceMethods"
+   ]
+  },
+  {
+   "id": "d-modules",
+   "title": "D-modules",
+   "area": "d-modules",
+   "status": "missing",
+   "have": [
+    "TauCeti/AlgebraicGeometry/DifferentialOperator",
+    "TauCeti/RingTheory/Derivation/DifferentialOperator"
+   ],
+   "gap": "Rings of differential operators exist. D-modules on schemes and stacks with their functors are open.",
+   "upstream": [
+    "PadicDifferentialEquationsAndRigidCohomology"
+   ]
+  },
+  {
+   "id": "opers",
+   "title": "Opers",
+   "area": "d-modules",
+   "status": "partial",
+   "have": [
+    "TauCeti/Algebra/AlgebraicGroup/Oper",
+    "TauCeti/Algebra/Lie/Oper"
+   ],
+   "gap": "Opers on the disc exist, with their normal form for GLₙ and PGLₙ. Opers on curves, their singular versions and the comparison with local systems are open.",
+   "upstream": [
+    "FormalConnectionsOpers"
+   ]
+  },
+  {
+   "id": "kac-moody",
+   "title": "Affine Kac–Moody algebras",
+   "area": "d-modules",
+   "status": "partial",
+   "have": [
+    "TauCeti/Algebra/Lie/KacMoody",
+    "TauCeti/Algebra/Lie/Current",
+    "TauCeti/Algebra/Lie/Loop"
+   ],
+   "gap": "Affine Lie algebras exist, with part of the vacuum module theory. The centre at the critical level and its action on D-modules are open.",
+   "upstream": [
+    "AffineLieAlgebras",
+    "KacMoody"
+   ]
+  },
+  {
+   "id": "intersection-theory",
+   "title": "Intersection theory",
+   "area": "stacks",
+   "status": "partial",
+   "have": [
+    "TauCeti/AlgebraicGeometry/IntersectionNumber",
+    "TauCeti/AlgebraicGeometry/Chow"
+   ],
+   "gap": "Intersection numbers on surfaces and Chow groups in part. Chern classes and equivariant theory are open.",
+   "upstream": [
+    "EquivariantIntersectionTheory"
+   ]
+  },
+  {
+   "id": "valuation-rings",
+   "title": "Valuation rings",
+   "area": "foundations",
+   "status": "ready",
+   "have": [
+    "Mathlib/RingTheory/Valuation",
+    "Mathlib/RingTheory/DiscreteValuationRing",
+    "TauCeti/RingTheory/Valuation"
+   ],
+   "gap": "Henselian and discrete valuation rings are available, also over several places at once.",
+   "upstream": [
+    "RamificationOfCompleteDiscretelyValuedFields"
+   ]
+  },
+  {
+   "id": "infinity-categories",
+   "title": "∞-categories",
+   "area": "foundations",
+   "status": "partial",
+   "have": [
+    "Mathlib/AlgebraicTopology/Quasicategory",
+    "TauCeti/AlgebraicTopology/Quasicategory",
+    "TauCeti/AlgebraicTopology/DGNerve"
+   ],
+   "gap": "Quasicategories with limits, adjunctions and the dg nerve exist. Presentable stable categories with their tensor product are open.",
+   "upstream": [
+    "InfinityCategoryTheory",
+    "EnhancedDerivedSheaves"
+   ]
+  },
+  {
+   "id": "commutative-algebra",
+   "title": "Commutative algebra",
+   "area": "foundations",
+   "status": "ready",
+   "have": [
+    "Mathlib/RingTheory",
+    "TauCeti/RingTheory"
+   ],
+   "gap": "Usually enough. Missing lemmas are good first contributions.",
+   "upstream": []
+  }
+ ]
+}

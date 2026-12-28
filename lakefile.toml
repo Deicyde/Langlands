@@ -1,0 +1,30 @@
+name = "functoriality"
+version = "0.1.0"
+description = "A Lean 4 formalization of global Langlands functoriality over function fields"
+keywords = ["math"]
+license = "Apache-2.0"
+defaultTargets = ["Functoriality"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+pp.unicode.fun = true
+
+# TauCeti asks dependents to pin a tagged commit: a toolchain tag or a nightly snapshot such as this one, whose
+# compiled files are in its public cache. Mathlib, the toolchain and the other dependencies follow TauCeti's manifest;
+# scripts/bump.sh moves all of them together.
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "main-2026-12-27"
+
+# Named so that `lake exe cache get` works from this folder. Same commit as in TauCeti's manifest.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "3b556f815b813d7d43e156c4ffc2c07abb413ce0"
+
+# Every file under Functoriality/ is built, also one that Functoriality.lean does not import.
+[[lean_lib]]
+name = "Functoriality"
+globs = ["Functoriality", "Functoriality.*"]

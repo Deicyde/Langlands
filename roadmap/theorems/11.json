@@ -1,0 +1,568 @@
+[
+ {
+  "id": "11.1",
+  "page": 291,
+  "title": "Occurrence of wild elliptic parameters in the cases G2/2, F4/3 and E8/5",
+  "summary": "In the three cases G2 in characteristic 2, F4 in 3 and E8 in 5 (split simply connected), any continuous Galois parameter with reductive closure and finite centralizer, unramified on an open U with no restriction on wild inertia, is realized by a cuspidal excursion eigenfunction. The level away from U is cut out by the torus times nonsimple positive root groups modulo some power of the maximal ideal.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "ramification",
+   "parameters"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "4.7",
+   "8.1",
+   "9.5",
+   "9.6",
+   "9.7",
+   "9.8",
+   "9.9",
+   "9.10",
+   "9.13",
+   "10.3",
+   "10.4",
+   "10.5"
+  ],
+  "sources": [
+   21,
+   98,
+   113,
+   118,
+   119,
+   165
+  ],
+  "words": [
+   357,
+   9024
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.2",
+  "page": 301,
+  "title": "Functorial transfer with arbitrary wild ramification for quasi-split targets with listed components",
+  "summary": "Transfers automorphic representations, or realizes given parameters, to a quasi-split target over a function field with all prescribed spherical classes, when every simple component of its derived group lies in a list depending on type, Galois action and characteristic. It adds wild level statements for G2, F4, E8 at primes 2, 3, 5 and recovers Swan conductors of adjoint projections from Satake classes.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "ramification",
+   "shtukas"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "galois-parameters",
+   "weil-group",
+   "automorphic-forms",
+   "satake-parameters",
+   "excursion-operators",
+   "ramification-theory",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "6.3",
+   "8.3",
+   "9.3",
+   "9.13",
+   "10.5",
+   "11.1"
+  ],
+  "sources": [],
+  "words": [
+   1525,
+   2707
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.3",
+  "page": 306,
+  "title": "Extreme jets and integral positions for F4, E7, E8 in characteristics two and three",
+  "summary": "For (F4,2), (E7,3) and (E8,3), the Borel subalgebras annihilated by coadjoint translates of the simple-root covector are described through explicit inseparable covers of the orbit and partial flag varieties, with their degrees. Curve-level jet tests detect rationality of a canonical parabolic or Borel, and in the residual case integral modification positions are unbounded for G but trivial on a Levi.",
+  "area": "exceptional-algebra",
+  "also": [
+   "reductive-groups",
+   "affine-grassmannians",
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M4",
+  "cites": [
+   "8.1",
+   "9.4",
+   "9.5",
+   "10.2",
+   "10.3"
+  ],
+  "sources": [
+   102,
+   108,
+   166,
+   187,
+   189
+  ],
+  "words": [
+   818,
+   3460
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.4",
+  "page": 310,
+  "title": "Adjoint E6 at three: Whittaker coefficients survive specialization, allowing level and genus one",
+  "summary": "For adjoint split E6 over a rank-one absolutely integrally closed valuation ring, with smooth or nodal special curve and an effective level divisor, assume a universally locally acyclic family on the level stack satisfies generic minuscule and highest-root Hecke identities. Then specialization of its Whittaker coefficients is an isomorphism, and vanishing cycles of a related restriction on a smooth chart vanish.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "whittaker",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "4.7",
+   "8.1",
+   "9.7",
+   "9.8",
+   "9.9",
+   "9.13",
+   "11.1",
+   "11.3"
+  ],
+  "sources": [
+   113,
+   154,
+   165
+  ],
+  "words": [
+   800,
+   5525
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.5",
+  "page": 316,
+  "title": "Gorenstein lifts of compact parameters with wild triality in characteristic three",
+  "summary": "In characteristic three, local and global parameters into compact groups, together with a finite quotient in S3, lift to characteristic zero over a totally ramified extension of the Witt vectors, ramified only along a finite flat divisor. The associated S3-cover can be chosen finite flat Gorenstein with a described dualizing line, even when wild inertia is not abelian.",
+  "area": "ramification",
+  "also": [
+   "parameters",
+   "function-fields"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory",
+   "valuation-rings",
+   "commutative-algebra"
+  ],
+  "other": [
+   "étale fundamental groups of open subschemes"
+  ],
+  "distance": "soon",
+  "milestone": "M4",
+  "cites": [
+   "4.5",
+   "9.10"
+  ],
+  "sources": [
+   119
+  ],
+  "words": [
+   571,
+   4126
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.6",
+  "page": 321,
+  "title": "Triality-twisted D4: a smooth integral group where wild fixed points obstruct principal fields",
+  "summary": "For split simply connected D4 twisted by C3 or S3 through a finite flat algebra with a perfect trace-like functional, the invariant Lie algebra integrates to a smooth quasi-affine group scheme. At characteristic-three fixed points the Weil-restriction subgroup cannot be smooth, and the adjoint action of the principal nilpotent loses rank; a mixed-characteristic example is given.",
+  "area": "reductive-groups",
+  "also": [
+   "exceptional-algebra",
+   "foundations"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "chevalley-lie-algebras",
+   "commutative-algebra",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M4",
+  "cites": [
+   "9.1",
+   "9.10"
+  ],
+  "sources": [
+   74
+  ],
+  "words": [
+   681,
+   3248
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.7",
+  "page": 325,
+  "title": "Wild triality points enlarge the nilpotent locus of D4 covectors by length l",
+  "summary": "For the smooth triality group of Theorem 11.6 on a curve in characteristic three, the locus of pointwise nilpotent covectors near the principal Higgs field, in a smooth chart of the bundle stack, is smooth of dimension equal to the chart dimension plus the length l of an invariant-algebra quotient. That excess l is positive at C3-fixed points.",
+  "area": "stacks",
+  "also": [
+   "reductive-groups",
+   "geometric-langlands"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "chevalley-lie-algebras",
+   "algebraic-stacks",
+   "bun-g",
+   "commutative-algebra"
+  ],
+  "other": [
+   "cotangent fields on the stack of torsors under a smooth non-reductive group scheme"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "9.4",
+   "11.6"
+  ],
+  "sources": [
+   112
+  ],
+  "words": [
+   578,
+   3725
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.8",
+  "page": 329,
+  "title": "Triality-twisted D4 with level on a curve: nilpotent cotangent fields form one orbit",
+  "summary": "On a smooth curve over a mixed characteristic (0,3) valuation ring, a triality-twisted D4 group with level along a divisor is built as a smooth group with explicit open cell. Its pointwise nilpotent cotangent fields with prescribed restriction to the simple extension directions form exactly one free orbit of the positive unipotent sections, and nothing additional appears in characteristic three.",
+  "area": "reductive-groups",
+  "also": [
+   "exceptional-algebra",
+   "stacks",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "bruhat-tits",
+   "chevalley-lie-algebras",
+   "valuation-rings",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M4",
+  "cites": [
+   "11.5",
+   "11.6",
+   "11.7"
+  ],
+  "sources": [
+   35,
+   48,
+   74
+  ],
+  "words": [
+   766,
+   3828
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.9",
+  "page": 334,
+  "title": "Comparison of generic and special vanishing cycles for a weighted homogeneous test function",
+  "summary": "Over an absolutely integrally closed valuation ring, take a G_m-equivariant locally acyclic complex on a smooth affine scheme with a smooth function homogeneous of weight d and a fixed section. The vanishing-cycle stalks at the section on generic and special fibres have naturally isomorphic graded cohomology, without Galois compatibility; inertia on them becomes trivial or unipotent after a d-th root.",
+  "area": "sheaf-theory",
+  "also": [
+   "weights",
+   "foundations"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [],
+  "sources": [
+   113,
+   119,
+   122,
+   169,
+   184
+  ],
+  "words": [
+   390,
+   2814
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.10",
+  "page": 337,
+  "title": "Vanishing-cycle trace as a difference of rational point sums, with a nonvanishing criterion",
+  "summary": "Over a finite field, for an equivariant Weil complex and a homogeneous function with isolated vanishing cycles at a fixed point, the Frobenius-lift supertrace on the shifted vanishing cycles equals a difference of two sums of stalk traces over contracting points. A conditional criterion for families follows: nonzero trace on the generic model forces a nonzero rational stalk trace.",
+  "area": "weights",
+  "also": [
+   "sheaf-theory",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "nearby-cycles",
+   "weights-purity",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "11.9"
+  ],
+  "sources": [
+   78,
+   113,
+   119,
+   122,
+   165,
+   183
+  ],
+  "words": [
+   709,
+   2216
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.11",
+  "page": 340,
+  "title": "One twisted Hecke eigensheaf on a degenerate curve suffices for ramified realization",
+  "summary": "For tamely quasi-split forms of D4 with p odd and E6 with p above three, assume one Hecke eigensheaf, fixed by arithmetic transport, on an everywhere unramified degeneration of the curve, with one-dimensional vanishing cycles at the principal cotangent point. Then the original possibly wild parameter is realized by a cuspidal excursion eigenfunction at some principal level.",
+  "area": "geometric-langlands",
+  "also": [
+   "shtukas",
+   "parameters",
+   "automorphic-forms"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "function-field-places",
+   "quasi-split-forms",
+   "bruhat-tits",
+   "galois-parameters",
+   "algebraic-stacks",
+   "bun-g",
+   "hecke-stacks",
+   "perverse-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "excursion-operators",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "4.4",
+   "4.7",
+   "4.9",
+   "8.4",
+   "9.1",
+   "9.10",
+   "11.9",
+   "11.10"
+  ],
+  "sources": [
+   10,
+   98,
+   112,
+   119,
+   130,
+   146,
+   166
+  ],
+  "words": [
+   834,
+   6466
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.12",
+  "page": 348,
+  "title": "Mixed-characteristic equations for the nilpotent cone and a transverse test, wild triality",
+  "summary": "For the smooth triality group on a curve whose base is a complete Noetherian local domain (characteristic 0, residue characteristic 3), the pointwise nilpotent locus near the principal point is cut out in local coordinates by a module N, killed by 3, built from the cokernel of a trace. Its flat closure is smooth Lagrangian, and a homogeneous weight-two function meets it transversely.",
+  "area": "stacks",
+  "also": [
+   "reductive-groups",
+   "geometric-langlands"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "quasi-split-forms",
+   "chevalley-lie-algebras",
+   "algebraic-stacks",
+   "bun-g",
+   "valuation-rings",
+   "commutative-algebra"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "11.6",
+   "11.7",
+   "11.11"
+  ],
+  "sources": [
+   10,
+   35,
+   48,
+   112
+  ],
+  "words": [
+   730,
+   5257
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.13",
+  "page": 354,
+  "title": "Geometrizing a compact arithmetic image with wild triality diagram in characteristic three",
+  "summary": "In characteristic three, a continuous surjection from the fundamental group onto a compact group with wild triality quotient is realized on a degenerating family of stacky curves whose generic member is smooth and projective, with full geometric monodromy and the original open on one component. The extra vertical nilpotent directions are computed exactly, with their number given by ramification orders.",
+  "area": "function-fields",
+  "also": [
+   "ramification",
+   "stacks",
+   "parameters"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory",
+   "algebraic-stacks",
+   "bun-g",
+   "quasi-split-forms",
+   "valuation-rings"
+  ],
+  "other": [
+   "twisted stacky nodal curves"
+  ],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "9.10",
+   "11.5",
+   "11.6",
+   "11.12"
+  ],
+  "sources": [
+   83,
+   119,
+   156
+  ],
+  "words": [
+   745,
+   6326
+  ],
+  "lean": []
+ },
+ {
+  "id": "11.14",
+  "page": 361,
+  "title": "Different bounds for covers over curve degenerations and the Frobenius obstruction",
+  "summary": "At a point of a mixed-characteristic curve whose special fibre is Gorenstein, étale covers of the smooth locus have special branches whose different is bounded by the conductor. Hence nodes allow only tame branches, while wild ramification at worse singularities forces a nonzero Frobenius kernel on the normalization quotient, with an explicit lower bound. Smoothed nodes admit a Kummer description.",
+  "area": "ramification",
+  "also": [
+   "foundations",
+   "function-fields"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "curves-divisors",
+   "ramification-theory",
+   "valuation-rings",
+   "commutative-algebra"
+  ],
+  "other": [],
+  "distance": "now",
+  "milestone": "M4",
+  "cites": [],
+  "sources": [],
+  "words": [
+   493,
+   2523
+  ],
+  "lean": []
+ }
+]

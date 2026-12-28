@@ -1,0 +1,65 @@
+name: Dashboard
+
+# Publishes the status page on GitHub Pages (scripts/dashboard/build.py): every 30 minutes, after each
+# CI run on main and after each claim. It only reads the repository, and it never checks out or runs code
+# from pull requests. It is switched on with the repository variable LIVE.
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_run:
+    workflows: [CI, Claim]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dashboard:
+    if: >-
+      vars.LIVE == 'true' &&
+      (github.event_name != 'workflow_run' ||
+       github.event.workflow_run.conclusion == 'success' ||
+       github.event.workflow_run.conclusion == 'failure')
+    # On the job, not the workflow: a skipped run must not displace a waiting one.
+    concurrency:
+      group: dashboard
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: read
+      issues: read
+      pull-requests: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Fetch the state of main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p .lake/check
+          gh release download check-main --pattern sorries.json --pattern decls.json --pattern history.json \
+            --dir .lake/check --clobber
+      - name: Fetch the state of the upstream roadmaps
+        continue-on-error: true # then the page shows the last known state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/upstream.py
+      - name: Build the page
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/dashboard/build.py _site
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5

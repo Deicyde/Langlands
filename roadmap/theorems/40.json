@@ -1,0 +1,382 @@
+[
+ {
+  "id": "40.1",
+  "page": 2231,
+  "title": "Ordered moving Hecke correction through the contact subgroup for E₈ in characteristic two",
+  "summary": "For split E₈ with arbitrarily colliding ordered one-step legs, the corrected pushforward of the moving defect fits into localization triangles measuring first departures from a contact subgroup. At the split point its cohomology has a filtration indexed by subsets of legs, with the all-spherical term injecting and total rank 2·249ᵐ times that of one stalk.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "geometric-satake",
+   "level-structures",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "20.6",
+   "20.10",
+   "24.8",
+   "27.12",
+   "30.14",
+   "35.14",
+   "36.5",
+   "36.6",
+   "36.7",
+   "36.8",
+   "39.7",
+   "39.8",
+   "39.9",
+   "39.12",
+   "39.14"
+  ],
+  "sources": [
+   113,
+   154
+  ],
+  "words": [
+   1320,
+   5477
+  ],
+  "lean": []
+ },
+ {
+  "id": "40.2",
+  "page": 2238,
+  "title": "The E₈ residual stalk vanishes when the E₇ highest reading has nonzero derivative",
+  "summary": "In characteristic two, for split E₈ on a curve with the node-7 cut and Levi field having parameters in degrees 6, 10 and 18, the defect stalk of any generic Hecke eigencoefficient is zero whenever the degree-18 parameter has generically nonzero derivative. No condition on common zeros or the other parameters is needed.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "geometric-satake",
+   "local-systems",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "20.6",
+   "25.14",
+   "28.14",
+   "33.5",
+   "33.6",
+   "36.5",
+   "36.8",
+   "39.6",
+   "39.12",
+   "39.13",
+   "40.1"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   535,
+   4766
+  ],
+  "lean": []
+ },
+ {
+  "id": "40.3",
+  "page": 2244,
+  "title": "Irrational regular cuts vanish for E₈ in characteristic two, giving occurrence at any level",
+  "summary": "For split E₈, the defect of an eigencoefficient vanishes at any cut whose differential is regular nilpotent with annihilated Borel not rational over the function field. Consequently every continuous parameter with reductive closure and finite centralizer over a characteristic-two function field is realized by a cuspidal representation, with wild level allowed.",
+  "area": "automorphic-forms",
+  "also": [
+   "sheaf-theory",
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "excursion-operators",
+   "galois-parameters",
+   "satake-parameters",
+   "dual-group-l-group",
+   "function-field-places",
+   "bun-g",
+   "nearby-cycles",
+   "hecke-stacks",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "27.6",
+   "33.5",
+   "36.5",
+   "36.8",
+   "39.6",
+   "40.1",
+   "40.2"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   575,
+   4926
+  ],
+  "lean": []
+ },
+ {
+  "id": "40.4",
+  "page": 2250,
+  "title": "Compact projection cancels all departures from the SL₂ ribbon, E₈ characteristic two",
+  "summary": "For split E₈ with many disjoint probe legs and m further legs colliding arbitrarily, the iterated eigen-output injects by localization into compact cohomology of the complement of the rank-one tower. After filtering by scaling limits at most 4ᵐ words in the extreme frames remain, giving a lower bound of twice the output's Betti number.",
+  "area": "sheaf-theory",
+  "also": [
+   "exceptional-algebra",
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "hyperbolic-localization",
+   "fourier-transform",
+   "level-structures",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "20.6",
+   "36.4",
+   "36.7",
+   "36.8",
+   "39.8",
+   "39.9",
+   "39.12"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1327,
+   5055
+  ],
+  "lean": []
+ },
+ {
+  "id": "40.5",
+  "page": 2256,
+  "title": "Simultaneous projective recovery of full, pure and finite-pole triangles in E₈",
+  "summary": "In characteristic two, for split E₈ in either parabolic presentation and any number of disjoint moving legs, compact integrals over full lines, pure points and their complements are recovered, compatibly with localization triangles, as projective integrals of one coefficient on a weighted affine bundle whose compact push to the leg base vanishes.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "fourier-transform",
+   "level-structures",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "20.2",
+   "20.6",
+   "20.10",
+   "35.14",
+   "36.4",
+   "36.6",
+   "36.7",
+   "36.8",
+   "39.6",
+   "39.12"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1225,
+   4479
+  ],
+  "lean": []
+ },
+ {
+  "id": "40.6",
+  "page": 2262,
+  "title": "A single pure point sees the whole adjoint tensor when E₈ legs collide",
+  "summary": "For split E₈ with m possibly coinciding legs, the adjoint tensor times the residual stalk restricts split injectively to a single pure history point, using alternating roots in the type D₇ case. A single attracting space, a weighted affine space, recovers it by a projective integral, and recursive equations on its support are given.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "bun-g",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-stacks",
+   "hecke-eigensheaves",
+   "affine-grassmannian",
+   "geometric-satake",
+   "hyperbolic-localization",
+   "level-structures",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "20.6",
+   "36.4",
+   "36.7",
+   "36.8",
+   "39.6",
+   "39.9",
+   "39.12",
+   "39.13",
+   "40.4",
+   "40.5"
+  ],
+  "sources": [
+   113,
+   165
+  ],
+  "words": [
+   1328,
+   4310
+  ],
+  "lean": []
+ },
+ {
+  "id": "40.7",
+  "page": 2268,
+  "title": "No zeros of the transported field and a Chern relation on moving E₈ histories",
+  "summary": "For E₈ in characteristic two with a generically regular nilpotent section whose Borel is irrational, every integral modification over a small open keeps the field nonzero and nilpotent. Hence the top-range Chern class c₂₄₀ of the evaluated adjoint bundle vanishes on all modification parameter spaces and acts by zero on the moving coefficient.",
+  "area": "stacks",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "curves-divisors",
+   "bun-g",
+   "hecke-stacks",
+   "intersection-theory",
+   "etale-sheaves",
+   "nearby-cycles"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "9.7",
+   "19.2",
+   "36.8",
+   "39.6",
+   "40.4",
+   "40.6"
+  ],
+  "sources": [
+   108
+  ],
+  "words": [
+   788,
+   1949
+  ],
+  "lean": []
+ },
+ {
+  "id": "40.8",
+  "page": 2271,
+  "title": "Cuspidal joint excursion eigenvectors for split simply connected E₇ in characteristic two",
+  "summary": "For a curve over a finite field of characteristic two and any continuous parameter into the adjoint dual group with reductive closure and finite centralizer, unramified on an open U, there is a nonzero cuspidal excursion eigenfunction, hyperspecial on U with principal level elsewhere. A full-cut defect vanishes at every nonsquare parameter.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters",
+   "sheaf-theory"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "excursion-operators",
+   "galois-parameters",
+   "dual-group-l-group",
+   "satake-parameters",
+   "function-field-places",
+   "bun-g",
+   "nearby-cycles",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "4.14",
+   "19.2",
+   "35.4",
+   "35.5",
+   "38.5",
+   "40.2",
+   "40.3",
+   "40.7"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   522,
+   6462
+  ],
+  "lean": []
+ }
+]

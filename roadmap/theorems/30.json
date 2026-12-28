@@ -1,0 +1,647 @@
+[
+ {
+  "id": "30.1",
+  "page": 1497,
+  "title": "A forced conormal direction of bounded codimension for E6 opposite minuscule pairs",
+  "summary": "In the residual E6 test at two with m moving pairs of opposite minuscule legs, every nonzero cohomology degree of the defect stalk produces classes in an exceptional restriction to the pure locus. Hence the singular support meets the m-dimensional conormal fibre in dimension at least m minus a bound independent of m.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "singular-support",
+   "hecke-eigensheaves",
+   "affine-grassmannian",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.9",
+   "26.5",
+   "26.6",
+   "26.7",
+   "26.12",
+   "27.3",
+   "27.4",
+   "27.9"
+  ],
+  "sources": [
+   58,
+   113
+  ],
+  "words": [
+   751,
+   3319
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.2",
+  "page": 1501,
+  "title": "Casimir insertion classes at all moving minuscule collisions in residual E6",
+  "summary": "For any number of moving legs of the two minuscule E6 types in residue characteristic two, restricting the collision stalk along the torus section produces in the field cohomology all ordered Casimir operator insertions with Kummer classes, and graph subalgebra contributions. This gives explicit lower bounds, factorial in the top configuration degree.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "dual-group-l-group",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "22.3",
+   "26.7",
+   "26.12",
+   "27.4",
+   "27.10",
+   "28.3",
+   "28.6"
+  ],
+  "sources": [],
+  "words": [
+   882,
+   4681
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.3",
+  "page": 1507,
+  "title": "Pair residues characterize Casimir insertion classes; exact ranks and growth for E6",
+  "summary": "The span of all ordered Casimir insertions over a semisimple Lie algebra equals the common kernel of Cartan projections paired with edge residues in an exterior algebra with triangle relations, with a partition decomposition and Euler identity giving generating functions for ranks. For E6 this determines the inserted part of the field image of the moving stalk.",
+  "area": "exceptional-algebra",
+  "also": [
+   "geometric-langlands",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "highest-weight-modules",
+   "chevalley-lie-algebras",
+   "finite-group-representations",
+   "bun-g",
+   "hecke-stacks",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "26.12",
+   "30.2"
+  ],
+  "sources": [
+   88
+  ],
+  "words": [
+   863,
+   2735
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.4",
+  "page": 1512,
+  "title": "Stalk propagation across pole-translation planes by cubic collisions in residual E6",
+  "summary": "In the residual E6 test, symmetric triples of equal minuscule legs have defect complexes supported near an affine plane and a line of pole translations, with a uniform perverse-type lower bound. If the unmodified stalk is nonzero, the lowest cohomological degree attained over all such configurations propagates injectively when any new disjoint triples are added.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "hecke-eigensheaves",
+   "affine-grassmannian",
+   "root-data",
+   "chevalley-lie-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.9",
+   "19.2",
+   "21.7",
+   "21.10",
+   "26.6",
+   "26.7",
+   "26.8",
+   "26.12",
+   "27.4",
+   "27.8",
+   "27.9",
+   "27.10",
+   "28.4",
+   "28.5",
+   "30.1",
+   "30.3"
+  ],
+  "sources": [
+   87,
+   113
+  ],
+  "words": [
+   896,
+   5421
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.5",
+  "page": 1518,
+  "title": "A Cartan direct summand for two opposite minuscule legs of E6",
+  "summary": "In the residual E6 test in characteristic two with a dual pair of minuscule legs, the 650-dimensional Cartan part of the endomorphisms of the 27 splits off the defect complex along the torus section, including on the leg diagonal. For any number of legs the field image of the stalk lies between the kernels defined by all pair residues and by opposite-type residues.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "dual-group-l-group",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "26.7",
+   "26.12",
+   "27.4",
+   "27.8",
+   "27.9",
+   "27.10",
+   "28.3",
+   "30.2",
+   "30.3"
+  ],
+  "sources": [],
+  "words": [
+   755,
+   4134
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.6",
+  "page": 1524,
+  "title": "Casimir insertions for every number of moving adjoint legs in residual E6",
+  "summary": "For n moving adjoint legs colliding at a continued pure endpoint, the defect stalk maps to field cohomology whose image contains all ordered insertions of one minus the Casimir with Kummer classes. Consequently its Poincaré series is bounded below, with factorial growth in n, both on the whole stalk and on symmetric invariants.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "highest-weight-modules",
+   "chevalley-lie-algebras",
+   "dual-group-l-group",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "22.3",
+   "23.4",
+   "26.12",
+   "27.10",
+   "28.3",
+   "28.6",
+   "28.7",
+   "30.2"
+  ],
+  "sources": [],
+  "words": [
+   704,
+   5199
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.7",
+  "page": 1530,
+  "title": "Constant summands of unbounded multiplicity along an axis for repeated E6 modifications",
+  "summary": "In residual E6 at two, chains of m opposite minuscule blocks admit a finite two-parameter family of endpoints. Exceptional restriction to products of punctured axes contains constant maps given by endomorphisms satisfying a binary recursion; if the defect stalk is nonzero, one axis carries a constant direct summand for unboundedly many m.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "affine-grassmannian",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "26.5",
+   "26.7",
+   "26.12",
+   "27.4",
+   "27.8",
+   "27.9",
+   "27.10",
+   "28.7",
+   "30.2",
+   "30.6"
+  ],
+  "sources": [],
+  "words": [
+   806,
+   4577
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.8",
+  "page": 1536,
+  "title": "Additive projection splitting for repeated opposite minuscule tests in residual E6",
+  "summary": "For repeated opposite minuscule blocks, the unmodified defect is a direct summand of the compactly supported and ordinary pushforwards along the additive map (a,b) to a²+b, after any base change, compatibly with restriction to the axes. It survives over an identity modification, and in arithmetic setups failure of cuspidal occurrence forces a nonzero compact supertrace.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "affine-grassmannian",
+   "curves-divisors"
+  ],
+  "other": [
+   "Frobenius-type return action and supertrace"
+  ],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "26.5",
+   "26.7",
+   "26.12",
+   "27.4",
+   "27.8",
+   "27.9",
+   "30.5",
+   "30.7"
+  ],
+  "sources": [],
+  "words": [
+   893,
+   3313
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.9",
+  "page": 1540,
+  "title": "Complementary axis projectors for the residual E6 test, with summands through crossing",
+  "summary": "For repeated opposite minuscule blocks at one point in residual E6, the matrices attached to words in the two axes are determined by two complementary projectors on each cohomology degree of the defect stalk, mixed words vanishing. The corresponding pieces of the two axes are direct summands on an open set containing their crossing point.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "26.5",
+   "26.7",
+   "26.12",
+   "27.4",
+   "27.8",
+   "27.9",
+   "27.10",
+   "30.5",
+   "30.7",
+   "30.8"
+  ],
+  "sources": [],
+  "words": [
+   660,
+   4486
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.10",
+  "page": 1545,
+  "title": "Only the conic axis survives: the quasi-minuscule projector vanishes in E6",
+  "summary": "In the same residual E6 setting, one of the two complementary axis projectors is zero and the other is the identity on each cohomology degree of the defect stalk. Hence the whole stalk appears as a constant summand along one punctured axis for every number of repeated blocks, which arithmetic failure of cuspidality would make nonzero.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "exceptional-algebra"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "geometric-satake",
+   "etale-sheaves",
+   "nearby-cycles",
+   "hecke-eigensheaves",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "26.5",
+   "26.7",
+   "26.12",
+   "27.4",
+   "27.8",
+   "27.9",
+   "30.1",
+   "30.7",
+   "30.8",
+   "30.9"
+  ],
+  "sources": [],
+  "words": [
+   474,
+   2195
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.11",
+  "page": 1548,
+  "title": "Exterior coefficient detection at total minuscule collisions in E6, both labels",
+  "summary": "For split adjoint E6 in residue characteristic two with legs of both minuscule types, a quadratic perturbation of the cut yields support and dimension bounds on a locus of integral positions. Cohomology classes alternating within blocks of any subdivision are detected by restriction to that locus, covering all but an exponentially small part of a tensor power.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "relative-perversity",
+   "hecke-eigensheaves",
+   "valuation-rings",
+   "finite-group-representations",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.10",
+   "21.12",
+   "22.2",
+   "27.7",
+   "27.8",
+   "28.4",
+   "28.5"
+  ],
+  "sources": [
+   113,
+   119
+  ],
+  "words": [
+   906,
+   4538
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.12",
+  "page": 1554,
+  "title": "Split E8 in characteristic three: position bounds at symmetric leg collisions",
+  "summary": "For split E8 over a mixed-characteristic (0,3) valuation base, nonzero stalks of the perturbed defect at a symmetric collision of n minimal-coweight legs satisfy integrality and stationarity conditions on the lattice. A quadratic perturbation then bounds the dominant position, sharply for those conditions, and a sign-isotypic formula computes the proper fibre cohomology under an equivariant decomposition hypothesis.",
+  "area": "geometric-langlands",
+  "also": [
+   "exceptional-algebra",
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "hecke-eigensheaves",
+   "valuation-rings",
+   "chevalley-lie-algebras",
+   "root-data",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "21.10",
+   "21.12",
+   "23.5",
+   "25.5",
+   "28.4"
+  ],
+  "sources": [
+   42,
+   74,
+   113
+  ],
+  "words": [
+   1012,
+   7015
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.13",
+  "page": 1562,
+  "title": "Stationary position bounds for unordered highest-coroot collisions in F4, characteristic two",
+  "summary": "For split F4 in residue characteristic two with n colliding highest-coroot legs and a perturbation of the leg divisor, nonzero invariant stalks have positions in a short explicit list satisfying integrality and congruence conditions. The order of the perturbation then gives a sharp dominance bound, and a quadratic one yields an exterior-power formula for the fibre cohomology.",
+  "area": "geometric-langlands",
+  "also": [
+   "exceptional-algebra",
+   "affine-grassmannians",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "hecke-eigensheaves",
+   "valuation-rings",
+   "root-data",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "9.7",
+   "11.3",
+   "21.12",
+   "24.2",
+   "24.5",
+   "24.8",
+   "26.3",
+   "27.12",
+   "28.4",
+   "30.12"
+  ],
+  "sources": [
+   42,
+   74,
+   113,
+   164
+  ],
+  "words": [
+   850,
+   5075
+  ],
+  "lean": []
+ },
+ {
+  "id": "30.14",
+  "page": 1568,
+  "title": "Alternating detection for unperturbed F4 collisions, with dimension slope 81/104",
+  "summary": "At a collision of n highest-coroot legs for split F4 in residue characteristic two, classes alternating within blocks of a partition into few blocks restrict injectively from the unperturbed fibre to an explicit closed locus of integral lattices. For tensor powers of the 26-dimensional module this captures almost everything on a locus of dimension about 81n/104.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "affine-grassmannians",
+   "finite-groups"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "reductive-group-schemes",
+   "bun-g",
+   "hecke-stacks",
+   "affine-grassmannian",
+   "etale-sheaves",
+   "nearby-cycles",
+   "perverse-sheaves",
+   "hecke-eigensheaves",
+   "valuation-rings",
+   "root-data",
+   "finite-group-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.12",
+   "24.2",
+   "24.3",
+   "24.5",
+   "24.7",
+   "24.8",
+   "26.3",
+   "27.12",
+   "30.11",
+   "30.13"
+  ],
+  "sources": [
+   113,
+   164
+  ],
+  "words": [
+   714,
+   3832
+  ],
+  "lean": []
+ }
+]

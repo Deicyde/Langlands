@@ -1,0 +1,170 @@
+[
+ {
+  "id": "8.1",
+  "page": 178,
+  "title": "Coadjoint covectors admit isolated Hecke modifications in every characteristic",
+  "summary": "For split simply connected H, the locus of covectors lying in only finitely many Borel annihilators is open and contains the Whittaker covectors. For a power series A(t) starting there but vanishing on no Borel, some affine Grassmannian modification is an isolated regular point with nonzero residue pairing.",
+  "area": "affine-grassmannians",
+  "also": [
+   "exceptional-algebra",
+   "reductive-groups"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "chevalley-lie-algebras",
+   "root-data",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [],
+  "words": [
+   344,
+   1467
+  ],
+  "lean": []
+ },
+ {
+  "id": "8.2",
+  "page": 180,
+  "title": "Split realization and transfer including G2 in characteristic three",
+  "summary": "For split H over a function field with p above the bound (0 classical, 2 for G₂, 3 for F₄ and E₆, E₇, 5 for E₈), elliptic parameters occur as cuspidal excursion eigenvalues, Weil parameters are realized, and automorphic representations of any reductive group transfer to H at all good places.",
+  "area": "automorphic-forms",
+  "also": [
+   "shtukas",
+   "parameters"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "dual-group-l-group",
+   "weil-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "3.4",
+   "4.5",
+   "4.7",
+   "4.9",
+   "4.10",
+   "4.14",
+   "5.1",
+   "5.2",
+   "8.1"
+  ],
+  "sources": [
+   21,
+   98,
+   118,
+   119,
+   152
+  ],
+  "words": [
+   794,
+   8568
+  ],
+  "lean": []
+ },
+ {
+  "id": "8.3",
+  "page": 190,
+  "title": "Transfer at every good place to quasi-split classical targets lacking triality",
+  "summary": "For a quasi-split H over a function field whose simple components are classical without triality, or of listed types in good characteristic, every automorphic representation of any G transfers to H at all good places. Weil parameters are realized with a generic cuspidal representation on the relevant Levi and explicit central characters.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "function-field-places",
+   "reductive-group-schemes",
+   "quasi-split-forms",
+   "dual-group-l-group",
+   "weil-group",
+   "galois-parameters",
+   "automorphic-forms",
+   "excursion-operators",
+   "satake-parameters",
+   "whittaker"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "3.1",
+   "3.2",
+   "3.3",
+   "3.4",
+   "4.1",
+   "4.2",
+   "4.3",
+   "4.11",
+   "5.6",
+   "6.2",
+   "6.3",
+   "6.5",
+   "6.9",
+   "7.3",
+   "7.4",
+   "8.2"
+  ],
+  "sources": [],
+  "words": [
+   1564,
+   4225
+  ],
+  "lean": []
+ },
+ {
+  "id": "8.4",
+  "page": 196,
+  "title": "Hecke eigen-family criterion for cuspidal excursion vectors with ramification",
+  "summary": "For a quasi-split simply connected group over a function field and an elliptic parameter on an open curve, suppose a family of sheaves on Bun with level satisfies Hecke and Frobenius compatibilities over representations of a small reductive group. If its supertrace function is nonzero, a cusp form with that excursion parameter exists.",
+  "area": "shtukas",
+  "also": [
+   "geometric-langlands",
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "curves-divisors",
+   "bun-g",
+   "level-structures",
+   "hecke-stacks",
+   "etale-sheaves",
+   "excursion-operators",
+   "shtukas",
+   "dual-group-l-group",
+   "local-systems",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "5.5"
+  ],
+  "sources": [
+   119,
+   130
+  ],
+  "words": [
+   708,
+   3461
+  ],
+  "lean": []
+ }
+]
