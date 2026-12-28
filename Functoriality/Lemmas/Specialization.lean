@@ -42,7 +42,31 @@ theorem exists_forall_smul_eq_zero {K B M ι : Type*} [Field K] [CommRing B] [Al
     [Module B M] [IsScalarTower K B M] [Nonempty ι] (S : ι → Subalgebra K B) (hS : Directed (· ≤ ·) S)
     (hS' : ∀ b, ∃ i, b ∈ S i) (χ : B →ₐ[K] K) (V : Submodule K M) [FiniteDimensional K V]
     (h : ∀ i, ∃ v ∈ V, ∀ b ∈ S i, b • v = 0 → χ b = 0) : ∃ v ∈ V, ∀ b : B, b • v = 0 → χ b = 0 := by
-  sorry
+  -- the vectors of `V` that are killed by an element `b` of `S i` with `χ b = 1` form a subspace
+  let U (i : ι) : Submodule K V :=
+    { carrier := {v | ∃ b ∈ S i, b • (v : M) = 0 ∧ χ b = 1}
+      zero_mem' := ⟨1, one_mem _, smul_zero _, map_one χ⟩
+      add_mem' := by
+        rintro v w ⟨b, hb, hbv, hb1⟩ ⟨c, hc, hcw, hc1⟩
+        refine ⟨b * c, mul_mem hb hc, ?_, by rw [map_mul, hb1, hc1, one_mul]⟩
+        rw [Submodule.coe_add, smul_add, mul_smul b c (w : M), hcw, mul_comm, mul_smul, hbv, smul_zero, smul_zero,
+          add_zero]
+      smul_mem' := by
+        rintro a v ⟨b, hb, hbv, hb1⟩
+        exact ⟨b, hb, by rw [Submodule.coe_smul, ← algebraMap_smul B a (v : M), smul_comm, hbv, smul_zero], hb1⟩ }
+  -- these subspaces are directed, so one of them contains all
+  obtain ⟨_, ⟨i, rfl⟩, hi⟩ := WellFounded.has_min (wellFounded_gt (α := Submodule K V)) (Set.range U)
+    (Set.range_nonempty U)
+  obtain ⟨v, hv, hvi⟩ := h i
+  refine ⟨v, hv, fun b hb ↦ by_contra fun hχ ↦ ?_⟩
+  obtain ⟨j, hj⟩ := hS' b
+  obtain ⟨l, hil, hjl⟩ := hS i j
+  have hle : U i ≤ U l := fun _ ⟨c, hc, h⟩ ↦ ⟨c, hil hc, h⟩
+  have hmem : (⟨v, hv⟩ : V) ∈ U l := ⟨(χ b)⁻¹ • b, (S l).smul_mem (hjl hj) _, by rw [smul_assoc, hb, smul_zero],
+    by rw [map_smul, smul_eq_mul, inv_mul_cancel₀ hχ]⟩
+  rw [← eq_of_le_of_not_lt hle (hi _ ⟨l, rfl⟩)] at hmem
+  obtain ⟨c, hc, hcv, hc1⟩ := hmem
+  exact one_ne_zero (hc1.symm.trans (hvi c hc hcv))
 
 /-- **Continuation from an open set of parameters.** Let `M` be a finitely generated module over a domain `R` and let
 `Ω` be a nonempty set of complex points of `R` that is dense for the Zariski topology. Suppose that for every `z ∈ Ω`
