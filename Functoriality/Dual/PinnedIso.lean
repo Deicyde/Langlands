@@ -24,8 +24,8 @@ data: the maximal tori with their characters, the Borel subgroups, and the simpl
   part of the definition.
 * `DualGroup.PinnedIso.refl`, `DualGroup.PinnedIso.symm` and `DualGroup.PinnedIso.trans`.
 
-The existence of a pinned isomorphism between any two dual groups of `D` is the isomorphism theorem for pinned
-reductive groups. It is not proved here.
+The existence of a pinned isomorphism between any two dual groups of `D` follows from the isomorphism theorem for pinned
+reductive groups. It is proved in `Functoriality/Dual/PinnedIsoExistence.lean`.
 
 ## References
 

@@ -6,6 +6,7 @@ module
 
 public import Functoriality.Dual.Transport
 public import Functoriality.Statement
+import Functoriality.Dual.PinnedIsoExistence
 
 /-!
 # The main theorem does not depend on the choice of the dual groups
@@ -20,6 +21,9 @@ data, along pinned isomorphisms `e : PinnedIso Gd Gd'` and `e' : PinnedIso Hd Hd
 * `goodPlaces_congr`: the good places stay the same.
 * `isFunctorialLift_congr_iff`: a representation is a functorial lift along `LHom.congr e e' r` exactly when it is one
   along `r`.
+* `exists_lHom_equiv_isFunctorialLift_iff`: for any two choices of the dual groups, the L-homomorphisms correspond to
+  each other, and corresponding L-homomorphisms have the same functorial lifts. This uses that pinned isomorphisms
+  exist.
 -/
 
 @[expose] public section
@@ -110,5 +114,14 @@ theorem isFunctorialLift_congr_iff {P : PinnedForm k H} {r : LHom k Gd Hd} (e : 
     (e' : PinnedIso Hd Hd') : IsFunctorialLift P (LHom.congr e e' r) π π' ↔ IsFunctorialLift P r π π' := by
   refine ⟨fun h ↦ ?_, fun h ↦ h.congr e e'⟩
   simpa [← LHom.congr_symm] using h.congr e.symm e'.symm
+
+/-- **The main theorem does not depend on the choice of the dual groups.** For any two choices the L-homomorphisms
+correspond to each other, and corresponding L-homomorphisms have the same functorial lifts. -/
+theorem exists_lHom_equiv_isFunctorialLift_iff (P : PinnedForm k H) (Gd Gd' : DualGroup D) (Hd Hd' : DualGroup D') :
+    ∃ Θ : LHom k Gd Hd ≃ LHom k Gd' Hd', ∀ (r : LHom k Gd Hd) {V V' : Type} [AddCommGroup V] [Module ℂ V]
+      [AddCommGroup V'] [Module ℂ V'] (π : Representation ℂ (Points G (Adele k F)) V)
+      (π' : Representation ℂ (Points H (Adele k F)) V'),
+      IsFunctorialLift P (Θ r) π π' ↔ IsFunctorialLift P r π π' :=
+  ⟨LHom.congr (pinnedIso Gd Gd') (pinnedIso Hd Hd'), by intros; exact isFunctorialLift_congr_iff _ _⟩
 
 end Functoriality

@@ -4,6 +4,7 @@ kind: theorem
 area: parameters
 milestone: M0
 level: large
+status: done
 theorems: 2.1
 sources: 74
 ---
