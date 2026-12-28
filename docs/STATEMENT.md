@@ -45,7 +45,7 @@ No condition is imposed on `r` or `π` at the other places: wild ramification is
 
 **Satake parameters are a relation, not a function.** Lean has no Satake isomorphism yet. We say instead that `σ` is a constituent of the normalized unramified principal series of a character `χ`, and that `χ` corresponds to a point `τ` of the dual torus: `χ(λ(ϖ)) = τ(λ)` for dominant cocharacters `λ`. This is the classical description of the parameter. That each unramified representation has a parameter, and only one up to conjugation, are the goals `exists_isSatakeParameter` and `IsSatakeParameter.exists_conj`. Until they are proved, the conclusion of the theorem is worded so that it is not empty: `IsFunctorialLift.exists_parameter` claims that `π` has a parameter at each good place.
 
-**The data are variables.** The theorem holds for every choice of absolute root datum, dual group and pinned form. If one of these types were empty, the theorem would say nothing. The goals `exists_absoluteRootData`, `DualGroup.nonempty` and `nonempty_pinnedForm_iff` say that this doesn't happen: the last one says that `PinnedForm k H` is nonempty exactly when `H` has a Borel subgroup over `F`.
+**The data are variables.** The theorem holds for every choice of absolute root datum, dual group and pinned form. If one of these types were empty, the theorem would say nothing. The goals `exists_absoluteRootData`, `DualGroup.nonempty` and `nonempty_pinnedForm_iff` say that this doesn't happen: the last one says that `PinnedForm k H` is nonempty exactly when `H` has a Borel subgroup over `F`. The choice of the dual groups does not matter: they are unique up to a unique pinned isomorphism, and [`exists_lHom_equiv_isFunctorialLift_iff`](../Functoriality/ChoiceOfDualGroups.lean) compares the lifts for two choices.
 
 **The separable closure in `PinnedForm`.** `F` is not perfect, and an automorphism of its algebraic closure fixes the perfect closure. A first version of `PinnedForm` had an isomorphism over the algebraic closure only. That does not force `H` to be quasi-split, and the main theorem was false: for example, the multiplicative group of a quaternion algebra in characteristic 2 passed as a form of `GL₂`. The field `equiv_mem_range` repairs this.
 
@@ -53,7 +53,7 @@ No condition is imposed on `r` or `π` at the other places: wild ramification is
 
 **Admissible instead of growth conditions.** An automorphic form is a function on `G(F)\G(𝔸)` whose right translates span an admissible representation. The paper follows Bernstein and Lapid. That both notions have the same irreducible subquotients is known to experts, but we have not written down a proof: task [`audit-automorphic-definition`](../roadmap/tasks/audit-automorphic-definition.md).
 
-**The Weil form of the L-group.** The paper's theorem also covers L-groups formed with the full Galois group, by restriction. This is the task [`galois-form`](../roadmap/tasks/galois-form.md).
+**The Weil form of the L-group.** The paper's theorem also covers L-groups formed with the full Galois group, by restriction to the Weil group. In Lean this is the corollary [`langlands_functoriality_galoisForm`](../Functoriality/GaloisForm.lean).
 
 ## Normalizations
 

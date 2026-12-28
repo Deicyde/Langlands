@@ -30,6 +30,7 @@
   ],
   "lean": [
    "Functoriality.langlands_functoriality",
+   "Functoriality.langlands_functoriality_galoisForm",
    "Functoriality.finite_compl_goodPlaces"
   ]
  }
