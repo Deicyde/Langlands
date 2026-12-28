@@ -10,6 +10,9 @@ public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.RepresentationTheory.Intertwining
 public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.LinearAlgebra.PID
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
 
 /-!
 # Counting dimensions in representation theory
@@ -36,7 +39,61 @@ theorem trace_restrict_invariants {K Z V : Type*} [Field K] [CharZero K] [Group 
     (hmap : ∀ v ∈ Representation.invariants (ρ.comp H.subtype), ρ z v ∈ Representation.invariants (ρ.comp H.subtype))
     [Decidable (z ∈ H)] :
     LinearMap.trace K _ ((ρ z).restrict hmap) = if z ∈ H then (Module.finrank K V : K) / Nat.card H else 0 := by
-  sorry
+  have _ := hz -- not needed
+  have := Fintype.ofFinite H
+  have := invertibleOfNonzero (NeZero.ne (Fintype.card H : K))
+  let σ : Representation K H V := ρ.comp H.subtype
+  -- on the invariants, `ρ z` agrees with `ρ z * e`, where `e` is the averaging projection onto them
+  have he (v : V) : (ρ z * σ.averageMap) v ∈ σ.invariants := hmap _ (σ.averageMap_invariant v)
+  have h : (ρ z).restrict hmap = (ρ z * σ.averageMap).restrict fun v _ ↦ he v :=
+    LinearMap.ext fun v ↦ Subtype.ext (congrArg (ρ z) (σ.averageMap_id v v.2).symm)
+  -- so the trace is the average of the character over `z H`
+  rw [h, LinearMap.trace_restrict_eq_of_forall_mem _ _ he, ← mul_one (ρ z * _), ρ.trace_mul_averageMap_mul H z 1]
+  simp only [mul_one]
+  -- to which only `a ∈ H` with `z * a = 1` contributes
+  split_ifs with hzH
+  · rw [sum_eq_single ⟨z⁻¹, inv_mem hzH⟩
+      (fun a _ ha ↦ hρ _ fun hza ↦ ha (Subtype.ext (eq_inv_of_mul_eq_one_right hza))) (by simp)]
+    simp [div_eq_inv_mul]
+  · rw [sum_eq_zero fun a _ ↦ hρ _ fun hza ↦ hzH ((mul_mem_cancel_right a.2).1 (hza ▸ one_mem H)), mul_zero]
+
+/-- An intertwining map out of `V ⊕ 1` is an intertwining map out of `V` together with an invariant vector. -/
+private theorem finrank_intertwiningMap_prod_trivial_left {K Γ V W : Type*} [Field K] [Group Γ] [AddCommGroup V]
+    [Module K V] [FiniteDimensional K V] [AddCommGroup W] [Module K W] [FiniteDimensional K W]
+    (ρ : Representation K Γ V) (σ : Representation K Γ W) :
+    Module.finrank K ((ρ.prod (Representation.trivial K Γ K)).IntertwiningMap σ) =
+      Module.finrank K (ρ.IntertwiningMap σ) + Module.finrank K σ.invariants := by
+  rw [← Module.finrank_prod]
+  exact LinearEquiv.finrank_eq
+    { toFun f := (f.comp (.inl K ρ _), ⟨f (0, 1), fun g ↦ by simpa using (f.isIntertwining _ _ g (0, 1)).symm⟩)
+      invFun f := ⟨f.1.toLinearMap.coprod (LinearMap.toSpanSingleton K W f.2), fun g ↦ by
+        ext <;> simp [f.1.isIntertwining, f.2.2 g]⟩
+      map_add' _ _ := rfl
+      map_smul' _ _ := rfl
+      left_inv f := by ext <;> simp [Prod.mk_zero_zero]
+      right_inv f := by ext <;> simp }
+
+/-- A semisimple representation has as many invariant functionals as invariant vectors. -/
+private theorem finrank_intertwiningMap_trivial {K Γ V : Type*} [Field K] [Group Γ] [AddCommGroup V] [Module K V]
+    (ρ : Representation K Γ V) [ρ.IsSemisimpleRepresentation] :
+    Module.finrank K (ρ.IntertwiningMap (Representation.trivial K Γ K)) = Module.finrank K ρ.invariants := by
+  -- the restriction of invariant functionals to the invariants is bijective
+  let r := ρ.invariants.dualRestrict ∘ₗ Representation.IntertwiningMap.toLinearMapl ρ (.trivial K Γ K)
+  suffices hr : Function.Bijective r by
+    rw [(LinearEquiv.ofBijective r hr).finrank_eq, Subspace.dual_finrank_eq]
+  refine ⟨(injective_iff_map_eq_zero r).2 fun φ hφ ↦ ?_, fun χ ↦ ?_⟩
+  · -- if `r φ = 0`, then `φ` also vanishes on an invariant complement `L` of its kernel, as `L` consists of invariants
+    obtain ⟨L, hL⟩ := exists_isCompl φ.ker
+    have hLinv (v : V) (hv : v ∈ L) : v ∈ ρ.invariants := fun g ↦ sub_eq_zero.1 <|
+      hL.disjoint.le_bot ⟨by simp [φ.isIntertwining], L.toSubmodule.sub_mem (L.apply_mem_toSubmodule g hv) hv⟩
+    have hker : ⊤ ≤ φ.ker :=
+      hL.codisjoint.top_le.trans (sup_le le_rfl fun v hv ↦ LinearMap.congr_fun hφ (⟨v, hLinv v hv⟩ : ρ.invariants))
+    exact DFunLike.ext _ _ fun v ↦ hker trivial
+  · -- a functional on the invariants extends by means of an equivariant projection onto them
+    obtain ⟨P, hP, hPρ⟩ := Subrepresentation.exists_equivariant_projection (ρ := ρ)
+      ⟨ρ.invariants, fun g v hv ↦ by rwa [hv g]⟩
+    exact ⟨⟨χ ∘ₗ P, fun g ↦ LinearMap.ext fun v ↦ congrArg χ (Subtype.ext ((hPρ g v).trans ((P v).2 g)))⟩,
+      LinearMap.ext fun v ↦ congrArg χ (hP v)⟩
 
 /-- For a semisimple representation `V` let `e(V) = dim End(V)^Γ - 1`. Then `e(V ⊕ 1) - e(V) - 1 = 2 dim V^Γ`, so this
 number vanishes exactly when `V` has no invariants. Used for Theorem 19.9. -/
@@ -44,7 +101,12 @@ theorem finrank_intertwiningMap_prod_trivial {K Γ V : Type*} [Field K] [CharZer
     [Module K V] [FiniteDimensional K V] (ρ : Representation K Γ V) [ρ.IsSemisimpleRepresentation] :
     Module.finrank K ((ρ.prod (Representation.trivial K Γ K)).IntertwiningMap (ρ.prod (Representation.trivial K Γ K))) =
       Module.finrank K (ρ.IntertwiningMap ρ) + 2 * Module.finrank K ρ.invariants + 1 := by
-  sorry
+  -- split off the trivial representation, first in the target and then in the source
+  rw [← Representation.IntertwiningMap.prodEquiv.finrank_eq, Module.finrank_prod,
+    finrank_intertwiningMap_prod_trivial_left, finrank_intertwiningMap_prod_trivial_left,
+    finrank_intertwiningMap_trivial, Representation.invariants_eq_top (Representation.trivial K Γ K), finrank_top,
+    Module.finrank_self]
+  ring
 
 /-! ### Tensor powers of a Jordan block -/
 
