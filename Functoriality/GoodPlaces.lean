@@ -5,6 +5,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 module
 
 public import Functoriality.Automorphic.Admissible
+public import Functoriality.Ramification
 public import Functoriality.Statement
 
 /-!
@@ -48,7 +49,9 @@ places. -/
 theorem LHom.finite_setOf_ramified (r : LHom k Gd Hd) :
     {v : Place k F | ¬ ∀ w, IsInertiaElement v w →
       r.toMonoidHom (SemidirectProduct.inr w) = SemidirectProduct.inr w}.Finite := by
-  sorry
+  obtain ⟨E, _, hE⟩ := r.exists_forall_mem_fixingSubgroup
+  exact (Filter.eventually_cofinite.1 (eventually_mem_fixingSubgroup (k := k) E)).subset fun v hv h ↦
+    hv fun w hw ↦ hE w hw.degree_eq_one (h w hw)
 
 /-- A nonzero smooth representation of `G(𝔸)` has a nonzero vector fixed by a hyperspecial subgroup of `G(F_v)` at all
 but finitely many places `v`.

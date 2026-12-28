@@ -61,7 +61,44 @@ theorem cubicMap_eq_iff {k K : Type*} [Field k] [IsAlgClosed k] [Field K] [Algeb
     (hc : ¬ IsSquare c) (x y x' y' : K) :
     (x * (y ^ 2 + c * x ^ 2) = x' * (y' ^ 2 + c * x' ^ 2) ∧ y * (y ^ 2 + c * x ^ 2) = y' * (y' ^ 2 + c * x' ^ 2)) ↔
       ∃ ζ : k, ζ ^ 3 = 1 ∧ x' = algebraMap k K ζ * x ∧ y' = algebraMap k K ζ * y := by
-  sorry
+  -- the form `N` is anisotropic, because `c` is not a square
+  have hN (u v : K) (h : v ^ 2 + c * u ^ 2 = 0) : u = 0 ∧ v = 0 := by
+    have hu : u = 0 := by
+      by_contra hu
+      refine hc ⟨v / u, ?_⟩
+      have : c * u ^ 2 = v ^ 2 := by rw [← CharTwo.add_eq_zero, add_comm, h]
+      field_simp
+      exact this
+    subst hu
+    exact ⟨rfl, by simpa using h⟩
+  constructor
+  · rintro ⟨h₁, h₂⟩
+    by_cases h : y ^ 2 + c * x ^ 2 = 0
+    · obtain ⟨rfl, rfl⟩ := hN x y h
+      have h' : y' ^ 2 + c * x' ^ 2 = 0 := by
+        by_contra h'
+        have hx : x' = 0 := by simpa [h'] using h₁.symm
+        have hy : y' = 0 := by simpa [h'] using h₂.symm
+        simp [hx, hy] at h'
+      obtain ⟨rfl, rfl⟩ := hN x' y' h'
+      exact ⟨1, by simp⟩
+    · have h' : y' ^ 2 + c * x' ^ 2 ≠ 0 := by
+        intro h'
+        rw [h', mul_zero] at h₁ h₂
+        exact h (by simp [(mul_eq_zero.1 h₁).resolve_right h, (mul_eq_zero.1 h₂).resolve_right h])
+      -- the quotient of the two values of `N` is a cube root of unity
+      obtain ⟨t, ht⟩ : ∃ t, t * (y' ^ 2 + c * x' ^ 2) = y ^ 2 + c * x ^ 2 := ⟨_, div_mul_cancel₀ _ h'⟩
+      have hx : x' = t * x := mul_right_cancel₀ h' (by rw [← h₁, ← ht]; ring)
+      have hy : y' = t * y := mul_right_cancel₀ h' (by rw [← h₂, ← ht]; ring)
+      have ht₃ : t ^ 3 = 1 := mul_right_cancel₀ h (by rw [hx, hy] at ht; linear_combination ht)
+      have hint : IsIntegral k t := .of_pow (n := 3) (by norm_num) (ht₃ ▸ isIntegral_one)
+      obtain ⟨ζ, hζ⟩ := minpoly.mem_range_of_degree_eq_one k t
+        (IsAlgClosed.degree_eq_one_of_irreducible k (minpoly.irreducible hint))
+      exact ⟨ζ, (algebraMap k K).injective (by rw [map_pow, hζ, ht₃, map_one]), hζ ▸ hx, hζ ▸ hy⟩
+  · rintro ⟨ζ, hζ, rfl, rfl⟩
+    have h : algebraMap k K ζ ^ 3 = 1 := by rw [← map_pow, hζ, map_one]
+    exact ⟨by linear_combination (-x * (y ^ 2 + c * x ^ 2)) * h,
+      by linear_combination (-y * (y ^ 2 + c * x ^ 2)) * h⟩
 
 /-- Over a perfect field of characteristic two let `h`, `i` be power series with `h'(0) ≠ 0`. The critical point of the
 family of quadratic forms `z² + h x² + i y²` is `[b : 1 : d]` with `b² = i'/h'` and `d² = i + b² h`; both right-hand
