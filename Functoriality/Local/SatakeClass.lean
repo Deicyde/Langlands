@@ -6,6 +6,7 @@ module
 
 public import Functoriality.Local.ChangeOfFrobenius
 public import Functoriality.Statement
+import Functoriality.Dual.PinnedAction
 
 /-!
 # The Satake parameter is a well-defined conjugacy class
@@ -112,14 +113,8 @@ the Weil group and an element `u` of an inertia group at `v`. Conjugation by `w`
 `Φ * u` to the ones over `Φ'`, and `u` acts trivially on both dual groups and is sent to itself by `r`. -/
 theorem IsGoodPlace.map_parameter_of_geometricFrobenius (hv : IsGoodPlace r π v) {Φ Φ' : GeometricFrobenius v}
     (h : ∀ x, IsSatakeParameterAt Gd π Φ x → IsSatakeParameterAt Hd π' Φ (r.toMonoidHom x)) {x : Gd.LGroup k}
-    (hx : IsSatakeParameterAt Gd π Φ' x) : IsSatakeParameterAt Hd π' Φ' (r.toMonoidHom x) := by
-  -- What is missing: an element that acts trivially on the based root datum acts trivially on the dual group. By
-  -- `DualGroup.comapOfIso_action` its action fixes the pinning, and an automorphism of a connected reductive group that
-  -- fixes a pinning is the identity.
-  refine hv.map_parameter_of_weilAction_eq_one (fun u hu ↦ ?_) (fun u hu ↦ ?_) h hx
-  · have := hv.source.galoisAction_eq_one u hu
-    sorry
-  · have := hv.target.galoisAction_eq_one u hu
-    sorry
+    (hx : IsSatakeParameterAt Gd π Φ' x) : IsSatakeParameterAt Hd π' Φ' (r.toMonoidHom x) :=
+  hv.map_parameter_of_weilAction_eq_one (fun u hu ↦ Gd.weilAction_eq_one (hv.source.galoisAction_eq_one u hu))
+    (fun u hu ↦ Hd.weilAction_eq_one (hv.target.galoisAction_eq_one u hu)) h hx
 
 end Functoriality

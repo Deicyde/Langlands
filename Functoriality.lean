@@ -7,6 +7,7 @@ public import Functoriality.Dual.Basic
 public import Functoriality.Dual.Existence
 public import Functoriality.Dual.Hom
 public import Functoriality.Dual.LGroup
+public import Functoriality.Dual.PinnedAction
 public import Functoriality.FunctionField.Adele
 public import Functoriality.FunctionField.Basic
 public import Functoriality.GoodPlaces
@@ -17,6 +18,7 @@ public import Functoriality.Lemmas.CriticalIdeals
 public import Functoriality.Lemmas.DimensionCounts
 public import Functoriality.Lemmas.ExceptionalRoots
 public import Functoriality.Lemmas.FiniteAlgebras
+public import Functoriality.Lemmas.PinnedAutomorphisms
 public import Functoriality.Lemmas.Specialization
 public import Functoriality.Local.ChangeOfFrobenius
 public import Functoriality.Local.ConjugateCocharacters
