@@ -55,7 +55,22 @@ theorem span_partials_doublePoint {R : Type*} [CommRing R] [CharP R 2] (c : Poly
     let γ : MvPolynomial (Fin 4) R := Polynomial.aeval (X 3) c
     let P := z ^ 2 + (x ^ 2 + γ) * z + y ^ 3
     Ideal.span {P, pderiv 0 P, pderiv 1 P, pderiv 2 P, pderiv 3 P} = Ideal.span {z, x ^ 2 + γ, y ^ 2} := by
-  sorry
+  intro x y z γ P
+  have h2 : (2 : MvPolynomial (Fin 4) R) = 0 := CharTwo.two_eq_zero
+  have h3 : (3 : MvPolynomial (Fin 4) R) = 1 := by linear_combination h2
+  have h₀ : pderiv 0 P = 0 := by simp [P, x, y, z, γ, h2]
+  have h₁ : pderiv 1 P = y ^ 2 := by simp [P, x, y, z, γ, h3]
+  have h₂ : pderiv 2 P = x ^ 2 + γ := by simp [P, x, y, z, γ, h2]
+  -- the last derivative is the product of `z` and a unit, the image of the derivative of `c`
+  obtain ⟨u, hu, h₃⟩ : ∃ u, IsUnit u ∧ pderiv 3 P = z * u :=
+    ⟨_, hc.map (Polynomial.aeval (X 3)), by simp [P, x, y, z, γ]⟩
+  -- `P` lies in the ideal on the right-hand side, so it can be added to the generators there
+  have hP : P ∈ Ideal.span {z, x ^ 2 + γ, y ^ 2} :=
+    Submodule.mem_span_triple.2 ⟨z, z, y, by simp only [P, smul_eq_mul]; ring⟩
+  rw [h₀, h₁, h₂, h₃]
+  refine .trans ?_ (Submodule.span_insert_eq_span hP)
+  simp only [Ideal.span_insert, Ideal.span_singleton_mul_right_unit hu, Ideal.span_singleton_zero, bot_sup_eq]
+  ac_rfl
 
 /-- Let `c` be an element of a field `K` of characteristic two that is not a square, and `N(x, y) = y² + c x²`. The map
 `(x, y) ↦ (x N(x, y), y N(x, y))` on `K²` has as fibres the orbits of the cube roots of unity. Used for Theorem 21.9. -/
@@ -173,7 +188,16 @@ generate the ideal of its two-by-two minors. Used for Theorem 25.8. -/
 theorem span_partials_det_genericSymmetric (k : Type*) [Field k] (h2 : (2 : k) ≠ 0) :
     Ideal.span (Set.range fun i ↦ pderiv i (genericSymmetric k).det) =
       Ideal.span (Set.range fun p : Fin 3 × Fin 3 ↦ (genericSymmetric k).adjugate p.1 p.2) := by
-  sorry
+  -- the derivative with respect to the variable at position `p` is that entry of the adjugate, doubled off the diagonal
+  obtain ⟨σ, hσ, h⟩ : ∃ σ : Fin 3 × Fin 3 → Fin 6, σ.Surjective ∧ ∀ p, pderiv (σ p) (genericSymmetric k).det =
+      C (if p.1 = p.2 then 1 else 2) * (genericSymmetric k).adjugate p.1 p.2 := by
+    refine ⟨fun p ↦ ![![0, 3, 4], ![3, 1, 5], ![4, 5, 2]] p.1 p.2, by decide, fun ⟨a, b⟩ ↦ ?_⟩
+    rw [genericSymmetric, Matrix.det_fin_three, Matrix.adjugate_fin_three_of]
+    fin_cases a <;> fin_cases b <;> simp [map_ofNat C] <;> ring
+  have hu (p : Fin 3 × Fin 3) : IsUnit (if p.1 = p.2 then 1 else 2 : k) := .mk0 _ (by split_ifs <;> simp [h2])
+  -- so the two families are the same up to units and repetitions
+  rw [Ideal.span_range_eq_iSup, Ideal.span_range_eq_iSup, ← hσ.iSup_comp]
+  exact iSup_congr fun p ↦ by rw [h, Ideal.span_singleton_mul_left_unit ((hu p).map C)]
 
 /-- The symmetric matrices of size three and rank at most one are the matrices `v vᵀ`, as schemes: the ideal of
 two-by-two minors is the kernel of the homomorphism `M ↦ v vᵀ` to the polynomials in three variables. Used for
