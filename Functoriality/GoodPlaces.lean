@@ -8,6 +8,7 @@ public import Functoriality.Automorphic.Admissible
 public import Functoriality.Group.QuasiSplit
 public import Functoriality.Ramification
 public import Functoriality.Statement
+import Functoriality.Group.ReductiveModel
 
 /-!
 # All but finitely many places are good
@@ -85,7 +86,12 @@ of finitely many places, this open subgroup contains the integral points of the 
 theorem finite_setOf_not_exists_fixed (hG : reductiveCommHopfAlgProperty F G) [Nontrivial V] (hπ : π.IsSmooth) :
     {v : Place k F | ¬ ∃ K : Subgroup (Points G v.Completion), IsHyperspecial G v K ∧
       ∃ x ≠ 0, ∀ g ∈ K, π (Points.ofLocal G v g) x = x}.Finite := by
-  sorry
+  obtain ⟨x, hx⟩ := exists_ne (0 : V)
+  obtain ⟨K, hK, hKU⟩ := exists_isHyperspecial_forall_openSubgroup (k := k) hG
+  -- the stabilizer of `x` is open, so it contains almost all of the hyperspecial subgroups `K v`
+  refine Filter.eventually_cofinite.1 ?_
+  filter_upwards [hK, hKU ⟨π.stabilizer x, hπ.isOpen_stabilizer x⟩] with v hv hvx
+  exact ⟨K v, hv, x, hx, fun g hg ↦ hvx ⟨g, hg, rfl⟩⟩
 
 /-- **All but finitely many places are good** for an L-homomorphism and an automorphic representation. -/
 theorem finite_compl_goodPlaces (r : LHom k Gd Hd) (hπ : IsAutomorphic π) : (goodPlaces r π)ᶜ.Finite := by
