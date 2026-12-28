@@ -34,7 +34,7 @@ theorem exists_absoluteRootData (hG : reductiveCommHopfAlgProperty F G) :
 /-- **Standard result.** A dual group exists for every absolute root datum: a pinned connected reductive group over `ℂ`
 with the dual based root datum, with the action of the Galois group by pinned automorphisms.
 
-*Reference.* B. Conrad, *Reductive group schemes*, Theorem 6.1.16 (isomorphism theorem) and Theorem 6.1.17 (existence
+*Reference.* B. Conrad, *Reductive group schemes*, Theorem 6.1.16(2) (existence theorem) and Theorem 6.1.17 (isomorphism
 theorem). TauCeti constructs Chevalley groups in `TauCeti.Algebra.AlgebraicGroup.Chevalley`. -/
 theorem DualGroup.nonempty {ι X Y : Type} [AddCommGroup X] [AddCommGroup Y] (D : AbsoluteRootData G ι X Y) :
     Nonempty (DualGroup D) := by

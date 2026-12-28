@@ -22,7 +22,8 @@ and `D.galoisAction` is the action of the absolute Galois group on the based roo
 datum is dual to the one of `G`, with the action of the Galois group by pinned automorphisms that is dual to
 `D.galoisAction`. The group `Ĝ` is a variable, not a construction. By the existence and isomorphism theorems for split
 reductive groups a dual group exists and is unique up to a unique isomorphism of the data, so a statement for every
-`DualGroup D` is a statement about *the* dual group.
+`DualGroup D` is a statement about *the* dual group. That at most one isomorphism respects the data follows from
+`comapOfIso_injective` in `Functoriality.Lemmas.PinnedAutomorphisms`.
 
 `DualGroup.LGroup` is the **L-group** `Ĝ(ℂ) ⋊ W_F` in its Weil form.
 

@@ -49,6 +49,7 @@ and its two properties are adapted from the private lemmas `SplitMaximalTorus.ex
 
 ## References
 
+* B. Conrad, *Reductive group schemes* (2014), Theorem 6.1.17: the isomorphism theorem, over any base.
 * M. Demazure, *Groupes réductifs : unicité des groupes épinglés*, SGA 3, Exposé XXIII, Théorème 4.1: the uniqueness
   theorem for pinned reductive groups in general.
 * J. E. Humphreys, *Introduction to Lie algebras and representation theory* (1972), §8.4: brackets of root spaces in a
