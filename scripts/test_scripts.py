@@ -85,6 +85,33 @@ class Locks(unittest.TestCase):
         self.assertTrue(why(["Functoriality/Main.lean"], dict(base)))
         self.assertTrue(why(a, dict(base), moved=a))
 
+    def test_finished_tasks(self):
+        """The pull request that does the work of a task may close it. Everything else about tasks needs a review."""
+        old = "---\ntitle: T\nlevel: large\n---\nText\n"
+        done, other = old.replace("large\n", "large\nstatus: done\n"), old.replace("Text", "Else")
+        self.assertTrue(classify_pr.finishes(old, done))
+        self.assertTrue(classify_pr.finishes(done.replace("done", "open"), done))
+        for a, b in ((old, old), (old, other), (done, old), (old, done.replace("Text", "Else")), ("", done), (old, ""),
+                     (old, done.replace("large", "starter")), (old, done.replace("done", "open")),
+                     (old, old + "status: done\n"), *((t.replace("title", "shared: yes\ntitle") for t in (old, done)),)):
+            self.assertFalse(classify_pr.finishes(a, b), (a, b))
+
+        def why(files, new=done):
+            def git(*args):
+                if args[0] == "diff":
+                    return files if args[-1] == "HEAD" else ""
+                return {"HEAD:roadmap/tasks/t.md": new, "HEAD^1:roadmap/tasks/t.md": old}.get(args[-1], "")
+            with tempfile.TemporaryDirectory() as d:
+                for name, text in (("main.sha", "a" * 40), ("tasks.lock", ""), ("decls.lock", "")):
+                    with open(os.path.join(d, name), "w") as f:
+                        f.write(text)
+                with mock.patch.object(classify_pr, "git", git):
+                    return classify_pr.compare(d, d)
+        task = "roadmap/tasks/t.md\n"
+        self.assertEqual(why("Functoriality/A.lean\n" + task), [])
+        self.assertIn("changes roadmap/tasks/t.md", why("Functoriality/A.lean\n" + task, other)[0])
+        self.assertIn("changes roadmap/tasks/t.md", why(task)[0], "no work in it")
+
     def test_waits_for_the_state_of_main(self):
         """The last merge changed the file of this pull request, and CI on main publishes its state later."""
         old, new, newer = "a" * 40, "b" * 40, "c" * 40  # newer: a later commit, which changed another file
@@ -186,6 +213,8 @@ class Review(Trusting):
         self.assertEqual(self.gate(lean, runs=[{**free, "app": {"slug": "somebody"}}])[0], "pending")
         self.assertEqual(self.gate(lean, [comment("bob", "approve")], runs=[free], count=3000)[0], "failure", "a cut list")
         self.assertEqual(self.gate([*lean, "scripts/check.sh"], runs=[free])[0], "pending", "changes CI")
+        self.assertEqual(self.gate([*lean, "roadmap/tasks/t.md"], runs=[free])[0], "success", "finishes a task")
+        self.assertEqual(self.gate([*lean, "roadmap/tasks/t.md"])[0], "pending")
         self.assertIn("code owner", self.gate(["scripts/check.sh"], [comment("bob", "approve")])[1])
         ok = {"state": "APPROVED", "user": {"login": "owner"}, "submitted_at": at(1), "html_url": "u", "commit_id": HEAD}
         self.assertEqual(self.gate(["scripts/check.sh"], reviews=[ok])[0], "success")

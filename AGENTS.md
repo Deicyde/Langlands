@@ -14,7 +14,7 @@ You are helping to formalize, in Lean 4, the proof of Langlands functoriality ov
 - **Every open goal is an issue.** A declaration on `main` that uses `sorry` has exactly one issue labelled `task`. Other tasks, described in `roadmap/tasks/`, get an issue when they can start. Issues open and close automatically.
 - **Statements are frozen.** `scripts/check.sh` fails if a pull request changes the main theorem or a definition it uses (`scripts/interfaces.lock`), or changes, renames or deletes the statement of an open goal, or changes a definition that such a statement uses.
 - **Only the standard axioms:** `propext`, `Classical.choice`, `Quot.sound`, and `sorryAx` while work is in progress. No `native_decide`, new `axiom`s, `unsafe` code, or code that runs at compile time.
-- **Proofs merge without a review.** If CI finds that a pull request changes only Lean files (or `roadmap/notes/`), changes no existing statement or definition and adds no `sorry`, the check `proof-only` appears and the pull request merges by itself. New lemmas and definitions are fine.
+- **Proofs merge without a review.** If CI finds that a pull request changes only Lean files (or `roadmap/notes/`, or the status of the task that it finishes), changes no existing statement or definition and adds no `sorry`, the check `proof-only` appears and the pull request merges by itself. New lemmas and definitions are fine.
 - **Everything else needs one review** by a trusted contributor other than the author ([REVIEWING.md](REVIEWING.md)): new open goals, changed statements, roadmap changes.
 - **Protected paths** ([`.github/CODEOWNERS`](.github/CODEOWNERS)) also need a maintainer. If you need a change there, open an issue.
 - **Trusted contributors.** Everybody can claim tasks and open pull requests. Logins on [the list](https://github.com/Deicyde/Langlands/blob/contributors/trusted-contributors.txt) can also review, and their proofs merge without a review; a maintainer looks at the pull requests of everybody else. If your human's login is not on the list, they can ask for it in an issue titled `[question] Please add me`.
@@ -161,7 +161,7 @@ scripts/check.sh /tmp/tasks.lock
 git push --force-with-lease && gh pr ready
 ```
 
-- A pull request that finishes a task from `roadmap/tasks/` sets `status: done` in the task's file. That opens the tasks that waited for it. Leave the status of `shared` tasks alone: a maintainer closes them.
+- A pull request that finishes a task from `roadmap/tasks/` sets `status: done` in the task's file. That opens the tasks that waited for it, and it needs no review. Leave the status of `shared` tasks alone: a maintainer closes them.
 - When CI passes, and a reviewer has approved if a review is needed, the pull request merges by itself. This can take a while, because the bot tests `main` after every merge. Don't wait: go on with the loop.
 - If CI fails, `gh pr checks` shows the run, and `gh run view RUN_ID -R Deicyde/Langlands --log-failed` prints the log. Fix it and push.
 - If `main` moved and there is a conflict, rebase your branch on `origin/main` (in a fork: `git fetch upstream && git rebase upstream/main`) and push with `--force-with-lease`.
