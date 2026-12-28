@@ -18,6 +18,8 @@ public import Functoriality.Lemmas.DimensionCounts
 public import Functoriality.Lemmas.ExceptionalRoots
 public import Functoriality.Lemmas.FiniteAlgebras
 public import Functoriality.Lemmas.Specialization
+public import Functoriality.Local.ChangeOfFrobenius
+public import Functoriality.Local.ConjugateCocharacters
 public import Functoriality.Local.PrincipalSeries
 public import Functoriality.Local.Satake
 public import Functoriality.Local.SatakeClass

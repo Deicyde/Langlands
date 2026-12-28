@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 -/
 module
 
+public import Functoriality.Local.ChangeOfFrobenius
 public import Functoriality.Statement
 
 /-!
@@ -69,6 +70,40 @@ variable {V V' : Type} [AddCommGroup V] [Module ℂ V] [AddCommGroup V'] [Module
   {π : Representation ℂ (Points G (Adele k F)) V} {π' : Representation ℂ (Points H (Adele k F)) V'}
   {r : LHom k Gd Hd}
 
+/-- At a good place the matching of Satake parameters does not depend on the Frobenius element, **if the inertia
+elements at `v` act trivially on the dual groups**. -/
+theorem IsGoodPlace.map_parameter_of_weilAction_eq_one (hv : IsGoodPlace r π v)
+    (hG : ∀ u, IsInertiaElement v u → Gd.weilAction k u = 1) (hH : ∀ u, IsInertiaElement v u → Hd.weilAction k u = 1)
+    {Φ Φ' : GeometricFrobenius v}
+    (h : ∀ x, IsSatakeParameterAt Gd π Φ x → IsSatakeParameterAt Hd π' Φ (r.toMonoidHom x)) {x : Gd.LGroup k}
+    (hx : IsSatakeParameterAt Gd π Φ' x) : IsSatakeParameterAt Hd π' Φ' (r.toMonoidHom x) := by
+  obtain ⟨w, u, g, hi, hu, hΦ⟩ := Φ.exists_conj Φ'
+  obtain ⟨W, _, _, σ, hσ, hx⟩ := hx
+  -- the parameter over `Φ`, and its image
+  obtain ⟨W', _, _, σ', hσ', hx'⟩ := h _ ⟨W, _, _, σ, hσ, hx.change hi (hG u hu) hΦ⟩
+  refine ⟨W', _, _, σ', hσ', ?_⟩
+  -- back to `Φ'`
+  have hi' (y : AlgebraicClosure F) :
+      Φ.embedding y = g⁻¹ • Φ'.embedding (WeilGroup.toGalois k F w⁻¹ • y) := by
+    rw [hi, inv_smul_smul, smul_smul, ← map_mul, mul_inv_cancel, map_one, one_smul]
+  have hu' : Hd.weilAction k (w⁻¹ * u⁻¹ * w) = 1 := by
+    rw [map_mul, map_mul, map_inv, map_inv, hH u hu, inv_one, mul_one, inv_mul_cancel]
+  have hΦ' : Φ.element = w⁻¹⁻¹ * (Φ'.element * (w⁻¹ * u⁻¹ * w)) * w⁻¹ := by
+    rw [hΦ]
+    group
+  have h₁ := hx'.change hi' hu' hΦ'
+  -- `r` sends `w` to `b * w` for a point `b` of the dual group, and `u` to `u`
+  obtain ⟨b, hb⟩ : ∃ b : Hd.Points,
+      r.toMonoidHom (SemidirectProduct.inr w) = SemidirectProduct.inl b * SemidirectProduct.inr w := by
+    refine ⟨(r.toMonoidHom (SemidirectProduct.inr w)).left, ?_⟩
+    have hr : (r.toMonoidHom (SemidirectProduct.inr w)).right = w := r.right_apply (SemidirectProduct.inr w)
+    conv_lhs => rw [← SemidirectProduct.inl_left_mul_inr_right (r.toMonoidHom (SemidirectProduct.inr w)), hr]
+  have h₂ := h₁.conj (CommHopfAlgCat.pointsAction (Hd.weilAction k) ℂ w⁻¹ b)⁻¹
+  convert h₂ using 1
+  rw [map_inv SemidirectProduct.inl, SemidirectProduct.inl_aut]
+  simp only [map_mul, map_inv, hb, hv.lHom u hu]
+  group
+
 /-- At a good place the matching of Satake parameters **does not depend on the Frobenius element**: if it holds for one
 geometric Frobenius element, then it holds for all.
 
@@ -78,6 +113,13 @@ the Weil group and an element `u` of an inertia group at `v`. Conjugation by `w`
 theorem IsGoodPlace.map_parameter_of_geometricFrobenius (hv : IsGoodPlace r π v) {Φ Φ' : GeometricFrobenius v}
     (h : ∀ x, IsSatakeParameterAt Gd π Φ x → IsSatakeParameterAt Hd π' Φ (r.toMonoidHom x)) {x : Gd.LGroup k}
     (hx : IsSatakeParameterAt Gd π Φ' x) : IsSatakeParameterAt Hd π' Φ' (r.toMonoidHom x) := by
-  sorry
+  -- What is missing: an element that acts trivially on the based root datum acts trivially on the dual group. By
+  -- `DualGroup.comapOfIso_action` its action fixes the pinning, and an automorphism of a connected reductive group that
+  -- fixes a pinning is the identity.
+  refine hv.map_parameter_of_weilAction_eq_one (fun u hu ↦ ?_) (fun u hu ↦ ?_) h hx
+  · have := hv.source.galoisAction_eq_one u hu
+    sorry
+  · have := hv.target.galoisAction_eq_one u hu
+    sorry
 
 end Functoriality
