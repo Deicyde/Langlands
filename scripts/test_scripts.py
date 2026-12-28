@@ -112,8 +112,20 @@ class Review(Trusting):
         self.assertEqual(review_gate.change(diff.format(10)), review_gate.change(diff.format(90)))
         self.assertNotEqual(review_gate.change(diff.format(10)), review_gate.change(diff.format(10).replace("+new", "+other")))
 
-    def gate(self, files, comments=(), author="ann", reviews=(), runs=()):
-        pr = {"number": 7, "state": "open", "head": {"sha": HEAD}, "user": {"login": author}, "html_url": "pr"}
+    def test_odd_characters_in_a_title(self):
+        with mock.patch.object(common, "gh", lambda *a, **k: '{"title": "a\x85b"}\n{"title": "c"}\n'):
+            self.assertEqual([p["title"] for p in common.lines("x")], ["a\x85b", "c"])
+
+    def test_change_sees_everything(self):
+        diff = "diff --git a/F.lean b/F.lean\nindex 1..2 100644\n--- a/F.lean\n+++ b/F.lean\n@@ -1 +1,2 @@\n a\n+/-{0}diff --git {0}index -/{1}\n"
+        for c in "\f\v\r\x1c\x85\u2028":
+            self.assertNotEqual(review_gate.change(diff.format(c, "")), review_gate.change(diff.format(c, " axiom a : 1 = 2")), repr(c))
+        binary = "diff --git a/F.lean b/F.lean\nindex 1..{} 100644\nBinary files a/F.lean and b/F.lean differ\n"
+        self.assertNotEqual(review_gate.change(binary.format(2)), review_gate.change(binary.format(3)))
+
+    def gate(self, files, comments=(), author="ann", reviews=(), runs=(), count=1):
+        pr = {"number": 7, "state": "open", "head": {"sha": HEAD}, "user": {"login": author}, "html_url": "pr",
+              "changed_files": count}
 
         def gh(*args, stdin=None):
             if "/check-runs" in args[1]:
@@ -133,7 +145,10 @@ class Review(Trusting):
         self.assertEqual(self.gate(lean, [comment("bob", "approve"), comment("owner", "block")])[0], "failure")
         self.assertEqual(self.gate(lean, runs=[free])[0], "success", "proof-only")
         self.assertEqual(self.gate(lean, author="eve", runs=[free])[0], "pending", "the author is not trusted")
+        self.assertIn("not on the list", self.gate(lean, author="eve", runs=[free])[1])
+        self.assertEqual(self.gate(lean, [comment("bob", "approve")], author="eve", runs=[free])[0], "success")
         self.assertEqual(self.gate(lean, runs=[{**free, "app": {"slug": "somebody"}}])[0], "pending")
+        self.assertEqual(self.gate(lean, [comment("bob", "approve")], runs=[free], count=3000)[0], "failure", "a cut list")
         self.assertEqual(self.gate([*lean, "scripts/check.sh"], runs=[free])[0], "pending", "changes CI")
         self.assertIn("code owner", self.gate(["scripts/check.sh"], [comment("bob", "approve")])[1])
         ok = {"state": "APPROVED", "user": {"login": "owner"}, "submitted_at": at(1), "html_url": "u", "commit_id": HEAD}
@@ -181,7 +196,6 @@ class Claims(Trusting):
         self.assertIn("Claimed by ann: #1.", self.say("/claim"))
         self.assertIn("already hold", self.say("/claim"))
         self.assertIn("already claimed by ann", self.say("/claim", "owner"))
-        self.assertIn("not on the list", self.say("/claim", "eve"))
         self.assertIsNone(self.say("I would like to claim this"))
         self.assertIn("reserved", self.say("/claim", issue=5))
         self.assertIn("needs no claim", self.say("/claim", issue=6))
@@ -201,6 +215,13 @@ class Claims(Trusting):
             self.assertIn("more than 1 tasks", self.say("/claim #2"))
         self.assertEqual(self.issues[2]["holders"], [])
 
+    def test_everybody_can_claim(self):
+        self.assertIn("Welcome!", self.say("/claim", "eve"))
+        self.assertNotIn("Welcome!", self.say("/claim", issue=2))
+        with mock.patch.object(claim, "MAX_NEW", 1):
+            self.assertIn("more than 1 tasks", self.say("/claim", "eve", 3))
+        self.assertEqual(self.issues[3]["holders"], [])
+
     def test_release(self):
         self.assertIn("Released by bob: #4", self.say("/release", "bob", 4))
         self.assertIn("you don't hold it", self.say("/release", "bob", 1))
@@ -214,16 +235,18 @@ class Claims(Trusting):
         self.assertEqual([x["id"] for _, x in found], [3], "a stranger can't answer for the bot")
 
     def test_stale(self):
-        when = common.time_of(at(60 * 30))
+        when = common.time_of(at(60 * 80))
         pr = {"title": "x", "body": "closes #4", "isDraft": True, "updatedAt": at(60 * 20), "author": {"login": "Bob"}, "number": 9}
         early = lambda: common.time_of(at(0))
         self.assertIsNone(stale_claims.stale(4, "bob", early, [pr], when))
-        self.assertIn("within 24 hours", stale_claims.stale(4, "bob", early, [], when))
-        self.assertIn("no activity", stale_claims.stale(4, "bob", early, [{**pr, "updatedAt": at(-60 * 40)}], when))
+        self.assertIn("within 3 days", stale_claims.stale(4, "bob", early, [], when))
+        self.assertIn("no activity", stale_claims.stale(4, "bob", early, [{**pr, "updatedAt": at(-60 * 100)}], when))
         self.assertIsNone(stale_claims.stale(4, "bob", lambda: when, [], when))
         self.assertFalse(stale_claims.mentions({"title": "", "body": "see #45"}, 4))
         prs = [{**pr, "body": "Closes #1, closes #5, closes #6"}, {**pr, "number": 10, "author": {"login": "eve"}, "body": "fixes #2"}]
-        self.assertEqual(stale_claims.unclaimed(prs, self.issues, contributors.is_trusted, when), [(1, "bob")])
+        self.assertEqual(stale_claims.unclaimed(prs, self.issues, contributors.is_trusted, when), [(1, "bob"), (2, "eve")])
+        with mock.patch.object(claim, "MAX_NEW", 0):
+            self.assertEqual(stale_claims.unclaimed(prs, self.issues, contributors.is_trusted, when), [(1, "bob")])
 
 
     def test_one_failure_does_not_stop_the_rest(self):
@@ -276,6 +299,12 @@ class Sync(unittest.TestCase):
         t = {"id": "x", "file": "roadmap/tasks/x.md", "title": "T", "kind": "definition", "level": "large", "area": "stacks",
              "milestone": "M1", "status": "open", "theorems": ["4.8"], "sources": ["64"], "needs": [],
              "body": "See [a file](../../Functoriality/Main.lean) and [a page](https://example.org).\n\n**Done when** done."}
+        self.assertEqual(sync_issues.statement("scripts/common.py", 1), "")
+        self.assertEqual(sync_issues.statement("/etc/hosts", 1), "")
+        self.assertNotEqual(sync_issues.statement("Functoriality/Main.lean", 1), "")
+        shared = sync_issues.task_spec(self.R, {**t, "shared": True})["body"]
+        self.assertIn("leave the `status`", shared)
+        self.assertNotIn("/claim", shared)
         spec = sync_issues.task_spec(self.R, t)
         self.assertEqual(spec["labels"], {"task", "M1", "area:stacks", "definition", "large"})
         self.assertIn(f"[a file]({sync_issues.MAIN}/Functoriality/Main.lean)", spec["body"])

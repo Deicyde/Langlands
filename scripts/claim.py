@@ -11,9 +11,10 @@
 Each run handles all comments that wait for an answer, oldest first. An answer names the comment it
 belongs to. The comment text is only ever parsed here, never passed to a shell.
 
-A person may hold at most MAX_TASKS tasks, not counting those that an open pull request of theirs closes
-(unless it is a draft): these only wait for a review. If two people claim the same task at the same
-moment, both claims are recorded and then the earlier one is kept.
+Everybody can claim. A person may hold at most MAX_TASKS tasks, or MAX_NEW as long as they are not on the list of
+trusted contributors, not counting those that an open pull request of theirs closes (unless it is a draft): these
+only wait for a review. If two people claim the same task at the same moment, both claims are recorded and then
+the earlier one is kept.
 
 Adapted from AnabLab/section-conjecture (Apache-2.0).
 """
@@ -27,7 +28,9 @@ import contributors
 from common import REPO, WHERE, gh, lines, now
 
 MAX_TASKS = 12
-CLAIM_HOURS = 24  # see stale_claims.py
+MAX_NEW = 2
+CLAIM_HOURS = 72  # see stale_claims.py
+ASK = f"https://github.com/{REPO}/issues/new?title=%5Bquestion%5D+Please+add+me"
 
 
 def holders(issue):
@@ -130,7 +133,13 @@ def first_holder(n):
     return min(since, key=lambda h: since[h]["id"] if since[h] else 0, default=None)
 
 
+def limit(login):
+    """How many tasks a person may hold."""
+    return MAX_TASKS if contributors.is_trusted(login) else MAX_NEW
+
+
 def claim(issue, words, login, tasks, sleep=time.sleep):
+    most = limit(login)
     if words[:1] == ["file"]:
         here = tasks.get(issue, {}).get("file")
         others = [n for n, t in sorted(tasks.items())
@@ -140,14 +149,14 @@ def claim(issue, words, login, tasks, sleep=time.sleep):
         others = [int(w.lstrip("#")) for w in words if re.fullmatch(r"#?\d+", w)]
     wanted = list(dict.fromkeys([issue, *others]))
     mine = {n for n, t in tasks.items() if login in t["holders"]}
-    if len(mine) + len(wanted) > MAX_TASKS:
+    if len(mine) + len(wanted) > most:
         mine -= finished(login)
     held = len(mine)
     got, notes = [], []
     for n in wanted:
         why = refusal(n, login, tasks)
-        if why is None and held + len(got) >= MAX_TASKS:
-            why = f"you would hold more than {MAX_TASKS} tasks without a finished pull request"
+        if why is None and held + len(got) >= most:
+            why = f"you would hold more than {most} tasks without a finished pull request"
         if why:
             notes.append(f"#{n}: {why}.")
             continue
@@ -167,9 +176,14 @@ def claim(issue, words, login, tasks, sleep=time.sleep):
     text = ""
     if got:
         listed = ", ".join(f"#{n}" for n in got)
-        text = (f"Claimed by {login}: {listed}. A claim lapses after {CLAIM_HOURS} hours unless an open pull "
-                f"request by {login} mentions the number of the task. One pull request may close several tasks. "
-                "`/release` gives a task up.")
+        text = (f"Claimed by {login}: {listed}. A claim lapses after {CLAIM_HOURS // 24} days unless an open pull "
+                f"request by {login} mentions the number of the task, so open a draft early. One pull request may "
+                "close several tasks. `/release` gives a task up.")
+        if most == MAX_NEW:
+            text += (f"\n\nWelcome! [CONTRIBUTING.md](https://github.com/{REPO}/blob/main/CONTRIBUTING.md) has the "
+                     f"first steps. For now you can hold {MAX_NEW} tasks, and a maintainer looks at your pull request "
+                     f"before it merges. To hold more tasks and to review, [ask to be put on the list]({ASK}) of "
+                     "trusted contributors.")
     if notes:
         text += ("\n\nNot claimed: " if got else "Not claimed. ") + " ".join(notes)
     return text
@@ -198,11 +212,6 @@ def respond(issue, login, body, sleep=time.sleep):
     login = login.lower()
     if words[0] == "/release":
         return release(issue, words[1:], login, open_tasks())
-    if not contributors.is_trusted(login):
-        return (f"{login} is not on the list of trusted contributors yet. To be added, "
-                f"[propose a change to the list]({contributors.URL}) with your login. "
-                "It takes effect as soon as a maintainer accepts it; then comment `/claim` again. You can start "
-                "with a pull request at once: only claims and reviews need the list.")
     return claim(issue, words[1:], login, open_tasks(), sleep)
 
 

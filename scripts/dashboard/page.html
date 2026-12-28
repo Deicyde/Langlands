@@ -198,7 +198,8 @@ footer p + p { margin-top: 6px; }
   <section id="plan">
     <h2>Plan</h2>
     <p class="intro">The main theorem reduces to one statement, <em>occurrence</em>, for each type of simple group and each
-      characteristic <em>p</em>. The milestones settle these cases, the shortest proofs first.</p>
+      characteristic <em>p</em>: every elliptic parameter comes from a nonzero cusp form of the expected level. The
+      milestones settle these cases, the shortest proofs first.</p>
     <div class="two">
       <div class="card">
         <h3>Theorems of the paper behind each case</h3>
@@ -348,7 +349,7 @@ const goals = D.work.filter(w => w.kind === 'proof');
   $('lede').append('In a ', link('https://jihaoliu.org/abs/2612.0205/', 'paper of 2,596 pages'),
     ', Jihao Liu gives a proof that automorphic representations transfer along maps of L-groups, over every global function field. ',
     T[index.get('2.1')].state === 'proved' ? 'This project has checked the theorem in Lean.'
-      : 'This project checks it in Lean. The main theorem is stated, and its proof is open. Nobody has confirmed the paper independently.');
+      : 'This project aims to check it in Lean. The main theorem is stated, and its proof is open. We know of no independent confirmation of the paper.');
   const ci = D.ci.state === 'success' ? '✓ main builds' : D.ci.state ? '✕ CI fails on main' : '';
   const parts = [link(D.url, 'Repository'), link(`${D.url}/blob/main/CONTRIBUTING.md`, 'How to contribute'),
     link(`${D.url}/blob/main/docs/STATEMENT.md`, 'The statement explained'),

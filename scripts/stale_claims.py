@@ -4,12 +4,12 @@
 A task that nobody holds is claimed for the author of an active pull request that says `closes #N`, so
 that nobody else starts on it.
 
-A claim lapses 24 hours after it was made unless an open pull request by the claimant mentions the issue.
-A draft keeps it for 48 hours after its last update, a pull request that is ready for 7 days (it may be
-waiting for others).
+A claim lapses 3 days after it was made unless an open pull request by the claimant mentions the issue. The pull
+request keeps it for 7 days after its last update.
 
 Adapted from AnabLab/section-conjecture (Apache-2.0).
 """
+import collections
 import datetime as dt
 import json
 import re
@@ -19,7 +19,7 @@ import claim
 import contributors
 from common import REPO, gh, now, time_of
 
-DRAFT_HOURS, READY_HOURS = 48, 168
+ACTIVE_HOURS = 168
 CLOSES = re.compile(r"\b(?:close[sd]?|fix(?:e[sd])?|resolve[sd]?):?\s+#(\d+)\b", re.I)
 
 
@@ -29,8 +29,7 @@ def mentions(pr, n):
 
 
 def active(pr, when):
-    hours = DRAFT_HOURS if pr["isDraft"] else READY_HOURS
-    return when - time_of(pr["updatedAt"]) <= dt.timedelta(hours=hours)
+    return when - time_of(pr["updatedAt"]) <= dt.timedelta(hours=ACTIVE_HOURS)
 
 
 def stale(n, login, claimed_at, prs, when):
@@ -41,13 +40,15 @@ def stale(n, login, claimed_at, prs, when):
             return None
         return "its pull request has had no activity for too long"
     if when - claimed_at() > dt.timedelta(hours=claim.CLAIM_HOURS):
-        return f"no open pull request by {login} mentioned #{n} within {claim.CLAIM_HOURS} hours"
+        return f"no open pull request by {login} mentioned #{n} within {claim.CLAIM_HOURS // 24} days"
     return None
 
 
 def unclaimed(prs, tasks, trusted, when):
-    """[(task, login)] for tasks that an active pull request closes and nobody holds."""
+    """[(task, login)] for tasks that an active pull request closes and nobody holds. People who are not on the
+    list of trusted contributors get no more than claim.MAX_NEW, as with /claim."""
     out = {}
+    held = collections.Counter(h for t in tasks.values() for h in t["holders"])
     for p in sorted(prs, key=lambda p: p["number"]):
         # Otherwise every maintenance run would claim and release the same task.
         if not active(p, when):
@@ -55,8 +56,10 @@ def unclaimed(prs, tasks, trusted, when):
         login = p["author"]["login"].lower()
         for n in map(int, CLOSES.findall(p["body"] or "")):
             t = tasks.get(n)
-            if t and not t["holders"] and not t["labels"] & {"reserved", "shared"} and trusted(login):
-                out.setdefault(n, login)
+            if (t and n not in out and not t["holders"] and not t["labels"] & {"reserved", "shared"}
+                    and (held[login] < claim.MAX_NEW or trusted(login))):
+                out[n] = login
+                held[login] += 1
     return sorted(out.items())
 
 

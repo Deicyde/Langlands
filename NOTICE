@@ -1,5 +1,5 @@
-function-field-functoriality
-Copyright 2026 The function-field-functoriality contributors
+Langlands
+Copyright 2026 The Langlands contributors
 
 Licensed under the Apache License, Version 2.0 (see LICENSE).
 
@@ -10,7 +10,7 @@ licensed under the Apache License, Version 2.0. All of them have been changed fo
   AGENTS.md, CONTRIBUTING.md, REVIEWING.md
   .github/workflows/*.yml, .github/ISSUE_TEMPLATE/*, .github/CODEOWNERS
   scripts/Check.lean, scripts/check.sh, scripts/check-sources.sh, scripts/test-check.sh
-  scripts/compare_tasks.py, scripts/classify_pr.py, scripts/claim.py, scripts/stale_claims.py
+  scripts/common.py, scripts/compare_tasks.py, scripts/classify_pr.py, scripts/claim.py, scripts/stale_claims.py
   scripts/contributors.py, scripts/review_gate.py, scripts/review_queue.py, scripts/my_work.py
   scripts/tasks.py, scripts/sync_issues.py, scripts/test_scripts.py
 

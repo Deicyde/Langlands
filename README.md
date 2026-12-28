@@ -4,17 +4,19 @@ This repository formalizes Jihao Liu, [*Global Langlands functoriality over func
 
 **The theorem.** Take two connected reductive groups `G` and `H` over a global function field `F`, where `H` is quasi-split, and an admissible L-homomorphism `r : ^LG → ^LH`. For every automorphic representation `π` of `G(𝔸)` there is an automorphic representation `Π` of `H(𝔸)` whose Satake parameter is the image under `r` of the Satake parameter of `π`, at every place where `G`, `H`, `r` and `π` are unramified. `Π` has a nonzero vector that is fixed by the standard hyperspecial subgroups at all of these places together.
 
-**[Dashboard](https://deicyde.github.io/function-field-functoriality/)** · **[The Lean statement](Functoriality/Main.lean)** · **[What it says and why](docs/STATEMENT.md)** · **[Roadmap](roadmap/README.md)** · **[Contribute](CONTRIBUTING.md)**
+**[Dashboard](https://deicyde.github.io/Langlands/)** · **[The Lean statement](Functoriality/Main.lean)** · **[What it says and why](docs/STATEMENT.md)** · **[Roadmap](roadmap/README.md)** · **[Contribute](CONTRIBUTING.md)**
 
 ## Status
 
 > [!IMPORTANT]
-> The proof in the paper has not been checked by independent readers. Its page says that the first version was written by an AI system, and that the mark "machine-verified" there stands for checks by AI reviewers, not for a formal proof. This repository does not confirm the paper: today it contains the statement and a plan.
+> As far as we know, no independent reader has checked the proof in the paper. [Its page](https://jihaoliu.org/abs/2612.0205/) says that an AI system wrote the first version from the problem, ideas and prompts of humans, and that humans may have revised or checked it since. The mark "machine-verified" there stands for [checks by AI reviewers](https://jihaoliu.org/liuxiv.html#verification), not for a formal proof. This repository does not confirm the paper: today it contains the statement and a plan.
 
 - **The main theorem is stated.** Every definition it uses is complete, without `sorry`: adelic points, automorphic representations, the global Weil group, dual groups and L-groups, L-homomorphisms, hyperspecial subgroups, Satake parameters. The proof is a `sorry`.
 - **Facts about the definitions are open goals,** for example that all but finitely many places are good, and that Satake parameters exist and are unique.
 - **Finite pieces of the proof are open goals**: root counts in exceptional groups, critical ideals of cubic forms, dimension estimates. They need no knowledge of the Langlands program.
 - **All 483 numbered theorems are mapped:** what each one says in a few words, what it cites, which mathematics Lean must know before it can be stated, and how far away that is.
+
+So far, AI agents (Claude) have written most of the Lean code, the roadmap and the guides. Lean and CI check the proofs, but no person has yet compared the statement of the main theorem with the paper. Critical readers are the most useful help at this point.
 
 Most theorems of the paper can't be stated yet. They need ℓ-adic and perverse sheaves on stacks of bundles, nearby cycles, geometric Satake and shtukas. Much of that is planned or under construction in [TauCeti](https://github.com/TauCetiProject/TauCeti), on which this project builds.
 
@@ -23,9 +25,11 @@ Most theorems of the paper can't be stated yet. They need ℓ-adic and perverse 
 | | Milestone | What it gives |
 |---|---|---|
 | M0 | The statement | The main theorem in Lean, with proofs that its definitions behave as intended |
-| M1 | The reduction | The main theorem follows from one *occurrence statement* for each simple factor of the dual side |
-| M2 | Classical groups | Occurrence for split classical groups, unitary groups and even orthogonal groups, in every characteristic, and for exceptional groups in large characteristic |
-| M3–M8 | Exceptional groups in small characteristic | The remaining cases, from G₂ in characteristic 2 to E₈ in characteristic 3 |
+| M1 | The reduction | The main theorem follows from one *occurrence statement* for each simple factor of the Levi subgroups of `H` |
+| M2 | Classical groups | Occurrence for split classical groups, unitary groups and even orthogonal groups in every characteristic, and for split exceptional groups in large characteristic |
+| M3–M8 | Exceptional groups and triality | The remaining cases: exceptional groups in small characteristic, the triality forms of D₄ and the outer forms of E₆. The last case is E₈ in characteristic 3 |
+
+*Occurrence* for a simple group means that every elliptic parameter comes from a nonzero cusp form of the expected level.
 
 M0 to M2 cover 46 of the 483 theorems, about 7% of the text, and already give functoriality for many pairs of groups. M8 needs almost the whole paper. `python3 scripts/roadmap.py stats` prints the state of each milestone.
 
@@ -39,7 +43,7 @@ This installs the right Lean version, downloads the compiled files of Mathlib an
 
 ## Contributing
 
-People and AI agents are both welcome, and most of the work is organized so that agents can do it. Every open goal and every task that can start now is a GitHub issue; a comment `/claim` reserves it. CI rejects a pull request that changes a frozen statement or adds an axiom, and a pull request that only adds proofs merges without a review. See [CONTRIBUTING.md](CONTRIBUTING.md).
+People and AI agents are both welcome, and most of the work is organized so that agents can do it. Every open goal and every task that can start now is a GitHub issue; a comment `/claim` reserves it. CI rejects a pull request that changes a frozen statement or adds an axiom, and a pull request that only adds proofs can merge without a review. [CONTRIBUTING.md](CONTRIBUTING.md) has the first steps, and the [discussions](https://github.com/Deicyde/Langlands/discussions) are the place to say hello or ask anything.
 
 You don't have to prove anything to help. We need readers who [compare the statement with the paper](roadmap/tasks/audit-main-statement.md) and who [check what the paper takes from its sources](roadmap/tasks/audit-source-locations.md).
 

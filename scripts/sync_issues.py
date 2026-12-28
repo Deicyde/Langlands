@@ -37,6 +37,8 @@ MANAGED = re.compile(r"M\d|area:.*|starter|large|standard-result|definition|stat
 
 def statement(path, line):
     """The source of a declaration, up to its proof."""
+    if not re.fullmatch(r"Functoriality(/\w+)*\.lean", path):
+        return ""  # the path comes from the build, and issues are public
     try:
         with open(os.path.join(ROOT, path), encoding="utf-8") as f:
             source = f.read().split("\n")
@@ -116,10 +118,12 @@ def task_spec(R, t):
     later = [u for u in R.tasks.values() if t["id"] in u["needs"]]
     if later:
         out.append("**Waiting for this:** " + "; ".join(u["title"] for u in later) + ".")
-    claim = ("Several people may work on this at the same time, so it needs no claim." if t.get("shared")
-             else "Comment `/claim` to claim this task and `/release` to give it up.")
-    out.append(f"""**How to work on this.** Follow [AGENTS.md]({MAIN}/AGENTS.md). {claim} The pull request that finishes the
-task changes `status` to `done` in [{t['file']}]({MAIN}/{t['file']}).
+    file = f"[{t['file']}]({MAIN}/{t['file']})"
+    how = (f"Several people may work on this at the same time, so it needs no claim. It stays open until a "
+           f"maintainer closes it, so leave the `status` in {file} alone." if t.get("shared") else
+           "Comment `/claim` to claim this task and `/release` to give it up. The pull request that finishes the "
+           f"task changes `status` to `done` in {file}.")
+    out.append(f"""**How to work on this.** Follow [AGENTS.md]({MAIN}/AGENTS.md). {how}
 
 This issue is maintained automatically from that file.
 <!-- task: {t['id']} -->""")

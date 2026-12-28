@@ -131,13 +131,18 @@ def collect_issues(work):
 
 def collect_pulls():
     out, merged = [], []
+    # GitHub holds CI back on the first pull request of a new contributor.
+    held = {r["head_sha"] for r in json.loads(gh(
+        "api", f"repos/{REPO}/actions/runs?status=action_required&per_page=100"))["workflow_runs"]}
     for p in lines(f"repos/{REPO}/pulls?state=open&per_page=100"):
         head = p["head"]["sha"]
         runs = json.loads(gh("api", f"repos/{REPO}/commits/{head}/check-runs?per_page=100"))["check_runs"]
         checks = {r["name"]: r["conclusion"] or "running" for r in sorted(runs, key=lambda r: r["id"])}
         states = json.loads(gh("api", f"repos/{REPO}/commits/{head}/status"))["statuses"]
         review = next((s for s in states if s["context"] == "review"), None)
-        if p["draft"]:
+        if head in held and "quick" not in checks:
+            state = "a maintainer has to start CI"
+        elif p["draft"]:
             state = "draft"
         elif "failure" in (checks.get("quick"), checks.get("build")):
             state = "CI failed"

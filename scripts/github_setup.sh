@@ -47,8 +47,8 @@ contributors() {
     echo "the branch contributors exists"
     return
   fi
-  text="# GitHub logins of the trusted contributors, one per line. They can claim tasks and review, and their
-# proofs merge without a review. Maintainers (.github/CODEOWNERS) needn't be listed.
+  text="# GitHub logins of the trusted contributors, one per line. They can hold more tasks and review, and
+# their proofs merge without a review. Maintainers (.github/CODEOWNERS) needn't be listed.
 # To add somebody: scripts/contributors.py add LOGIN, or edit this file in the browser."
   blob="$(gh api "repos/$repo/git/blobs" -f content="$text
 " --jq .sha)"

@@ -248,7 +248,7 @@
   "id": "4.8",
   "page": 48,
   "title": "Equivalent forms of p not dividing the Weyl group order for reductive Lie algebras",
-  "summary": "Three conditions on a connected reductive group in characteristic p (algebraically closed base field) are equivalent: p does not divide the Weyl group order; the Lie algebra has an invariant form nondegenerate on the centre of every Levi Lie algebra; and the four characteristic hypotheses of a restricted geometric Langlands equivalence hold.",
+  "summary": "Three conditions on a connected reductive group in characteristic p (algebraically closed base field) are equivalent: p does not divide the Weyl group order; the Lie algebra has a nondegenerate invariant symmetric form that is also nondegenerate on the centre of every Levi Lie algebra; and the four characteristic hypotheses of a restricted geometric Langlands equivalence hold.",
   "area": "reductive-groups",
   "also": [
    "exceptional-algebra"

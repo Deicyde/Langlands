@@ -41,13 +41,11 @@ def changed_files(number):
     return out
 
 
-def proof_only(head, author, files, rules):
+def proof_only(head, files, rules):
     """The check run in which CI found that the pull request needs no review, or None. The file check
     here is what makes that check trustworthy: a pull request that edits CI or the scripts never
     qualifies."""
     if not files or not all(FREE.fullmatch(f) and owners_of(f, rules) is None for f in files):
-        return None
-    if not is_trusted(author):
         return None
     runs = json.loads(gh("api", f"repos/{REPO}/commits/{head}/check-runs?check_name=proof-only"
                                 "&per_page=100"))["check_runs"]
@@ -68,7 +66,7 @@ def by_hand(files):
 def change(diff):
     """What a diff changes, without what a merge of main can shift: line numbers, blob names, and the
     import lines around a change. Two commits with the same `change` need one review."""
-    out, hunk = [], None
+    out, hunk, blobs = [], None, ""
 
     def close():
         if hunk is None:
@@ -80,7 +78,7 @@ def change(diff):
         else:
             out.extend([hunk[0], *(l for l in body if not re.match(r" (public )?import ", l))])
 
-    for line in diff.splitlines():
+    for line in diff.removesuffix("\n").split("\n"):  # splitlines() would also break lines at a form feed
         if line.startswith("diff --git "):
             close()
             hunk = None
@@ -90,8 +88,12 @@ def change(diff):
             hunk = ["@@" + ("" if re.match(r" (public )?import ", m[1]) else m[1])]
         elif hunk is not None:
             hunk.append(line)
-        elif not line.startswith("index "):
+        elif line.startswith("index "):
+            blobs = line
+        else:
             out.append(line)
+            if line.startswith("Binary files "):
+                out.append(blobs)  # the diff doesn't show what changed
     close()
     return out
 
@@ -154,6 +156,8 @@ def gate(number):
     """(pull request, state, description, url) for the `review` status of a pull request."""
     pr = json.loads(gh("api", f"repos/{REPO}/pulls/{number}"))
     head, author = pr["head"]["sha"], pr["user"]["login"]
+    if pr.get("changed_files", 0) >= 3000:  # GitHub lists no more, so a protected file could be missing
+        return pr, "failure", "too many files: please split this pull request", pr["html_url"]
     reviews = lines(f"repos/{REPO}/pulls/{number}/reviews?per_page=100")
     latest = verdicts(lines(f"repos/{REPO}/issues/{number}/comments?per_page=100"), head, author, reviews)
     by = {k: [(u, url) for u, (v, url) in latest.items() if v == k] for k in ("block", "request_changes", "approve")}
@@ -171,12 +175,13 @@ def gate(number):
     note = "; a maintainer has to merge it by hand" if by_hand(files) else ""
     if by["approve"]:
         return pr, "success", f"approved by {', '.join(u for u, _ in by['approve'])}{note}", by["approve"][0][1]
-    url = proof_only(head, author, files, rules)
-    if url:
+    url = proof_only(head, files, rules)
+    if url and is_trusted(author):
         return pr, "success", "no review needed: CI verified that it only adds proved results", url
     if upkeep(author, files):
         return pr, "success", f"no review needed: a maintainer's change without Lean files{note}", pr["html_url"]
-    return pr, "pending", "awaiting a review (see REVIEWING.md)", pr["html_url"]
+    why = "it only adds proofs, but its author is not on the list yet" if url else "see REVIEWING.md"
+    return pr, "pending", f"awaiting a review ({why})", pr["html_url"]
 
 
 def post(pr, state, desc, url):
