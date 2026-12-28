@@ -8,7 +8,8 @@ after scripts/check.sh. Run in a checkout of the pull request's merge commit (HE
 commit in main.sha can be fetched.
 
 A pull request is "proof-only" when
-  * it changes only unprotected Lean files of the project and notes in roadmap/notes,
+  * it changes only unprotected Lean files of the project and notes in roadmap/notes; with a Lean file, it may
+    also set `status: done` in the file of a task that is not shared,
   * every declaration of main is still there with the same statement and, for definitions, the same
     body, and
   * it adds no open goal (`sorry`).
@@ -35,6 +36,7 @@ WAIT = 25
 ROOT_FILE = "Functoriality.lean"
 LEAN = re.compile(r"Functoriality/[\w/]+\.lean")
 NOTES = re.compile(r"roadmap/notes/[\w-]+\.md")  # nothing depends on them
+TASK = re.compile(r"roadmap/tasks/[\w-]+\.md")
 
 
 def owned_patterns(path):
@@ -108,6 +110,25 @@ def git(*args):
     return subprocess.run(["git", *args], check=True, capture_output=True, text=True).stdout
 
 
+def show(commit, path):
+    """A file at a commit; empty if it is not there."""
+    try:
+        return git("show", f"{commit}:{path}")
+    except subprocess.CalledProcessError:
+        return ""
+
+
+def finishes(old, new):
+    """Whether a task file changes only in that it says `status: done` now. Shared tasks are closed by a maintainer."""
+    (old_head, _, old_text), (head, _, text) = (t.partition("\n---\n") for t in (old, new))
+    old_lines, new_lines = old_head.split("\n"), head.split("\n")
+
+    def rest(head_lines):
+        return [l for l in head_lines if not l.startswith("status:")]
+    return (text == old_text and rest(new_lines) == rest(old_lines) and "status: done" in new_lines
+            and not any(l.startswith("shared:") for l in old_lines))
+
+
 def fetch_state(name, base_dir):
     """Put a state that CI on main has published into base_dir. False if there is none (yet)."""
     r = subprocess.run(["gh", "release", "download", "check-main", "--repo", REPO, "--pattern", name, "--output", "-"],
@@ -140,6 +161,8 @@ def compare(base_dir, pr_dir):
         if not re.fullmatch(r"[0-9a-f]{40}", sha):
             raise ValueError("bad main.sha")
         files = git("diff", "--name-only", "--no-renames", "HEAD^1", "HEAD").splitlines()
+        if any(LEAN.fullmatch(f) for f in files):  # the work and the end of its task go together
+            files = [f for f in files if not (TASK.fullmatch(f) and finishes(show("HEAD^1", f), show("HEAD", f)))]
         # Only for CI's shallow checkout: in a full one, --depth would cut off the history.
         depth = ["--depth=1"] if git("rev-parse", "--is-shallow-repository").strip() == "true" else []
         git("fetch", "-q", *depth, "origin", sha)

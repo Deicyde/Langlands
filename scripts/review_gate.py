@@ -30,8 +30,9 @@ from contributors import is_trusted, owner_rules, owners, owners_of
 CONTEXT = "review"
 RUBRICS = ["faithfulness", "integrity", "reuse", "proofs", "style", "scope"]
 MARK = re.compile(r"<!--\s*ff-review:v1\s*(\{.*?\})\s*-->", re.S)
-# What a pull request may change to count as proof-only (scripts/classify_pr.py).
-FREE = re.compile(r"Functoriality(/[\w/]+)?\.lean|roadmap/notes/[\w-]+\.md")
+# What a pull request may change to count as proof-only (scripts/classify_pr.py, which also sees to it that only
+# the status of a task changes).
+FREE = re.compile(r"Functoriality(/[\w/]+)?\.lean|roadmap/(notes|tasks)/[\w-]+\.md")
 
 
 def changed_files(number):
