@@ -307,10 +307,12 @@ class Lists(unittest.TestCase):
         def i(n, body, *labels, assignees=()):
             return {"number": n, "title": f"t{n}", "body": body, "labels": [{"name": l} for l in labels], "assignees": list(assignees)}
         where = "**Where:** [Functoriality/A.lean:3](u)"
-        issues = [i(1, where, "M8"), i(2, where, "M0", "starter"), i(3, "", "audit", "M1"), i(4, "", "M0", "reserved"),
-                  i(5, "", "M0", assignees=[{"login": "x"}])]
-        self.assertEqual([(g, [n for _, n, _ in t]) for g, t in tasks.groups_of(issues)], [("Functoriality/A.lean", [2, 1]), ("audit", [3])])
+        issues = [i(1, where, "M8", "available"), i(2, where, "M0", "starter", "available"), i(3, "", "audit", "M1", "available"),
+                  i(4, "", "M0", "reserved"), i(5, "", "M0", "available", assignees=[{"login": "x"}]), i(6, "", "M0", "claimed"),
+                  i(7, "", "audit", "M1", "shared", assignees=[{"login": "x"}])]
+        self.assertEqual([(g, [n for _, n, _ in t]) for g, t in tasks.groups_of(issues)], [("Functoriality/A.lean", [2, 1]), ("audit", [3, 7])])
         self.assertEqual([[n for _, n, _ in t] for _, t in tasks.groups_of(issues, ["starter"])], [[2]])
+        self.assertEqual([t[2] for t in tasks.groups_of(issues, ["shared"])[0][1]], ["t7  (M1, no claim needed)"])
 
     def test_my_work(self):
         def pr(checks=(), draft=False, state="CLEAN"):

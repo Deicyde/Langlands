@@ -45,7 +45,7 @@ def taken(comments, head, me, author, when):
 
 def main():
     me = gh("api", "user", "--jq", ".login").strip().lower()
-    when = now()
+    when, found = now(), False
     for pr in sorted(lines(f"repos/{REPO}/pulls?state=open&base=main&per_page=100"), key=lambda p: p["created_at"]):
         author, head = pr["user"]["login"].lower(), pr["head"]["sha"]
         if pr["draft"] or author == me:
@@ -59,6 +59,9 @@ def main():
             continue
         if not taken(lines(f"repos/{REPO}/issues/{pr['number']}/comments?per_page=100"), head, me, author, when):
             print(f"#{pr['number']}\t{pr['user']['login']}\t{pr['title']}\t{pr['html_url']}")
+            found = True
+    if not found:
+        print("No pull request waits for your review.")
 
 
 if __name__ == "__main__":
