@@ -5,6 +5,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 module
 
 public import Functoriality.Statement
+import Functoriality.Group.PinnedRootData
+import Functoriality.Group.StandardSubgroup
 import TauCeti.Algebra.AlgebraicGroup.Borel.FieldExtension
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Free
 import TauCeti.Algebra.TensorProduct.Galois
@@ -108,14 +110,12 @@ theorem nonempty_pinnedForm_iff (hH : reductiveCommHopfAlgProperty F H) :
 
 /-- At a place where `H` is unramified, the standard subgroup of a pinned form is **hyperspecial**.
 
-*Proof idea.* What is still missing is that the inertia groups at `v` act trivially on the split group. On the
-characters of the pinned torus they act as on the based root datum, so trivially, up to an element of the Weyl group;
-this element is `1`, because the action preserves the positive roots, and a pinned automorphism that is trivial on the
-torus is trivial. The rest is `PinnedForm.isHyperspecial_standardSubgroup_of_action_eq_one` in
-`Functoriality/Group/StandardSubgroup.lean`. -/
+*Proof.* The inertia groups at `v` act trivially on the based root datum of `H`, so they act trivially on the split
+group of the pinned form (`PinnedForm.action_eq_one` in `Functoriality/Group/PinnedRootData.lean`). The rest is
+`PinnedForm.isHyperspecial_standardSubgroup_of_action_eq_one` in `Functoriality/Group/StandardSubgroup.lean`. -/
 theorem PinnedForm.isHyperspecial_standardSubgroup [IsGlobalFunctionField k F] (P : PinnedForm k H) {ι X Y : Type}
     [AddCommGroup X] [AddCommGroup Y] (D : AbsoluteRootData H ι X Y) {v : Place k F} (hv : IsUnramifiedAt D v) :
-    IsHyperspecial H v (P.standardSubgroup v) := by
-  sorry
+    IsHyperspecial H v (P.standardSubgroup v) :=
+  P.isHyperspecial_standardSubgroup_of_action_eq_one fun w hw ↦ P.action_eq_one (hv.galoisAction_eq_one w hw)
 
 end Functoriality

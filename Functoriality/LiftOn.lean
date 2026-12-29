@@ -39,9 +39,9 @@ so it changes this set. Here the set of places is a variable, and the steps beco
   ramified, or at which `H` is ramified.
 
 The last two results need that the standard subgroup of the intermediate group is hyperspecial at the places in
-question. This holds at almost all places (`PinnedForm.eventually_isHyperspecial_standardSubgroup`). That it holds at
-all places at which the group is unramified is the statement `PinnedForm.isHyperspecial_standardSubgroup`. It is a
-hypothesis here, so that the results of this file do not depend on it.
+question. This holds at all places at which the group is unramified (`PinnedForm.isHyperspecial_standardSubgroup` in
+`Functoriality/Group/QuasiSplit.lean`). It is a hypothesis here, so that this file does not import the structure theory
+of reductive groups. The results without this hypothesis are in `Functoriality/LiftOnUnramified.lean`.
 
 A representation `π` need not be a lift of itself along `LHom.id`: at a good place `π` has a vector fixed by some
 hyperspecial subgroup, but a lift needs a vector fixed by the standard ones. The group `SL₂` has two classes of
