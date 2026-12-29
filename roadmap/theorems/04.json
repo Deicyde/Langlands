@@ -123,7 +123,7 @@
   "id": "4.4",
   "page": 35,
   "title": "Hecke eigencharacters in automorphic forms give irreducible automorphic quotients",
-  "summary": "For a reductive group over any global field and a character χ of the spherical Hecke algebra away from finitely many places, several conditions on an automorphic form are equivalent, among them an annihilator condition, a common χ-eigenvector in its Hecke span, and an irreducible automorphic quotient with character χ. A finite-dimensional compactness statement handles infinitely many places.",
+  "summary": "For a reductive group over any global field and a character χ of the spherical Hecke algebra away from finitely many places, several conditions on an automorphic form are equivalent, among them an annihilator condition, a common χ-eigenvector in its Hecke span, and an irreducible automorphic quotient with character χ. A finite-dimensional compactness statement handles infinitely many places. In Lean: for function fields; the equivalence of the conditions takes the commutativity of the local Hecke algebras as a hypothesis.",
   "area": "automorphic-forms",
   "also": [
    "smooth-representations",
@@ -149,7 +149,14 @@
    540,
    1722
   ],
-  "lean": []
+  "lean": [
+   "Functoriality.IsAutomorphicForm.heckeCharacter_tfae",
+   "Functoriality.IsAutomorphicForm.exists_isAutomorphic_hasSphericalCharacterAt",
+   "Functoriality.IsAutomorphicForm.exists_dual_eq_sum",
+   "Functoriality.localHeckeCharacter_eq_zero_of_iterate_mem",
+   "Functoriality.exists_forall_localHeckeCharacter_eq_zero",
+   "Functoriality.exists_isAutomorphicForm_lift"
+  ]
  },
  {
   "id": "4.5",
