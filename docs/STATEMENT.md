@@ -28,7 +28,7 @@ No condition is imposed on `r` or `π` at the other places: wild ramification is
 | Closed points of the curve | `TauCeti.Place k F` | Completions are local fields. |
 | Adeles | [`Adele k F`](../Functoriality/FunctionField/Adele.lean) | Restricted product over all places. |
 | `G(F)`, `G(F_v)`, `G(𝔸)` | [`Points G R`](../Functoriality/Group/Points.lean) | A group is given by its Hopf algebra; points have the topology of pointwise convergence. |
-| Connected reductive group `G` | [`AbsoluteRootData G ι X Y`](https://github.com/TauCetiProject/TauCeti) (TauCeti) | A maximal torus over `F̄`, a base, and the Galois action on the based root datum. That it exists for every `G` is the goal `exists_absoluteRootData`. |
+| Connected reductive group `G` | [`AbsoluteRootData G ι X Y`](https://github.com/TauCetiProject/TauCeti) (TauCeti) | A torus of `G` over `F` that is maximal over the algebraic closure, the root datum of its characters over the algebraic closure with a base, and a finite Galois extension that splits the torus. The Galois action on the based root datum is constructed from these data. That they exist for every `G` is the goal `exists_absoluteRootData`. |
 | `H` quasi-split, by pinned descent | [`PinnedForm k H`](../Functoriality/Group/PinnedForm.lean) | A constant split group over `k` with a pinning, a Galois action by pinned automorphisms, and an isomorphism with `H` over the separable closure. |
 | `W_F` | [`WeilGroup k F`](../Functoriality/Weil/Global.lean) | Fibre product of `Γ_F` and `ℤ` over `ℤ̂`. The geometric Galois group is open. |
 | `^LG = Ĝ(ℂ) ⋊ W_F` | [`DualGroup D`](../Functoriality/Dual/Basic.lean), [`DualGroup.LGroup`](../Functoriality/Dual/LGroup.lean) | The dual group is a variable: any pinned complex group with the dual based root datum and the dual action. |
@@ -38,7 +38,7 @@ No condition is imposed on `r` or `π` at the other places: wild ramification is
 | Hyperspecial subgroup | [`IsHyperspecial G v K`](../Functoriality/Local/PrincipalSeries.lean) | Integral points of a reductive model. |
 | `H(𝒪_v)`, `K_H(U)` | [`PinnedForm.standardSubgroup`, `PinnedForm.level`](../Functoriality/Group/PinnedForm.lean) | Integral points of the split group over the valuation ring of `F̄_v`. Trivial components outside the good places. |
 | Satake parameter | [`IsSatakeParameter Gd Φ σ x`](../Functoriality/Local/Satake.lean) | A relation: `x` belongs to the class of `σ` over the geometric Frobenius `Φ`. |
-| Closed points of the open set `U` | [`goodPlaces r π`](../Functoriality/Statement.lean) | That only finitely many places are missing is `finite_compl_goodPlaces`. |
+| Closed points of the open set `U` | [`goodPlaces r π`](../Functoriality/Statement.lean) | That only finitely many places are missing is `finite_compl_goodPlaces`; its proof still uses one open goal, `finite_setOf_not_isUnramifiedAt`. Since `F` has infinitely many places, the set is then infinite. |
 | The conclusion | [`IsFunctorialLift P r π π'`](../Functoriality/Statement.lean) | |
 
 ## Choices that matter
@@ -49,15 +49,16 @@ No condition is imposed on `r` or `π` at the other places: wild ramification is
 
 **The separable closure in `PinnedForm`.** `F` is not perfect, and an automorphism of its algebraic closure fixes the perfect closure. A first version of `PinnedForm` had an isomorphism over the algebraic closure only. That does not force `H` to be quasi-split, and the main theorem was false: for example, the multiplicative group of a quaternion algebra in characteristic 2 passed as a form of `GL₂`. The field `equiv_mem_range` repairs this.
 
-**Any hyperspecial subgroup of `G`.** The paper allows one to fix a hyperspecial subgroup of `G(F_v)` at each place and then calls `v` good if `π_v` has a vector fixed by that one. Lean accepts any hyperspecial subgroup. This gives the largest set of good places, and so the strongest statement. The version with fixed subgroups is the task [`specified-source`](../roadmap/tasks/specified-source.md).
+**Any hyperspecial subgroup of `G`, the standard ones of `H`.** The paper covers two versions: a hyperspecial subgroup of `G(F_v)` is fixed at each place, or any one is accepted. Lean states the second. It has the largest set of good places and implies the first; deriving it is the task [`specified-source`](../roadmap/tasks/specified-source.md). On the side of `H` there is no such freedom. The subgroups are the standard ones of one pinned form over `F`, at all good places together. With an arbitrary hyperspecial subgroup at each place the theorem would be false, for example for `SL₂` over the curve `y² = x³ - x` over `𝔽₃`. For the same reason the lift for `G = H` and `r` the identity can be another member of the L-packet than `π`.
 
-**Admissible instead of growth conditions.** An automorphic form is a function on `G(F)\G(𝔸)` whose right translates span an admissible representation. The paper follows Bernstein and Lapid. That both notions have the same irreducible subquotients is known to experts, but we have not written down a proof: task [`audit-automorphic-definition`](../roadmap/tasks/audit-automorphic-definition.md).
+**Admissible instead of growth conditions.** An automorphic form is a function on `G(F)\G(𝔸)` whose right translates span an admissible representation. The paper follows Bernstein and Lapid. Both notions give the same functions, hence the same irreducible subquotients, and moderate growth is automatic. The proof is in [`automorphic-forms.md`](../roadmap/notes/automorphic-forms.md); so far only AI agents have checked it.
 
 **The Weil form of the L-group.** The paper's theorem also covers L-groups formed with the full Galois group, by restriction to the Weil group. In Lean this is the corollary [`langlands_functoriality_galoisForm`](../Functoriality/GaloisForm.lean).
 
 ## Normalizations
 
-- `Φ` is a **geometric** Frobenius: it acts on the residue field as the inverse of `x ↦ x ^ |κ(v)|`. TauCeti's local degree counts arithmetic Frobenius elements, so `Φ` has degree `-1`.
+- `Φ` is a **geometric** Frobenius: it acts on the residue field as the inverse of `x ↦ x ^ |κ(v)|`. TauCeti's local degree counts arithmetic Frobenius elements, so `Φ` has degree `-1`. The global `WeilGroup.degree` counts them too, so `Φ` at the place `v` has degree `-deg v`. The degree in the paper has the opposite sign. The main theorem does not depend on the sign, but a twist by a character of the degree does.
+- Other texts use **arithmetic** Frobenius elements. For a given `r` this changes the lift, but for all `r` together the theorem is equivalent, because the change replaces `r` by its conjugate with the Chevalley involutions.
 - `Φ` corresponds to a uniformizer. For `G = 𝔾ₘ` the parameter of an unramified character `χ` is `χ(ϖ) ⋊ Φ`.
 - Principal series are normalized with the **positive** square root of the modulus character `δ_B`, and functions satisfy `f(bg) = δ_B(b)^(1/2) χ(b) f(g)`. Mathlib's `modularCharacter` of `B(F_v)` is `δ_B`, not its inverse; the module docstring of [`Local/PrincipalSeries.lean`](../Functoriality/Local/PrincipalSeries.lean) has the computation.
 - Groups act on functions by right translation.
@@ -65,7 +66,7 @@ No condition is imposed on `r` or `π` at the other places: wild ramification is
 
 ## What has been checked, and by whom
 
-So far only AI agents have compared the statement with the paper: the one that wrote it, and a second one that read it without the first one's reasoning. The second found the error in `PinnedForm` described above. After the repair it judged the statement equivalent to Theorem 2.1. It checked by hand, not in Lean:
+So far only AI agents have compared the statement with the paper. The first two were the one that wrote it and one that read it without the first one's reasoning. The second found the error in `PinnedForm` described above. After the repair it judged the statement equivalent to Theorem 2.1. It checked by hand, not in Lean:
 
 - `LHom` is the same as the paper's description by a cocycle with semisimple values, with the correct finite group;
 - `IsAutomorphic` is the convention of irreducible subquotients;
@@ -74,9 +75,11 @@ So far only AI agents have compared the statement with the paper: the one that w
 - the modulus character, and the meaning of "dominant" in `IsSatakeParameter`;
 - the Satake relation determines the class of `x` over `Φ`, and a parameter always exists.
 
-It took for granted: the existence and isomorphism theorems for reductive groups, Flath's theorem, uniqueness of cuspidal support, and the agreement of the two notions of automorphic form.
+It took for granted: the existence and isomorphism theorems for reductive groups, Flath's theorem, uniqueness of cuspidal support, and the agreement of the two notions of automorphic form. The last point has a proof now, see above.
 
-**No person has confirmed the statement yet.** If you have read it, add your findings to `roadmap/notes/statement-review.md`.
+Then five more agents read the statement independently of each other, and a sixth checked their findings. They found nothing in the Lean statement that has to change. The findings, what was checked in Lean and what by hand, and what is still open are in [`statement-review.md`](../roadmap/notes/statement-review.md).
+
+**No person has confirmed the statement yet.** If you have read it, add your findings to the section for human readers in [`statement-review.md`](../roadmap/notes/statement-review.md).
 
 ## Changing the statement
 
