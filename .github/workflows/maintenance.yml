@@ -8,7 +8,7 @@ name: Maintenance
 # matters also starts this workflow itself: the end of CI, a verdict in a comment, and the events in wake.yml.
 on:
   schedule:
-    - cron: "*/20 * * * *"
+    - cron: "7,27,47 * * * *" # not at the full hour, when GitHub drops the most runs
   issue_comment: # a reviewer's verdict
     types: [created, edited, deleted]
   workflow_run:
