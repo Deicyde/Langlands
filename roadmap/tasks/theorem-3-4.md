@@ -7,6 +7,7 @@ level: large
 theorems: 3.4
 sources: 77
 needs: curve-weil-group
+status: done
 ---
 Put Theorem 3.4 into Lean. A continuous homomorphism from the Weil group of an open curve to the ℓ-adic points of a dual group extended by a finite group, with reductive Zariski closure, is a power of a central element times a parameter that is pure of weight zero, and after conjugation both lie in a Levi subgroup where the parameter is irreducible.
 
