@@ -8,6 +8,7 @@ public import Functoriality.Local.ChangeOfFrobenius
 public import Functoriality.Statement
 import Functoriality.Dual.PinnedAction
 import Functoriality.Local.SatakeExistence.Main
+import Functoriality.Local.SatakeUniqueness.Main
 
 /-!
 # The Satake parameter is a well-defined conjugacy class
@@ -41,17 +42,22 @@ theorem IsSatakeParameter.conj {x : Gd.LGroup k} (hx : IsSatakeParameter Gd Φ �
 /-- **Uniqueness of the Satake parameter**: two Satake parameters of the same irreducible representation are conjugate
 under the dual group.
 
-*Proof idea.* Two unramified principal series with a common irreducible constituent come from characters that are
-conjugate under the relative Weyl group. The dominant cocharacters over `F_v` generate the cocharacters of a maximal
-split torus, so the defining condition determines the point `τ` of the dual torus up to elements `t * Φ(t)⁻¹` and up to
-the part of the Weyl group that commutes with Frobenius.
+*Proof.* Both parameters are described with the same hyperspecial subgroup `K` and the same Borel subgroup. The
+functions in the Hecke algebra of `K` act on a vector fixed by `K` by scalars, the values of the unramified character on
+their Satake transforms. By the Satake isomorphism every invariant of the relative Weyl group is such a transform, so
+the two characters are conjugate under this group. Its elements come from the Weyl group of the root datum, and they
+preserve the cocharacters that are fixed by Frobenius. The element that conjugates the parameters is a product of
+elements of the dual torus and of representatives of reflections. These come from homomorphisms from `SL₂` to the dual
+group, one for every Frobenius orbit of simple roots. The module docstring of
+`Functoriality.Local.SatakeUniqueness.Main` has an outline of all steps. The hypothesis `hσ` is not used.
 
 *References.* P. Cartier, *Representations of `p`-adic groups: a survey*, §3.6 and Theorem 4.1; A. Borel, *Automorphic
 L-functions*, §§6.4–6.7 and Proposition 6.7. -/
 theorem IsSatakeParameter.exists_conj (hσ : σ.IsIrreducible) {x y : Gd.LGroup k} (hx : IsSatakeParameter Gd Φ σ x)
     (hy : IsSatakeParameter Gd Φ σ y) :
     ∃ g : Gd.Points, y = SemidirectProduct.inl g * x * (SemidirectProduct.inl g)⁻¹ := by
-  sorry
+  have _ := hσ -- not needed
+  exact exists_conj_of_isSatakeParameter hx hy
 
 /-- **Existence of the Satake parameter** of an irreducible smooth representation with a vector fixed by a hyperspecial
 subgroup, at a place where the group is unramified.
