@@ -94,9 +94,10 @@
     "Functoriality/FunctionField/Adele",
     "Functoriality/FunctionField/AdeleQuotient",
     "Functoriality/FunctionField/AdeleTopology",
-    "Functoriality/FunctionField/Idele"
+    "Functoriality/FunctionField/Idele",
+    "Functoriality/FunctionField/PrimeNumberTheorem"
    ],
-   "gap": "Places, completions, residue fields, adeles and ideles are available, and the adeles modulo F are compact. Strong approximation for groups is not.",
+   "gap": "Places, completions, residue fields, adeles and ideles are available. The adeles modulo F are compact, and the number of places of large degree is known asymptotically (the prime number theorem), so there are many places of every large degree outside a finite set. Strong approximation for groups is open.",
    "upstream": [
     "FunctionFieldArithmetic",
     "GlobalFields"
