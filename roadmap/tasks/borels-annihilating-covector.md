@@ -5,6 +5,7 @@ area: exceptional-algebra
 milestone: M2
 level: standard
 theorems: 8.1
+status: done
 ---
 Theorem 8.1 is cited by 31 others and cites none. Its first half is about finite-dimensional algebra. Let `H` be split, simply connected and semisimple over an algebraically closed field, and let a linear form on its Lie algebra be nonzero on the root spaces of the positive simple roots and zero on the other root spaces and on the Cartan subalgebra.
 
