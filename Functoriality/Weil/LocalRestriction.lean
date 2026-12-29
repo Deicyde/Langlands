@@ -6,9 +6,9 @@ module
 
 public import Functoriality.Weil.Decomposition
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.LocalField
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.ArtinMap
 import Functoriality.Weil.Density
 import TauCeti.Algebra.Group.Pow
-import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Abelianization
 
 /-!
 # The local Weil groups in the global one
@@ -16,10 +16,11 @@ import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Abelianization
 Let `F` be a global function field and `v` a place. An embedding `i` of the algebraic closure of `F` in the one of `F_v`
 gives a homomorphism from the Weil group of `F_v` to the one of `F`.
 
-* `smul_eq_pow_of_isAlgebraic`: an element of the absolute Galois group of `F_v` that acts on the maximal unramified
-  extension as the power `n ≥ 0` of the Frobenius acts on the constants as `x ↦ x ^ (q ^ (deg v * n))`.
 * `weilRestriction i`: the homomorphism. The relation `IsWeilRestriction i` is its graph (`isWeilRestriction_iff`).
-* `degree_weilRestriction`: it multiplies the degree by the degree of `v`.
+* `degree_weilRestriction`: it multiplies the degree by the degree of `v`. So an element that represents the local Artin
+  symbol of `x ∈ F_vˣ` goes to an element of the degree `ord_v(x) * deg(v)`
+  (`degree_weilRestriction_of_mk_eq_weilArtinMap`), and a geometric Frobenius element at `v` has the degree `-deg(v)`
+  (`GeometricFrobenius.degree_element`).
 * `exists_weilRestriction_eq_conj`: for another embedding it changes by a conjugation in the Weil group of `F`, up to a
   change that is not visible in the abelianized Weil group of `F_v`.
 
@@ -40,7 +41,7 @@ variable {k F : Type} [Field k] [Field F] [Algebra k F] [IsGlobalFunctionField k
 
 /-- Let `g` act on the maximal unramified extension of `F_v` as the power `n ≥ 0` of the arithmetic Frobenius. Then `g`
 raises the elements that are algebraic over the constants to the power `q ^ (deg v * n)`. -/
-theorem smul_eq_pow_of_isAlgebraic {g : Field.absoluteGaloisGroup v.Completion} {n : ℕ}
+private theorem smul_eq_pow_of_isAlgebraic {g : Field.absoluteGaloisGroup v.Completion} {n : ℕ}
     (hg : restrictMaximalUnramifiedHom v.Completion g =
       maximalUnramifiedFrobenius v.Completion (AlgebraicClosure v.Completion) ^ n)
     {x : AlgebraicClosure v.Completion} (hx : IsAlgebraic k x) : g • x = x ^ Nat.card k ^ (v.degree * n) := by
@@ -86,6 +87,7 @@ noncomputable def weilRestriction (i : PlaceEmbedding v) :
     · exact (map_continuous (decompositionHom i)).comp (ClassFieldTheory.continuous_weilToAbsolute v.Completion)
     · exact (ClassFieldTheory.continuous_weilDegree v.Completion).pow _
 
+/-- On the absolute Galois groups, the restriction is `decompositionHom i`. -/
 theorem toGalois_weilRestriction (i : PlaceEmbedding v) (w : ClassFieldTheory.WeilGroup v.Completion) :
     WeilGroup.toGalois k F (weilRestriction i w) =
       decompositionHom i (ClassFieldTheory.weilToAbsolute v.Completion w) := rfl
@@ -94,6 +96,23 @@ theorem toGalois_weilRestriction (i : PlaceEmbedding v) (w : ClassFieldTheory.We
 theorem degree_weilRestriction (i : PlaceEmbedding v) (w : ClassFieldTheory.WeilGroup v.Completion) :
     WeilGroup.degree k F (weilRestriction i w) = ClassFieldTheory.weilDegree v.Completion w ^ v.degree := rfl
 
+/-- An element of the Weil group of `F_v` that represents the local Artin symbol of `x` has the degree `ord_v(x)`. -/
+theorem weilDegree_of_mk_eq_weilArtinMap {x : v.Completionˣ} {w : ClassFieldTheory.WeilGroup v.Completion}
+    (hw : (w : TopologicalAbelianization (ClassFieldTheory.WeilGroup v.Completion)) =
+      ClassFieldTheory.weilArtinMap v.Completion x) :
+    ClassFieldTheory.weilDegree v.Completion w = .ofAdd (v.completionPlace.ord (x : v.Completion)) := by
+  rw [← ClassFieldTheory.weilDegreeAbelianization_mk, hw, ClassFieldTheory.weilDegreeAbelianization_weilArtinMap,
+    Place.normalizedValuation_completion]
+
+/-- The restriction to `F` of an element that represents the local Artin symbol of `x` has the degree
+`ord_v(x) * deg(v)`. -/
+theorem degree_weilRestriction_of_mk_eq_weilArtinMap (i : PlaceEmbedding v) {x : v.Completionˣ}
+    {w : ClassFieldTheory.WeilGroup v.Completion}
+    (hw : (w : TopologicalAbelianization (ClassFieldTheory.WeilGroup v.Completion)) =
+      ClassFieldTheory.weilArtinMap v.Completion x) :
+    WeilGroup.degree k F (weilRestriction i w) = .ofAdd (v.completionPlace.ord (x : v.Completion) * v.degree) := by
+  rw [degree_weilRestriction, weilDegree_of_mk_eq_weilArtinMap hw, ← ofAdd_nsmul, nsmul_eq_mul, mul_comm]
+
 /-- The relation `IsWeilRestriction i` is the graph of the homomorphism `weilRestriction i`. -/
 theorem isWeilRestriction_iff {i : PlaceEmbedding v} {w' : ClassFieldTheory.WeilGroup v.Completion}
     {w : WeilGroup k F} : IsWeilRestriction i w' w ↔ weilRestriction i w' = w := by
@@ -101,6 +120,18 @@ theorem isWeilRestriction_iff {i : PlaceEmbedding v} {w' : ClassFieldTheory.Weil
   · exact (apply_decompositionHom_smul i _ x).trans (h x).symm
   · rintro rfl x
     exact apply_decompositionHom_smul i _ x
+
+/-- A geometric Frobenius element at `v` has the degree `-deg(v)`. -/
+theorem GeometricFrobenius.degree_element (Φ : GeometricFrobenius v) :
+    WeilGroup.degree k F Φ.element = .ofAdd (-(v.degree : ℤ)) := by
+  rw [← isWeilRestriction_iff.1 Φ.isWeilRestriction, degree_weilRestriction, Φ.weilDegree_localElement, ← ofAdd_nsmul,
+    smul_neg, nsmul_one]
+
+/-- The degree of a geometric Frobenius element is not zero. -/
+theorem GeometricFrobenius.degree_element_ne_one (Φ : GeometricFrobenius v) : WeilGroup.degree k F Φ.element ≠ 1 := by
+  have := v.one_le_degree_of_isFunctionField (IsGlobalFunctionField.isFunctionField k F)
+  rw [Φ.degree_element, Ne, ofAdd_eq_one]
+  omega
 
 /-- For another embedding of the algebraic closures, the restriction changes by a conjugation in the Weil group of `F`,
 up to a change that is not visible in the abelianized Weil group of `F_v`. -/

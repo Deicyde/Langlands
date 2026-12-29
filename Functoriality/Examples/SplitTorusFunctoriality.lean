@@ -4,12 +4,16 @@ Released under Apache 2.0 license as described in the file LICENSE.
 -/
 module
 
+public import Functoriality.ClassField.IdeleCharacter
 public import Functoriality.Examples.SplitTorusLift
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.LinearMap
 import Functoriality.Automorphic.Character
-import Functoriality.ClassField.IdeleCharacter
+import Functoriality.ChoiceOfDualGroups
+import Functoriality.Examples.SplitTorusPinnedForm
+import Functoriality.Group.PointsMap
 import Functoriality.IsomorphismInvariance
 import Functoriality.Local.ChangeOfFrobenius
+import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Nonarchimedean
 
 /-!
 # Functoriality for split tori
@@ -18,20 +22,21 @@ Let `T = 𝔾ₘⁿ` and `T' = 𝔾ₘᵐ` be split tori over a global function 
 `langlands_functoriality` for `T` and `T'`: every automorphic representation of `T(𝔸)` has a functorial lift to `T'(𝔸)`
 along every L-homomorphism `r` (`langlands_functoriality_splitTorus`).
 
-*Proof.* The representation is given by a character `χ` of `T(𝔸)` that is trivial on `T(F)`. The L-homomorphism `r` is
-given by an integer matrix `y` and characters `c₁, …, cₘ` of the Weil group (`LHom.exists_matrix_weilCharacters`).
+The representation is given by a character `χ` of `T(𝔸)` that is trivial on `T(F)`. The L-homomorphism `r` is given by
+an integer matrix `y` and by characters `c₁, …, cₘ` of the Weil group:
 
-* On the dual torus of `T`, the homomorphism `r` is `splitTorusHom ℂ y`. The transposed matrix gives a homomorphism
-  `g : T' → T`, and `r` sends the parameter of a character of `T(F_v)` to the parameter of its composition with `g`
-  (`mapDomain_splitTorusHom_torusPoint`).
-* On the Weil group, `r` sends `w` to `(c₁(w), …, cₘ(w)) ⋊ w`. By class field theory (`ideleCharacter`) each `cⱼ`
-  belongs to a character `ωⱼ` of the ideles that is trivial on `Fˣ`. The character `ω(x) = ∏ⱼ ωⱼ(xⱼ)` of `T'(𝔸)` has the
-  parameter `r(Φ)` at every place where `r` is unramified (`LHom.exists_character_splitTorus`).
+* On the dual torus of `T`, the homomorphism `r` is `splitTorusHom ℂ y` (`splitTorusHom_surjective`). The transposed
+  matrix gives a homomorphism `g : T' → T`, and `r` sends the parameter of a character of `T(F_v)` to the parameter of
+  its composition with `g` (`mapDomain_splitTorusHom_torusPoint`).
+* On the Weil group, `r` sends `w` to `(c₁(w), …, cₘ(w)) ⋊ w` (`LHom.weilCharacter`). By class field theory each `cⱼ`
+  belongs to a character `ωⱼ` of the ideles that is trivial on `Fˣ` (`ideleCharacter`). At a place where `cⱼ` is
+  unramified, `ωⱼ` sends a uniformizer to the value of `cⱼ` at a geometric Frobenius element.
 
-The lift is the character `x ↦ χ(g(x)) * ω(x)` of `T'(𝔸)`. The rows `yⱼ` of the matrix are cocharacters of `T`, and in
-coordinates the lift is `(x₁, …, xₘ) ↦ ∏ⱼ χ(yⱼ(xⱼ)) * ωⱼ(xⱼ)`.
+The lift is the character `x ↦ χ(g(x)) * ∏ⱼ ωⱼ(xⱼ)` of `T'(𝔸)` (`isFunctorialLift_splitTorusCharacter`). The rows `yⱼ`
+of the matrix are cocharacters of `T`, and in coordinates the lift is `(x₁, …, xₘ) ↦ ∏ⱼ χ(yⱼ(xⱼ)) * ωⱼ(xⱼ)`.
 
-The results on the Weil group hold for the L-homomorphisms from the L-group of any group to the one of a split torus.
+The results on the characters `cⱼ` hold for the L-homomorphisms from the L-group of any group to the one of a split
+torus, and those on the characters of `T'(𝔸)` (`splitTorusCharacter`) do not use the source at all.
 -/
 
 @[expose] public section
@@ -77,6 +82,19 @@ theorem splitTorusHom_surjective : Function.Surjective (splitTorusHom (m := m) (
   exact ⟨.of fun j ↦ (φ (.ofAdd (Finsupp.single j 1))).toAdd, congrArg (MonoidAlgebra.mapDomainBialgHom K)
     (MonoidHom.ext_finsupp_mint fun j ↦ Multiplicative.toAdd.injective (Finsupp.ext fun i ↦ by simp))⟩
 
+variable (F m) in
+/-- The **coordinates on the dual torus** of the split torus `𝔾ₘᵐ` over `F`: its points over `ℂ` are the families of `m`
+elements of `ℂˣ`. -/
+noncomputable def splitTorusDualPointsEquiv : (splitTorusDualGroup F m).Points ≃* (ULift.{0} (Fin m) → ℂˣ) :=
+  SplitTorus.pointsMulEquiv (R := ℂ)
+
+/-- The coordinates of the point with the parameter `τ ∈ Hom(ℤᵐ, ℂˣ)` are the values of `τ` at the unit vectors. -/
+theorem splitTorusDualPointsEquiv_torusPoint (τ : Multiplicative (ULift.{0} (Fin m) → ℤ) →* ℂˣ)
+    (j : ULift.{0} (Fin m)) :
+    splitTorusDualPointsEquiv F m ((splitTorusDualGroup F m).torusPoint τ) j = τ (.ofAdd (Pi.single j 1)) := by
+  rw [splitTorusDualGroup_torusPoint]
+  exact congrFun ((SplitTorus.pointsMulEquiv (R := ℂ)).apply_symm_apply _) j
+
 /-- **The dual homomorphism**: let `T` and `T'` be split tori over `F`. The homomorphism between their dual groups with
 the matrix `y` is dual to the homomorphism `g : T' → T` with the transposed matrix. It sends the parameter of a
 character `χ` of `T(F_v)` to the parameter of the character `χ ∘ g` of `T'(F_v)`. -/
@@ -91,10 +109,10 @@ theorem mapDomain_splitTorusHom_torusPoint {v : Place k F} (y : Matrix (ULift.{0
     refine (SplitTorus.pointsMulEquiv (R := F)).injective (funext fun i ↦
       (pointsMulEquiv_mapDomain_splitTorusHom _ _ i).trans ?_)
     simp [splitTorusCocharacter_eval, -SplitTorus.pointsMulEquiv_symm_apply, Pi.single_apply, ite_pow, pow_ite]
-  refine (SplitTorus.pointsMulEquiv (R := ℂ)).injective (funext fun j ↦
-    (pointsMulEquiv_mapDomain_splitTorusHom y _ j).trans ?_)
-  rw [splitTorusDualGroup_torusPoint, splitTorusDualGroup_torusPoint, MulEquiv.apply_symm_apply,
-    MulEquiv.apply_symm_apply]
+  refine (splitTorusDualPointsEquiv F m).injective (funext fun j ↦ ?_)
+  refine (pointsMulEquiv_mapDomain_splitTorusHom y _ j).trans ((Finset.prod_congr rfl fun i _ ↦
+    congrArg (· ^ y j i) (splitTorusDualPointsEquiv_torusPoint _ i)).trans ?_)
+  rw [splitTorusDualPointsEquiv_torusPoint]
   exact ((congrArg χ (h j)).trans ((map_prod χ _ _).trans (Finset.prod_congr rfl fun i _ ↦ map_zpow χ _ _))).symm
 
 /-- The coordinates of a point of a split torus depend continuously on the point. -/
@@ -114,163 +132,194 @@ private theorem isUnramifiedCharacter_comp_mul {A B : Type} [Group A] [Topologic
 
 variable [IsGlobalFunctionField k F]
 
-section Points
+section Characters
 
-variable {G H : FiniteTypeCommHopfAlgCat.{0, 0} F}
+/-! ### Characters of the adelic points of a split torus -/
 
-/-- A homomorphism of algebraic groups over `F` commutes with the diagonal embeddings of the rational points. -/
-theorem Points.mapDomain_rational (f : G.obj →ₐc[F] H.obj) (x : Points H F) :
-    BialgHom.mapDomain f (Points.rational k H x) = Points.rational k G (BialgHom.mapDomain f x) :=
-  BialgHom.mapDomain_mapValue_apply f _ x
+/-- The coordinates of a rational point of a split torus, as an adelic point, are the ideles of its coordinates. -/
+theorem pointsMulEquiv_rational (γ : Points (splitTorus F m) F) (j : ULift.{0} (Fin m)) :
+    SplitTorus.pointsMulEquiv (R := F) (Points.rational k _ γ) j =
+      Idele.rational k (SplitTorus.pointsMulEquiv (R := F) γ j) :=
+  SplitTorus.pointsMulEquiv_mapValue _ γ j
 
-/-- A homomorphism of algebraic groups over `F` commutes with the components of the adelic points at a place. -/
-theorem Points.mapDomain_toLocal (f : G.obj →ₐc[F] H.obj) (v : Place k F) (x : Points H (Adele k F)) :
-    BialgHom.mapDomain f (Points.toLocal H v x) = Points.toLocal G v (BialgHom.mapDomain f x) :=
-  BialgHom.mapDomain_mapValue_apply f _ x
+/-- The coordinates of the component at `v` are the components of the coordinates. -/
+theorem pointsMulEquiv_toLocal (v : Place k F) (x : Points (splitTorus F m) (Adele k F)) (j : ULift.{0} (Fin m)) :
+    SplitTorus.pointsMulEquiv (R := F) (Points.toLocal _ v x) j =
+      Idele.toLocal v (SplitTorus.pointsMulEquiv (R := F) x j) :=
+  SplitTorus.pointsMulEquiv_mapValue _ x j
 
-/-- A homomorphism of algebraic groups over `F` commutes with the embeddings of the local points at a place. -/
-theorem Points.mapDomain_ofLocal (f : G.obj →ₐc[F] H.obj) (v : Place k F) (x : Points H v.Completion) :
-    BialgHom.mapDomain f (Points.ofLocal H v x) = Points.ofLocal G v (BialgHom.mapDomain f x) := by
-  refine Points.ext_toLocal fun u ↦ ?_
-  rw [← Points.mapDomain_toLocal]
+/-- The coordinates of an adelic point of a split torus that is concentrated at `v` are concentrated at `v`. -/
+theorem pointsMulEquiv_ofLocal (v : Place k F) (g : Points (splitTorus F m) v.Completion) (j : ULift.{0} (Fin m)) :
+    SplitTorus.pointsMulEquiv (R := F) (Points.ofLocal _ v g) j =
+      Idele.ofLocal v (SplitTorus.pointsMulEquiv (R := F) g j) := by
+  refine Idele.ext_toLocal fun u ↦ ?_
+  rw [← pointsMulEquiv_toLocal]
   obtain rfl | hu := eq_or_ne u v
-  · rw [Points.toLocal_ofLocal_same, Points.toLocal_ofLocal_same]
-  · rw [Points.toLocal_ofLocal_of_ne _ hu, Points.toLocal_ofLocal_of_ne _ hu, map_one]
+  · rw [Points.toLocal_ofLocal_same, Idele.toLocal_ofLocal_same]
+  · rw [Points.toLocal_ofLocal_of_ne _ hu, Idele.toLocal_ofLocal_of_ne hu, map_one, Pi.one_apply]
 
-/-- The components of the coordinates of an adelic point of a split torus are the coordinates of its components. -/
-private theorem eval_pointsMulEquiv (u : Place k F) (x : Points (splitTorus F m) (Adele k F)) (j : ULift.{0} (Fin m)) :
-    Adele.eval u (SplitTorus.pointsMulEquiv (R := F) x j : Adele k F) =
-      SplitTorus.pointsMulEquiv (R := F) (Points.toLocal _ u x) j :=
-  (congrArg Units.val (SplitTorus.pointsMulEquiv_mapValue (Adele.eval u) x j)).symm
+/-- The **character of `T'(𝔸)`**, for the split torus `T' = 𝔾ₘᵐ`, that is given by characters `χ₁, …, χₘ` of the
+ideles: it sends `x` to `∏ⱼ χⱼ(xⱼ)`. -/
+noncomputable def splitTorusCharacter (χ : ULift.{0} (Fin m) → Idele k F →ₜ* ℂˣ) :
+    Points (splitTorus F m) (Adele k F) →* ℂˣ :=
+  ∏ j, (χ j : Idele k F →* ℂˣ).comp ((Pi.evalMonoidHom _ j).comp (SplitTorus.pointsMulEquiv (R := F)).toMonoidHom)
 
-end Points
+variable (χ : ULift.{0} (Fin m) → Idele k F →ₜ* ℂˣ)
+
+/-- The value of the character of `T'(𝔸)` at a point `x` is the product of the values `χⱼ(xⱼ)`. -/
+theorem splitTorusCharacter_apply (x : Points (splitTorus F m) (Adele k F)) :
+    splitTorusCharacter χ x = ∏ j, χ j (SplitTorus.pointsMulEquiv (R := F) x j) :=
+  prod_apply _ _ _
+
+/-- The character of `T'(𝔸)` that is given by continuous characters of the ideles has an open kernel. -/
+theorem isSmoothCharacter_splitTorusCharacter : IsSmoothCharacter (splitTorusCharacter χ) :=
+  Finset.prod_induction _ IsSmoothCharacter (fun _ _ ↦ .mul) isSmoothCharacter_one fun j _ ↦
+    (χ j).isSmoothCharacter.comp (continuous_pointsMulEquiv_apply j)
+
+variable {χ}
+
+/-- If the characters `χⱼ` are trivial on `Fˣ`, then the character of `T'(𝔸)` is trivial on `T'(F)`. -/
+theorem splitTorusCharacter_rational (h : ∀ j a, χ j (Idele.rational k a) = 1) (γ : Points (splitTorus F m) F) :
+    splitTorusCharacter χ (Points.rational k _ γ) = 1 := by
+  simp [splitTorusCharacter_apply, pointsMulEquiv_rational, h]
+
+/-- If the characters `χⱼ` are trivial on the units of the ring of integers at `v`, then the component at `v` of the
+character of `T'(𝔸)` is unramified. -/
+theorem isUnramifiedCharacter_splitTorusCharacter {v : Place k F}
+    (h : ∀ j (x : v.Completionˣ), v.completionPlace.ord (x : v.Completion) = 0 → χ j (Idele.ofLocal v x) = 1) :
+    IsUnramifiedCharacter ((splitTorusCharacter χ).comp (Points.ofLocal _ v)) := by
+  refine isUnramifiedCharacter_splitTorus_iff.mpr fun g hg ↦ ?_
+  rw [MonoidHom.comp_apply, splitTorusCharacter_apply]
+  exact Finset.prod_eq_one fun j _ ↦ by rw [pointsMulEquiv_ofLocal, h j _ (mem_splitTorusIntegralPoints_iff.mp hg j)]
+
+/-- The parameter at `v` of the character of `T'(𝔸)`, with respect to `ϖ`, has the coordinates `χⱼ(ϖ)`. -/
+theorem torusPoint_splitTorusParameter_splitTorusCharacter (χ : ULift.{0} (Fin m) → Idele k F →ₜ* ℂˣ) {v : Place k F}
+    (ϖ : v.Completionˣ) : (splitTorusDualGroup F m).torusPoint
+      (splitTorusParameter ((splitTorusCharacter χ).comp (Points.ofLocal _ v)) ϖ) =
+        (splitTorusDualPointsEquiv F m).symm fun j ↦ χ j (Idele.ofLocal v ϖ) := by
+  refine (MulEquiv.eq_symm_apply _).mpr (funext fun j ↦ (splitTorusDualPointsEquiv_torusPoint _ j).trans ?_)
+  -- the cocharacter `eⱼ` puts `ϖ` in the coordinate `j` and `1` in the other coordinates
+  refine (splitTorusCharacter_apply χ _).trans ((Finset.prod_eq_single j (fun i _ hi ↦ ?_) (by simp)).trans ?_) <;>
+    rw [pointsMulEquiv_ofLocal, toAdd_ofAdd, splitTorusCocharacter_eval, MulEquiv.apply_symm_apply]
+  · rw [Pi.single_eq_of_ne hi, zpow_zero, map_one, map_one]
+  · rw [Pi.single_eq_same, zpow_one]
+
+end Characters
 
 section LHom
+
+/-! ### L-homomorphisms to the L-group of a split torus -/
 
 variable {G : FiniteTypeCommHopfAlgCat.{0, 0} F} {ι X Y : Type} [AddCommGroup X] [AddCommGroup Y]
   {D : AbsoluteRootData G ι X Y} {Gd : DualGroup D}
 
-/-- **The restriction of an L-homomorphism to the Weil group**, for a split torus as the target group: there are
-continuous characters `c₁, …, cₘ` of the Weil group such that `r` sends `w` to `(c₁(w), …, cₘ(w)) ⋊ w`. -/
-theorem LHom.exists_weilCharacters (r : LHom k Gd (splitTorusDualGroup F m)) :
-    ∃ c : ULift.{0} (Fin m) → WeilGroup k F →* ℂˣ, (∀ j, Continuous (c j)) ∧ ∀ w, r.toMonoidHom (inr w) =
-      inl (N := (splitTorusDualGroup F m).Points) ((SplitTorus.pointsMulEquiv (R := ℂ)).symm fun j ↦ c j w) *
-        inr w := by
-  have h (w : WeilGroup k F) : r.toMonoidHom (inr w) = inl (r.toMonoidHom (inr w)).left * inr w :=
-    SemidirectProduct.ext (by simp) ((r.right_apply (inr w)).trans (by simp))
-  -- the Weil group acts trivially on the dual torus, so the component of `r` in the dual torus is a homomorphism
-  let a : WeilGroup k F →* (splitTorusDualGroup F m).Points :=
-    MonoidHom.mk' (fun w ↦ (r.toMonoidHom (inr w)).left) fun w w' ↦ by
-      rw [map_mul, map_mul, h w, h w', mul_assoc, ← mul_assoc (inr w), DualGroup.inr_mul_inl_of_weilAction_eq_one _ rfl]
-      simp
-  have ha : Continuous a := continuous_left.comp (r.continuous_toFun.comp continuous_inr)
-  exact ⟨fun j ↦ (Pi.evalMonoidHom _ j).comp ((SplitTorus.pointsMulEquiv (R := ℂ)).toMonoidHom.comp a),
-    fun j ↦ (continuous_pointsMulEquiv_apply j).comp ha, fun w ↦ (h w).trans (congrArg (inl · * inr w)
-      ((SplitTorus.pointsMulEquiv (R := ℂ)).symm_apply_apply (a w)).symm)⟩
+/-- An L-homomorphism sends an element `w` of the Weil group to an element over `w`. -/
+private theorem LHom.apply_inr_eq (r : LHom k Gd (splitTorusDualGroup F m)) (w : WeilGroup k F) :
+    r.toMonoidHom (inr w) = inl (r.toMonoidHom (inr w)).left * inr w :=
+  SemidirectProduct.ext (by simp) ((r.right_apply (inr w)).trans (by simp))
 
-/-- **L-homomorphisms between split tori**: every L-homomorphism `r` between the L-groups of two split tori is given by
-a matrix `y` of integers and continuous characters `c₁, …, cₘ` of the Weil group. It sends `(t₁, …, tₙ) ⋊ w` to
-`(s₁, …, sₘ) ⋊ w` with `sⱼ = (∏ᵢ tᵢ ^ yⱼᵢ) * cⱼ(w)`. -/
-theorem LHom.exists_matrix_weilCharacters (r : LHom k (splitTorusDualGroup F n) (splitTorusDualGroup F m)) :
-    ∃ (y : Matrix (ULift.{0} (Fin m)) (ULift.{0} (Fin n)) ℤ) (c : ULift.{0} (Fin m) → WeilGroup k F →* ℂˣ),
-      (∀ j, Continuous (c j)) ∧ ∀ (t : ULift.{0} (Fin n) → ℂˣ) (w : WeilGroup k F),
-        r.toMonoidHom (inl (N := (splitTorusDualGroup F n).Points) ((SplitTorus.pointsMulEquiv (R := ℂ)).symm t) *
-          inr w) = inl (N := (splitTorusDualGroup F m).Points) ((SplitTorus.pointsMulEquiv (R := ℂ)).symm fun j ↦
-            (∏ i, t i ^ y j i) * c j w) * inr w := by
-  obtain ⟨c, hc, hr⟩ := r.exists_weilCharacters
-  obtain ⟨f, hf⟩ := r.exists_bialgHom
-  obtain ⟨y, rfl⟩ := splitTorusHom_surjective (K := ℂ) f
-  refine ⟨y, c, hc, fun t w ↦ ?_⟩
-  have ht : BialgHom.mapDomain (splitTorusHom ℂ y) ((SplitTorus.pointsMulEquiv (R := ℂ)).symm t) =
-      (SplitTorus.pointsMulEquiv (R := ℂ)).symm fun j ↦ ∏ i, t i ^ y j i :=
-    (MulEquiv.eq_symm_apply _).mpr (funext fun j ↦ (pointsMulEquiv_mapDomain_splitTorusHom y _ j).trans
-      (by rw [MulEquiv.apply_symm_apply]))
-  rw [map_mul, hr, ← mul_assoc]
-  exact congrArg (· * inr w) ((congrArg (· * _) ((hf _).trans (congrArg inl ht))).trans
-    ((map_mul inl _ _).symm.trans (congrArg inl (map_mul (SplitTorus.pointsMulEquiv (R := ℂ)).symm _ _).symm)))
+/-- The component of an L-homomorphism in the dual torus, as a homomorphism on the Weil group. It is a homomorphism
+because the Weil group acts trivially on the dual torus. -/
+private noncomputable def LHom.weilHom (r : LHom k Gd (splitTorusDualGroup F m)) :
+    WeilGroup k F →ₜ* (splitTorusDualGroup F m).Points where
+  __ := MonoidHom.mk' (fun w ↦ (r.toMonoidHom (inr w)).left) fun w w' ↦ by
+    rw [map_mul, map_mul, r.apply_inr_eq w, r.apply_inr_eq w', mul_assoc, ← mul_assoc (inr w),
+      DualGroup.inr_mul_inl_of_weilAction_eq_one _ rfl]
+    simp
+  continuous_toFun := continuous_left.comp (r.continuous_toFun.comp continuous_inr)
 
-/-- **Class field theory for split tori**: every L-homomorphism `r` to the L-group of a split torus `T'` gives a
-character `ω` of `T'(𝔸)` that has an open kernel and is trivial on `T'(F)`. If `r` is trivial on inertia at a place `v`,
-then `ω` is unramified there, and its parameter `t ⋊ Φ` at `v` is `r(Φ)`. -/
-theorem LHom.exists_character_splitTorus (r : LHom k Gd (splitTorusDualGroup F m)) :
-    ∃ ω : Points (splitTorus F m) (Adele k F) →* ℂˣ, IsSmoothCharacter ω ∧ (∀ γ, ω (Points.rational k _ γ) = 1) ∧
-      ∀ v : Place k F, (∀ w, IsInertiaElement v w → r.toMonoidHom (inr w) = inr w) →
-        IsUnramifiedCharacter (ω.comp (Points.ofLocal _ v)) ∧
-          ∀ (Φ : GeometricFrobenius v) (ϖ : v.Completionˣ), v.completionPlace.ord (ϖ : v.Completion) = 1 →
-            r.toMonoidHom (inr Φ.element) = inl ((splitTorusDualGroup F m).torusPoint
-              (splitTorusParameter (ω.comp (Points.ofLocal _ v)) ϖ)) * inr Φ.element := by
-  obtain ⟨c, hc, hr⟩ := r.exists_weilCharacters
-  -- `ω` is the product of the characters of the ideles that belong to the characters `c j`
-  let ω : Points (splitTorus F m) (Adele k F) →* ℂˣ := ∏ j, (ideleCharacter (c j) (hc j)).comp
-    ((Pi.evalMonoidHom _ j).comp (SplitTorus.pointsMulEquiv (R := F)).toMonoidHom)
-  have hω (x) : ω x = ∏ j, ideleCharacter (c j) (hc j) (SplitTorus.pointsMulEquiv (R := F) x j) :=
-    prod_apply _ _ _
-  refine ⟨ω, Finset.prod_induction _ IsSmoothCharacter (fun _ _ ↦ .mul) isSmoothCharacter_one fun j _ ↦
-    .comp (isSmoothCharacter_iff.mpr (isOpen_ker_ideleCharacter (hc j))) (continuous_pointsMulEquiv_apply j),
-    fun γ ↦ (hω _).trans (Finset.prod_eq_one fun j _ ↦ ?_), fun v hv ↦ ?_⟩
-  · rw [Points.rational, SplitTorus.pointsMulEquiv_mapValue]
-    exact ideleCharacter_algebraMap (hc j) _
-  have hcv (j) (w) (hw : IsInertiaElement v w) : c j w = 1 :=
-    congrFun ((MulEquiv.map_eq_one_iff _).mp ((map_eq_one_iff _ inl_injective).mp
-      (mul_eq_right.mp ((hr w).symm.trans (hv w hw))))) j
-  -- the coordinates of a point of `T'(F_v)`, as a point of `T'(𝔸)`, are concentrated at `v`
-  have hne (g : Points (splitTorus F m) v.Completion) (j) (u) (hu : u ≠ v) :
-      Adele.eval u (SplitTorus.pointsMulEquiv (R := F) (Points.ofLocal _ v g) j : Adele k F) = 1 := by
-    rw [eval_pointsMulEquiv, Points.toLocal_ofLocal_of_ne _ hu, map_one]
-    rfl
-  refine ⟨isUnramifiedCharacter_splitTorus_iff.mpr fun g hg ↦ (hω _).trans (Finset.prod_eq_one fun j _ ↦
-    ideleCharacter_eq_one_of_ord_eq_zero (hc j) (hcv j) (hne g j) ?_), fun Φ ϖ hϖ ↦ ?_⟩
-  · rw [eval_pointsMulEquiv, Points.toLocal_ofLocal_same]
-    exact mem_splitTorusIntegralPoints_iff.mp hg j
-  -- the cocharacter `eⱼ` of `T'` puts `ϖ` in the coordinate `j` and `1` in the other coordinates
-  have hϖ' (i j : ULift.{0} (Fin m)) : v.completionPlace.ord (Adele.eval v (SplitTorus.pointsMulEquiv (R := F)
-      (Points.ofLocal _ v ((splitTorusCocharacter v (Pi.single j 1)).eval v.Completion ϖ)) i : Adele k F)) =
-        if i = j then 1 else 0 := by
-    rw [eval_pointsMulEquiv, Points.toLocal_ofLocal_same, splitTorusCocharacter_eval, MulEquiv.apply_symm_apply,
-      Units.val_zpow_eq_zpow_val, Place.ord_zpow, hϖ, mul_one, Pi.single_apply]
-  rw [hr, splitTorusDualGroup_torusPoint]
-  congr 3
-  funext j
-  refine ((hω _).trans ((Finset.prod_eq_single j (fun i _ hi ↦ ?_) fun h ↦ (h (Finset.mem_univ j)).elim).trans ?_)).symm
-  · exact ideleCharacter_eq_one_of_ord_eq_zero (hc i) (hcv i) (hne _ i) ((hϖ' i j).trans (ite_eq_right hi))
-  · exact ideleCharacter_eq_apply_geometricFrobenius (hc j) (hcv j) (hne _ j) ((hϖ' j j).trans (ite_eq_left rfl)) Φ
+/-- The **characters of the Weil group** that belong to an L-homomorphism `r` from the L-group of any group to the one
+of the split torus `𝔾ₘᵐ`: `r` sends `w` to `(c₁(w), …, cₘ(w)) ⋊ w`, see `LHom.apply_inr_splitTorus`. -/
+noncomputable def LHom.weilCharacter (r : LHom k Gd (splitTorusDualGroup F m)) (j : ULift.{0} (Fin m)) :
+    WeilGroup k F →ₜ* ℂˣ where
+  toFun w := splitTorusDualPointsEquiv F m (r.toMonoidHom (inr w)).left j
+  map_one' := by exact congrFun ((congrArg _ r.weilHom.map_one).trans (map_one (splitTorusDualPointsEquiv F m))) j
+  map_mul' w w' := by
+    exact congrFun ((congrArg _ (r.weilHom.map_mul w w')).trans (map_mul (splitTorusDualPointsEquiv F m) _ _)) j
+  continuous_toFun := by exact (continuous_pointsMulEquiv_apply j).comp r.weilHom.continuous
+
+/-- **The restriction of an L-homomorphism to the Weil group**, for a split torus as the target group. -/
+theorem LHom.apply_inr_splitTorus (r : LHom k Gd (splitTorusDualGroup F m)) (w : WeilGroup k F) :
+    r.toMonoidHom (inr w) = inl ((splitTorusDualPointsEquiv F m).symm fun j ↦ r.weilCharacter j w) * inr w :=
+  (r.apply_inr_eq w).trans (congrArg (inl · * inr w) ((splitTorusDualPointsEquiv F m).symm_apply_apply _).symm)
+
+/-- An L-homomorphism `r` to the L-group of a split torus sends `w` to `w` exactly if its characters are trivial at
+`w`. -/
+theorem LHom.apply_inr_eq_inr_iff_splitTorus (r : LHom k Gd (splitTorusDualGroup F m)) {w : WeilGroup k F} :
+    r.toMonoidHom (inr w) = inr w ↔ ∀ j, r.weilCharacter j w = 1 := by
+  rw [r.apply_inr_splitTorus, mul_eq_right, map_eq_one_iff _ inl_injective, MulEquiv.map_eq_one_iff, funext_iff]
+  rfl
 
 end LHom
 
-/-- **Langlands functoriality for split tori** over a global function field: every automorphic representation of a split
-torus has a functorial lift to every other split torus, along every L-homomorphism. -/
-theorem langlands_functoriality_splitTorus {k F : Type} [Field k] [Field F] [Algebra k F] [IsGlobalFunctionField k F]
-    {n m : ℕ} (r : LHom k (splitTorusDualGroup F n) (splitTorusDualGroup F m)) {V : Type} [AddCommGroup V] [Module ℂ V]
-    (π : Representation ℂ (Points (splitTorus F n) (Adele k F)) V) (hπ : IsAutomorphic π) :
-    ∃ (V' : Type) (_ : AddCommGroup V') (_ : Module ℂ V')
-      (π' : Representation ℂ (Points (splitTorus F m) (Adele k F)) V'),
-      IsFunctorialLift (splitTorusPinnedForm k F m) r π π' := by
-  -- the representation is given by a character `χ`
-  obtain ⟨χ, hχ, ⟨e⟩⟩ := hπ.exists_equiv_ofLinearCharacter
-  obtain ⟨hχs, hχF⟩ := isAutomorphic_splitTorus_iff.mp hχ
-  -- `r` gives an integer matrix `y` and, by class field theory, a character `ω`
-  obtain ⟨f, hf⟩ := r.exists_bialgHom
-  obtain ⟨y, rfl⟩ := splitTorusHom_surjective (K := ℂ) f
-  obtain ⟨ω, hωs, hωF, hω⟩ := r.exists_character_splitTorus
-  -- the lift is the character `x ↦ χ(g(x)) * ω(x)` for the homomorphism `g` with the transposed matrix
+section Lift
+
+/-! ### The lift -/
+
+/-- **The lift between split tori**: let `r` be an L-homomorphism from the L-group of `T` to the one of `T'` that is
+given by the matrix `y` on the dual torus of `T`, and let `χ` be a character of `T(𝔸)` with open kernel that is trivial
+on `T(F)`. Then the character `x ↦ χ(g(x)) * ∏ⱼ ωⱼ(xⱼ)` of `T'(𝔸)` is a functorial lift of `χ` along `r`. Here
+`g : T' → T` is the homomorphism with the transposed matrix, and `ωⱼ` is the character of the ideles that belongs to the
+character `r.weilCharacter j` of the Weil group. -/
+theorem isFunctorialLift_splitTorusCharacter {r : LHom k (splitTorusDualGroup F n) (splitTorusDualGroup F m)}
+    {y : Matrix (ULift.{0} (Fin m)) (ULift.{0} (Fin n)) ℤ}
+    (hy : ∀ t, r.toMonoidHom (inl t) = inl (BialgHom.mapDomain (splitTorusHom ℂ y) t))
+    {χ : Points (splitTorus F n) (Adele k F) →* ℂˣ} (hχ : IsSmoothCharacter χ)
+    (hχF : ∀ γ, χ (Points.rational k _ γ) = 1) (P : PinnedForm k (splitTorus F m)) :
+    IsFunctorialLift P r (.ofLinearCharacter χ) (.ofLinearCharacter
+      (χ.comp (BialgHom.mapDomain (splitTorusHom F yᵀ)) * splitTorusCharacter fun j ↦
+        ideleCharacter (r.weilCharacter j))) := by
   let g := splitTorusHom F yᵀ
-  refine ⟨ℂ, _, _, .ofLinearCharacter (χ.comp (BialgHom.mapDomain g) * ω), .of_equiv
-    (isFunctorialLift_splitTorus_iff.mpr ⟨isAutomorphic_splitTorus_iff.mpr
-      ⟨(hχs.comp (BialgHom.continuous_mapDomain g)).mul hωs, fun γ ↦ ?_⟩, fun v hv ↦ ?_⟩) e.symm (.refl _)⟩
-  · rw [mul_apply, hωF, mul_one, MonoidHom.comp_apply, Points.mapDomain_rational, hχF]
-  -- its component at a good place `v`
+  let ω := splitTorusCharacter fun j ↦ ideleCharacter (r.weilCharacter j)
+  refine (isFunctorialLift_iff_of_splitTorus_target P (splitTorusPinnedForm k F m)).mpr
+    (isFunctorialLift_splitTorus_iff.mpr ⟨isAutomorphic_splitTorus_iff.mpr ⟨(hχ.comp
+      (BialgHom.continuous_mapDomain g)).mul (isSmoothCharacter_splitTorusCharacter _), fun γ ↦ ?_⟩, fun v hv ↦ ?_⟩)
+  · rw [mul_apply, splitTorusCharacter_rational fun j ↦ ideleCharacter_rational _, mul_one, MonoidHom.comp_apply,
+      Points.mapDomain_rational, hχF]
+  -- the component of the character at a good place `v`
   obtain ⟨-, hr, hχv⟩ := isGoodPlace_splitTorus_iff.mp hv
-  obtain ⟨hωv, hωΦ⟩ := hω v hr
   have h : (χ.comp (BialgHom.mapDomain g) * ω).comp (Points.ofLocal _ v) =
       (χ.comp (Points.ofLocal _ v)).comp (BialgHom.mapDomain g) * ω.comp (Points.ofLocal _ v) :=
     MonoidHom.ext fun x ↦ congrArg (fun y ↦ χ y * ω (Points.ofLocal _ v x)) (Points.mapDomain_ofLocal g v x)
+  -- the characters of the Weil group are trivial on inertia at `v`
+  have hc (j) (w) (hw : IsInertiaElement v w) : r.weilCharacter j w = 1 :=
+    r.apply_inr_eq_inr_iff_splitTorus.mp (hr w hw) j
   rw [h]
-  refine ⟨isUnramifiedCharacter_comp_mul hχv (BialgHom.continuous_mapDomain g) hωv, fun Φ ϖ hϖ ↦ ?_⟩
-  have ht : r.toMonoidHom (inl ((splitTorusDualGroup F n).torusPoint (splitTorusParameter
+  refine ⟨isUnramifiedCharacter_comp_mul hχv (BialgHom.continuous_mapDomain g)
+    (isUnramifiedCharacter_splitTorusCharacter fun j x hx ↦ ?_), fun Φ ϖ hϖ ↦ ?_⟩
+  · rw [ideleCharacter_ofLocal, forall_ideleCharacterAt_eq_one_iff.mpr (hc j) x hx]
+  -- its parameter is the product of the parameters of the two factors
+  have h₁ : r.toMonoidHom (inl ((splitTorusDualGroup F n).torusPoint (splitTorusParameter
       (χ.comp (Points.ofLocal _ v)) ϖ))) = inl ((splitTorusDualGroup F m).torusPoint (splitTorusParameter
         ((χ.comp (Points.ofLocal _ v)).comp (BialgHom.mapDomain g)) ϖ)) :=
-    (hf _).trans (congrArg inl (mapDomain_splitTorusHom_torusPoint y _ ϖ))
-  rw [map_mul, ht, hωΦ Φ ϖ hϖ, ← mul_assoc, ← map_mul, ← map_mul]
+    (hy _).trans (congrArg inl (mapDomain_splitTorusHom_torusPoint y _ ϖ))
+  have h₂ : r.toMonoidHom (inr Φ.element) = inl ((splitTorusDualGroup F m).torusPoint
+      (splitTorusParameter (ω.comp (Points.ofLocal _ v)) ϖ)) * inr Φ.element := by
+    rw [r.apply_inr_splitTorus, torusPoint_splitTorusParameter_splitTorusCharacter]
+    simp only [ideleCharacter_ofLocal, ideleCharacterAt_eq_zpow (hc _) Φ, hϖ, zpow_one]
+  rw [map_mul, h₁, h₂, ← mul_assoc, ← map_mul, ← map_mul]
   rfl
+
+/-- **Langlands functoriality for split tori** over a global function field: every automorphic representation of a split
+torus has a functorial lift to every other split torus, along every L-homomorphism. This is the statement of the main
+theorem for two split tori, with their standard root data and with all choices of the dual groups and of the pinned
+form. -/
+theorem langlands_functoriality_splitTorus {k F : Type} [Field k] [Field F] [Algebra k F] [IsGlobalFunctionField k F]
+    {n m : ℕ} {Gd : DualGroup (splitTorusRootData F n)} {Hd : DualGroup (splitTorusRootData F m)}
+    (P : PinnedForm k (splitTorus F m)) (r : LHom k Gd Hd) {V : Type} [AddCommGroup V] [Module ℂ V]
+    (π : Representation ℂ (Points (splitTorus F n) (Adele k F)) V) (hπ : IsAutomorphic π) :
+    ∃ (V' : Type) (_ : AddCommGroup V') (_ : Module ℂ V')
+      (π' : Representation ℂ (Points (splitTorus F m) (Adele k F)) V'), IsFunctorialLift P r π π' := by
+  -- the choice of the dual groups does not matter
+  obtain ⟨Θ, hΘ⟩ := exists_lHom_equiv_isFunctorialLift_iff P (splitTorusDualGroup F n) Gd (splitTorusDualGroup F m) Hd
+  obtain ⟨r, rfl⟩ := Θ.surjective r
+  -- the representation is given by a character `χ`, and `r` is given by a matrix `y` on the dual torus
+  obtain ⟨χ, hχ, ⟨e⟩⟩ := hπ.exists_equiv_ofLinearCharacter
+  obtain ⟨hχs, hχF⟩ := isAutomorphic_splitTorus_iff.mp hχ
+  obtain ⟨f, hf⟩ := r.exists_bialgHom
+  obtain ⟨y, rfl⟩ := splitTorusHom_surjective (K := ℂ) f
+  exact ⟨ℂ, _, _, _, (hΘ r _ _).mpr ((isFunctorialLift_splitTorusCharacter hf hχs hχF P).of_equiv e.symm (.refl _))⟩
+
+end Lift
 
 end Functoriality

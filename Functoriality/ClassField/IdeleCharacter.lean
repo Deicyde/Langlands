@@ -4,242 +4,260 @@ Released under Apache 2.0 license as described in the file LICENSE.
 -/
 module
 
-public import Functoriality.FunctionField.Adele
+public import Functoriality.FunctionField.Idele
+public import Functoriality.Weil.Character
 public import Functoriality.Weil.LocalRestriction
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.ArtinMap
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.Conductor.Basic
+public import TauCeti.NumberTheory.LocalField.Herbrand.AbsoluteFiltration
 import Functoriality.ClassField.Reciprocity
-import Functoriality.Weil.Character
-import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import Mathlib.Algebra.Module.CharacterModule
+import TauCeti.NumberTheory.ClassFieldTheory.Local.UnitFiltration
 import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Nonarchimedean
 import TauCeti.Topology.Algebra.RestrictedProduct.Box
-import TauCeti.Topology.Algebra.RestrictedProduct.Units
 
 /-!
-# The idele characters of the characters of the Weil group
+# The characters of the ideles that belong to characters of the Weil group
 
 Let `F` be a global function field. Class field theory attaches to a continuous character `c : W_F → ℂˣ` of the Weil
-group a character of the ideles of `F` with an open kernel that is trivial on `Fˣ`. Its local component at a place `v`
-is `c` composed with the local Artin map. The normalization is geometric: a uniformizer of `F_v` corresponds to a
-geometric Frobenius element.
+group a continuous character of the ideles of `F` that is trivial on `Fˣ`. Its component at a place `v` is `c` composed
+with the local Artin map. The normalization is geometric: if `c` is trivial on inertia at `v`, then a uniformizer of
+`F_v` goes to `c(Φ)` for a geometric Frobenius element `Φ` at `v`. For number fields and characters of the Galois group
+TauCeti has `ContinuousMonoidHom.ideleClassCharacter`, which has the arithmetic normalization.
 
-* `ideleCharacter c hc`: the character of the ideles.
-* `isOpen_ker_ideleCharacter`, `ideleCharacter_algebraMap`: its kernel is open and contains `Fˣ`.
-* `ideleCharacter_eq_of_forall_ne`: its local components.
-* `ideleCharacter_eq_one_of_ord_eq_zero`, `ideleCharacter_eq_apply_geometricFrobenius`: its values at the units and at
-  the uniformizers of `F_v`, if `c` is trivial on inertia at `v`.
+* `ideleCharacterAt v c`: the component at `v`. Its value at `x ∈ F_vˣ` is `c(w)⁻¹` for every element `w` of the Weil
+  group of `F_v` that represents the Artin symbol of `x` (`ideleCharacterAt_apply`). We need the inverse, because the
+  local Artin map of TauCeti sends a uniformizer to an arithmetic Frobenius element.
+* `forall_ideleCharacterAt_eq_one_iff`, `ideleCharacterAt_eq_zpow`: the component at `v` is trivial on the units of the
+  ring of integers exactly if `c` is trivial on inertia at `v`, and then it is the character `x ↦ c(Φ) ^ ord_v(x)`.
+* `characterConductorExp_ideleCharacterAt_le_iff`: the conductor of the component at `v`, in terms of the restriction
+  of `c` to the ramification groups of `F_v`.
+* `ideleCharacter c`: the character of the ideles, the product of these components. The map `c ↦ ideleCharacter c` is a
+  homomorphism.
+* `ideleCharacter_degreeCharacter`: the character `w ↦ z ^ deg(w)` of the Weil group belongs to the character
+  `x ↦ z ^ (-deg(x))` of the ideles.
+* `ideleCharacter_rational`: the character of the ideles is trivial on `Fˣ`. This is the reciprocity law.
+* `ideleCharacter_eq_of_eventually`: a character of the ideles that is trivial on `Fˣ` belongs to `c` if its values at
+  uniformizers of almost all places are the values of `c` at geometric Frobenius elements.
 
-*Construction.* The restriction of `c` to the Weil group of `F_v` factors through the abelianized group, so its inverse,
-composed with the arithmetically normalized local Artin map, is a character of `F_vˣ`. The kernel of this character is
-open, because `ℂˣ` has no small subgroups. At almost all places it is trivial on the units of the ring of integers,
-because `c` is trivial on inertia there (`WeilGroup.finite_setOf_ramified`). So the product over all places is a
-character of the ideles with an open kernel. It does not depend on the embeddings of the algebraic closures
-(`exists_weilRestriction_eq_conj`).
+*Construction.* The restriction of `c` to the Weil group of `F_v` factors through the abelianized group. At almost all
+places it is trivial on inertia (`WeilGroup.eventually_apply_isInertiaElement_eq_one`), so the components are trivial on
+the units of the ring of integers there, and their product is a continuous character of the ideles. It does not depend
+on the embeddings of the algebraic closures (`exists_weilRestriction_eq_conj`).
 
-*Reciprocity.* The character `c` is the product of a power of the degree and of a character of finite order
-(`WeilGroup.exists_eq_zpow_degree_mul`). The first factor is trivial on `Fˣ`, because principal divisors have degree
-zero, and the second one by the reciprocity law (`finsum_apply_artinMap_eq_zero`).
+*Reciprocity.* The character `c` is the product of a power of the degree and of the restriction of a character `f` of
+the absolute Galois group (`WeilGroup.exists_eq_zpow_degree_mul`). The first factor gives a power of the degree of an
+idele, and the elements of `Fˣ` have the degree zero. For the second factor we compose `f` with the homomorphisms from
+`ℂˣ` to `ℚ/ℤ`, which separate the elements of `ℂˣ`, and apply Artin's reciprocity law
+(`finsum_apply_artinMap_eq_zero`).
 -/
 
 @[expose] public section
 
-open TauCeti
-open scoped PlaceCompletionExtension RestrictedProduct
+open TauCeti ClassFieldTheory Filter
+open scoped PlaceCompletionExtension
 
 namespace Functoriality
 
-variable {k F : Type} [Field k] [Field F] [Algebra k F]
+variable {k F : Type} [Field k] [Field F] [Algebra k F] [IsGlobalFunctionField k F] {v : Place k F}
+  {c : WeilGroup k F →ₜ* ℂˣ}
 
-/-- On the separable closures, `decompositionHom i` is the restriction along the embedding that `i` induces. -/
-private theorem absoluteGaloisGroupRestrictEquiv_decompositionHom {v : Place k F} (i : PlaceEmbedding v)
-    (σ : Field.absoluteGaloisGroup v.Completion) :
-    absoluteGaloisGroupRestrictEquiv F (decompositionHom i σ) =
-      absoluteGaloisGroupMap i.restrictSeparableClosure (absoluteGaloisGroupRestrictEquiv v.Completion σ) :=
-  ((absoluteGaloisGroupMap_restrictSeparableClosure_eq_iff i).2 fun x ↦ (apply_decompositionHom_smul i σ x).symm).symm
-
-variable [IsGlobalFunctionField k F]
-
-section Product
-
-open Filter
-
-/-- Local characters with open kernels, almost all trivial on the integral units, have a product with an open kernel. -/
-private theorem exists_monoidHom_eq_finprod {A : Type*} [CommGroup A] (f : ∀ v : Place k F, v.Completionˣ →* A)
-    (hf : ∀ v, IsOpen ((f v).ker : Set v.Completionˣ))
-    (hf' : ∀ᶠ v in cofinite, ∀ x : v.Completionˣ, v.completionPlace.ord (x : v.Completion) = 0 → f v x = 1) :
-    ∃ χ : (Adele k F)ˣ →* A, IsOpen (χ.ker : Set (Adele k F)ˣ) ∧
-      ∀ x, χ x = ∏ᶠ v, f v (Units.map (Adele.eval v : Adele k F →* v.Completion) x) := by
-  have h : ∀ᶠ v in cofinite, ((Submonoid.ofClass v.completionPlace.integers).units : Set v.Completionˣ) ⊆
-      (f v).ker := hf'.mono fun v hv x hx ↦ hv x <| by
-    have h₁ : 0 ≤ v.completionPlace.ord (x : v.Completion) := (Place.mem_integers_iff_ord_nonneg _).1 hx.1
-    have h₂ : 0 ≤ v.completionPlace.ord ((x⁻¹ : v.Completionˣ) : v.Completion) :=
-      (Place.mem_integers_iff_ord_nonneg _).1 hx.2
-    rw [Units.val_inv_eq_inv_val, Place.ord_inv] at h₂
-    omega
-  have hfin (x : (Adele k F)ˣ) :
-      (fun v ↦ f v (Units.map (Adele.eval v : Adele k F →* v.Completion) x)).HasFiniteMulSupport :=
-    eventually_cofinite.1 <| (h.and (RestrictedProduct.unitsEquiv _ x).eventually).mono fun v hv ↦ hv.1 hv.2
-  let χ : (Adele k F)ˣ →* A :=
-    { toFun x := ∏ᶠ v, f v (Units.map (Adele.eval v : Adele k F →* v.Completion) x)
-      map_one' := by simp
-      map_mul' x y := by simp only [map_mul, finprod_mul_distrib (hfin x) (hfin y)] }
-  -- the kernel contains the open set of the ideles whose components lie in the kernels of the `f v`
-  have ho := (RestrictedProduct.isOpen_box hf h).preimage
-    (RestrictedProduct.continuous_unitsEquiv fun v ↦ v.isOpen_completionPlace_integers)
-  exact ⟨χ, χ.ker.isOpen_of_mem_nhds (g := 1) <| mem_of_superset
-    (ho.mem_nhds <| RestrictedProduct.mem_box.2 fun v ↦ one_mem (f v).ker) fun x hx ↦
-      finprod_eq_one_of_forall_eq_one <| RestrictedProduct.mem_box.1 hx, fun _ ↦ rfl⟩
-
-/-- If a finite sum of elements `f i` is zero, then the product of their images `e (f i)` is finite and equal to one. -/
-private theorem finprod_apply_ofAdd_eq_one {ι A M : Type*} [AddCommMonoid A] [CommMonoid M] (e : Multiplicative A →* M)
-    {f : ι → A} (hf : f.HasFiniteSupport) (h : ∑ᶠ i, f i = 0) :
-    (fun i ↦ e (.ofAdd (f i))).HasFiniteMulSupport ∧ ∏ᶠ i, e (.ofAdd (f i)) = 1 := by
-  have hs : (fun i ↦ e (.ofAdd (f i))).mulSupport ⊆ f.support := fun i hi h ↦ hi (by simp [h])
-  refine ⟨hf.subset hs, ?_⟩
-  rw [finprod_eq_prod_of_mulSupport_subset (s := hf.toFinset) _ fun i hi ↦ hf.mem_toFinset.2 (hs hi), ← map_prod,
-    ← ofAdd_sum, ← finsum_eq_sum f hf, h, ofAdd_zero, map_one]
-
-end Product
-
-section LocalComponent
-
-open ClassFieldTheory
-
-variable {c : WeilGroup k F →* ℂˣ} {v : Place k F}
-
-/-- An element of the Weil group of `F_v` that represents the Artin symbol of `x` has degree `ord x`. -/
-private theorem weilDegree_eq_ofAdd_ord {x : v.Completionˣ} {w : ClassFieldTheory.WeilGroup v.Completion}
-    (hw : (w : TopologicalAbelianization (ClassFieldTheory.WeilGroup v.Completion)) = weilArtinMap v.Completion x) :
-    weilDegree v.Completion w = .ofAdd (v.completionPlace.ord (x : v.Completion)) := by
-  rw [← weilDegreeAbelianization_mk, hw, weilDegreeAbelianization_weilArtinMap, Place.normalizedValuation_completion]
-
-/-- If `c` is trivial on inertia at `v`, then it is trivial at the elements of degree zero of the local Weil group. -/
-private theorem apply_weilRestriction_eq_one (hv : ∀ w, IsInertiaElement v w → c w = 1) (i : PlaceEmbedding v)
-    {w : ClassFieldTheory.WeilGroup v.Completion} (hw : weilDegree v.Completion w = 1) :
-    c (weilRestriction i w) = 1 :=
-  hv _ ⟨i, w, hw, isWeilRestriction_iff.2 rfl⟩
-
-variable (hc : Continuous c)
-
-/-- The **local component** at `v`: the inverse of `c` on the Weil group of `F_v`, composed with the local Artin map. -/
-private noncomputable def ideleCharacterAt (v : Place k F) : v.Completionˣ →ₜ* ℂˣ :=
-  ((TopologicalAbelianization.lift (.comp ⟨c, hc⟩ (weilRestriction IsAlgClosed.lift))).comp
+/-- The **component at `v`** of the character of the ideles that belongs to a character `c` of the Weil group: the
+inverse of `c` on the Weil group of `F_v`, composed with the local Artin map. The definition uses some embedding of the
+algebraic closure of `F` in the one of `F_v`; by `ideleCharacterAt_apply` every embedding gives the same character. -/
+noncomputable def ideleCharacterAt (v : Place k F) : (WeilGroup k F →ₜ* ℂˣ) →* (v.Completionˣ →ₜ* ℂˣ) where
+  toFun c := ((TopologicalAbelianization.lift (c.comp (weilRestriction IsAlgClosed.lift))).comp
     ⟨weilArtinMap v.Completion, continuous_weilArtinMap v.Completion⟩)⁻¹
+  map_one' := by
+    ext x
+    obtain ⟨w, hw⟩ := QuotientGroup.mk_surjective (weilArtinMap v.Completion x)
+    simp [← hw]
+  map_mul' c c' := by
+    ext x
+    obtain ⟨w, hw⟩ := QuotientGroup.mk_surjective (weilArtinMap v.Completion x)
+    simp [← hw, mul_comm]
 
-/-- Every embedding `i` gives the same local component, because a conjugation in the Weil group of `F` preserves `c`. -/
-private theorem ideleCharacterAt_apply (i : PlaceEmbedding v) {x : v.Completionˣ}
+/-- The value of the component at `x ∈ F_vˣ` is `c(w)⁻¹`, for every embedding `i` and every element `w` of the Weil
+group of `F_v` that represents the Artin symbol of `x`. -/
+theorem ideleCharacterAt_apply (c : WeilGroup k F →ₜ* ℂˣ) (i : PlaceEmbedding v) {x : v.Completionˣ}
     {w : ClassFieldTheory.WeilGroup v.Completion}
     (hw : (w : TopologicalAbelianization (ClassFieldTheory.WeilGroup v.Completion)) = weilArtinMap v.Completion x) :
-    ideleCharacterAt hc v x = (c (weilRestriction i w))⁻¹ := by
+    ideleCharacterAt v c x = (c (weilRestriction i w))⁻¹ := by
+  -- a conjugation in the Weil group of `F` preserves `c`
   obtain ⟨u, hu⟩ := exists_weilRestriction_eq_conj IsAlgClosed.lift i
   obtain ⟨w', hw', h⟩ := hu w
   rw [h, map_mul, map_mul, map_inv, inv_mul_cancel_comm]
-  refine congrArg Inv.inv (.trans ?_ (TopologicalAbelianization.lift_mk (.comp ⟨c, hc⟩ (weilRestriction _)) w'))
-  rw [hw', hw]
-  rfl
+  simp [ideleCharacterAt, ← hw, ← hw']
 
-/-- If `c` is trivial on inertia at `v`, then the local component is trivial on the integral units. -/
-private theorem ideleCharacterAt_eq_one (hv : ∀ w, IsInertiaElement v w → c w = 1) {x : v.Completionˣ}
-    (hx : v.completionPlace.ord (x : v.Completion) = 0) : ideleCharacterAt hc v x = 1 := by
+/-- **Components at unramified places**: if `c` is trivial on inertia at `v`, then the component at `v` is the character
+`x ↦ c(Φ) ^ ord_v(x)`, for every geometric Frobenius element `Φ` at `v`. -/
+theorem ideleCharacterAt_eq_zpow (hv : ∀ w, IsInertiaElement v w → c w = 1) (Φ : GeometricFrobenius v)
+    (x : v.Completionˣ) : ideleCharacterAt v c x = c Φ.element ^ v.completionPlace.ord (x : v.Completion) := by
   obtain ⟨w, hw⟩ := QuotientGroup.mk_surjective (weilArtinMap v.Completion x)
-  rw [ideleCharacterAt_apply hc IsAlgClosed.lift hw, apply_weilRestriction_eq_one hv, inv_one]
-  rw [weilDegree_eq_ofAdd_ord hw, hx, ofAdd_zero]
+  -- the product of the power of the Frobenius element and `w` has the degree zero
+  have h : c (weilRestriction Φ.embedding (Φ.localElement ^ v.completionPlace.ord (x : v.Completion) * w)) = 1 := by
+    refine hv _ ⟨Φ.embedding, _, ?_, isWeilRestriction_iff.2 rfl⟩
+    rw [map_mul, map_zpow, Φ.weilDegree_localElement, weilDegree_of_mk_eq_weilArtinMap hw, ← ofAdd_zsmul, ← ofAdd_add]
+    simp
+  rw [ideleCharacterAt_apply c Φ.embedding hw, inv_eq_iff_mul_eq_one, mul_comm]
+  simpa [isWeilRestriction_iff.1 Φ.isWeilRestriction] using h
 
-/-- **Reciprocity**: the product of the local components is trivial on `Fˣ`. -/
-private theorem finprod_ideleCharacterAt_eq_one (a : Fˣ) :
-    ∏ᶠ v : Place k F, ideleCharacterAt hc v (Units.map (algebraMap F v.Completion) a) = 1 := by
-  have hF := IsGlobalFunctionField.isFunctionField k F
-  let i (v : Place k F) : PlaceEmbedding v := IsAlgClosed.lift
+/-- The component at `v` is trivial on the units of the ring of integers exactly if `c` is trivial on inertia at `v`. -/
+theorem forall_ideleCharacterAt_eq_one_iff : (∀ x : v.Completionˣ, v.completionPlace.ord (x : v.Completion) = 0 →
+    ideleCharacterAt v c x = 1) ↔ ∀ w, IsInertiaElement v w → c w = 1 := by
+  refine ⟨?_, fun hv x hx ↦ ?_⟩
+  · rintro h w ⟨i, w', hw', hw⟩
+    obtain ⟨x, hx⟩ := surjective_weilArtinMap v.Completion (w' : TopologicalAbelianization _)
+    have := h x (by simpa [hw'] using (weilDegree_of_mk_eq_weilArtinMap hx.symm).symm)
+    rwa [ideleCharacterAt_apply c i hx.symm, isWeilRestriction_iff.1 hw, inv_eq_one] at this
+  · obtain ⟨Φ⟩ := nonempty_geometricFrobenius v
+    rw [ideleCharacterAt_eq_zpow hv Φ, hx, zpow_zero]
+
+/-- **Conductors**: the exponent of the conductor of the component at `v` is at most `n` exactly if `c` is trivial on
+the `n`-th ramification group of `F_v` in the upper numbering. This group lies in the Weil group of `F_v`. -/
+theorem characterConductorExp_ideleCharacterAt_le_iff (c : WeilGroup k F →ₜ* ℂˣ) (i : PlaceEmbedding v) {n : ℕ} :
+    characterConductorExp v.Completion (ideleCharacterAt v c) ≤ n ↔ ∀ w : ClassFieldTheory.WeilGroup v.Completion,
+      weilToAbsolute v.Completion w ∈
+        localAbsoluteUpperRamificationGroup v.Completion ⟨n, Nat.cast_mem_ramificationIndexDomain n⟩ →
+      c (weilRestriction i w) = 1 := by
+  have h := map_artinMap_unitFiltration_eq_upper v.Completion n
+  -- the Artin symbols in the Weil group and in the Galois group
+  have key {x : v.Completionˣ} {w : ClassFieldTheory.WeilGroup v.Completion}
+      (hw : (weilToAbsolute v.Completion w : Field.absoluteGaloisGroupAbelianization v.Completion) =
+        artinMap v.Completion x) : ideleCharacterAt v c x = (c (weilRestriction i w))⁻¹ :=
+    ideleCharacterAt_apply c i <| injective_weilToAbsoluteAbelianization v.Completion <| by
+      rw [weilToAbsoluteAbelianization_mk, hw, weilToAbsoluteAbelianization_weilArtinMap]
+  rw [characterConductorExp_le_iff]
+  refine ⟨fun hc w hw ↦ ?_, fun hc x hx ↦ ?_⟩
+  · obtain ⟨x, hx, hxw⟩ := h.ge ⟨_, hw, rfl⟩
+    exact inv_eq_one.1 ((key hxw.symm).symm.trans (hc hx))
+  · obtain ⟨σ, hσ, hσx⟩ := h.le ⟨x, hx, rfl⟩
+    have hw := weilToAbsolute_inertiaToWeil (K := v.Completion)
+      ⟨σ, localAbsoluteUpperRamificationGroup_le_inertiaSubgroup v.Completion (Nat.cast_nonneg n) hσ⟩
+    exact (key ((congrArg _ hw).trans hσx)).trans (inv_eq_one.2 (hc _ (hw ▸ hσ)))
+
+/-- At almost all places the component of an idele has the value `1`. -/
+theorem hasFiniteMulSupport_ideleCharacterAt (c : WeilGroup k F →ₜ* ℂˣ) (x : Idele k F) :
+    (fun v ↦ ideleCharacterAt v c (Idele.toLocal v x)).HasFiniteMulSupport :=
+  eventually_cofinite.1 <| ((WeilGroup.eventually_apply_isInertiaElement_eq_one c).and
+    (Idele.eventually_ord_toLocal_eq_zero x)).mono fun _ h ↦ forall_ideleCharacterAt_eq_one_iff.2 h.1 _ h.2
+
+/-- The ideles at which all components have the value `1` form an open set. -/
+private theorem isOpen_setOf_forall_ideleCharacterAt_eq_one (c : WeilGroup k F →ₜ* ℂˣ) :
+    IsOpen {x : Idele k F | ∀ v, ideleCharacterAt v c (Idele.toLocal v x) = 1} := by
+  have h : ∀ᶠ v : Place k F in cofinite, (v.completionPlace.integers.unitGroup : Set v.Completionˣ) ⊆
+      (ideleCharacterAt v c).ker := (WeilGroup.eventually_apply_isInertiaElement_eq_one c).mono fun v hv x hx ↦
+    forall_ideleCharacterAt_eq_one_iff.2 hv x ((v.completionPlace.mem_unitGroup_iff_ord_eq_zero x).1 hx)
+  -- the kernels of the components are open, because `ℂˣ` has no small subgroups
+  convert (RestrictedProduct.isOpen_box (fun v ↦ (ideleCharacterAt v c).isOpen_ker_of_nonarchimedean
+    (hasNoSmallSubgroups_units ℂ)) h).preimage (Idele.equivIdeleGroup k F).continuous using 1
+  ext x
+  simp
+
+/-- **The character of the ideles** that belongs to a continuous character `c` of the Weil group: the product of the
+components `ideleCharacterAt v c`. -/
+noncomputable def ideleCharacter : (WeilGroup k F →ₜ* ℂˣ) →* (Idele k F →ₜ* ℂˣ) where
+  toFun c :=
+    let χ : Idele k F →* ℂˣ :=
+      { toFun x := ∏ᶠ v, ideleCharacterAt v c (Idele.toLocal v x)
+        map_one' := by simp
+        map_mul' x y := by
+          simp only [map_mul]
+          exact finprod_mul_distrib (hasFiniteMulSupport_ideleCharacterAt c x)
+            (hasFiniteMulSupport_ideleCharacterAt c y) }
+    ⟨χ, χ.continuous_of_isOpen_ker <| by
+      exact χ.ker.isOpen_of_mem_nhds (g := 1) <| mem_of_superset
+        ((isOpen_setOf_forall_ideleCharacterAt_eq_one c).mem_nhds (by simp)) fun _ ↦ finprod_eq_one_of_forall_eq_one⟩
+  map_one' := by
+    ext x
+    simp
+  map_mul' c c' := by
+    ext x
+    simp [finprod_mul_distrib (hasFiniteMulSupport_ideleCharacterAt c x) (hasFiniteMulSupport_ideleCharacterAt c' x)]
+
+/-- The value at an idele `x` is the product of the values of the components of `c` at the components of `x`. Almost all
+factors are `1` (`hasFiniteMulSupport_ideleCharacterAt`). -/
+theorem ideleCharacter_apply (c : WeilGroup k F →ₜ* ℂˣ) (x : Idele k F) :
+    ideleCharacter c x = ∏ᶠ v, ideleCharacterAt v c (Idele.toLocal v x) := rfl
+
+/-- The value at an idele that is concentrated at the place `v`. -/
+@[simp]
+theorem ideleCharacter_ofLocal (c : WeilGroup k F →ₜ* ℂˣ) (x : v.Completionˣ) :
+    ideleCharacter c (Idele.ofLocal v x) = ideleCharacterAt v c x := by
+  rw [ideleCharacter_apply, finprod_eq_single _ v fun u hu ↦ by rw [Idele.toLocal_ofLocal_of_ne hu, map_one],
+    Idele.toLocal_ofLocal_same]
+
+/-- A finite product in `Multiplicative A` is a finite sum in `A`. -/
+private theorem finprod_ofAdd {ι A : Type*} [AddCommMonoid A] (f : ι → A) :
+    ∏ᶠ i, Multiplicative.ofAdd (f i) = .ofAdd (∑ᶠ i, f i) := by
+  by_cases hf : f.HasFiniteSupport
+  · rw [finsum_eq_sum f hf, ofAdd_sum]
+    exact finprod_eq_prod (fun i ↦ Multiplicative.ofAdd (f i)) hf
+  · rw [finsum_of_infinite_support hf]
+    exact finprod_of_infinite_mulSupport (f := fun i ↦ Multiplicative.ofAdd (f i)) hf
+
+/-- **Powers of the degree**: the character `w ↦ z ^ deg(w)` of the Weil group belongs to the character
+`x ↦ z ^ (-deg(x))` of the ideles. The sign is negative, because the degree on the Weil group is positive at arithmetic
+Frobenius elements, and a uniformizer goes to the value at a geometric one. -/
+theorem ideleCharacter_degreeCharacter (z : ℂˣ) (x : Idele k F) :
+    ideleCharacter (WeilGroup.degreeCharacter k F z) x = z ^ (-(Idele.degree x).toAdd) := by
+  have h (v : Place k F) : ideleCharacterAt v (WeilGroup.degreeCharacter k F z) (Idele.toLocal v x) =
+      (zpowersHom ℂˣ z)⁻¹ (.ofAdd (v.completionPlace.ord (Idele.toLocal v x : v.Completion) * v.degree)) := by
+    obtain ⟨w, hw⟩ := QuotientGroup.mk_surjective (weilArtinMap v.Completion (Idele.toLocal v x))
+    rw [ideleCharacterAt_apply _ IsAlgClosed.lift hw, WeilGroup.degreeCharacter_apply,
+      degree_weilRestriction_of_mk_eq_weilArtinMap _ hw]
+    rfl
+  rw [ideleCharacter_apply, finprod_congr h, ← MonoidHom.map_finprod, finprod_ofAdd, ← Idele.degree_eq_finsum]
+  · simp
+  · exact (eventually_cofinite.1 (Idele.eventually_ord_toLocal_eq_zero x)).subset fun v hv hx ↦ hv (by simp [hx])
+
+/-- **Reciprocity** for a character `c` of the Weil group that extends to a character `f` of the Galois group. -/
+private theorem ideleCharacter_rational_of_forall_eq {f : Field.absoluteGaloisGroup F →ₜ* ℂˣ}
+    (hf : ∀ w, c w = f (WeilGroup.toGalois k F w)) (a : Fˣ) : ideleCharacter c (Idele.rational k a) = 1 := by
+  -- it is enough to consider the image under a homomorphism `e : ℂˣ → ℚ/ℤ`
+  refine Additive.ofMul.injective (CharacterModule.eq_zero_of_character_apply fun e ↦ ?_)
+  -- the character `χ = e ∘ f` with values in `ℚ/ℤ` has an open kernel
+  let r := absoluteGaloisGroupRestrictEquiv F
+  let g : AbsoluteGaloisGroup F →ₜ* ℂˣ := f.comp r.symm.toContinuousMonoidHom
+  let χ : GaloisCharacter F := e.comp (g : AbsoluteGaloisGroup F →* ℂˣ).toAdditive
+  have hχ : IsOpen (χ.ker : Set (Additive (AbsoluteGaloisGroup F))) := by
+    have : NonarchimedeanGroup (AbsoluteGaloisGroup F) := krullTopology.instNonarchimedeanGroup
+    exact AddSubgroup.isOpen_mono (H₁ := g.ker.toAddSubgroup)
+      (fun σ hσ ↦ (congrArg (fun z ↦ e (.ofMul z)) (show g σ.toMul = 1 from hσ)).trans (map_zero e))
+      ((g.isOpen_ker_of_nonarchimedean (hasNoSmallSubgroups_units ℂ)).preimage continuous_toMul)
+  have hχf (σ : Field.absoluteGaloisGroup F) : χ (.ofMul (r σ)) = e (.ofMul (f σ)) :=
+    congrArg (fun σ ↦ e (.ofMul (f σ))) (r.symm_apply_apply σ)
   choose w hw using fun v : Place k F ↦
-    QuotientGroup.mk_surjective (weilArtinMap v.Completion (Units.map (algebraMap F v.Completion) a))
+    QuotientGroup.mk_surjective (weilArtinMap v.Completion (Idele.toLocal v (Idele.rational k a)))
+  let i (v : Place k F) : PlaceEmbedding v := IsAlgClosed.lift
   have hσ (v : Place k F) : (weilToAbsolute v.Completion (w v) : Field.absoluteGaloisGroupAbelianization v.Completion) =
       artinMap v.Completion (Units.map (algebraMap F v.Completion) a) := by
-    rw [← weilToAbsoluteAbelianization_mk, hw, weilToAbsoluteAbelianization_weilArtinMap]
-  -- the powers of the degree have the product one, by the product formula
-  obtain ⟨z, e, χ, hχ, h⟩ := WeilGroup.exists_eq_zpow_degree_mul hc
-  obtain ⟨h₁, h₁'⟩ := finprod_apply_ofAdd_eq_one (zpowersHom ℂˣ z)
-    ((Place.finite_setOf_ord_ne_zero hF (a : F)).subset fun v hv ha ↦ hv (by simp [ha]))
-      (Divisor.finsum_ord_mul_degree hF a)
-  -- the values of the character of finite order have the product one, by Artin reciprocity
-  obtain ⟨h₂, h₂'⟩ := finprod_apply_ofAdd_eq_one e
-    (hasFiniteSupport_apply_artinMap χ hχ a (fun v ↦ (i v).restrictSeparableClosure) hσ)
-      (finsum_apply_artinMap_eq_zero χ hχ a _ hσ)
-  rw [finprod_congr fun v ↦ (ideleCharacterAt_apply hc (i v) (hw v)).trans (congrArg _ ?_), finprod_inv_distrib,
-    finprod_mul_distrib h₁ h₂, h₁', h₂', mul_one, inv_one]
-  rw [h, toGalois_weilRestriction, absoluteGaloisGroupRestrictEquiv_decompositionHom, degree_weilRestriction,
-    weilDegree_eq_ofAdd_ord (hw v), Units.coe_map, MonoidHom.coe_ofClass, Place.algebraMap_completion,
-    Place.ord_completionEmbedding, toAdd_pow, toAdd_ofAdd, nsmul_eq_mul, mul_comm (v.degree : ℤ), zpowersHom_apply,
-    toAdd_ofAdd]
+    rw [← weilToAbsoluteAbelianization_mk, hw, weilToAbsoluteAbelianization_weilArtinMap, Idele.toLocal_rational]
+  have key (v : Place k F) : e (.ofMul (ideleCharacterAt v c (Idele.toLocal v (Idele.rational k a)))) =
+      -χ (.ofMul (r (decompositionHom (i v) (weilToAbsolute v.Completion (w v))))) := by
+    rw [ideleCharacterAt_apply c (i v) (hw v), ofMul_inv, map_neg, hf, toGalois_weilRestriction, hχf]
+  have h := (AddMonoidHom.toMultiplicativeRight e).map_finprod
+    (hasFiniteMulSupport_ideleCharacterAt c (Idele.rational k a))
+  refine Multiplicative.ofAdd.injective (h.trans ((finprod_ofAdd _).trans (congrArg _ ?_)))
+  exact (finsum_congr key).trans (by rw [finsum_neg_distrib, finsum_apply_artinMap_eq_zero χ hχ a i hσ, neg_zero])
 
-end LocalComponent
+/-- **Reciprocity**: the character of the ideles that belongs to a character of the Weil group is trivial on `Fˣ`. -/
+theorem ideleCharacter_rational (c : WeilGroup k F →ₜ* ℂˣ) (a : Fˣ) : ideleCharacter c (Idele.rational k a) = 1 := by
+  obtain ⟨z, f, h⟩ := WeilGroup.exists_eq_zpow_degree_mul c
+  have h' := ideleCharacter_rational_of_forall_eq (c := (WeilGroup.degreeCharacter k F z)⁻¹ * c) (f := f)
+    (fun w ↦ inv_mul_eq_iff_eq_mul.2 (h w)) a
+  have h₀ := ideleCharacter_degreeCharacter z (Idele.rational k a)
+  rw [Idele.degree_rational, toAdd_one, neg_zero, zpow_zero] at h₀
+  rw [map_mul, map_inv] at h'
+  exact h₀ ▸ (inv_mul_eq_one.1 h').symm
 
-/-- **Class field theory for the characters of the Weil group**: a continuous character `c` of the Weil group of `F`
-with values in `ℂˣ` gives a character of the ideles that has an open kernel and is trivial on `Fˣ`. At an idele that is
-concentrated at a place `v` it has the value of `c` at the inverse of the arithmetic Artin symbol. -/
-theorem exists_ideleCharacter {c : WeilGroup k F →* ℂˣ} (hc : Continuous c) :
-    ∃ χ : (Adele k F)ˣ →* ℂˣ, IsOpen (χ.ker : Set (Adele k F)ˣ) ∧
-      (∀ a : Fˣ, χ (Units.map (algebraMap F (Adele k F)) a) = 1) ∧
-      ∀ (v : Place k F) (x : (Adele k F)ˣ), (∀ u ≠ v, Adele.eval u (x : Adele k F) = 1) →
-        ∀ (i : PlaceEmbedding v) (w : ClassFieldTheory.WeilGroup v.Completion),
-          (w : TopologicalAbelianization (ClassFieldTheory.WeilGroup v.Completion)) =
-            ClassFieldTheory.weilArtinMap v.Completion (Units.map (Adele.eval v : Adele k F →* v.Completion) x) →
-          χ x = (c (weilRestriction i w))⁻¹ := by
-  obtain ⟨χ, hχ, h⟩ := exists_monoidHom_eq_finprod (fun v ↦ (ideleCharacterAt hc v : v.Completionˣ →* ℂˣ))
-    (fun v ↦ (ideleCharacterAt hc v).isOpen_ker_of_nonarchimedean (hasNoSmallSubgroups_units ℂ))
-      ((Filter.eventually_cofinite.2 (WeilGroup.finite_setOf_ramified hc)).mono fun v hv _ ↦
-        ideleCharacterAt_eq_one hc hv)
-  refine ⟨χ, hχ, fun a ↦ ?_, fun v x hx i w hw ↦ ?_⟩
-  · refine (h _).trans (.trans (finprod_congr fun v ↦ ?_) (finprod_ideleCharacterAt_eq_one hc a))
-    exact congrArg (ideleCharacterAt hc v) (Units.ext ((Adele.eval v).commutes a))
-  · refine (h x).trans ((finprod_eq_single _ v fun u hu ↦ ?_).trans (ideleCharacterAt_apply hc i hw))
-    exact (congrArg (ideleCharacterAt hc u) (Units.ext (hx u hu))).trans (map_one _)
-
-/-- The **character of the ideles** that belongs to a continuous character of the Weil group. -/
-noncomputable def ideleCharacter (c : WeilGroup k F →* ℂˣ) (hc : Continuous c) : (Adele k F)ˣ →* ℂˣ :=
-  (exists_ideleCharacter hc).choose
-
-variable {c : WeilGroup k F →* ℂˣ} (hc : Continuous c)
-
-theorem isOpen_ker_ideleCharacter : IsOpen ((ideleCharacter c hc).ker : Set (Adele k F)ˣ) :=
-  (exists_ideleCharacter hc).choose_spec.1
-
-/-- **Reciprocity**: the character of the ideles is trivial on `Fˣ`. -/
-theorem ideleCharacter_algebraMap (a : Fˣ) : ideleCharacter c hc (Units.map (algebraMap F (Adele k F)) a) = 1 :=
-  (exists_ideleCharacter hc).choose_spec.2.1 a
-
-/-- **The local components**: at an idele `x` that is concentrated at the place `v`, the character has the value
-`c(w)⁻¹` for every element `w` of the Weil group of `F_v` that represents the arithmetic Artin symbol of `x`. -/
-theorem ideleCharacter_eq_of_forall_ne {v : Place k F} {x : (Adele k F)ˣ}
-    (hx : ∀ u ≠ v, Adele.eval u (x : Adele k F) = 1) (i : PlaceEmbedding v)
-    {w : ClassFieldTheory.WeilGroup v.Completion}
-    (hw : (w : TopologicalAbelianization (ClassFieldTheory.WeilGroup v.Completion)) =
-      ClassFieldTheory.weilArtinMap v.Completion (Units.map (Adele.eval v : Adele k F →* v.Completion) x)) :
-    ideleCharacter c hc x = (c (weilRestriction i w))⁻¹ :=
-  (exists_ideleCharacter hc).choose_spec.2.2 v x hx i w hw
-
-/-- If `c` is trivial on inertia at `v`, then the character of the ideles is trivial on the units of the ring of
-integers at `v`. -/
-theorem ideleCharacter_eq_one_of_ord_eq_zero {v : Place k F} (hv : ∀ w, IsInertiaElement v w → c w = 1)
-    {x : (Adele k F)ˣ} (hx : ∀ u ≠ v, Adele.eval u (x : Adele k F) = 1)
-    (h : v.completionPlace.ord (Adele.eval v (x : Adele k F)) = 0) : ideleCharacter c hc x = 1 := by
-  obtain ⟨w, hw⟩ := QuotientGroup.mk_surjective
-    (ClassFieldTheory.weilArtinMap v.Completion (Units.map (Adele.eval v : Adele k F →* v.Completion) x))
-  rw [ideleCharacter_eq_of_forall_ne hc hx IsAlgClosed.lift hw, ← ideleCharacterAt_apply hc _ hw]
-  exact ideleCharacterAt_eq_one hc hv h
-
-/-- If `c` is trivial on inertia at `v`, then the character of the ideles has the value `c(Φ)` at a uniformizer of
-`F_v`, for every geometric Frobenius element `Φ` at `v`. -/
-theorem ideleCharacter_eq_apply_geometricFrobenius {v : Place k F} (hv : ∀ w, IsInertiaElement v w → c w = 1)
-    {x : (Adele k F)ˣ} (hx : ∀ u ≠ v, Adele.eval u (x : Adele k F) = 1)
-    (h : v.completionPlace.ord (Adele.eval v (x : Adele k F)) = 1) (Φ : GeometricFrobenius v) :
-    ideleCharacter c hc x = c Φ.element := by
-  obtain ⟨w, hw⟩ := QuotientGroup.mk_surjective
-    (ClassFieldTheory.weilArtinMap v.Completion (Units.map (Adele.eval v : Adele k F →* v.Completion) x))
-  -- the product of the Frobenius element and `w` has degree zero
-  have hd : ClassFieldTheory.weilDegree v.Completion (Φ.localElement * w) = 1 := by
-    rw [map_mul, Φ.weilDegree_localElement, weilDegree_eq_ofAdd_ord hw, ← ofAdd_add]
-    exact congrArg (fun n : ℤ ↦ Multiplicative.ofAdd (-1 + n)) h
-  have hΦ := apply_weilRestriction_eq_one hv Φ.embedding hd
-  rw [map_mul, map_mul, isWeilRestriction_iff.1 Φ.isWeilRestriction] at hΦ
-  rw [ideleCharacter_eq_of_forall_ne hc hx Φ.embedding hw, inv_eq_of_mul_eq_one_left hΦ]
+/-- **Comparison at almost all places**: a continuous character `χ` of the ideles that is trivial on `Fˣ` belongs to `c`
+if, for almost all places `v`, it has the value `c(Φ)` at some uniformizer of `F_v`, where `Φ` is some geometric
+Frobenius element at `v`. -/
+theorem ideleCharacter_eq_of_eventually {χ : Idele k F →ₜ* ℂˣ} (hχ : ∀ a : Fˣ, χ (Idele.rational k a) = 1)
+    (h : ∀ᶠ v : Place k F in cofinite, ∃ (ϖ : v.Completionˣ) (Φ : GeometricFrobenius v),
+      v.completionPlace.ord (ϖ : v.Completion) = 1 ∧ χ (Idele.ofLocal v ϖ) = c Φ.element) : ideleCharacter c = χ :=
+  Idele.character_ext (fun a ↦ (ideleCharacter_rational c a).trans (hχ a).symm) <|
+    ((WeilGroup.eventually_apply_isInertiaElement_eq_one c).and h).mono fun v ⟨hv, ϖ, Φ, hϖ, h⟩ ↦
+      ⟨ϖ, hϖ, by rw [ideleCharacter_ofLocal, ideleCharacterAt_eq_zpow hv Φ, hϖ, zpow_one, h]⟩
 
 end Functoriality
