@@ -14,6 +14,7 @@ public import Mathlib.RingTheory.LocalRing.Basic
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.Algebra.MvPolynomial.Coeff
 import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
+import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 import TauCeti.RingTheory.MvPolynomial.Quotient.Local
 
@@ -162,6 +163,160 @@ theorem nonempty_linearEquiv_exteriorAlgebra {K B J : Type*} [Field K] [AddCommG
 
 /-! ### Binary forms -/
 
+/-- A homogeneous binary form of degree `d` that vanishes at more than `d` points of `ℙ¹(K)` is zero. -/
+private theorem exists_smul_eq_of_eval_eq_eq_zero {K : Type*} [Field K] {d : ℕ} {F : MvPolynomial (Fin 2) K}
+    (hF : F.IsHomogeneous d) (S : Finset (Projectivization K (Fin 2 → K))) (hS : d < S.card)
+    (h : ∀ x ∈ S, eval x.rep F = 0) : F = 0 := by
+  classical
+  let P : Polynomial K := aeval ![Polynomial.X, 1] F
+  have hμd (μ : Fin 2 →₀ ℕ) (hμ : μ ∈ F.support) : μ 0 + μ 1 = d := by
+    have hw := hF (mem_support_iff.1 hμ)
+    rw [Finsupp.weight_apply, Finsupp.sum_fintype _ _ (by simp), Fin.sum_univ_two] at hw
+    simpa using hw
+  have hP_eq : P = ∑ μ ∈ F.support, Polynomial.monomial (μ 0) (F.coeff μ) := by
+    change aeval ![Polynomial.X, 1] F = _
+    conv_lhs => rw [F.as_sum]
+    rw [map_sum]
+    refine Finset.sum_congr rfl fun μ _ ↦ ?_
+    rw [monomial_eq, Finsupp.prod_fintype _ _ (by simp), Fin.prod_univ_two]
+    simp [Polynomial.C_mul_X_pow_eq_monomial]
+  have hP_coeff (k : ℕ) : P.coeff k = ∑ μ ∈ F.support, if μ 0 = k then F.coeff μ else 0 := by
+    change Polynomial.lcoeff K k P = _
+    rw [hP_eq, map_sum]
+    refine Finset.sum_congr rfl fun μ _ ↦ ?_
+    simp [Finsupp.single_apply, eq_comm]
+  have hP_gt (k : ℕ) (hk : d < k) : P.coeff k = 0 := by
+    rw [hP_coeff]
+    refine Finset.sum_eq_zero fun μ hμ ↦ ?_
+    have := hμd μ hμ
+    have hne : μ 0 ≠ k := by omega
+    simp [hne]
+  have hP_deg : P.natDegree ≤ d := Polynomial.natDegree_le_iff_coeff_eq_zero.2 hP_gt
+  have hP_top : P.coeff d = eval ![1, 0] F := by
+    rw [hP_coeff]
+    conv_rhs => rw [F.as_sum]
+    rw [map_sum]
+    refine Finset.sum_congr rfl fun μ hμ ↦ ?_
+    have hd := hμd μ hμ
+    rw [eval_monomial, Finsupp.prod_fintype _ _ (by simp), Fin.prod_univ_two]
+    simp only [Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_fin_one, one_pow, one_mul]
+    by_cases h0 : μ 0 = d
+    · have h1 : μ 1 = 0 := by omega
+      simp [h0, h1]
+    · have h1 : μ 1 ≠ 0 := by omega
+      simp [h0, zero_pow h1]
+  have hP_eval (t : K) : Polynomial.eval t P = eval ![t, 1] F := by
+    change Polynomial.aeval t (aeval ![Polynomial.X, 1] F) = aeval ![t, 1] F
+    rw [← AlgHom.comp_apply]
+    refine AlgHom.congr_fun (algHom_ext fun i ↦ ?_) F
+    fin_cases i <;> simp
+  by_contra hF0
+  have hP0 : P ≠ 0 := by
+    intro hP0
+    obtain ⟨μ, hμ⟩ := support_nonempty.2 hF0
+    have hc := congrArg (fun q : Polynomial K ↦ q.coeff (μ 0)) hP0
+    rw [Polynomial.coeff_zero, hP_coeff] at hc
+    rw [Finset.sum_eq_single μ] at hc
+    · exact (mem_support_iff.1 hμ) (by simpa using hc)
+    · intro ν hν hνμ
+      have h0ne : ν 0 ≠ μ 0 := fun h0 ↦ hνμ <| by
+        have h1 : ν 1 = μ 1 := by have := hμd μ hμ; have := hμd ν hν; omega
+        ext i
+        fin_cases i
+        · exact h0
+        · exact h1
+      simp [h0ne]
+    · intro hnot
+      exact False.elim (hnot hμ)
+  let S₁ := S.filter fun x ↦ x.rep 1 ≠ 0
+  let S₀ := S.filter fun x ↦ ¬ x.rep 1 ≠ 0
+  have hcard_split : S₁.card + S₀.card = S.card := Finset.card_filter_add_card_filter_not _
+  let t : Projectivization K (Fin 2 → K) → K := fun x ↦ x.rep 0 / x.rep 1
+  have ht_inj : Set.InjOn t S₁ := by
+    intro x hx y hy hxy
+    have hx1 : x.rep 1 ≠ 0 := (Finset.mem_filter.1 hx).2
+    have hy1 : y.rep 1 ≠ 0 := (Finset.mem_filter.1 hy).2
+    have hscale : (x.rep 1 / y.rep 1) • y.rep = x.rep := by
+      ext i
+      fin_cases i
+      · change (x.rep 1 / y.rep 1) * y.rep 0 = x.rep 0
+        have : x.rep 0 / x.rep 1 = y.rep 0 / y.rep 1 := hxy
+        calc (x.rep 1 / y.rep 1) * y.rep 0 = x.rep 1 * (y.rep 0 / y.rep 1) := by ring
+          _ = x.rep 1 * (x.rep 0 / x.rep 1) := by rw [← this]
+          _ = x.rep 0 := mul_div_cancel₀ _ hx1
+      · change (x.rep 1 / y.rep 1) * y.rep 1 = x.rep 1
+        exact div_mul_cancel₀ _ hy1
+    rw [← x.mk_rep, ← y.mk_rep, Projectivization.mk_eq_mk_iff']
+    exact ⟨x.rep 1 / y.rep 1, hscale⟩
+  have ht_roots : (S₁.image t).val ⊆ P.roots := by
+    intro r hr
+    rw [Finset.mem_val, Finset.mem_image] at hr
+    obtain ⟨x, hx, rfl⟩ := hr
+    have hxS : x ∈ S := (Finset.mem_filter.1 hx).1
+    have hx1 : x.rep 1 ≠ 0 := (Finset.mem_filter.1 hx).2
+    have hrep : x.rep = x.rep 1 • ![t x, 1] := by
+      ext i
+      fin_cases i <;> simp [t, mul_div_cancel₀ _ hx1]
+    have hev := h x hxS
+    rw [hrep, hF.eval_smul] at hev
+    have ht0 : eval ![t x, 1] F = 0 := (mul_eq_zero.1 hev).resolve_left (pow_ne_zero d hx1)
+    exact (Polynomial.mem_roots hP0).2 (by rw [Polynomial.IsRoot, hP_eval, ht0])
+  have hS1_le : S₁.card ≤ P.natDegree := by
+    rw [← Finset.card_image_of_injOn ht_inj]
+    exact Polynomial.card_le_degree_of_subset_roots ht_roots
+  by_cases hS0 : S₀.Nonempty
+  · obtain ⟨x₀, hx₀⟩ := hS0
+    have hrep0_ne (y : Projectivization K (Fin 2 → K)) (hy : y ∈ S₀) : y.rep 0 ≠ 0 := by
+      have hy1 : y.rep 1 = 0 := not_not.1 (Finset.mem_filter.1 hy).2
+      intro hy0
+      refine y.rep_ne_zero ?_
+      ext i
+      fin_cases i
+      · exact hy0
+      · exact hy1
+    have hS0_sub : S₀ ⊆ {x₀} := by
+      intro y hy
+      rw [Finset.mem_singleton]
+      have hy1 : y.rep 1 = 0 := not_not.1 (Finset.mem_filter.1 hy).2
+      have hx01 : x₀.rep 1 = 0 := not_not.1 (Finset.mem_filter.1 hx₀).2
+      have hx00 : x₀.rep 0 ≠ 0 := hrep0_ne x₀ hx₀
+      rw [← y.mk_rep, ← x₀.mk_rep, Projectivization.mk_eq_mk_iff']
+      refine ⟨y.rep 0 / x₀.rep 0, ?_⟩
+      ext i
+      fin_cases i
+      · change (y.rep 0 / x₀.rep 0) * x₀.rep 0 = y.rep 0
+        exact div_mul_cancel₀ _ hx00
+      · change (y.rep 0 / x₀.rep 0) * x₀.rep 1 = y.rep 1
+        simp [hx01, hy1]
+    have hS0_card : S₀.card ≤ 1 := (Finset.card_le_card hS0_sub).trans (by simp)
+    have htop0 : P.coeff d = 0 := by
+      rw [hP_top]
+      have hx0S : x₀ ∈ S := (Finset.mem_filter.1 hx₀).1
+      have hx01 : x₀.rep 1 = 0 := not_not.1 (Finset.mem_filter.1 hx₀).2
+      have hx00 : x₀.rep 0 ≠ 0 := hrep0_ne x₀ hx₀
+      have hrep0 : x₀.rep = x₀.rep 0 • ![1, 0] := by
+        ext i
+        fin_cases i <;> simp [hx01]
+      have hev := h x₀ hx0S
+      rw [hrep0, hF.eval_smul] at hev
+      exact (mul_eq_zero.1 hev).resolve_left (pow_ne_zero d hx00)
+    rcases Nat.eq_zero_or_pos d with rfl | hd_pos
+    · refine hP0 ?_
+      ext k
+      rw [Polynomial.coeff_zero]
+      rcases Nat.eq_zero_or_pos k with rfl | hk_pos
+      · exact htop0
+      · exact hP_gt k hk_pos
+    · have hP_deg' : P.natDegree ≤ d - 1 := by
+        refine Polynomial.natDegree_le_iff_coeff_eq_zero.2 fun k hk ↦ ?_
+        by_cases hkd : k = d
+        · exact hkd ▸ htop0
+        · exact hP_gt k (by omega)
+      omega
+  · rw [Finset.not_nonempty_iff_eq_empty] at hS0
+    rw [hS0, Finset.card_empty, add_zero] at hcard_split
+    omega
+
 /-- Let `p` and `q` be nonzero binary forms of degrees `e` and `f` without a common factor, and let `M` and `H` be
 binary forms of the same degrees. If `M q` and `H p` agree at more than `e + f` points of the projective line, then `(M,
 H)` is a multiple of `(p, q)`. Used for Theorem 26.14. -/
@@ -169,6 +324,31 @@ theorem exists_smul_eq_of_eval_eq {K : Type*} [Field K] {e f : ℕ} {p q M H : M
     (hq : q ≠ 0) (hpq : IsRelPrime p q) (hpe : p.IsHomogeneous e) (hqf : q.IsHomogeneous f) (hM : M.IsHomogeneous e)
     (hH : H.IsHomogeneous f) (S : Finset (Projectivization K (Fin 2 → K))) (hS : e + f < S.card)
     (h : ∀ x ∈ S, eval x.rep (M * q) = eval x.rep (H * p)) : ∃ c : K, M = c • p ∧ H = c • q := by
-  sorry
+  have _ := hq
+  have hHp : (H * p).IsHomogeneous (e + f) := Nat.add_comm f e ▸ hH.mul hpe
+  have hF0 : M * q - H * p = 0 := exists_smul_eq_of_eval_eq_eq_zero ((hM.mul hqf).sub hHp) S hS fun x hx ↦ by
+    simp [h x hx]
+  have hMq : M * q = H * p := sub_eq_zero.1 hF0
+  obtain ⟨r, hr⟩ : p ∣ M := hpq.dvd_of_dvd_mul_right ⟨H, hMq.trans (mul_comm H p)⟩
+  have hMr : M = (r.coeff 0) • p := by
+    calc M = homogeneousComponent e M := (homogeneousComponent_eq_self hM).symm
+      _ = homogeneousComponent e (∑ i ∈ Finset.range (r.totalDegree + 1), p * homogeneousComponent i r) := by
+          conv_lhs => rw [hr, ← sum_homogeneousComponent r, Finset.mul_sum]
+      _ = ∑ i ∈ Finset.range (r.totalDegree + 1), homogeneousComponent e (p * homogeneousComponent i r) :=
+          map_sum _ _ _
+      _ = homogeneousComponent e (p * homogeneousComponent 0 r) := by
+          refine Finset.sum_eq_single 0 (fun i _ hi0 ↦ ?_) (by simp)
+          rw [homogeneousComponent_of_mem (hpe.mul (homogeneousComponent_isHomogeneous i r))]
+          simp [hi0]
+      _ = p * homogeneousComponent 0 r := by
+          rw [homogeneousComponent_of_mem (by simpa using hpe.mul (homogeneousComponent_isHomogeneous 0 r))]
+          simp
+      _ = (r.coeff 0) • p := by
+          rw [homogeneousComponent_zero, mul_comm, smul_eq_C_mul]
+  refine ⟨r.coeff 0, hMr, ?_⟩
+  apply mul_right_cancel₀ hp
+  calc H * p = M * q := hMq.symm
+    _ = ((r.coeff 0) • p) * q := by rw [hMr]
+    _ = ((r.coeff 0) • q) * p := by rw [smul_mul_assoc, mul_comm p q, ← smul_mul_assoc]
 
 end Functoriality
