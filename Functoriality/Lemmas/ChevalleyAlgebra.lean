@@ -19,8 +19,9 @@ over `ℤ` with the underlying group `Y ⊕ ⨁ᵢ ℤ eᵢ`. Many finite checks
 number. This file contains the general theory over a commutative ring `R`.
 
 * `Functoriality.ChevalleyAlgebra c R` is the base change to `R`. It is a model of the Lie algebra of the split
-  reductive group with the root datum `P`; the comparison with the Lie algebra of the group scheme is not formalized
-  here. It has its own Lie algebra structure, so that the general lemmas about brackets can be used for rewriting;
+  reductive group with the root datum `P`; over an algebraically closed field `exists_lieEquiv_chevalleyGroup` (in
+  `Functoriality/Lemmas/ChevalleyDatumAlgebra.lean`) compares it with the Lie algebra of a Chevalley group. It has its
+  own Lie algebra structure, so that the general lemmas about brackets can be used for rewriting;
   `ChevalleyAlgebra.tensorEquiv` compares it with the tensor product, and `ChevalleyAlgebra.baseChangeEquiv` says that
   it is compatible with a further base change.
 * `ChevalleyAlgebra.cartanVector` and `ChevalleyAlgebra.rootVector` are the vectors `h_y`, for a coweight `y`, and `eᵢ`,

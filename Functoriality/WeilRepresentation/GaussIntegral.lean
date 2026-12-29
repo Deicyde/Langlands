@@ -33,7 +33,7 @@ self-dual measure is `|det G|^{1/2}` times the product of the self-dual measures
 
 ## References
 
-* Jihao Liu, preprint 2612.0205, Theorem 7.2 (pages 219–224).
+* Jihao Liu, preprint 2612.0205, Theorem 7.2 (pages 168–173).
 -/
 
 @[expose] public section
