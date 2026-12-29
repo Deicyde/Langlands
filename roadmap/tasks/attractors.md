@@ -6,6 +6,7 @@ milestone: M4
 level: standard
 theorems: 9.7, 19.3
 sources: 165
+status: done
 ---
 72 theorems use Richarz's article on spaces with an action of the multiplicative group (source 165). Define the fixed points, the attractor and the repeller of such an action as functors, with the maps between them, and show that they are representable for an action on an affine scheme.
 
