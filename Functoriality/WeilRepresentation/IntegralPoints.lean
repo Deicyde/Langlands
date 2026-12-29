@@ -41,7 +41,7 @@ function: the lattice `𝒪_L^k` is stable under `a` and `a⁻¹`, the character
 
 ## References
 
-* Jihao Liu, preprint 2612.0205, Theorem 7.2 (pages 219–224).
+* Jihao Liu, preprint 2612.0205, Theorem 7.2 (pages 168–173).
 -/
 
 @[expose] public section

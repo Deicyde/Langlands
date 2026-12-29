@@ -41,7 +41,7 @@ character of `Kˣ × Kˣ` that is trivial on the diagonal.
 
 ## References
 
-* Jihao Liu, preprint 2612.0205, Theorem 7.2 (pages 219–224).
+* Jihao Liu, preprint 2612.0205, Theorem 7.2 (pages 168–173).
 -/
 
 @[expose] public section
