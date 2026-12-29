@@ -7,6 +7,7 @@ module
 public import Functoriality.Local.ChangeOfFrobenius
 public import Functoriality.Statement
 import Functoriality.Dual.PinnedAction
+import Functoriality.Local.SatakeExistence.Main
 
 /-!
 # The Satake parameter is a well-defined conjugacy class
@@ -55,17 +56,19 @@ theorem IsSatakeParameter.exists_conj (hσ : σ.IsIrreducible) {x y : Gd.LGroup 
 /-- **Existence of the Satake parameter** of an irreducible smooth representation with a vector fixed by a hyperspecial
 subgroup, at a place where the group is unramified.
 
-*Proof idea.* The representation embeds in the normalized induction of an unramified character of a Borel subgroup,
-because its Jacquet module has a vector fixed by the maximal compact subgroup of the torus. The character gives a
-homomorphism from the cocharacters that are fixed by Frobenius to `ℂˣ`, and this homomorphism extends to all
-cocharacters, because `ℂˣ` is divisible.
+*Proof.* The representation embeds in the normalized induction of an unramified character of a Borel subgroup, because
+the fixed vector has a nonzero image in the Jacquet module for a suitable Borel subgroup. The values of the character at
+the images of a uniformizer under the cocharacters over `F_v` give a homomorphism from a group of cocharacters to `ℂˣ`,
+and this homomorphism extends to all cocharacters, because `ℂˣ` is divisible. The module docstring of
+`Functoriality.Local.SatakeExistence.Main` has an outline of all steps. The hypothesis `hv` is not used.
 
 *Reference.* P. Cartier, *Representations of `p`-adic groups: a survey*, §§3–4. -/
 theorem exists_isSatakeParameter (Gd : DualGroup D) (Φ : GeometricFrobenius v) (hv : IsUnramifiedAt D v)
     (hσ : σ.IsIrreducible) (hs : σ.IsSmooth)
     (h : ∃ K : Subgroup (Points G v.Completion), IsHyperspecial G v K ∧ ∃ w ≠ 0, ∀ g ∈ K, σ g w = w) :
     ∃ x, IsSatakeParameter Gd Φ σ x := by
-  sorry
+  have _ := hv -- not needed
+  exact exists_isSatakeParameter_of_isHyperspecial Gd Φ hσ hs h
 
 variable {V V' : Type} [AddCommGroup V] [Module ℂ V] [AddCommGroup V'] [Module ℂ V']
   {π : Representation ℂ (Points G (Adele k F)) V} {π' : Representation ℂ (Points H (Adele k F)) V'}

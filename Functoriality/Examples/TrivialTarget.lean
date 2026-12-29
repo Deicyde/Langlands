@@ -29,8 +29,8 @@ modulus character, the geometric Frobenius), because all characters that occur h
 
 The hypothesis on `π` is the field `IsFunctorialLift.exists_parameter`. It is a statement about `G` and `π`, because the
 good places do not depend on the trivial group `H` or on `r` (`isGoodPlace_iff_of_trivial_target`). For automorphic `π`
-it belongs to the theory of local components and Satake parameters (`exists_isLocalComponent`,
-`exists_isSatakeParameter`).
+it is always true (`IsGoodPlace.exists_isSatakeParameterAt`), so the main theorem for the trivial target group holds
+without it. This is `langlands_functoriality_to_trivialGroup` in `Functoriality.Examples.MainTheoremToTori`.
 
 ## The proof
 

@@ -26,8 +26,8 @@ there is also a nonzero vector `w` that is fixed by `GL_n(𝒪_v)`, because the 
 
 * `exists_injective_intertwiningMap_principalSeries_generalLinear`: `σ` is isomorphic to a subrepresentation of the
   normalized principal series of unramified characters of `F_vˣ`.
-* `exists_isSatakeParameter_generalLinear`: so `σ` has a Satake parameter of the form `diag(x₁, …, xₙ) ⋊ Φ`. This is the
-  open goal `exists_isSatakeParameter` for `GL_n`.
+* `exists_isSatakeParameter_generalLinear`: so `σ` has a Satake parameter of the form `diag(x₁, …, xₙ) ⋊ Φ`. The theorem
+  `exists_isSatakeParameter` gives a parameter for every group, but without this form.
 * `exists_forall_isSatakeParameter_generalLinear_iff`: together with the uniqueness from
   `Functoriality.Examples.GeneralLinearHecke`, the Satake parameters of `σ` are the elements of exactly one conjugacy
   class under the dual group.
