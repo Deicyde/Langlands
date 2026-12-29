@@ -140,6 +140,9 @@
    445,
    1630
   ],
-  "lean": []
+  "lean": [
+   "Functoriality.LParameter.exists_decomposition",
+   "Functoriality.LParameter.exists_comap_eq_of_isIrreducible"
+  ]
  }
 ]

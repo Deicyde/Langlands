@@ -536,6 +536,9 @@
    423,
    1865
   ],
-  "lean": []
+  "lean": [
+   "Functoriality.exists_isExtremalPartition",
+   "Functoriality.exists_infinite_forall_isSubquotientOf_limit"
+  ]
  }
 ]
