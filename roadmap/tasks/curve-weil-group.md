@@ -11,4 +11,6 @@ Define the Weil group of an open subset `U` of the curve as the quotient of the 
 
 Points over `ℚ̄_ℓ` need their topology. A parameter has values in a finite extension of `ℚ_ℓ`; decide whether to build this into the definition.
 
+The degree `d(w)` of the paper is the negative of `WeilGroup.degree k F w`.
+
 **Done when** the definitions are in Lean without `sorry`, with functoriality for homomorphisms of dual groups.

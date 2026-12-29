@@ -12,4 +12,6 @@ Define the constant term of an automorphic form along a parabolic subgroup, as a
 
 Then define cusp forms, cuspidal automorphic representations, and their twists by characters that factor through the degree.
 
+The degree `d(w)` of the paper is the negative of `WeilGroup.degree k F w`.
+
 **Done when** the definitions are in Lean without `sorry`, with the lemma that cusp forms make up a subrepresentation.
