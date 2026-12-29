@@ -6,6 +6,7 @@ milestone: M0
 level: standard
 theorems: 2.1
 needs: data-for-gm
+status: done
 ---
 [Examples/SplitTorus.lean](../../Functoriality/Examples/SplitTorus.lean) and the files next to it treat split tori. Do the same for `GLₙ` over a global function field `F`: construct `AbsoluteRootData`, `DualGroup` and `PinnedForm` for the diagonal torus, the upper triangular Borel subgroup and the lattices `ℤⁿ`. This is the first example with roots, so it tests the conditions on pinnings.
 
