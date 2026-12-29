@@ -6,6 +6,7 @@ milestone: M1
 level: large
 theorems: 4.10, 4.11, 4.12, 5.6, 6.6, 6.8, 6.14, 7.2, 7.4, 16.8
 sources: 134, 162, 180, 182
+status: done
 ---
 **Standard result.** For a global function field `F`, the reciprocity map is an isomorphism from the idele class group `𝔸ˣ/Fˣ` to the abelianized Weil group of `F`. At every place it restricts to the local reciprocity map, so the units of `F_v` go to inertia and a uniformizer goes to a Frobenius element. The paper uses it to turn characters of `𝔸ˣ/Fˣ` into characters of the Weil group and back, and to find a global character with given restrictions to some inertia groups.
 
