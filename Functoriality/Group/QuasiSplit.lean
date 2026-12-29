@@ -108,9 +108,11 @@ theorem nonempty_pinnedForm_iff (hH : reductiveCommHopfAlgProperty F H) :
 
 /-- At a place where `H` is unramified, the standard subgroup of a pinned form is **hyperspecial**.
 
-*Proof idea.* Inertia acts trivially on the split pinned group, so the action factors through the Galois group of the
-maximal unramified extension, and the split group over the integers descends to a reductive model of `H` over the
-integers of `F_v`. Its integral points are the points of `H(F_v)` that are integral over the algebraic closure. -/
+*Proof idea.* What is still missing is that the inertia groups at `v` act trivially on the split group. On the
+characters of the pinned torus they act as on the based root datum, so trivially, up to an element of the Weyl group;
+this element is `1`, because the action preserves the positive roots, and a pinned automorphism that is trivial on the
+torus is trivial. The rest is `PinnedForm.isHyperspecial_standardSubgroup_of_action_eq_one` in
+`Functoriality/Group/StandardSubgroup.lean`. -/
 theorem PinnedForm.isHyperspecial_standardSubgroup [IsGlobalFunctionField k F] (P : PinnedForm k H) {ι X Y : Type}
     [AddCommGroup X] [AddCommGroup Y] (D : AbsoluteRootData H ι X Y) {v : Place k F} (hv : IsUnramifiedAt D v) :
     IsHyperspecial H v (P.standardSubgroup v) := by
