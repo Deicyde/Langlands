@@ -32,8 +32,8 @@ By Galois descent the twist of `H₀` by this action is a reductive group `B` ov
 `H`, and over the ring of integers `𝒪_v`, which contains `κ`, it gives a reductive model of `H`. The integral points of
 the model are the elements of `H(F_v)` whose image in `H₀` has values that are integral over `𝒪_v`.
 
-This is a step towards `PinnedForm.isHyperspecial_standardSubgroup`, where inertia is only assumed to act trivially on
-the based root datum of `H`.
+`PinnedForm.isHyperspecial_standardSubgroup` in `Functoriality/Group/QuasiSplit.lean` uses this. There inertia is only
+assumed to act trivially on the based root datum of `H`.
 -/
 
 @[expose] public section
