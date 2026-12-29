@@ -175,7 +175,40 @@ Used for Theorem 25.5. -/
 theorem span_partials_charThree {k : Type*} [Field k] [CharP k 3] (a b c e : k) (ha : a ≠ 0) (hb : b ≠ 0) (he : e ≠ 0) :
     let P : MvPolynomial (Fin 2) k := C a * X 0 ^ 5 + C b * X 1 ^ 3 + C c * X 0 ^ 3
     Ideal.span {P, pderiv 0 P, pderiv 1 P, C e * X 0 ^ 3} = Ideal.span {X 0 ^ 3, X 1 ^ 3} := by
-  sorry
+  intro P
+  have _ := ha
+  have h3k : (3 : k) = 0 := by exact_mod_cast CharP.cast_eq_zero k 3
+  have h3 : (3 : MvPolynomial (Fin 2) k) = 0 := by
+    rw [← map_ofNat C 3, h3k, map_zero]
+  have h0 : pderiv 0 P = 5 * C a * X 0 ^ 4 := by
+    simp [P, h3]
+    ring
+  have h1 : pderiv 1 P = 0 := by
+    simp [P, h3]
+  refine le_antisymm (Ideal.span_le.2 ?_) (Ideal.span_le.2 ?_)
+  · rintro _ (rfl | rfl | rfl | rfl)
+    · exact Ideal.mem_span_pair.2 ⟨C a * X 0 ^ 2 + C c, C b, by simp only [P]; ring⟩
+    · exact Ideal.mem_span_pair.2 ⟨5 * C a * X 0, 0, by rw [h0]; ring⟩
+    · rw [h1]; exact zero_mem _
+    · exact Ideal.mem_span_pair.2 ⟨C e, 0, by ring⟩
+  · have hx3 : X 0 ^ 3 ∈ Ideal.span {P, pderiv 0 P, pderiv 1 P, C e * X 0 ^ 3} := by
+      have hmem : C e * X 0 ^ 3 ∈ Ideal.span {P, pderiv 0 P, pderiv 1 P, C e * X 0 ^ 3} :=
+        Ideal.subset_span (by simp)
+      have := Ideal.mul_mem_left _ (C e⁻¹) hmem
+      rwa [← mul_assoc, ← map_mul, inv_mul_cancel₀ he, map_one, one_mul] at this
+    have hy3 : X 1 ^ 3 ∈ Ideal.span {P, pderiv 0 P, pderiv 1 P, C e * X 0 ^ 3} := by
+      have hP : P ∈ Ideal.span {P, pderiv 0 P, pderiv 1 P, C e * X 0 ^ 3} :=
+        Ideal.subset_span (by simp)
+      have hsub : P - (C a * X 0 ^ 2 + C c) * X 0 ^ 3 ∈
+          Ideal.span {P, pderiv 0 P, pderiv 1 P, C e * X 0 ^ 3} :=
+        Submodule.sub_mem _ hP (Ideal.mul_mem_left _ _ hx3)
+      have heq : P - (C a * X 0 ^ 2 + C c) * X 0 ^ 3 = C b * X 1 ^ 3 := by simp only [P]; ring
+      rw [heq] at hsub
+      have := Ideal.mul_mem_left _ (C b⁻¹) hsub
+      rwa [← mul_assoc, ← map_mul, inv_mul_cancel₀ hb, map_one, one_mul] at this
+    rintro _ (rfl | rfl)
+    · exact hx3
+    · exact hy3
 
 /-! ### Symmetric matrices of size three -/
 
@@ -286,6 +319,93 @@ are invariant under `v ↦ -v`. Used for Theorem 25.8. -/
 theorem mem_range_veronese_iff (k : Type*) [Field k] (h2 : (2 : k) ≠ 0) (p : MvPolynomial (Fin 3) k) :
     p ∈ (aeval ![X 0 * X 0, X 1 * X 1, X 2 * X 2, X 0 * X 1, X 0 * X 2, X 1 * X 2] :
       MvPolynomial (Fin 6) k →ₐ[k] MvPolynomial (Fin 3) k).range ↔ aeval (fun i ↦ -X i) p = p := by
-  sorry
+  set φ : MvPolynomial (Fin 6) k →ₐ[k] MvPolynomial (Fin 3) k :=
+    aeval ![X 0 * X 0, X 1 * X 1, X 2 * X 2, X 0 * X 1, X 0 * X 2, X 1 * X 2]
+  set σ : MvPolynomial (Fin 3) k →ₐ[k] MvPolynomial (Fin 3) k := aeval (fun i ↦ -X i)
+  constructor
+  · rintro ⟨q, rfl⟩
+    have hcomp : σ.comp φ = φ := algHom_ext fun i ↦ by fin_cases i <;> simp [σ, φ]
+    exact AlgHom.congr_fun hcomp q
+  · intro hp
+    have hσ_mon (d : Fin 3 →₀ ℕ) (c : k) :
+        σ (monomial d c) = monomial d (c * (-1 : k) ^ (d 0 + d 1 + d 2)) := by
+      have hXpow (i : Fin 3) (e : ℕ) : σ (X i ^ e) = C ((-1 : k) ^ e) * X i ^ e := by
+        rw [map_pow, show σ (X i) = C (-1 : k) * X i by simp [σ], mul_pow, ← map_pow]
+      rw [monomial_eq, map_mul, aeval_C, map_finsuppProd, algebraMap_eq]
+      have hprod : (d.prod fun i e ↦ σ (X i ^ e)) =
+          C ((-1 : k) ^ (d 0 + d 1 + d 2)) * (d.prod fun i e ↦ X i ^ e) := by
+        simp_rw [hXpow]
+        rw [Finsupp.prod_of_support_subset _ (Finset.subset_univ d.support) _ (fun _ _ ↦ by simp),
+          Finsupp.prod_of_support_subset _ (Finset.subset_univ d.support) _ (fun _ _ ↦ by simp),
+          Fin.prod_univ_three, Fin.prod_univ_three, pow_add, pow_add, map_mul, map_mul]
+        ring
+      rw [hprod, ← mul_assoc, ← map_mul, ← monomial_eq]
+    have hcoeff (d : Fin 3 →₀ ℕ) :
+        lcoeff k d (σ p) = lcoeff k d p * (-1 : k) ^ (d 0 + d 1 + d 2) := by
+      conv_lhs => rw [p.as_sum, map_sum]
+      simp_rw [hσ_mon, map_sum, lcoeff_apply, coeff_monomial]
+      rw [Finset.sum_ite_eq]
+      split_ifs with hd
+      · rfl
+      · rw [notMem_support_iff.mp hd, zero_mul]
+    have hmem_mon (d : Fin 3 →₀ ℕ) (hd : Even (d 0 + d 1 + d 2)) : monomial d (1 : k) ∈ φ.range := by
+      have hX (i j : Fin 3) : X i * X j ∈ φ.range := by
+        fin_cases i <;> fin_cases j
+        · exact ⟨X 0, by simp [φ]⟩
+        · exact ⟨X 3, by simp [φ]⟩
+        · exact ⟨X 4, by simp [φ]⟩
+        · exact ⟨X 3, by simp [φ]; ring⟩
+        · exact ⟨X 1, by simp [φ]⟩
+        · exact ⟨X 5, by simp [φ]⟩
+        · exact ⟨X 4, by simp [φ]; ring⟩
+        · exact ⟨X 5, by simp [φ]; ring⟩
+        · exact ⟨X 2, by simp [φ]⟩
+      have hmon_eq : monomial d (1 : k) = X 0 ^ d 0 * X 1 ^ d 1 * X 2 ^ d 2 := by
+        rw [monomial_eq, map_one, one_mul,
+          Finsupp.prod_of_support_subset _ (Finset.subset_univ d.support) _ (fun _ _ ↦ pow_zero _),
+          Fin.prod_univ_three]
+      rw [hmon_eq]
+      have hdecomp (i : Fin 3) :
+          (X i : MvPolynomial (Fin 3) k) ^ d i = (X i * X i) ^ (d i / 2) * X i ^ (d i % 2) := by
+        rw [← sq, ← pow_mul, ← pow_add, Nat.div_add_mod]
+      rw [hdecomp 0, hdecomp 1, hdecomp 2]
+      have hreorg :
+          (((X 0 : MvPolynomial (Fin 3) k) * X 0) ^ (d 0 / 2) * X 0 ^ (d 0 % 2)) *
+          ((X 1 * X 1) ^ (d 1 / 2) * X 1 ^ (d 1 % 2)) *
+          ((X 2 * X 2) ^ (d 2 / 2) * X 2 ^ (d 2 % 2)) =
+          (X 0 * X 0) ^ (d 0 / 2) * (X 1 * X 1) ^ (d 1 / 2) * (X 2 * X 2) ^ (d 2 / 2) *
+          (X 0 ^ (d 0 % 2) * X 1 ^ (d 1 % 2) * X 2 ^ (d 2 % 2)) := by ring
+      rw [hreorg]
+      refine Subalgebra.mul_mem _ (Subalgebra.mul_mem _ (Subalgebra.mul_mem _
+        (Subalgebra.pow_mem _ (hX 0 0) _) (Subalgebra.pow_mem _ (hX 1 1) _))
+        (Subalgebra.pow_mem _ (hX 2 2) _)) ?_
+      rcases Nat.mod_two_eq_zero_or_one (d 0) with h0 | h0 <;>
+        rcases Nat.mod_two_eq_zero_or_one (d 1) with h1 | h1 <;>
+        rcases Nat.mod_two_eq_zero_or_one (d 2) with h2' | h2'
+      · simp [h0, h1, h2']
+      · exfalso; obtain ⟨m, hm⟩ := hd; omega
+      · exfalso; obtain ⟨m, hm⟩ := hd; omega
+      · simpa [h0, h1, h2'] using hX 1 2
+      · exfalso; obtain ⟨m, hm⟩ := hd; omega
+      · simpa [h0, h1, h2'] using hX 0 2
+      · simpa [h0, h1, h2'] using hX 0 1
+      · exfalso; obtain ⟨m, hm⟩ := hd; omega
+    rw [p.as_sum]
+    refine Subalgebra.sum_mem _ fun d hd ↦ ?_
+    have hc : lcoeff k d p ≠ 0 := by simpa [lcoeff_apply] using mem_support_iff.mp hd
+    have heq := hcoeff d
+    rw [hp] at heq
+    have hpow : (-1 : k) ^ (d 0 + d 1 + d 2) = 1 :=
+      mul_left_cancel₀ hc (by rw [mul_one]; exact heq.symm)
+    have heven : Even (d 0 + d 1 + d 2) := by
+      rcases Nat.even_or_odd (d 0 + d 1 + d 2) with he | ho
+      · exact he
+      · rw [Odd.neg_one_pow ho] at hpow
+        exfalso
+        apply h2
+        linear_combination -hpow
+    rw [show monomial d (p.coeff d) = p.coeff d • monomial d (1 : k) by
+      rw [smul_monomial, smul_eq_mul, mul_one]]
+    exact Subalgebra.smul_mem _ (hmem_mon d heven) _
 
 end Functoriality
