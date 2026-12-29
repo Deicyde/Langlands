@@ -123,11 +123,13 @@
    "id": "theta-characteristics",
    "title": "Theta characteristics",
    "area": "function-fields",
-   "status": "missing",
+   "status": "partial",
    "have": [
-    "TauCeti/FieldTheory/FunctionField/Differential"
+    "TauCeti/FieldTheory/FunctionField/Differential",
+    "Functoriality/FunctionField/ThetaCharacteristic",
+    "Functoriality/ClassField/CanonicalClass"
    ],
-   "gap": "Differentials and canonical divisors exist. A square root of the canonical bundle, its twists and its use as a pinning datum have to be defined.",
+   "gap": "Theta characteristics are defined here as divisor classes whose double is canonical. Every global function field has one, and in characteristic two there is a canonical one. Open: the additive character of the adeles that belongs to a differential, the form for line bundles on curves over a base, and the use as a pinning datum.",
    "upstream": [
     "AlgebraicCurves"
    ]
@@ -142,9 +144,12 @@
     "TauCeti/Algebra/AlgebraicGroup/Pinning",
     "TauCeti/Algebra/AlgebraicGroup/IntegralModel",
     "TauCeti/Algebra/AlgebraicGroup/Parabolic",
-    "Functoriality/Group/Parabolic"
+    "Functoriality/Group/Parabolic",
+    "Functoriality/Group/RootSpaces",
+    "Functoriality/Group/MaximalTorus",
+    "Functoriality/Group/ParabolicReductive"
    ],
-   "gap": "Good theory over a field: maximal tori, Borel and parabolic subgroups, pinnings, smooth models over a valuation ring. Parabolic subgroups with their Levi quotients and points are here. No theory over a general base such as a curve, and in characteristic p no root datum attached to a general reductive group.",
+   "gap": "Good theory over a field: maximal tori, Borel and parabolic subgroups, pinnings, smooth models over a valuation ring. Here, in every characteristic: a maximal torus over the base field, the root datum of a connected reductive group, the Borel subgroups that contain a maximal torus, and parabolic subgroups with their Levi quotients. No theory over a general base such as a curve.",
    "upstream": [
     "ReductiveGroups",
     "ReductiveGroupsPartII",
@@ -211,9 +216,11 @@
     "TauCeti/Algebra/Lie/E7",
     "TauCeti/Algebra/Lie/E8",
     "TauCeti/Algebra/Lie/D4",
-    "Functoriality/Lemmas/ChevalleyForm"
+    "Functoriality/Lemmas/ChevalleyForm",
+    "Functoriality/Lemmas/ChevalleyTypeFG",
+    "Functoriality/Lemmas/ExceptionalStabilizers"
    ],
-   "gap": "Exceptional Lie algebras and Chevalley groups exist, and invariant forms on Chevalley Lie algebras are here. Open: the integral forms in the normalization used here, nilpotent orbits and centralizers in characteristics 2, 3 and 5.",
+   "gap": "Exceptional Lie algebras and Chevalley groups exist. Here are invariant forms on Chevalley Lie algebras, structure constants of the exceptional types with which one can compute, and the stabilizer of the sum of the simple root covectors in every characteristic. Open: nilpotent orbits and centralizers in characteristics 2, 3 and 5 in general.",
    "upstream": [
     "ChevalleyGroups",
     "ReductiveGroupsPartIII"
@@ -261,7 +268,9 @@
     "Functoriality/Dual/Transport",
     "Functoriality/Dual/PinnedIsoExistence",
     "Functoriality/Dual/Existence",
-    "Functoriality/Dual/Construction"
+    "Functoriality/Dual/Construction",
+    "Functoriality/Dual/Character",
+    "Functoriality/LiftOn"
    ],
    "gap": "The L-group in Weil form and in Galois form and admissible homomorphisms are defined here. Every absolute root datum has a dual group, which is unique up to a unique pinned isomorphism. Open: parabolic subgroups of L-groups and their relation with parabolic subgroups of the group.",
    "upstream": [
@@ -272,7 +281,7 @@
    "id": "weil-group",
    "title": "Weil groups",
    "area": "parameters",
-   "status": "partial",
+   "status": "ready",
    "have": [
     "TauCeti/NumberTheory/ClassFieldTheory/WeilGroup",
     "Functoriality/Weil/Global",
@@ -283,7 +292,7 @@
     "Functoriality/Weil/Unramified",
     "Functoriality/ClassField"
    ],
-   "gap": "Local Weil groups come from TauCeti. The Weil group of a global function field is defined here, with its density in the Galois group, its Frobenius elements, Chebotarev's density theorem, and the Weil group of an open subset of the curve. Artin reciprocity is proved: a character of the Weil group gives a character of the idele classes. Open: the existence theorem, that is, that every character of the idele classes arises in this way.",
+   "gap": "Local Weil groups come from TauCeti. The Weil group of a global function field is defined here, with its density in the Galois group, its Frobenius elements, Chebotarev's density theorem, and the Weil group of an open subset of the curve. Global class field theory is proved: the reciprocity isomorphism from the idele class group to the abelianized Weil group, the existence theorem, norm groups of finite abelian extensions, and characters with given restrictions to finitely many inertia groups. Open: the transfer map between the Weil groups of two fields.",
    "upstream": [
     "ClassFieldTheory",
     "FunctionFieldArithmetic"
@@ -301,9 +310,10 @@
     "TauCeti/Algebra/AlgebraicGroup/Hopf/Pseudocharacter",
     "Functoriality/Dual/Parameter",
     "Functoriality/Dual/PadicParameter",
-    "Functoriality/Weil/Parameter"
+    "Functoriality/Weil/Parameter",
+    "Functoriality/Dual/CentralTwist"
    ],
-   "gap": "Local parameters and pseudocharacters with values in a group exist. Global parameters over an ℓ-adic field, semisimple and elliptic ones, and parameters that are unramified on an open subset of the curve are defined here. Open: twisting by central characters in general, compatible systems.",
+   "gap": "Local parameters and pseudocharacters with values in a group exist. Global parameters over an ℓ-adic field, semisimple and elliptic ones, and parameters that are unramified on an open subset of the curve are defined here. L-homomorphisms can be twisted by central parameters. Open: twists of ℓ-adic parameters, compatible systems.",
    "upstream": [
     "LanglandsParametersAndPacketsDictionary",
     "LanglandsParameterStacks"
@@ -317,9 +327,12 @@
    "have": [
     "TauCeti/NumberTheory/HeckeRing/GLn/HeckePolynomial/Satake",
     "Functoriality/Local/Satake",
-    "Functoriality/Examples/SplitTorusSatake"
+    "Functoriality/Examples/SplitTorusSatake",
+    "Functoriality/Examples/GeneralLinearSatake",
+    "Functoriality/Examples/GeneralLinearHecke",
+    "Functoriality/Examples/GeneralLinearSpherical"
    ],
-   "gap": "The relation between an unramified representation and its parameter is defined here through principal series, and computed for split tori. Open: existence, uniqueness and the Satake isomorphism for unramified groups.",
+   "gap": "The relation between an unramified representation and its parameter is defined here through principal series. For split tori and for GLₙ the parameters are computed, with the eigenvalues of the Hecke operators, and existence and uniqueness are proved. Open: existence, uniqueness and the Satake isomorphism for general unramified groups.",
    "upstream": [
     "GlobalShtukasAndFunctionFieldLanglands"
    ]
@@ -347,9 +360,11 @@
    "have": [
     "TauCeti/RepresentationTheory/Smooth",
     "TauCeti/RepresentationTheory/Tensor/Restricted",
-    "Functoriality/Local/PrincipalSeries"
+    "Functoriality/Local/PrincipalSeries",
+    "Functoriality/Local/ParabolicInduction",
+    "Functoriality/Local/ChangeOfBorel"
    ],
-   "gap": "Smooth and admissible representations, compact induction, Jacquet modules and restricted tensor products exist. Open: normalized parabolic induction in general, cuspidal support, types.",
+   "gap": "Smooth and admissible representations, compact induction, Jacquet modules and restricted tensor products exist. Normalized parabolic induction for a general group is here, local and adelic. Open: cuspidal support, types.",
    "upstream": [
     "SmoothRepresentationsOfLocalGroups",
     "SmoothRepresentationsOfLocalGroupsPartII"
@@ -370,9 +385,12 @@
     "Functoriality/Automorphic/HeckeCharacter",
     "Functoriality/Automorphic/ConstantTerm",
     "Functoriality/Automorphic/CuspForm",
-    "Functoriality/Automorphic/CentralCharacter"
+    "Functoriality/Automorphic/CentralCharacter",
+    "Functoriality/Automorphic/CuspFormFinite",
+    "Functoriality/Automorphic/CuspFormSemisimple",
+    "Functoriality/Group/ReductionTheory"
    ],
-   "gap": "Automorphic forms and automorphic representations are defined here for function fields, with local components, automorphic characters, constant terms, cusp forms and cuspidal representations, and the passage from Hecke eigenvalues of forms to representations. Open: Harder's finiteness theorem, and the decomposition into a restricted tensor product.",
+   "gap": "Automorphic forms and automorphic representations are defined here for function fields, with local components, automorphic characters, constant terms, cusp forms and cuspidal representations, and the passage from Hecke eigenvalues of forms to representations. Harder's finiteness theorem and the decomposition of the space of cusp forms are proved for GLₙ, and for other groups from a condition of reduction theory. Open: this condition for general reductive groups, and the decomposition into a restricted tensor product.",
    "upstream": [
     "AutomorphicFormsOnReductiveGroups",
     "FunctionFieldArithmetic"
@@ -455,9 +473,10 @@
    "have": [
     "Mathlib/NumberTheory/LSeries",
     "TauCeti/NumberTheory/LFunctions",
-    "TauCeti/FieldTheory/FunctionField/Zeta"
+    "TauCeti/FieldTheory/FunctionField/Zeta",
+    "Functoriality/FunctionField/LSeries"
    ],
-   "gap": "Dirichlet and Hecke L-functions exist. L-functions of ℓ-adic sheaves and of automorphic representations over a function field are open.",
+   "gap": "Dirichlet and Hecke L-functions exist. The L-series of characters of the divisor class group of a function field is here, with its Euler product and functional equation. L-functions of ℓ-adic sheaves and of automorphic representations over a function field are open.",
    "upstream": [
     "AutomorphicLFunctionsAndLocalFactors"
    ]
