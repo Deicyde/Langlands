@@ -14,6 +14,7 @@ import Functoriality.Group.BorelAtPlaces
 import Functoriality.Group.ReductiveModel
 import Functoriality.Group.RootSpaces.Borel
 import TauCeti.Algebra.AlgebraicGroup.Reductive.BaseChange
+import TauCeti.FieldTheory.FunctionField.Place.Existence
 
 /-!
 # All but finitely many places are good
@@ -128,5 +129,11 @@ theorem finite_compl_goodPlaces (r : LHom k Gd Hd) (hπ : IsAutomorphic π) : (g
   by_contra h
   simp only [Set.mem_union, Set.mem_ofPred_eq, not_or, not_not] at h
   exact hv ⟨h.1.1, h.1.2, h.2.1, h.2.2⟩
+
+/-- There are infinitely many good places, because a global function field has infinitely many places. So the open
+subscheme of the curve whose closed points are the good places is not empty. -/
+theorem infinite_goodPlaces (r : LHom k Gd Hd) (hπ : IsAutomorphic π) : (goodPlaces r π).Infinite := by
+  have : Infinite (Place k F) := Place.infinite (IsGlobalFunctionField.isFunctionField k F)
+  simpa only [compl_compl] using (finite_compl_goodPlaces r hπ).infinite_compl
 
 end Functoriality

@@ -28,8 +28,9 @@ An automorphic form generates an admissible representation of `G(𝔸)`, by the 
 project uses, and so does a cusp form. For connected reductive `G` this is automatic for smooth functions on
 `G(F) \ G(𝔸)` that have a central character and whose constant terms along the proper parabolic subgroups vanish. The
 reason is a theorem of Harder: the functions of this kind that are invariant under a given compact open subgroup vanish
-outside of a set that is compact modulo `G(F)` and the centre and does not depend on the function. This is not proved
-here.
+outside of a set that is compact modulo `G(F)` and the centre and does not depend on the function. It is proved in
+`Functoriality.Automorphic.CuspFormFinite` for groups that satisfy a condition of reduction theory. For `GL_n` the
+condition holds, see `Functoriality.Automorphic.CuspFormFiniteGL`; for general `G` it is not proved yet.
 
 ## Which parabolic subgroups occur
 
@@ -43,8 +44,9 @@ elements of `G(F)`, and if `N_P ⊆ N_Q`, then the constant term along `Q` vanis
 (`isCuspForm_iff_forall_mem`). So it is enough to test the proper parabolic subgroups `P` whose group `N` is minimal
 (`isCuspForm_iff_forall_maximalFor`). For connected reductive `G` these are the maximal proper parabolic subgroups. The
 criterion with maximal parabolic subgroups is `isCuspForm_iff_forall_maximal`; it has two properties of parabolic
-subgroups of reductive groups as hypotheses, because they are not proved in general here or in TauCeti. For `GL_n` there
-is a criterion without hypotheses, with the groups of block upper triangular matrices with two diagonal blocks:
+subgroups of reductive groups as hypotheses. For connected reductive `G` they always hold, and the criterion for these
+groups is `isCuspForm_iff_forall_maximal_of_reductive` in `Functoriality.Automorphic.CuspFormReductive`. For `GL_n` it
+is enough to test the groups of block upper triangular matrices with two diagonal blocks:
 `isCuspForm_generalLinear_iff` in `Functoriality.Automorphic.CuspFormGL`.
 
 The definition makes sense for every algebraic group `G`, but it is only the right one for reductive groups. For other
@@ -182,9 +184,8 @@ theorem isCuspForm_iff_forall_maximalFor : IsCuspForm φ ↔ IsAutomorphicForm �
 
 /-- **It is enough to test the maximal proper parabolic subgroups**, if `G` is smooth and connected and if all parabolic
 subgroups `Q` of `G` have the following two properties of parabolic subgroups of reductive groups: `Q` contains a Borel
-subgroup over the algebraic closure of `F`, and the unipotent radical of its Levi quotient is trivial. For `GL_n` this
-follows from `ParabolicSubgroup.isParabolicOver_ideal_generalLinear` and
-`ParabolicSubgroup.reductive_levi_generalLinear`. -/
+subgroup over the algebraic closure of `F`, and the unipotent radical of its Levi quotient is trivial. Both hold if `G`
+is connected and reductive, see `isCuspForm_iff_forall_maximal_of_reductive`. -/
 theorem isCuspForm_iff_forall_maximal [Algebra.Smooth F G.obj] [ConnectedSpace (PrimeSpectrum G.obj)]
     (hG : ∀ Q : ParabolicSubgroup G, HopfIdeal.IsParabolicOver F G.obj Q.ideal)
     (hM : ∀ Q : ParabolicSubgroup G,
