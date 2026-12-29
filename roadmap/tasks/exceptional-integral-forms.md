@@ -6,6 +6,7 @@ milestone: M3
 level: standard
 theorems: 9.4, 9.6, 10.1, 10.3, 11.3, 19.2, 22.1
 sources: 102
+status: done
 ---
 Many finite checks in the paper happen in the integral Chevalley Lie algebra of an exceptional type, reduced modulo 2, 3 or 5: stabilizers of linear forms, kernels of brackets, moment maps. Provide these Lie algebras with a basis of root vectors indexed by the roots in [Lemmas/ExceptionalRoots.lean](../../Functoriality/Lemmas/ExceptionalRoots.lean) and with structure constants that Lean can compute, following source 102.
 
