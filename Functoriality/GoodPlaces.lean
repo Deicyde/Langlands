@@ -8,6 +8,9 @@ public import Functoriality.Automorphic.Admissible
 public import Functoriality.Group.QuasiSplit
 public import Functoriality.Ramification
 public import Functoriality.Statement
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal
+import Functoriality.Group.BorelAtPlaces
 import Functoriality.Group.ReductiveModel
 
 /-!
@@ -57,7 +60,25 @@ theorem PinnedForm.finite_setOf_not_isUnramifiedAt (P : PinnedForm k G) (D : Abs
   have ⟨_, hB⟩ := P.exists_isBorelOver
   finite_setOf_not_isUnramifiedAt_of_isBorelOver D hB
 
-/-- A connected reductive group over a global function field is unramified at all but finitely many places.
+/-- A connected reductive group over a global function field is unramified at all but finitely many places, if over the
+algebraic closure the dynamic subgroup `P(ψ)` is a Borel subgroup for every split maximal torus and every cocharacter
+`ψ` of it with `⟨α, ψ⟩ ≠ 0` for all roots `α`. This hypothesis is a known theorem of the structure theory of reductive
+groups, see `Functoriality/Group/BorelAtPlaces.lean`. -/
+theorem finite_setOf_not_isUnramifiedAt_of_regular (D : AbsoluteRootData G ι X Y)
+    (h : ∀ (r : ℕ) (T : SplitMaximalTorus (AlgebraicClosure F)
+        (FiniteTypeCommHopfAlgCat.baseChange (K := AlgebraicClosure F) G).obj r)
+      (ψ : Multiplicative (ULift.{0} (Fin r) →₀ ℤ) →* Multiplicative ℤ),
+      (∀ α ∈ Derivation.nontrivialAdjointWeights T.coordinateMap.hom, DiagonalizableGroup.pairing α ψ ≠ 0) →
+        HopfIdeal.IsBorelOverAlgClosed (AlgebraicClosure F) (FiniteTypeCommHopfAlgCat.baseChange G)
+          (Cocharacter.parabolicDefiningHopfIdeal (T.coordinateMap.hom.cocharacter ψ))) :
+    {v : Place k F | ¬ IsUnramifiedAt D v}.Finite := by
+  refine Filter.eventually_cofinite.1 ?_
+  filter_upwards [eventually_exists_isBorelOver_of_regular (k := k) D h,
+    Filter.eventually_cofinite.2 (finite_setOf_not_galoisAction_eq_one (k := k) D)] with v hB hv
+  exact ⟨hB, hv⟩
+
+/-- A connected reductive group over a global function field is unramified at all but finitely many places. By
+`finite_setOf_not_isUnramifiedAt_of_regular` only the hypothesis on the dynamic subgroups `P(ψ)` is missing.
 
 *Proof idea.* The group has a smooth reductive model over the complement of finitely many places. Over the integers of
 `F_v` such a model has a Borel subgroup, because its reduction over the finite residue field has one. The action on the
