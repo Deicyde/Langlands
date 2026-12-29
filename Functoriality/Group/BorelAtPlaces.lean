@@ -52,12 +52,12 @@ cocharacter `ψ` is regular if `⟨α, ψ⟩ ≠ 0` for every root `α`. The hyp
 every regular `ψ`. This is a statement about one group over the algebraic closure of `F`, without places and without
 Galois groups.
 
-It is a known theorem over every algebraically closed field. In characteristic `0` it is the theorem
-`SplitMaximalTorus.isBorelOverAlgClosed_parabolicDefiningHopfIdeal_cocharacter` of TauCeti
-(`TauCeti/Algebra/AlgebraicGroup/Borel/Dynamic.lean`, with references). Its proof there compares Lie algebras and does
-not work in characteristic `p`, which is the case here. TauCeti does not have the theorem in characteristic `p` yet, so
-it is a hypothesis of `eventually_exists_isBorelOver_of_regular`. Once it is there, it can be given for this hypothesis
-as it stands.
+The statement is true over every algebraically closed field. It is the theorem
+`Functoriality.isBorelOverAlgClosed_parabolicDefiningHopfIdeal_cocharacter` in `Functoriality.Group.RootSpaces.Borel`.
+In characteristic `0` TauCeti has it too (`TauCeti/Algebra/AlgebraicGroup/Borel/Dynamic.lean`, with references), but the
+proof there compares Lie algebras and does not work in characteristic `p`, which is the case here. The files on Borel
+subgroups at places do not depend on the structure theory, so the statement is a hypothesis of
+`eventually_exists_isBorelOver_of_regular`. The two are combined in `Functoriality.GoodPlaces`.
 -/
 
 @[expose] public section

@@ -6,6 +6,8 @@ module
 
 public import Functoriality.Dual.Basic
 import Functoriality.Dual.Construction
+import Functoriality.Group.MaximalTorus
+import Functoriality.Group.RootSpaces.RootDatum
 
 /-!
 # Existence of the root datum and of the dual group
@@ -23,14 +25,17 @@ namespace Functoriality
 variable {F : Type} [Field F] {G : FiniteTypeCommHopfAlgCat.{0, 0} F}
 
 /-- **Standard result.** A connected reductive group over a field has an absolute root datum: a maximal torus, its
-characters and cocharacters over the separable closure, the roots, a base, and a finite Galois extension that splits the
+characters and cocharacters over the algebraic closure, the roots, a base, and a finite Galois extension that splits the
 torus.
 
-*Reference.* B. Conrad, *Reductive group schemes*, §§1.4, 3.2 and 5.1. TauCeti proves this for tori, in
-`TauCeti.Algebra.AlgebraicGroup.Reductive.AbsoluteRootData.Torus`. -/
+*Proof.* The torus is constructed in `Functoriality.Group.MaximalTorus`, and the root datum of a group with such a torus
+in `Functoriality.Group.RootSpaces.RootDatum`.
+
+*Reference.* B. Conrad, *Reductive group schemes*, §§1.4, 3.2 and 5.1. -/
 theorem exists_absoluteRootData (hG : reductiveCommHopfAlgProperty F G) :
-    ∃ (ι X Y : Type) (_ : AddCommGroup X) (_ : AddCommGroup Y), Nonempty (AbsoluteRootData G ι X Y) := by
-  sorry
+    ∃ (ι X Y : Type) (_ : AddCommGroup X) (_ : AddCommGroup Y), Nonempty (AbsoluteRootData G ι X Y) :=
+  have ⟨_, hI⟩ := exists_isMaximalTorus_baseChange hG
+  exists_absoluteRootData_of_isMaximalTorus hG hI
 
 /-- **Standard result.** A dual group exists for every absolute root datum: a pinned connected reductive group over `ℂ`
 with the dual based root datum, with the action of the Galois group by pinned automorphisms.
