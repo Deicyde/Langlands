@@ -7,6 +7,7 @@ level: standard
 theorems: 4.4
 sources: 64, 106
 needs: automorphic-forms-space
+status: done
 ---
 Put Theorem 4.4 into Lean: several conditions on an automorphic form and a character of the spherical Hecke algebra away from finitely many places are equivalent, and they produce an irreducible automorphic quotient with that character. It cites no other theorem of the paper.
 
