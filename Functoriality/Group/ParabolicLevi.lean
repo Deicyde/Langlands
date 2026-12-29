@@ -55,8 +55,8 @@ So a hypothesis is necessary, and the theorem has the weakest one. It is satisfi
 in the usual sense, which means that `Q` contains a Borel subgroup after base change to algebraically closed fields
 (`ideal_le_unipotentIdeal_of_isParabolicOver`, `isPreimage_restrictLevi_of_isParabolicOver`). The reason is that a Borel
 subgroup of `G` in `P` is a Borel subgroup of `P`, so it contains the connected unipotent normal subgroup `N_P` of `P`.
-That the groups `P(λ)` of a connected reductive group are parabolic in this sense is a fact that TauCeti does not have
-for general `G`, see `Functoriality.Group.Parabolic`; for `GL_n` it is proved in `Functoriality.Group.ParabolicGL`.
+The groups `P(λ)` of a connected reductive group are parabolic in this sense, see
+`Functoriality.Group.ParabolicReductive`. The result for these groups is `isPreimage_restrictLevi_of_reductive` there.
 -/
 
 @[expose] public section

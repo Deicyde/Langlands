@@ -68,28 +68,24 @@ Let `P` and `Q` be the same subgroup. If `G` is smooth and the unipotent radical
 `N_P = N_Q` (`unipotentIdeal_eq_of_ideal_eq`). If `N_P = N_Q`, then the groups `M_P` and `M_Q` are isomorphic,
 compatibly with the projections (`leviIso`). In this sense `N` and the Levi quotient depend only on the subgroup `P`.
 
-## What is not proved
+## Connected reductive groups
 
 The definition makes sense for every `G`, and the results of this file hold for every `G` with the hypotheses that they
-state. The following facts explain the names for a connected reductive group `G`. They are not proved here, and TauCeti
-does not have them for general `G`:
+state. The following facts explain the names for a connected reductive group `G`:
 
-* `P(λ)` is parabolic in the sense of `TauCeti.HopfIdeal.IsParabolicOver`. What is proved for smooth `G` is that this
+* `P(λ)` is parabolic in the sense of `TauCeti.HopfIdeal.IsParabolicOver`. For smooth `G` this file proves that this
   holds if `P(λ)` contains some subgroup that is parabolic in this sense, for example a Borel subgroup
   (`isParabolicOver_of_le`).
-* Every subgroup that is parabolic in this sense is of the form `P(λ)`.
-* `M` is reductive. What is proved is that `M` is smooth and geometrically connected if `G` is smooth and connected.
-* `N` is the unipotent radical of `P`. What is proved for smooth `G` is that `N` is smooth, geometrically connected,
+* `M` is reductive. This file proves that `M` is smooth and geometrically connected if `G` is smooth and connected.
+* `N` is the unipotent radical of `P`. For smooth `G` this file proves that `N` is smooth, geometrically connected,
   unipotent and normal in `P`, and that it is the unipotent radical exactly when the unipotent radical of `M` is
   trivial, for example when `M` is reductive (`unipotentRadical_ideal_eq_iff`, `unipotentRadical_ideal`).
+* Every subgroup that is parabolic in the sense of TauCeti is of the form `P(λ)`.
 
-The results of TauCeti in this direction for general reductive `G` are over algebraically closed fields of
-characteristic zero, so they do not apply to function fields: the Borel subgroups that contain a split maximal torus `T`
-are the groups `P(ψ)` for the regular cocharacters `ψ` of `T` (`TauCeti.Algebra.AlgebraicGroup.Borel.Dynamic`), and
-centralizers of linearly reductive subgroups are linearly reductive
-(`TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.Centralizer`). For `G = GL_n` over any field, the first, the third
-and the fourth fact are proved in `Functoriality.Group.ParabolicGL`, and the second one over algebraically closed
-fields.
+The first three facts are proved in `Functoriality.Group.ParabolicReductive`, over every field. They need the structure
+theory of reductive groups in every characteristic (`Functoriality.Group.RootSpaces.Borel`), which this file does not
+use. The last fact is not proved in general. For `G = GL_n` over an algebraically closed field it is proved in
+`Functoriality.Group.ParabolicGL`.
 
 ## References
 

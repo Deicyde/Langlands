@@ -47,7 +47,8 @@ the definition by cocharacters agrees with the usual notions:
   `TauCeti.HopfIdeal.IsParabolicOver` (`isParabolicOver_iff_exists_ideal_eq_generalLinear`).
 
 It is not proved here that a subgroup of `GL_n` that is parabolic in this sense over a field that is not algebraically
-closed contains a conjugate of the group of upper triangular matrices by a point of `GL_n(F)`.
+closed contains a conjugate of the group of upper triangular matrices by a point of `GL_n(F)`. For Borel subgroups this
+is proved in `Functoriality.Examples.GeneralLinearBorelConjugacy`.
 
 ## References
 

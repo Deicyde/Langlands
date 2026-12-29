@@ -33,9 +33,10 @@ have to be tested only on maximal parabolic subgroups; see `Functoriality.Automo
 In terms of functions the inclusions are reversed: `N_P ≤ N_Q` says that the Hopf ideal of `N_Q` is contained in the
 Hopf ideal of `N_P`.
 
-For connected reductive `G` the two hypotheses on `Q` hold for every parabolic subgroup, but this is a theorem that is
-not proved in general here or in TauCeti. For `GL_n` it is proved in `Functoriality.Group.ParabolicGL`
-(`ParabolicSubgroup.isParabolicOver_ideal_generalLinear`, `ParabolicSubgroup.reductive_levi_generalLinear`).
+For connected reductive `G` the two hypotheses on `Q` hold for every parabolic subgroup. This is proved in
+`Functoriality.Group.ParabolicReductive` (`ParabolicSubgroup.isParabolicOver_ideal`,
+`ParabolicSubgroup.reductive_levi`), and the inclusion for these groups is
+`ParabolicSubgroup.unipotentIdeal_le_of_le_of_reductive`.
 
 For other groups neither of the hypotheses can be omitted. For example, let `G` be the semidirect product `𝔾ₐ ⋊ 𝔾ₘ` for
 the action by scaling, and let `λ` be the cocharacter `t ↦ (0, t)`. Then `λ` gives `P = G` with `N = 𝔾ₐ`. The trivial
