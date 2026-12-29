@@ -182,4 +182,24 @@ theorem IsLocalComponent.nonempty_equiv (hπ : π.IsIrreducible) (h : π.IsAdmis
       ((Representation.IsIrreducible.injective_or_eq_zero f').resolve_right hf') htop)
   exact ⟨g.ofBijective ((Representation.IsIrreducible.bijective_or_eq_zero g).resolve_right hg)⟩
 
+/-- **Fixed vectors of local components.** Let `π` be an irreducible smooth representation of `G(𝔸)`. If a compact
+subgroup `C` of `G(F_v)` fixes a nonzero vector of `π`, then it fixes a nonzero vector of every local component of `π`
+at `v`. -/
+theorem IsLocalComponent.exists_ne_zero_forall_apply_eq {v : Place k F} {W : Type} [AddCommGroup W] [Module ℂ W]
+    {σ : Representation ℂ (Points G v.Completion) W} (hσ : IsLocalComponent π v σ) (hπ : π.IsIrreducible)
+    (hs : π.IsSmooth) {C : Subgroup (Points G v.Completion)} (hC : IsCompact (C : Set (Points G v.Completion)))
+    (h : ∃ w ≠ 0, ∀ g ∈ C, π (Points.ofLocal G v g) w = w) : ∃ w ≠ 0, ∀ g ∈ C, σ g w = w := by
+  obtain ⟨w, hw₀, hw⟩ := h
+  obtain ⟨f, hf⟩ := hσ.exists_ne_zero
+  have := hσ.irreducible
+  have : CompactSpace C := isCompact_iff_compactSpace.mp hC
+  have : Representation.IsSmooth (π.comp (Points.ofLocal G v)) := .comp (Points.continuous_ofLocal G v)
+  have hinj : Function.Injective f := (Representation.IsIrreducible.injective_or_eq_zero f).resolve_right hf
+  -- the image of `σ` in `π` is a nonzero subspace that is stable under `G(F_v)`
+  have hP : f.range ≠ ⊥ := fun h ↦ hf (DFunLike.ext _ _ fun x ↦
+    Subrepresentation.mem_bot.1 (h ▸ show f x ∈ f.range from ⟨x, rfl⟩))
+  obtain ⟨_, ⟨y, rfl⟩, hy₀, hy⟩ := exists_mem_fixed_ne_zero (Points.toLocal_ofLocal_same G v)
+    (fun a b hb ↦ Points.commute_ofLocal G hb a) hw₀ hw hP
+  exact ⟨y, fun h ↦ hy₀ (h ▸ map_zero f), fun g hg ↦ hinj ((f.isIntertwining _ _ g y).trans (hy g hg))⟩
+
 end Functoriality
