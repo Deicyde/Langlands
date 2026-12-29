@@ -9,10 +9,10 @@ This repository formalizes Jihao Liu, [*Global Langlands functoriality over func
 ## Status
 
 > [!IMPORTANT]
-> As far as we know, no independent reader has checked the proof in the paper. [Its page](https://jihaoliu.org/abs/2612.0205/) says that an AI system wrote the first version from the problem, ideas and prompts of humans, and that humans may have revised or checked it since. The mark "machine-verified" there stands for [checks by AI reviewers](https://jihaoliu.org/liuxiv.html#verification), not for a formal proof. This repository does not confirm the paper: today it contains the statement and a plan.
+> As far as we know, no independent reader has checked the proof in the paper. [Its page](https://jihaoliu.org/abs/2612.0205/) says that an AI system wrote the first version from the problem, ideas and prompts of humans, and that humans may have revised or checked it since. The mark "machine-verified" there stands for [checks by AI reviewers](https://jihaoliu.org/liuxiv.html#verification), not for a formal proof. This repository does not confirm the paper. Today it contains the statement, a plan, and proofs of a few steps: Theorems 4.4 and 24.14, and Theorem 3.4 with one theorem of L. Lafforgue as a hypothesis.
 
 - **The main theorem is stated.** Every definition it uses is complete, without `sorry`: adelic points, automorphic representations, the global Weil group, dual groups and L-groups, L-homomorphisms, hyperspecial subgroups, Satake parameters. The proof is a `sorry`.
-- **Facts about the definitions are open goals,** for example that all but finitely many places are good, and that Satake parameters exist and are unique.
+- **Facts about the definitions are proved, with two exceptions.** Proved are, for example: all but finitely many places are good, root data, dual groups and Satake parameters exist, and the standard subgroups are hyperspecial. Still open: Satake parameters are unique up to conjugation, and every quasi-split group has a pinned form.
 - **Finite pieces of the proof are open goals**: root counts in exceptional groups, critical ideals of cubic forms, dimension estimates. They need no knowledge of the Langlands program.
 - **All 483 numbered theorems are mapped:** what each one says in a few words, what it cites, which mathematics Lean must know before it can be stated, and how far away that is.
 

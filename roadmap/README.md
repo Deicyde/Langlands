@@ -36,7 +36,7 @@ Corrections are welcome. A pull request that changes a row needs one review.
 | `cites`, `sources` | Theorems of the paper and references that it uses |
 | `lean` | Names of the Lean declarations that state it |
 
-Whether a theorem counts as stated, reduced to others, or proved is not recorded here. The checker finds it out from the names in `lean`.
+Whether a theorem counts as stated, reduced to others, or proved is not recorded here. The checker finds it out from the names in `lean`. If a proof uses a deep theorem from the literature that Lean does not have, this theorem is a named hypothesis of the Lean statement and the docstring says so. An example is `LafforguePurity` in Theorem 3.4.
 
 **`concepts.json`**: 16 areas and 49 prerequisites. For each prerequisite: its status in Lean (`ready`, `partial`, `missing`), the modules that exist (`have`), what is missing (`gap`), and the roadmaps of TauCeti that cover it (`upstream`).
 

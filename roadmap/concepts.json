@@ -147,9 +147,10 @@
     "Functoriality/Group/Parabolic",
     "Functoriality/Group/RootSpaces",
     "Functoriality/Group/MaximalTorus",
-    "Functoriality/Group/ParabolicReductive"
+    "Functoriality/Group/ParabolicReductive",
+    "Functoriality/Group/ZExtension"
    ],
-   "gap": "Good theory over a field: maximal tori, Borel and parabolic subgroups, pinnings, smooth models over a valuation ring. Here, in every characteristic: a maximal torus over the base field, the root datum of a connected reductive group, the Borel subgroups that contain a maximal torus, and parabolic subgroups with their Levi quotients. No theory over a general base such as a curve.",
+   "gap": "Good theory over a field: maximal tori, Borel and parabolic subgroups, pinnings, smooth models over a valuation ring. Here, in every characteristic: a maximal torus over the base field, the root datum of a connected reductive group, the Borel subgroups that contain a maximal torus, parabolic subgroups with their Levi quotients, and central extensions with simply connected derived group. No theory over a general base such as a curve.",
    "upstream": [
     "ReductiveGroups",
     "ReductiveGroupsPartII",
@@ -165,9 +166,10 @@
    "have": [
     "TauCeti/Algebra/AlgebraicGroup/PureInnerTwist",
     "TauCeti/Algebra/AlgebraicGroup/Reductive/AbsoluteRootData",
-    "Functoriality/Group/PinnedForm"
+    "Functoriality/Group/PinnedForm",
+    "Functoriality/Group/StandardSubgroup"
    ],
-   "gap": "This repository defines a pinned quasi-split form. Open: every quasi-split group has one, it is unique up to conjugation, and inner forms are classified.",
+   "gap": "This repository defines a pinned quasi-split form and shows that its standard subgroups are hyperspecial. Open: every quasi-split group has one, it is unique up to conjugation, and inner forms are classified.",
    "upstream": [
     "ReductiveGroupsPartII"
    ]
@@ -181,9 +183,10 @@
     "TauCeti/GroupTheory/BruhatTits",
     "TauCeti/AlgebraicTopology/TitsBuilding",
     "TauCeti/RepresentationTheory/Iwahori",
-    "TauCeti/Algebra/AlgebraicGroup/IntegralModel"
+    "TauCeti/Algebra/AlgebraicGroup/IntegralModel",
+    "Functoriality/Local/ReductiveModel"
    ],
-   "gap": "Affine roots, apartments and parahoric subgroups of GLₙ exist, and hyperspecial subgroups can be defined through smooth models. The building of a general group and parahoric group schemes are open.",
+   "gap": "Affine roots, apartments and parahoric subgroups of GLₙ exist, and hyperspecial subgroups can be defined through smooth models. Reductive models over the integers of a local field are here with their maximal split tori, Borel subgroups, and the Iwasawa and Cartan decompositions. The building of a general group and parahoric group schemes are open.",
    "upstream": [
     "ReductiveGroupsPartII"
    ]
@@ -270,9 +273,12 @@
     "Functoriality/Dual/Existence",
     "Functoriality/Dual/Construction",
     "Functoriality/Dual/Character",
-    "Functoriality/LiftOn"
+    "Functoriality/LiftOn",
+    "Functoriality/Dual/PinnedHom",
+    "Functoriality/Dual/Center",
+    "Functoriality/Dual/RootDataIso"
    ],
-   "gap": "The L-group in Weil form and in Galois form and admissible homomorphisms are defined here. Every absolute root datum has a dual group, which is unique up to a unique pinned isomorphism. Open: parabolic subgroups of L-groups and their relation with parabolic subgroups of the group.",
+   "gap": "The L-group in Weil form and in Galois form and admissible homomorphisms are defined here. Every absolute root datum has a dual group, which is unique up to a unique pinned isomorphism. Morphisms of root data give homomorphisms of dual groups, and the centre of a dual group is known. Open: parabolic subgroups of L-groups and their relation with parabolic subgroups of the group.",
    "upstream": [
     "LanglandsParametersAndPacketsDictionary"
    ]
@@ -330,9 +336,10 @@
     "Functoriality/Examples/SplitTorusSatake",
     "Functoriality/Examples/GeneralLinearSatake",
     "Functoriality/Examples/GeneralLinearHecke",
-    "Functoriality/Examples/GeneralLinearSpherical"
+    "Functoriality/Examples/GeneralLinearSpherical",
+    "Functoriality/Local/SatakeExistence"
    ],
-   "gap": "The relation between an unramified representation and its parameter is defined here through principal series. For split tori and for GLₙ the parameters are computed, with the eigenvalues of the Hecke operators, and existence and uniqueness are proved. Open: existence, uniqueness and the Satake isomorphism for general unramified groups.",
+   "gap": "The relation between an unramified representation and its parameter is defined here through principal series. For split tori and for GLₙ the parameters are computed, with the eigenvalues of the Hecke operators, and existence and uniqueness are proved. Existence is proved for all unramified groups. Open: uniqueness and the Satake isomorphism in general.",
    "upstream": [
     "GlobalShtukasAndFunctionFieldLanglands"
    ]
