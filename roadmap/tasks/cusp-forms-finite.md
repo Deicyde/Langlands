@@ -7,6 +7,7 @@ level: large
 theorems: 3.3, 4.4, 5.4, 45.14
 sources: 64, 148
 needs: cusp-forms
+status: done
 ---
 Harder's theorem: cusp forms of a fixed level and central character are supported on finitely many double cosets modulo the centre, so they form a finite-dimensional space. It enters nearly every argument with automorphic forms in the paper.
 
