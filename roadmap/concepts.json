@@ -91,9 +91,12 @@
     "TauCeti/FieldTheory/FunctionField/Place",
     "TauCeti/FieldTheory/FunctionField/ConstantExtension",
     "Functoriality/FunctionField/Basic",
-    "Functoriality/FunctionField/Adele"
+    "Functoriality/FunctionField/Adele",
+    "Functoriality/FunctionField/AdeleQuotient",
+    "Functoriality/FunctionField/AdeleTopology",
+    "Functoriality/FunctionField/Idele"
    ],
-   "gap": "Places, completions, residue fields and the adele ring are available. Compactness and approximation theorems for the adele ring are not.",
+   "gap": "Places, completions, residue fields, adeles and ideles are available, and the adeles modulo F are compact. Strong approximation for groups is not.",
    "upstream": [
     "FunctionFieldArithmetic",
     "GlobalFields"
@@ -276,9 +279,11 @@
     "Functoriality/Weil/Frobenius",
     "Functoriality/Weil/Density",
     "Functoriality/Weil/Decomposition",
-    "Functoriality/Chebotarev"
+    "Functoriality/Chebotarev",
+    "Functoriality/Weil/Unramified",
+    "Functoriality/ClassField"
    ],
-   "gap": "Local Weil groups come from TauCeti. The Weil group of a global function field is defined here, with its density in the Galois group, its Frobenius elements and Chebotarev's density theorem. Open: class field theory, that is, the isomorphism of the abelianized Weil group with the idele class group, and Weil groups of open subsets of the curve.",
+   "gap": "Local Weil groups come from TauCeti. The Weil group of a global function field is defined here, with its density in the Galois group, its Frobenius elements, Chebotarev's density theorem, and the Weil group of an open subset of the curve. Artin reciprocity is proved: a character of the Weil group gives a character of the idele classes. Open: the existence theorem, that is, that every character of the idele classes arises in this way.",
    "upstream": [
     "ClassFieldTheory",
     "FunctionFieldArithmetic"
@@ -293,9 +298,12 @@
     "TauCeti/RepresentationTheory/Langlands/LParameter",
     "TauCeti/RepresentationTheory/Langlands/AdmissibleParameter",
     "TauCeti/RepresentationTheory/WeilDeligne",
-    "TauCeti/Algebra/AlgebraicGroup/Hopf/Pseudocharacter"
+    "TauCeti/Algebra/AlgebraicGroup/Hopf/Pseudocharacter",
+    "Functoriality/Dual/Parameter",
+    "Functoriality/Dual/PadicParameter",
+    "Functoriality/Weil/Parameter"
    ],
-   "gap": "Local parameters and pseudocharacters with values in a group exist. Open: semisimple and elliptic global parameters over an ℓ-adic field with their twisting by central characters.",
+   "gap": "Local parameters and pseudocharacters with values in a group exist. Global parameters over an ℓ-adic field, semisimple and elliptic ones, and parameters that are unramified on an open subset of the curve are defined here. Open: twisting by central characters in general, compatible systems.",
    "upstream": [
     "LanglandsParametersAndPacketsDictionary",
     "LanglandsParameterStacks"
@@ -358,9 +366,13 @@
     "Functoriality/Automorphic/Space",
     "Functoriality/Automorphic/LocalComponent",
     "Functoriality/Group/ParabolicAdele",
-    "Functoriality/Automorphic/Character"
+    "Functoriality/Automorphic/Character",
+    "Functoriality/Automorphic/HeckeCharacter",
+    "Functoriality/Automorphic/ConstantTerm",
+    "Functoriality/Automorphic/CuspForm",
+    "Functoriality/Automorphic/CentralCharacter"
    ],
-   "gap": "Automorphic forms and automorphic representations are defined here for function fields, local components exist, and automorphic characters are treated. Open: cusp forms, constant terms, Harder's finiteness theorem, and the decomposition into a restricted tensor product.",
+   "gap": "Automorphic forms and automorphic representations are defined here for function fields, with local components, automorphic characters, constant terms, cusp forms and cuspidal representations, and the passage from Hecke eigenvalues of forms to representations. Open: Harder's finiteness theorem, and the decomposition into a restricted tensor product.",
    "upstream": [
     "AutomorphicFormsOnReductiveGroups",
     "FunctionFieldArithmetic"
@@ -604,11 +616,13 @@
    "id": "hyperbolic-localization",
    "title": "Hyperbolic localization",
    "area": "sheaf-theory",
-   "status": "missing",
+   "status": "partial",
    "have": [
-    "TauCeti/Algebra/AlgebraicGroup/Dynamic"
+    "TauCeti/Algebra/AlgebraicGroup/Dynamic",
+    "Functoriality/Geometry/Attractor",
+    "Functoriality/Geometry/AttractorAffine"
    ],
-   "gap": "Attractor subgroups of a cocharacter exist. Attractors of torus actions on spaces and Braden's theorem are open.",
+   "gap": "Attractors, repellers and fixed points of an action of the multiplicative group are defined here for functors and schemes, and represented for affine schemes. Open: attractors of general spaces, and Braden's theorem.",
    "upstream": []
   },
   {
