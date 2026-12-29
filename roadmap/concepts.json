@@ -337,9 +337,11 @@
     "Functoriality/Examples/GeneralLinearSatake",
     "Functoriality/Examples/GeneralLinearHecke",
     "Functoriality/Examples/GeneralLinearSpherical",
-    "Functoriality/Local/SatakeExistence"
+    "Functoriality/Local/SatakeExistence",
+    "Functoriality/Local/SatakeUniqueness",
+    "Functoriality/Local/SatakeIsomorphism"
    ],
-   "gap": "The relation between an unramified representation and its parameter is defined here through principal series. For split tori and for GLₙ the parameters are computed, with the eigenvalues of the Hecke operators, and existence and uniqueness are proved. Existence is proved for all unramified groups. Open: uniqueness and the Satake isomorphism in general.",
+   "gap": "The relation between an unramified representation and its parameter is defined here through principal series. Existence and uniqueness up to conjugation are proved for all unramified groups, and so is the Satake isomorphism. For split tori and for GLₙ the parameters are computed, with the eigenvalues of the Hecke operators. Open: explicit parameters for other groups, and coefficients other than the complex numbers.",
    "upstream": [
     "GlobalShtukasAndFunctionFieldLanglands"
    ]
@@ -354,7 +356,7 @@
     "TauCeti/RepresentationTheory/Smooth/Hecke",
     "TauCeti/NumberTheory/HeckeRing"
    ],
-   "gap": "Hecke rings and the Hecke algebra of a compact open subgroup exist. Open: structure of the spherical and Iwahori–Hecke algebras of a general group.",
+   "gap": "Hecke rings and the Hecke algebra of a compact open subgroup exist. The spherical Hecke algebra of an unramified group is known from the Satake isomorphism, which is proved here. Open: structure of the Iwahori–Hecke algebras of a general group.",
    "upstream": [
     "SmoothRepresentationsOfLocalGroups"
    ]
@@ -397,7 +399,7 @@
     "Functoriality/Automorphic/CuspFormSemisimple",
     "Functoriality/Group/ReductionTheory"
    ],
-   "gap": "Automorphic forms and automorphic representations are defined here for function fields, with local components, automorphic characters, constant terms, cusp forms and cuspidal representations, and the passage from Hecke eigenvalues of forms to representations. Harder's finiteness theorem and the decomposition of the space of cusp forms are proved for GLₙ, and for other groups from a condition of reduction theory. Open: this condition for general reductive groups, and the decomposition into a restricted tensor product.",
+   "gap": "Automorphic forms and automorphic representations are defined here for function fields, with local components, automorphic characters, constant terms, cusp forms and cuspidal representations, and the passage from Hecke eigenvalues of forms to representations. Harder's finiteness theorem and the decomposition of the space of cusp forms are proved for GLₙ, and for other groups from a condition of reduction theory. Open: this condition for general reductive groups. The decomposition into a restricted tensor product is Flath's theorem, which newer versions of TauCeti contain (RepresentationTheory/Tensor/Restricted/Flath).",
    "upstream": [
     "AutomorphicFormsOnReductiveGroups",
     "FunctionFieldArithmetic"
@@ -435,9 +437,10 @@
    "status": "missing",
    "have": [
     "TauCeti/RingTheory/Pseudocharacter",
-    "TauCeti/Algebra/AlgebraicGroup/InvariantWord"
+    "TauCeti/Algebra/AlgebraicGroup/InvariantWord",
+    "TauCeti/FieldTheory/FrobeniusWeil/Drinfeld"
    ],
-   "gap": "The algebra that turns excursion operators into parameters is partly there. The operators themselves need the cohomology of shtukas.",
+   "gap": "The algebra that turns excursion operators into parameters is partly there, and so is Drinfeld's lemma, which turns partial Frobenius maps into an action of a product of Weil groups. The operators themselves need the cohomology of shtukas.",
    "upstream": [
     "GlobalShtukasAndFunctionFieldLanglands",
     "ExcursionOperatorsAndSpectralActionPartII"
