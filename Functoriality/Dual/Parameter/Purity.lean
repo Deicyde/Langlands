@@ -20,8 +20,8 @@ Langlands correspondence for `GL_n`: for an irreducible continuous representatio
 determinant has finite order, the eigenvalues of the Frobenius elements at the points of `U` are algebraic numbers that
 have the absolute value `1` at all complex places and are units at all finite places that do not lie over `p`.
 
-This theorem is not formalized. Here it is the proposition `LafforguePurity k F ℓ`, and the results that use it have it
-as an explicit hypothesis.
+This project has no proof of this theorem. Here it is the proposition `LafforguePurity k F ℓ`, and the results that use
+it have it as an explicit hypothesis.
 
 * `IsPureUnit p α`: the property of the eigenvalues.
 * `LParameter.IsPure ψ`: a parameter `ψ` of `π₁(U)` with values in `D ⋊ Δ` is pure if the eigenvalues of the Frobenius
