@@ -1191,15 +1191,16 @@
   "year": 2026,
   "url": "https://stacks.math.columbia.edu/tag/00PH",
   "area": "foundations",
-  "summary": "Existence of discrete valuation rings dominating local domains.",
+  "summary": "Existence of dominating discrete valuation rings for nonfield Noetherian local domains.",
   "results": [
    {
-    "place": "Lemma 10.119.13",
-    "what": "A Noetherian local domain is dominated by a discrete valuation ring in any finitely generated extension of its fraction field.",
+    "place": "Lemma 10.119.13 (Tag 00PH)",
+    "what": "If a Noetherian local domain R is not a field and L is a finitely generated extension of Frac(R), there is a discrete valuation ring with fraction field L that dominates R. In the proof of v1 Theorem 41.8 (p. 2313), a chosen nonzero element of A0 lies in the valuation centre p, so R = (A0)_p is not a field. The application takes L = Frac(R).",
     "used_by": [
      "41.8"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "JUSTWE-AWAY (AI-assisted audit), 2026-12-30"
    }
   ]
  },
@@ -6290,12 +6291,13 @@
   "summary": "Lecture notes on the idele group of a global field.",
   "results": [
    {
-    "place": "Theorem 26.8",
-    "what": "For any global field, the multiplicative group is discrete and cocompact in the ideles of norm one.",
+    "place": "§26.1, Theorem 26.8 (p. 4)",
+    "what": "For a global field, the principal ideles form a discrete cocompact subgroup of the norm-one ideles. The proof of v1 Theorem 3.3 (p. 15) applies this coordinate by coordinate over a finite Galois splitting field of the central torus.",
     "used_by": [
      "3.3"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "JUSTWE-AWAY (AI-assisted audit), 2026-12-30"
    }
   ]
  },
@@ -6304,17 +6306,18 @@
   "authors": "A. V. Sutherland",
   "title": "The idele group, profinite groups, infinite Galois theory",
   "year": 2017,
-  "url": "",
+  "url": "https://math.mit.edu/classes/18.785/2017fa/LectureNotes26.pdf",
   "area": "function-fields",
   "summary": "Lecture notes on the idele group of a global field from an MIT number theory course.",
   "results": [
    {
-    "place": "Theorem 26.8",
-    "what": "The norm-one idele class group of a global field is compact.",
+    "place": "§26.1, Theorem 26.8 (p. 4)",
+    "what": "The norm-one idele class group is compact. In v1 Theorem 6.14 (p. 157), the separable quadratic extension is a global function field, so a smooth central character has finite image on this subgroup. The passage to finite image on the whole idele class group also uses conjugate self-duality.",
     "used_by": [
      "6.14"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "JUSTWE-AWAY (AI-assisted audit), 2026-12-30"
    }
   ]
  },
@@ -6328,12 +6331,13 @@
   "summary": "Lecture notes on the idele group of a global field.",
   "results": [
    {
-    "place": "",
-    "what": "No locator is given; presumably compactness of the norm-one idele classes of a global field.",
+    "place": "§26.1, Theorem 26.8 (p. 4)",
+    "what": "The norm-one idele class group is compact. In v1 Theorem 7.1 (p. 160), the degree-zero classes of the quadratic function field are the norm-one classes, so a smooth central character has finite image there. The proof handles a class lifting a generator of the degree image separately, using conjugate self-duality.",
     "used_by": [
      "7.1"
     ],
-    "sure": false
+    "sure": true,
+    "checked": "JUSTWE-AWAY (AI-assisted audit), 2026-12-30"
    }
   ]
  },
