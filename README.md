@@ -1,6 +1,9 @@
 # Langlands functoriality over function fields, in Lean 4
 
-This repository formalizes Jihao Liu, [*Global Langlands functoriality over function fields*](https://jihaoliu.org/abs/2612.0205/) (liuxiv:2612.0205v1, December 2026, 2,596 pages).
+This repository formalizes Jihao Liu, [*Global Langlands functoriality over function fields*](https://jihaoliu.org/abs/2612.0205v1/) (liuxiv:2612.0205v1, December 2026, 2,596 pages).
+
+> [!NOTE]
+> **This project is moving to version 2 of the paper.** [Version 2](https://jihaoliu.org/abs/2612.0205v2/) appeared on 29 December 2026, with a new and shorter proof of the main theorem (396 pages). Our Lean statement of the theorem stays as it is. The roadmap, the issues and the comments in the Lean files use the theorem numbers of [version 1](https://jihaoliu.org/abs/2612.0205v1/) until the roadmap has been replaced. Please don't start work on milestones M3 to M8 now: they follow version 1's proof for exceptional groups and small characteristics, which version 2 replaces.
 
 **The theorem.** Take two connected reductive groups `G` and `H` over a global function field `F`, where `H` is quasi-split, and an admissible L-homomorphism `r : ^LG → ^LH`. For every automorphic representation `π` of `G(𝔸)` there is an automorphic representation `Π` of `H(𝔸)` whose Satake parameter is the image under `r` of the Satake parameter of `π`, at every place where `G`, `H`, `r` and `π` are unramified. `Π` has a nonzero vector that is fixed by the standard hyperspecial subgroups at all of these places together.
 

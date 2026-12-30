@@ -2,6 +2,8 @@
 
 This folder describes the paper as data. The issues on GitHub and the [dashboard](https://deicyde.github.io/Langlands/) are made from it, and CI checks that it is consistent.
 
+**All theorem numbers, pages and references in this folder are those of [version 1](https://jihaoliu.org/abs/2612.0205v1/) of the paper.** The project is moving to [version 2](https://jihaoliu.org/abs/2612.0205v2/), which has a different proof. New data for version 2 will replace this folder's.
+
 ```bash
 python3 scripts/roadmap.py stats         # the state of the milestones
 python3 scripts/roadmap.py show 8.1      # a theorem; also a source (130), a prerequisite (bun-g), a task, a case (E8:3)
