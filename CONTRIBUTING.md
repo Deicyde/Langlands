@@ -47,7 +47,7 @@ A mistake in the main statement is the most valuable thing you can find here. [d
 
 ## The paper's text
 
-Don't copy text from the paper into files, issues, pull requests or commit messages. Cite the theorem number and the page, and explain the mathematics in your own words. Download the paper yourself from [its page](https://jihaoliu.org/abs/2612.0205/) and don't commit it.
+Don't copy text from the paper into files, issues, pull requests or commit messages. Cite the theorem number and the page, and explain the mathematics in your own words. Download the paper yourself from [its page](https://jihaoliu.org/abs/2612.0205v1/) and don't commit it.
 
 ## License
 
