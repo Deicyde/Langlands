@@ -56,10 +56,17 @@ The pairs were matched on kind and opening words. Lemmas 15.9 and 15.10 match on
 
 ## How this was made, and how to check it
 
-A script read the text of the three PDFs and collected the numbered headings. No section of any version has a gap in its
-numbering, and version 1 gives exactly the entries of the roadmap. One heading, Proposition 7.6, is broken by the
-watermark in versions 2 and 3 and was added by hand.
+[`scripts/liu_version_map.py`](../../scripts/liu_version_map.py) reads the text of the three PDFs and collects the
+numbered headings. To run it, download the PDFs, run `pdftotext -layout` on each, and then:
 
-The version 1 pages agree with the `page` field of all 483 entries in `roadmap/theorems/`, which the script did not use.
-Pages are those of the PDF. To spot-check the rest, look up any row of `liu-version-numbers.csv` in the PDF of version 3.
-The contents end at section 25, section 4 has no result 4.8, and section 15 runs from 15.1 to 15.17.
+```bash
+python3 scripts/liu_version_map.py --v1 v1.txt --v2 v2.txt --v3 v3.txt --roadmap roadmap/theorems \
+    --moves --table roadmap/notes/liu-version-numbers.csv
+```
+
+No section of any version has a gap in its numbering, and version 1 gives exactly the entries of the roadmap. The
+version 1 pages agree with the `page` field of all 483 entries, which the script does not use. One heading,
+Proposition 7.6, is broken by the watermark in versions 2 and 3, and the script handles it separately.
+
+To check by hand, look up any row of `liu-version-numbers.csv` in the PDF of version 3; pages are those of the PDF. The
+contents end at section 25, section 4 has no result 4.8, and section 15 runs from 15.1 to 15.17.
