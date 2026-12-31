@@ -31,7 +31,8 @@ For the five open tasks that ask for a numbered theorem of version 1, version 3 
 | #62 | Theorem 4.8 | nothing |
 | #63 | Theorem 6.12 | nothing |
 
-`liu-version-numbers.csv` lists, for every entry, the kind of result with that number in versions 2 and 3.
+The table [`liu-version-numbers.csv`](liu-version-numbers.csv) has a row for every entry: its page in version 1, and the
+kind and page of the result with that number in versions 2 and 3. Blank means that there is none.
 
 ## From version 2 to version 3
 
@@ -59,5 +60,6 @@ A script read the text of the three PDFs and collected the numbered headings. No
 numbering, and version 1 gives exactly the entries of the roadmap. One heading, Proposition 7.6, is broken by the
 watermark in versions 2 and 3 and was added by hand.
 
-To spot-check it, look up any row of the table in the PDF of version 3: the contents end at section 25, section 4 has no
-result 4.8, and section 15 runs from 15.1 to 15.17.
+The version 1 pages agree with the `page` field of all 483 entries in `roadmap/theorems/`, which the script did not use.
+Pages are those of the PDF. To spot-check the rest, look up any row of `liu-version-numbers.csv` in the PDF of version 3.
+The contents end at section 25, section 4 has no result 4.8, and section 15 runs from 15.1 to 15.17.
