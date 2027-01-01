@@ -522,7 +522,8 @@
      "22.13",
      "23.1"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "§5, Remark 2, p. 61",
@@ -536,7 +537,8 @@
      "39.5",
      "39.6"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -1007,7 +1009,7 @@
     "sure": true
    },
    {
-    "place": "Tags 0AVB, 0AG0, 0EBJ, 0B3N",
+    "place": "Tags 0AVB, 0AG0, 0EBJ, 0B3N (Lemmas 15.24.18, 15.125.2, 31.13.12, 31.13.15)",
     "what": "Intersections in codimension one, factoriality of regular local rings and extension of vector bundles on regular surfaces.",
     "used_by": [
      "15.4",
@@ -1015,7 +1017,8 @@
      "17.1",
      "26.4"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "§15.93",
@@ -1041,26 +1044,29 @@
      "15.4",
      "15.7"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
-    "place": "Lemma 10.118.2, Lemma 10.119.13",
+    "place": "Lemma 10.118.2 (Tag 051S), Lemma 10.119.13 (Tag 00PH)",
     "what": "Generic freeness, and a discrete valuation ring with prescribed fraction field dominating a given local domain.",
     "used_by": [
      "15.2",
      "33.14",
      "34.1"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
-    "place": "Theorem 59.51.3, Tag 02KH",
+    "place": "Theorem 59.51.3 (Tag 09YQ), Tag 02KH (Lemma 30.5.2)",
     "what": "Étale cohomology commutes with limits along affine transition maps, and flat base change.",
     "used_by": [
      "15.4",
      "34.1"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -1931,7 +1937,8 @@
      "6.9",
      "6.14"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Theorem 3.5",
@@ -1940,7 +1947,8 @@
      "5.5",
      "5.6"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -2664,7 +2672,8 @@
      "11.3",
      "25.5"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "§§2.5–2.6, 3.2(a)–(d)",
@@ -2696,7 +2705,8 @@
      "43.13",
      "43.14"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -2824,15 +2834,17 @@
      "35.12",
      "40.7"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Lemma 14",
-    "what": "Describes the length-zero subgroup of the Iwahori–Weyl group, which stabilizes the base alcove.",
+    "what": "Lemma 14: the exact sequence 1 → W_a → W_f → X_*(Z(Ĝ)^I) → 1, and the subgroup Ω of W_f of elements that preserve the base alcove maps isomorphically onto X_*(Z(Ĝ)^I); Ω is the length-zero subgroup, giving W_f = W_a ⋊ Ω.",
     "used_by": [
      "16.4"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -2859,7 +2871,8 @@
      "6.6",
      "16.8"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Corollary 9.1.2",
@@ -2869,7 +2882,8 @@
      "6.6",
      "16.8"
     ],
-    "sure": false
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "§11 and Corollary 11.1.2",
@@ -2880,7 +2894,8 @@
      "6.3",
      "16.8"
     ],
-    "sure": false
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Compatibility with constant term homomorphisms",
@@ -2888,7 +2903,8 @@
     "used_by": [
      "6.4"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -2978,7 +2994,8 @@
      "18.1",
      "18.4"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Theorem 1.3",
@@ -2998,7 +3015,8 @@
      "35.1",
      "35.5"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -4394,11 +4412,12 @@
      "7.4",
      "9.2"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Theorem VI.10(i)",
-    "what": "Purity of the Galois representations and temperedness of the cuspidal representations at unramified places.",
+    "what": "Theorem VI.10(i) (Ramanujan-Petersson): every local component π_x is tempered, at all places; at an unramified place the Hecke eigenvalues z_i(π_x) satisfy |z_i(π_x)| = 1. Together with VI.9 this gives purity of the corresponding Galois representation at unramified places. (ii) is the generalised Riemann hypothesis: the zeros of L(π × π', Z) lie on |Z| = q^(-1/2).",
     "used_by": [
      "4.11",
      "5.6",
@@ -4409,24 +4428,27 @@
      "7.3",
      "7.4"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
-    "place": "Chapter I(d)",
-    "what": "Statement and normalization of the correspondence, including the rank one case.",
+    "place": "Chapter VI, §d) (La correspondance de Langlands globale), pp. 157–158",
+    "what": "Definitions of A^r(F) (cuspidal automorphic representations of GL_r(A) with central character of finite order) and G^r_ℓ(F) (irreducible rank-r ℓ-adic sheaves with determinant of finite order); the correspondence matches Hecke eigenvalues and Frobenius eigenvalues at every unramified place; the rank-one case is class field theory.",
     "used_by": [
      "6.9",
      "9.2"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Theorem VII.6(i)–(ii), Appendix B (pp. 222–224) with Theorem B.4",
-    "what": "Consequences of the correspondence for ℓ-adic sheaves on varieties over finite fields, and the description of local representations by segments.",
+    "what": "Theorem VII.6: for a smooth curve over a finite field and an irreducible smooth ℓ-adic sheaf of rank r with finite-order determinant, (i) the local characteristic polynomials have coefficients in a number field E, (ii) their roots have absolute value 1 at all complex places, (iii) they are λ-adic units away from q, (iv) they satisfy the local bound at λ | q, and (v) there are ℓ'-adic companions. Appendix B, Theorem B.4: the Bernstein–Zelevinsky classification of irreducible smooth representations of GL_r(F_x) by multisegments of segments.",
     "used_by": [
      "7.1"
     ],
-    "sure": false
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -5235,7 +5257,8 @@
      "23.5",
      "26.8"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Lemma 8.1 and Corollary 8.2",
@@ -5252,7 +5275,8 @@
      "26.8",
      "40.1"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -5277,7 +5301,8 @@
      "15.4",
      "15.6"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -5536,7 +5561,8 @@
      "43.8",
      "45.13"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Theorem 2.1 and (2.1)",
@@ -5581,7 +5607,8 @@
      "43.8",
      "45.13"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Definition 2.13, Theorem 2.16",
@@ -5613,7 +5640,8 @@
      "43.8",
      "45.13"
     ],
-    "sure": false
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Lemma 2.20, Proposition 2.22, Theorem 2.24",
@@ -5654,11 +5682,12 @@
      "43.8",
      "45.13"
     ],
-    "sure": false
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Corollary 2.27",
-    "what": "Adjustment of the commutativity constraint by the parity of components so that the fibre functor is symmetric.",
+    "what": "Corollary 2.27: for X = A^1_F and the projection p : Gr_X → Gr_G, the functor p^*[1] embeds P_{L^+G}(Gr_G) as a full subcategory of the G_a-equivariant ULA objects in P_{L^+G_X}(Gr_X), and carries the fusion product ⊠ to the product of the p^*[1]A_i; this is what gives the commutativity constraint on (P_{L^+G}(Gr_G), ⋆). (The arXiv version has no 'parity of components' adjustment.)",
     "used_by": [
      "22.8",
      "23.2",
@@ -5695,17 +5724,19 @@
      "43.8",
      "45.13"
     ],
-    "sure": false
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Sections 1, 3, 4",
-    "what": "Cartan stratification of the affine Grassmannian, also applied to Levi subgroups.",
+    "what": "Sections 1, 3, 4: the Satake category P_{L^+G}(Gr_G) of L^+G-equivariant perverse sheaves on the affine Grassmannian, the Tannakian structure, the geometric Satake equivalence, and the Cartan stratification O_μ = ⊔_{λ≤μ} O_λ by L^+G-orbits (§4). The source states it for G; the paper applies it to Levi subgroups.",
     "used_by": [
      "22.8",
      "40.3",
      "40.8"
     ],
-    "sure": false
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    }
   ]
  },
@@ -5790,7 +5821,8 @@
      "42.7",
      "43.13"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Proposition 3.1(i)(a),(iv) and Remark 3.2",
@@ -5862,7 +5894,8 @@
      "42.7",
      "43.13"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Lemma 2.7, Corollaries 2.8–2.9",
@@ -5892,7 +5925,8 @@
      "35.5",
      "39.5"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Theorem 3.3",
@@ -5901,7 +5935,8 @@
      "33.3",
      "42.2"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Lemma 2.19",
@@ -5912,7 +5947,8 @@
      "21.13",
      "43.13"
     ],
-    "sure": false
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "Definitions 2.1 and 2.3, §2.5",
@@ -5926,7 +5962,8 @@
      "41.12",
      "42.2"
     ],
-    "sure": true
+    "sure": true,
+    "checked": "jeffowtan (AI-assisted audit), 2027-01-01"
    },
    {
     "place": "",
