@@ -6,6 +6,7 @@ milestone: M2
 level: large
 theorems: 6.12
 sources: 63
+status: done
 ---
 Define the derivatives of Bernstein and Zelevinsky for smooth representations of `GLₙ` over a nonarchimedean local field, and put Theorem 6.12 into Lean: if the derivatives above a given order vanish, certain twisted coinvariants along mixed unipotent groups are twists of the highest derivative. The theorem cites nothing else in the paper; piece `6.12a` describes it.
 
