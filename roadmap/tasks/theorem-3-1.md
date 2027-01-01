@@ -6,6 +6,7 @@ milestone: M1
 level: large
 theorems: 3.1
 sources: 73, 109, 110, 111
+status: done
 ---
 Put Theorem 3.1 into Lean. It has three parts: almost all places are good (`finite_compl_goodPlaces`); the map on Frobenius cosets respects conjugation and semisimple parts; and it corresponds to a unital homomorphism between the spherical Hecke algebras of `H` and `G`, with a formula through twisted traces.
 
