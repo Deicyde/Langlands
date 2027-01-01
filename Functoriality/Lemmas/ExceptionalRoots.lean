@@ -24,8 +24,10 @@ with Mathlib's matrices, which follow Bourbaki. These root systems are simply la
 
 ## Counting roots
 
-The proof uses many counts of roots with prescribed coefficients. The ones below are used for the dimensions of
-unipotent radicals and of orbits. They were checked by computer before they were stated here.
+The proof uses many counts of roots with prescribed coefficients, used for the dimensions of unipotent radicals and of
+orbits. They were checked by computer before they were stated here. The counts that only need the definitions below are
+proved in `Functoriality/Lemmas/ExceptionalRootCounts.lean`, which can use the tables of the roots; the lemma
+`E8.IsRoot.abs_le` below bounds the coordinates of a root and makes all of these counts finite.
 -/
 
 @[expose] public section
@@ -122,42 +124,8 @@ end E6
 
 /-! ### Counting roots -/
 
-/-- The unipotent radical of the maximal parabolic subgroup of E₈ at the end of the long arm has a Heisenberg structure:
-`56` roots with coefficient one and one root with coefficient two. Used for Theorems 36.5 and 40.6. -/
-theorem E8.ncard_roots_node7 :
-    {v : Fin 8 → ℤ | E8.IsRoot v ∧ v 7 = 1}.ncard = 56 ∧ {v : Fin 8 → ℤ | E8.IsRoot v ∧ v 7 = 2}.ncard = 1 := by
-  sorry
-
-/-- The grading of E₈ by the coefficient at node `6` has `54`, `27` and `2` roots in degrees one, two and three. Used
-for Theorem 43.4. -/
-theorem E8.ncard_roots_node6 :
-    {v : Fin 8 → ℤ | E8.IsRoot v ∧ v 6 = 1}.ncard = 54 ∧ {v : Fin 8 → ℤ | E8.IsRoot v ∧ v 6 = 2}.ncard = 27 ∧
-      {v : Fin 8 → ℤ | E8.IsRoot v ∧ v 6 = 3}.ncard = 2 := by
-  sorry
-
-/-- The grading of E₇ by the coefficient at node `3` has `32` roots in degree one and one root in degree two. Used for
-Theorem 36.5. -/
-theorem E7.ncard_roots_node3 :
-    {v : Fin 7 → ℤ | E7.IsRoot v ∧ v 3 = 1}.ncard = 32 ∧ {v : Fin 7 → ℤ | E7.IsRoot v ∧ v 3 = 2}.ncard = 1 := by
-  sorry
-
-/-- Of the `27` roots of E₇ with coefficient one at node `6`, exactly `10` have coefficient zero at node `3`, exactly
-`16` have coefficient one there, and only the highest root has coefficient two. Used for Theorem 20.11. -/
-theorem E7.ncard_roots_node6_node3 :
-    {v : Fin 7 → ℤ | E7.IsRoot v ∧ v 6 = 1 ∧ v 3 = 0}.ncard = 10 ∧
-      {v : Fin 7 → ℤ | E7.IsRoot v ∧ v 6 = 1 ∧ v 3 = 1}.ncard = 16 ∧
-      {v : Fin 7 → ℤ | E7.IsRoot v ∧ v 6 = 1 ∧ v 3 = 2} = {E7.highestRoot} := by
-  sorry
-
-/-- The positive roots of E₆ outside the subsystem D₄ on the nodes `0, 1, 2, 4` fall into three sets of eight, by their
-coefficients at the nodes `3` and `5`. Used for Theorem 21.7. -/
-theorem E6.ncard_roots_outside_D4 :
-    {v : Fin 6 → ℤ | E6.IsRoot v ∧ v 3 = 1 ∧ v 5 = 0}.ncard = 8 ∧
-      {v : Fin 6 → ℤ | E6.IsRoot v ∧ v 3 = 0 ∧ v 5 = 1}.ncard = 8 ∧
-      {v : Fin 6 → ℤ | E6.IsRoot v ∧ v 3 = 1 ∧ v 5 = 1}.ncard = 8 := by
-  sorry
-
-/-- The coefficients of a root of E₈ are bounded by those of the highest root. This makes all counts above finite. -/
+/-- The coefficients of a root of E₈ are bounded by those of the highest root. This makes the counts in
+`Functoriality/Lemmas/ExceptionalRootCounts.lean` finite. -/
 theorem E8.IsRoot.abs_le {v : Fin 8 → ℤ} (hv : E8.IsRoot v) (i : Fin 8) : |v i| ≤ E8.highestRoot i := by
   sorry
 
