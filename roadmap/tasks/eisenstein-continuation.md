@@ -7,6 +7,7 @@ level: large
 theorems: 3.2, 4.13, 45.14
 sources: 64, 148
 needs: cusp-forms, parabolic-induction
+status: done
 ---
 Define the Eisenstein series of a cusp form on a Levi subgroup in the region of convergence, and state the continuation theorem of Bernstein and Lapid over a function field: the series are rational functions on the torus of unramified twists, with a common denominator for a fixed level.
 
