@@ -1,0 +1,107 @@
+[
+ {
+  "id": "1.3a",
+  "theorem": "1.3",
+  "text": "Use a quasi-split connected reductive H and a continuous Weil parameter over the faithful image of the action on the entire based root datum of H, defined over a finite coefficient extension. Require the identity component of its Zariski closure to be reductive. Return one irreducible automorphic representation. At every place where both H and the parameter are unramified require invariants for the pinned model and the class of semisimplified Frobenius via the fixed coefficient identification. The input after the quotient in 1.2 may be good at additional places. The statement quantifies over local invariants. Passing to one simultaneous adelic vector requires the usual restricted product argument if that is the chosen interface. For the full result also retain the cuspidal choice under the finite-centralizer-modulo-invariant-centre condition. Transfer only uses the existence part. Discharge: Replace by 3.8 plus uniform occurrence. Produce the simultaneous fixed vector in Lean separately.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "2.1a",
+  "theorem": "2.1",
+  "text": "Use finite-dimensional simultaneous generalized excursion spaces at fixed compact level and lattice, with equivariant projections in the ambient space. Part (b) needs a nonzero invariant vector for a reductive model and an unramified splitting field. Part (c) covers only isomorphisms or the isomorphic inclusion of a simply connected derived group. Independence of auxiliary integral models, levels and lattice multiples and the pullbacks belong to 2.9. Part (8)(d) matters when passing to the quotient acting faithfully on the entire based root datum, including the central torus. Part (9) supplies compact support and extraction of an actual common eigenvector. Before 2.8 and 2.9 isolate the lattice and pairing assertions of (7)–(8) and the fixed-coset dependence of (8)(d). These stages do not assume (8)(c). Discharge: Separate (8) from (9), prove the independence and pullback assertions through 2.9 and retain the precise semisimplified Satake compatibility.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "2.4a",
+  "theorem": "2.4",
+  "text": "Allow non-quasi-split source and arbitrary irreducible automorphic subquotients. Fix the finite splitting extension in advance and hyperspecial groups from one model almost everywhere. Uπ is the entire nonempty locus with G and the extension unramified and the chosen local invariants nonzero. Supply one Weil parameter on Uπ with matched semisimplified classes there. The stronger cuspidal output includes a degree twist by a fixed central element, an arithmetic parameter and nonzero projection after untwisting. The support branch requires normalized induction and induced Levi hyperspecial groups at every v in Uπ. Part (1) suffices for 1.2. Keep the stronger part (2) for 4.7 and 9.7. Discharge: Discharge the cuspidal branch with the twist and nonzero excursion projection, then construct cuspidal support and the required Levi level for general π.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "2.5a",
+  "theorem": "2.5",
+  "text": "Require a continuous over-Weil homomorphism, algebraic dual map and semisimple images of the Weil section in the finite quotient. Use the common splitting field, the fixed coefficient identification and triviality of the cocycle on inertia at every v of the joint good locus U. The chosen source invariants must be nonzero there. Prove U is nonempty open and contained in Uπ. Return the target parameter over the common quotient and all local comparisons on U. Requiring all of Uπ would be false in general, since the twist can ramify at a source-good place. The faithful target quotient is a subsequent step. Discharge: Prove continuity, reductivity of the projected closure and Jordan compatibility. Keep the final faithful quotient step in 1.2.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "3.8a",
+  "theorem": "3.8",
+  "text": "Quantify over every finite separable extension with its own constants, every quasi-split simply connected absolutely almost simple group and every nonempty unramified open, including the complete curve. Occurrence concerns arithmetic parameters with finite centralizer. For a quasi-split connected reductive target and a Weil parameter on U return one representation with all pinned local invariants and all semisimplified classes on U. Require a cuspidal choice if the centralizer is finite modulo the subgroup of the dual center fixed by the full based root datum action. In the proof, a Levi may be a torus, so the factor family can be empty. Discharge: Prove the Levi reduction and reconstruction, with twists and every level included.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "5.2a",
+  "theorem": "5.2",
+  "text": "The common finite-dimensional coefficient system on an open is a multiplicity-free sum of irreducibles with finite-order determinants. Return distinct unitary cuspidal matches, tempered at every place, with unramified comparison at every good place of each constituent and compatibility with finite twisted self-duality. Scalar inertia of finite order on the whole sum allows one global finite character correcting that place, trivial if already unramified. Require the corrected local match, unit absolute values and unramified corrected multiplier χζ² when applicable. The extension character is not required to be unramified elsewhere. Discharge: Prove the local scalar-inertia twist clause separately. A bare almost-everywhere match is too weak.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "12.9a",
+  "theorem": "12.9",
+  "text": "Use the prescribed horizontal or vertical family, the integral J-model, the positive extensions at κ of the twisted dualizing line, and a universally locally acyclic complex. The open must meet every special-fiber component. For the dual of J require one-leg direct summands of finite sums of locally acyclic factors times lisse factors over the base for a splitting independent of the representation. The theorem gives a restricted weight list with duals for this test. Vertically require in addition either the individual compatible all-leg system for the dual of G or membership as in 10.14 in the reductive-group family with lisse factors. Include naturality of the special-to-generic total cofiber map and equivariance for 12.2(5) automorphisms equipped with the sheaf isomorphism, permuting coordinates as in 12.3(3). In 24.2 verify the conditions. Apply the result twice in 24.4. Discharge: Check the family assumptions via 24.2(4), then discharge the comparison using §§10–12.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "14.8a",
+  "theorem": "14.8",
+  "text": "Specify the vacuum-center Wakimoto map to regular opers and its continuous completed extension to punctured opers on smooth critical modules. Require coordinate equivariance with the translation sign, pinned automorphism equivariance, the conformal degrees and signed leading symbols, Laurent coefficient identification for every mode, and both ordinary and chiral Poisson compatibility for the stated deformation and dual invariant form. The manuscript adds an argument about brackets and a missing argument for a source proposition. Agreement with the other center convention is a separate internal comparison in 14.9, not part of an arbitrary center isomorphism. Discharge: Check the corrections and compatibility comparisons in pp. 223–227. A generic algebra isomorphism loses required data.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "14.10a",
+  "theorem": "14.10",
+  "text": "For each dominant weight of G use the corresponding critical Weyl module and its endomorphisms as a module over the affine Lie algebra. The completed center acts surjectively, with the factor through restriction to the scheme of opers on the punctured disc with apparent singularity of that precise type an isomorphism onto the endomorphism algebra. Identify the external normalized map with 14.8(3) via 14.9 and the continuous dense-mode argument or state that agreement as a distinct premise. An identification on closed points only would not suffice. Discharge: Identify the two normalizations by 14.9 and the completion argument. Check the external theorem separately.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "20.3a",
+  "theorem": "20.3",
+  "text": "Use a smooth connected projective curve of genus at least two over a field isomorphic to the complex numbers, with the connected diagram cover induced by the continuous parameter defined over a finite coefficient extension. Permit only E6 with C2, D4 with C3, and D4 with S3, acting faithfully. Require reductive closure and finite centralizer. Return a simple perverse étale eigenobject with nilpotent support and microlocal dimension one. Uniqueness is as an eigensheaf up to scalar. For a semilinear automorphism require a lift commuting with the diagram action and an identification of the transformed parameter over the cover. The transported eigenisomorphism is unique up to scalar, not a canonical scalar normalization. Discharge: Separate existence from uniqueness and Betti–étale comparison. Do not use this as a general theorem for all split forms.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "21.12a",
+  "theorem": "21.12",
+  "text": "Apply 21.1 including the finite centralizer. For U complete choose a split diagram place of size greater than five with the adjoint congruence modulo ℓ² on a stable lattice and square divisor class. Also choose y0 outside Σ0. Lift with finite abelianized image and, in the complete case, prime-to-p finite central inertia. Retain the two valuation bases, compatible semilinear actions, cyclic arithmetic quotients, precise branch-dependent geometric image, nodal curve and connected cover conditions, positive degrees, multiplicity bounds, reduced auxiliary divisor and E7 square root. Preserve the orbit of length deg y0 with inverse Frobenius class, the trivialized quotients in the geometrically split case and the exact 12.1 conditions for both families. Discharge: Verify monodromy, group scheme and descent data and the auxiliary-place inequalities.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "22.10a",
+  "theorem": "22.10",
+  "text": "In the geometrically split branch choose a nonempty stable puncture set. The characteristic-zero equivalence on the nilpotent categories is used to establish compact preservation and the vacuum Hom computation with !-global sections. One must still align the spectral action and central translation, pass to perfect objects on the derived fiber and obtain a natural shift-compatible ordinary global-section formula there. Require locally bounded constructible nilpotent output, multi-leg compatibilities on the punctured locus, degree support and semilinear pullback over inverse FrZ. The external repair mentioned on p. 451 remains unchecked. Nonzero trace requires the special orbit and the separate argument in 22.12. Discharge: Trace the dependence on GR25 and FR25 and check the proposed Verdier-duality substitution via DF24. This is a risk flag, not a verified external proof. Keep 22.12 separate.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "24.4a",
+  "theorem": "24.4",
+  "text": "Use the same 21.12 data and, for the split branch, matching trivializations chosen as in 24.6. Preserve the representation-indexed family with E1 all-leg identities, E2 larger one-leg identities, E3 twisted transport and diagram normalization. The trace is the geometric Frobenius supertrace on the total cofiber at the component-group regular representation. For an arbitrary initial family it is multiplied by q raised to d0 times the product of q raised to each cycle length minus one. For existence choose the split 22.10 and 22.12 input or the varying 23.4 input. A pointwise nonzero arithmetic trace is a later result of 24.6. Discharge: Verify both applications of comparison and the branch-specific nonzero input. Leave the pointwise trace to 24.6.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "25.2a",
+  "theorem": "25.2",
+  "text": "Fix the full 24.5 setting. The effective nonzero level contains all ramification. The model is pinned reductive at all unramified points and parahoric elsewhere. The parameter has finite centralizer. Z is reductive, centralizes geometric monodromy and is stable under Frobenius, its identity component is toral and one minus FrZ is an isogeny there. Require H1, H2 and H3 including the component-group convention. The resulting trace function on rational points must be nonzero. That function is cuspidal. Its pairing is an excursion eigenfunctional. Finite-dimensionality and commutativity yield a nonzero simultaneous eigenfunction at Kn, which need not be the same function. Obtain the pointwise nonzero arithmetic trace from 24.6 before applying this criterion. Discharge: Check the excursion actions, compact support, and 4.7(3)(a). A Hecke eigenfunction alone does not supply excursion compatibility.",
+  "checked": "",
+  "lean": []
+ },
+ {
+  "id": "25.7a",
+  "theorem": "25.7",
+  "text": "Uniformly over global function fields allow every unramified nonempty open, including the whole curve, and a continuous parameter over the finite diagram image defined over a finite coefficient extension with reductive identity component and finite centralizer. Require a nonzero compactly supported cuspidal simultaneous excursion eigenfunction fixed by the integral group at every required place and by some compact open subgroup. There are eight printed cases and six distinct cited results. Split and quadratic D share 6.4. Triality and the exceptional list share 25.6. Account for the low-rank identifications, separable quadratic extension unramified over U and pinned-isomorphism transport. Discharge: Discharge the eight cases using six distinct results with their precise type restrictions. The classical cases alone give a restricted theorem.",
+  "checked": "",
+  "lean": []
+ }
+]

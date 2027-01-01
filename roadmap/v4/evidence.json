@@ -1,0 +1,11580 @@
+{
+ "1.1": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "1.2": {
+  "proofs": [
+   [
+    526,
+    665,
+    527,
+    243
+   ]
+  ],
+  "selected": [
+   "1.3",
+   "2.4",
+   "2.5"
+  ],
+  "nested": [],
+  "reading": [
+   "2.1"
+  ],
+  "proofRefs": {
+   "2.4": [
+    526
+   ],
+   "2.5": [
+    526,
+    527
+   ],
+   "1.3": [
+    527
+   ],
+   "2.1": [
+    527
+   ]
+  },
+  "context": {
+   "2.1": [
+    4
+   ],
+   "2.5": [
+    4
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "1.3"
+    ],
+    "why": "Produces a single target representation with the local fixed vectors and semisimple comparison throughout the potentially larger good set."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.4"
+    ],
+    "why": "Part (1) supplies one parameter for the chosen hyperspecial subgroups, with equality at every place in the source locus."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.5"
+    ],
+    "why": "Controls the twist, continuity, reductive closure and Frobenius comparison before passing to the faithful quotient."
+   }
+  ]
+ },
+ "1.3": {
+  "proofs": [
+   [
+    526,
+    592,
+    526,
+    641
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "3.8",
+   "25.7"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.1": [
+    526
+   ],
+   "25.7": [
+    526
+   ],
+   "3.8": [
+    526
+   ]
+  },
+  "context": {
+   "1.2": [
+    4
+   ],
+   "25.7": [
+    4
+   ],
+   "4.3": [
+    4
+   ],
+   "21.12": [
+    4
+   ],
+   "25.2": [
+    5
+   ],
+   "25.4": [
+    5
+   ],
+   "24.3": [
+    5
+   ],
+   "12.9": [
+    5
+   ],
+   "10.10": [
+    5
+   ],
+   "10.12": [
+    5
+   ],
+   "10.13": [
+    5
+   ],
+   "12.8": [
+    5
+   ],
+   "20.3": [
+    5,
+    6
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Part (6) supplies openness of the unramified locus and factorization through its Weil group. Part (9) fixes the occurrence predicate."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "3.8"
+    ],
+    "why": "Reconstructs from occurrence, with the finite-centralizer-modulo-fixed-center hypothesis for the cuspidal alternative."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "25.7"
+    ],
+    "why": "Uniformity includes every finite separable extension and every allowable nonempty open, as required for reconstruction."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Reciprocity at the required level",
+   "contract": "Use a quasi-split connected reductive H and a continuous Weil parameter over the faithful image of the action on the entire based root datum of H, defined over a finite coefficient extension. Require the identity component of its Zariski closure to be reductive. Return one irreducible automorphic representation. At every place where both H and the parameter are unramified require invariants for the pinned model and the class of semisimplified Frobenius via the fixed coefficient identification. The input after the quotient in 1.2 may be good at additional places. The statement quantifies over local invariants. Passing to one simultaneous adelic vector requires the usual restricted product argument if that is the chosen interface. For the full result also retain the cuspidal choice under the finite-centralizer-modulo-invariant-centre condition. Transfer only uses the existence part.",
+   "uses": [
+    "1.2"
+   ],
+   "exit": "Replace by 3.8 plus uniform occurrence. Produce the simultaneous fixed vector in Lean separately.",
+   "cut": true
+  }
+ },
+ "2.1": {
+  "proofs": [],
+  "selected": [
+   "2.9"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "1.2": [
+    7
+   ],
+   "1.3": [
+    7
+   ],
+   "2.7": [
+    8
+   ],
+   "2.9": [
+    10
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.9"
+    ],
+    "why": "Only the assertions in (8) use 2.9 for independence of choices and compatibility of pullback. The preliminary definitions used to prove 2.9 are available first."
+   }
+  ],
+  "box": {
+   "kind": "Partial interface",
+   "title": "Excursion decomposition and compatibility",
+   "contract": "Use finite-dimensional simultaneous generalized excursion spaces at fixed compact level and lattice, with equivariant projections in the ambient space. Part (b) needs a nonzero invariant vector for a reductive model and an unramified splitting field. Part (c) covers only isomorphisms or the isomorphic inclusion of a simply connected derived group. Independence of auxiliary integral models, levels and lattice multiples and the pullbacks belong to 2.9. Part (8)(d) matters when passing to the quotient acting faithfully on the entire based root datum, including the central torus. Part (9) supplies compact support and extraction of an actual common eigenvector. Before 2.8 and 2.9 isolate the lattice and pairing assertions of (7)–(8) and the fixed-coset dependence of (8)(d). These stages do not assume (8)(c).",
+   "uses": [
+    "1.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.8",
+    "2.9",
+    "3.2",
+    "3.3",
+    "3.7",
+    "4.5",
+    "4.7",
+    "5.4",
+    "6.4",
+    "6.6",
+    "9.7",
+    "9.8",
+    "9.9",
+    "25.2",
+    "25.3",
+    "25.4",
+    "25.6",
+    "25.7"
+   ],
+   "exit": "Separate (8) from (9), prove the independence and pullback assertions through 2.9 and retain the precise semisimplified Satake compatibility.",
+   "cut": false
+  }
+ },
+ "2.2": {
+  "proofs": [
+   [
+    12,
+    249,
+    12,
+    610
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "2.1"
+  ],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "2.3": {
+  "proofs": [
+   [
+    13,
+    325,
+    14,
+    351
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "2.1"
+  ],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "2.4": {
+  "proofs": [
+   [
+    14,
+    659,
+    17,
+    111
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.3"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.1": [
+    14,
+    15
+   ],
+   "2.3": [
+    15,
+    16
+   ]
+  },
+  "context": {
+   "2.1": [
+    14
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "The lattice and central twist, excursion projection and unramified Hecke compatibility are used along with the Weil criterion in (6). The projection is not a definition."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.3"
+    ],
+    "why": "The special case P=G controls the twist. For general P the Levi level is hyperspecial and normalized induction gives the required class."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Source parameter, cusp twist and Levi support",
+   "contract": "Allow non-quasi-split source and arbitrary irreducible automorphic subquotients. Fix the finite splitting extension in advance and hyperspecial groups from one model almost everywhere. Uπ is the entire nonempty locus with G and the extension unramified and the chosen local invariants nonzero. Supply one Weil parameter on Uπ with matched semisimplified classes there. The stronger cuspidal output includes a degree twist by a fixed central element, an arithmetic parameter and nonzero projection after untwisting. The support branch requires normalized induction and induced Levi hyperspecial groups at every v in Uπ. Part (1) suffices for 1.2. Keep the stronger part (2) for 4.7 and 9.7.",
+   "uses": [
+    "1.2",
+    "4.7",
+    "9.7"
+   ],
+   "exit": "Discharge the cuspidal branch with the twist and nonzero excursion projection, then construct cuspidal support and the required Levi level for general π.",
+   "cut": true
+  }
+ },
+ "2.5": {
+  "proofs": [
+   [
+    17,
+    343,
+    18,
+    274
+   ]
+  ],
+  "selected": [
+   "2.1"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.1": [
+    18
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Apply the semisimple-coset property of admissible maps in (5) to the semisimple factor. Algebraicity handles the unipotent factor."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "2.4"
+    ],
+    "why": "The hypothesis is the matching equation (2.4). The caller can supply it using Proposition 2.4(1). No application of that proposition is needed inside 2.5."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Transport on the joint good locus",
+   "contract": "Require a continuous over-Weil homomorphism, algebraic dual map and semisimple images of the Weil section in the finite quotient. Use the common splitting field, the fixed coefficient identification and triviality of the cocycle on inertia at every v of the joint good locus U. The chosen source invariants must be nonzero there. Prove U is nonempty open and contained in Uπ. Return the target parameter over the common quotient and all local comparisons on U. Requiring all of Uπ would be false in general, since the twist can ramify at a source-good place. The faithful target quotient is a subsequent step.",
+   "uses": [
+    "1.2"
+   ],
+   "exit": "Prove continuity, reductivity of the projected closure and Jordan compatibility. Keep the final faithful quotient step in 1.2.",
+   "cut": true
+  }
+ },
+ "2.6": {
+  "proofs": [
+   [
+    18,
+    464,
+    19,
+    429
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.2"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.2": [
+    18,
+    19
+   ],
+   "2.1": [
+    19
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Apply the central quotient criterion of (6) to the twisted Levi parameter."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.2"
+    ],
+    "why": "The geometric image in the abelian quotient is finite. The remaining arithmetic degree correction gives a semisimple identity component of the closure."
+   }
+  ]
+ },
+ "2.7": {
+  "proofs": [
+   [
+    19,
+    693,
+    20,
+    434
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "2.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "2.1": [
+    19
+   ]
+  },
+  "review": []
+ },
+ "2.8": {
+  "proofs": [
+   [
+    20,
+    643,
+    22,
+    281
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.1": [
+    21
+   ]
+  },
+  "context": {
+   "2.1": [
+    20
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "In addition to the group schemes and finite splitting action, Step 3 requires the earlier lattice image, finite kernel, finite index and nondegenerate pairing facts in (7)–(8). Supply these separately before proving (8)(c)."
+   }
+  ]
+ },
+ "2.9": {
+  "proofs": [
+   [
+    22,
+    446,
+    29,
+    674
+   ]
+  ],
+  "selected": [
+   "2.8"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.1": [
+    22,
+    26
+   ],
+   "2.8": [
+    25
+   ]
+  },
+  "context": {
+   "2.1": [
+    22
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Supply the preceding level and quotient conventions and the coset dependence in (8)(d) to Step 1. Separate these inputs from the independence and pullback assertions of (8)(c) proved via 2.9."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.8"
+    ],
+    "why": "Part (3) bounds the pullback of a truncated open, allowing passage to the direct system of truncations."
+   }
+  ]
+ },
+ "3.1": {
+  "proofs": [
+   [
+    30,
+    200,
+    31,
+    149
+   ]
+  ],
+  "selected": [
+   "2.3"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.3": [
+    30
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.3"
+    ],
+    "why": "Iwasawa decomposition in (1) detects the constant terms, and (2) transfers the annihilator to the Levi."
+   }
+  ]
+ },
+ "3.2": {
+  "proofs": [
+   [
+    31,
+    335,
+    32,
+    148
+   ]
+  ],
+  "selected": [
+   "2.1"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.1": [
+    31
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Use the decomposition and unramified Hecke comparison in (8)."
+   }
+  ]
+ },
+ "3.3": {
+  "proofs": [
+   [
+    32,
+    456,
+    39,
+    624
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.7",
+   "3.1",
+   "3.2"
+  ],
+  "nested": [
+   "3.4",
+   "3.5",
+   "3.6"
+  ],
+  "reading": [],
+  "proofRefs": {
+   "2.1": [
+    32,
+    33,
+    34,
+    36,
+    38,
+    39
+   ],
+   "3.5": [
+    37
+   ],
+   "3.6": [
+    37,
+    38
+   ],
+   "3.2": [
+    38
+   ],
+   "3.1": [
+    39
+   ]
+  },
+  "context": {
+   "2.7": [
+    32
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Uses the nature of the occurrence space and its Hecke action as well as splitting, reciprocity, lattice and Satake conventions."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.7"
+    ],
+    "why": "Parts (1) and (2) in the statement justify the factorization, eligibility of the factors and their parameters. These are used in setting up the reconstruction."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "3.1"
+    ],
+    "why": "Converts the descended simultaneous spherical eigenfunction to an automorphic form before taking a summand."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "3.2"
+    ],
+    "why": "The complete-curve argument applies (ii) at the omitted place to test the twist and recover its Hecke eigenvalue."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "3.4"
+    ],
+    "why": "Product and restriction-of-scalars computation, used via 3.5 inside this proof."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "3.5"
+    ],
+    "why": "Gives the pulled-back spherical class before correcting by the cocycle."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "3.6"
+    ],
+    "why": "Accounts for the abelian twist, including the character used in the full-curve contradiction."
+   }
+  ]
+ },
+ "3.4": {
+  "proofs": [
+   [
+    35,
+    158,
+    35,
+    548
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "2.1"
+  ],
+  "proofRefs": {
+   "2.1": [
+    35
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "given",
+    "ids": [
+     "3.3"
+    ],
+    "why": "The local claim takes the invariance and Hecke eigenclasses established in Step 1(c) on pp. 33–34 as input. It does not use the enclosing conclusion."
+   }
+  ]
+ },
+ "3.5": {
+  "proofs": [
+   [
+    35,
+    734,
+    36,
+    405
+   ]
+  ],
+  "selected": [
+   "3.4"
+  ],
+  "nested": [],
+  "reading": [
+   "2.1"
+  ],
+  "proofRefs": {
+   "2.1": [
+    36
+   ],
+   "3.4": [
+    36
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "3.4"
+    ],
+    "why": "Substitute the eigenvalue computed before descent in the normalized induction calculation."
+   }
+  ]
+ },
+ "3.6": {
+  "proofs": [
+   [
+    37,
+    432,
+    37,
+    557
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "2.1"
+  ],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "3.7": {
+  "proofs": [
+   [
+    40,
+    106,
+    41,
+    375
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.3",
+   "3.1"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.1": [
+    40
+   ],
+   "2.3": [
+    40,
+    41
+   ],
+   "3.1": [
+    41
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Use the degree characters of (7) and the lattice test to separate constant terms."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.3"
+    ],
+    "why": "Supplies compatible compact subgroups and the Hecke class for normalized induction, hence for its leading coefficient."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "3.1"
+    ],
+    "why": "In the proper-parabolic case the leading eigenfunction is automorphic by this finite-orbit criterion."
+   }
+  ]
+ },
+ "3.8": {
+  "proofs": [
+   [
+    41,
+    524,
+    42,
+    201
+   ]
+  ],
+  "selected": [
+   "2.6",
+   "2.7",
+   "3.3",
+   "3.7"
+  ],
+  "nested": [],
+  "reading": [
+   "2.1"
+  ],
+  "proofRefs": {
+   "2.6": [
+    41
+   ],
+   "2.7": [
+    41,
+    42
+   ],
+   "3.3": [
+    41
+   ],
+   "3.7": [
+    41
+   ]
+  },
+  "context": {
+   "2.1": [
+    41
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.6"
+    ],
+    "why": "Separates the degree twist and supplies a Levi parameter with finite abelian part. The relative-centralizer hypothesis permits the whole group."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.7"
+    ],
+    "why": "Verifies eligibility of the factors, parameter conditions and diagram restriction for the narrower branch."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "3.3"
+    ],
+    "why": "Reconstructs the cuspidal representation of the Levi with its required levels."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "3.7"
+    ],
+    "why": "Restores the twist and induces to the target, preserving cuspidality when the Levi is the target."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "General target reduction",
+   "contract": "Quantify over every finite separable extension with its own constants, every quasi-split simply connected absolutely almost simple group and every nonempty unramified open, including the complete curve. Occurrence concerns arithmetic parameters with finite centralizer. For a quasi-split connected reductive target and a Weil parameter on U return one representation with all pinned local invariants and all semisimplified classes on U. Require a cuspidal choice if the centralizer is finite modulo the subgroup of the dual center fixed by the full based root datum action. In the proof, a Levi may be a torus, so the factor family can be empty.",
+   "uses": [
+    "1.3"
+   ],
+   "exit": "Prove the Levi reduction and reconstruction, with twists and every level included.",
+   "cut": true
+  }
+ },
+ "4.1": {
+  "proofs": [
+   [
+    43,
+    241,
+    43,
+    318
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "4.2": {
+  "proofs": [],
+  "selected": [
+   "4.1"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "4.1": [
+    43
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "4.1"
+    ],
+    "why": "Existence of the even-order differential is needed to define the integral translation at every good place."
+   }
+  ]
+ },
+ "4.3": {
+  "proofs": [
+   [
+    44,
+    264,
+    45,
+    408
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "4.2"
+  ],
+  "proofRefs": {},
+  "context": {
+   "4.2": [
+    43
+   ]
+  },
+  "review": []
+ },
+ "4.4": {
+  "proofs": [
+   [
+    45,
+    538,
+    46,
+    746
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "4.5": {
+  "proofs": [
+   [
+    47,
+    645,
+    49,
+    440
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.2",
+   "4.4"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "4.4": [
+    48
+   ],
+   "2.1": [
+    48
+   ],
+   "2.2": [
+    49
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Use (6) to transfer the reductive closure criterion through the quotient."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "2.2"
+    ],
+    "why": "Part (4) uses connected semisimplicity in the projected group."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.4"
+    ],
+    "why": "Kills the lifting obstruction on an open curve and its characteristic-primary component on the complete curve. It does not kill every complete-curve obstruction."
+   }
+  ]
+ },
+ "4.6": {
+  "proofs": [
+   [
+    49,
+    622,
+    50,
+    426
+   ]
+  ],
+  "selected": [
+   "2.3"
+  ],
+  "nested": [],
+  "reading": [
+   "2.1"
+  ],
+  "proofRefs": {
+   "2.3": [
+    49,
+    50
+   ],
+   "2.1": [
+    50
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.3"
+    ],
+    "why": "Decomposition, constant term and induction transfer both invariance and the annihilating Hecke operators."
+   }
+  ]
+ },
+ "4.7": {
+  "proofs": [
+   [
+    51,
+    491,
+    53,
+    746
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.3",
+   "2.4",
+   "3.1",
+   "4.6"
+  ],
+  "nested": [],
+  "reading": [
+   "4.2"
+  ],
+  "proofRefs": {
+   "3.1": [
+    51
+   ],
+   "2.4": [
+    51
+   ],
+   "2.3": [
+    52
+   ],
+   "4.6": [
+    52
+   ],
+   "2.1": [
+    52,
+    53
+   ]
+  },
+  "context": {
+   "4.6": [
+    50
+   ],
+   "4.2": [
+    51
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Uses the parameter criterion, the rank of the character torus and the excursion decomposition and isomorphism compatibility."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.3"
+    ],
+    "why": "Normalized induction translates the annihilator information into polynomial identities for the Levi parameter."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.4"
+    ],
+    "why": "Part (2) is used for the cuspidal constituent to obtain a degree twist of a profinite parameter."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "3.1"
+    ],
+    "why": "Finite generation over the algebra of tested spherical functions gives the finite span needed for automorphy."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.6"
+    ],
+    "why": "Provides the cuspidal support of a nonzero constant term and its transferred spherical constraint."
+   }
+  ]
+ },
+ "5.1": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "5.2": {
+  "proofs": [
+   [
+    54,
+    489,
+    55,
+    153
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "5.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "5.1": [
+    54
+   ]
+  },
+  "review": [],
+  "box": {
+   "kind": "Conditional result",
+   "title": "General linear reciprocity",
+   "contract": "The common finite-dimensional coefficient system on an open is a multiplicity-free sum of irreducibles with finite-order determinants. Return distinct unitary cuspidal matches, tempered at every place, with unramified comparison at every good place of each constituent and compatibility with finite twisted self-duality. Scalar inertia of finite order on the whole sum allows one global finite character correcting that place, trivial if already unramified. Require the corrected local match, unit absolute values and unramified corrected multiplier χζ² when applicable. The extension character is not required to be unramified elsewhere.",
+   "uses": [
+    "5.3",
+    "5.5",
+    "5.6",
+    "5.7",
+    "5.9",
+    "6.4"
+   ],
+   "exit": "Prove the local scalar-inertia twist clause separately. A bare almost-everywhere match is too weak.",
+   "cut": true
+  }
+ },
+ "5.3": {
+  "proofs": [],
+  "selected": [
+   "5.2"
+  ],
+  "nested": [],
+  "reading": [
+   "4.2",
+   "5.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "4.2": [
+    55
+   ],
+   "5.1": [
+    55
+   ],
+   "5.2": [
+    55
+   ]
+  },
+  "review": [
+   {
+    "role": "branch",
+    "ids": [
+     "5.2"
+    ],
+    "why": "Supplies the auxiliary character when needed."
+   }
+  ]
+ },
+ "5.4": {
+  "proofs": [
+   [
+    55,
+    646,
+    55,
+    708
+   ]
+  ],
+  "selected": [
+   "2.1"
+  ],
+  "nested": [],
+  "reading": [
+   "4.2",
+   "5.3"
+  ],
+  "proofRefs": {
+   "2.1": [
+    55
+   ],
+   "4.2": [
+    55
+   ]
+  },
+  "context": {
+   "5.3": [
+    55
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Apply (8)(c) to the pullback into the required generalized eigenspace."
+   }
+  ]
+ },
+ "5.5": {
+  "proofs": [
+   [
+    56,
+    158,
+    56,
+    474
+   ]
+  ],
+  "selected": [
+   "4.3",
+   "4.5",
+   "4.7",
+   "5.2",
+   "5.4"
+  ],
+  "nested": [],
+  "reading": [
+   "5.1",
+   "5.3"
+  ],
+  "proofRefs": {
+   "4.5": [
+    56
+   ],
+   "5.3": [
+    56
+   ],
+   "5.1": [
+    56
+   ],
+   "5.2": [
+    56
+   ],
+   "4.3": [
+    56
+   ],
+   "4.7": [
+    56
+   ],
+   "5.4": [
+    56
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "4.3"
+    ],
+    "why": "Part (1) imposes all twists while retaining a nonzero Whittaker coefficient."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.5"
+    ],
+    "why": "Provides a lift with finite determinant and only possible scalar inertia at the auxiliary place."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.7"
+    ],
+    "why": "Part (4) and faithfulness of the standard representation isolate the prescribed excursion parameter."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "5.2"
+    ],
+    "why": "Correspondence plus scalar correction when U is complete."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "5.4"
+    ],
+    "why": "Pullback retains nonvanishing and gives the desired derived parameter and level."
+   }
+  ]
+ },
+ "5.6": {
+  "proofs": [],
+  "selected": [
+   "5.2",
+   "5.7"
+  ],
+  "nested": [],
+  "reading": [
+   "5.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "5.1": [
+    56
+   ],
+   "5.2": [
+    56
+   ],
+   "5.7": [
+    57
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "5.2"
+    ],
+    "why": "Part (1) is explicitly used to obtain each inducing cuspidal representation."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "5.7"
+    ],
+    "why": "Holomorphy after normalization and existence of the residue are deferred to (1). The theorem only needs the earlier inducing data to prove this."
+   }
+  ]
+ },
+ "5.7": {
+  "proofs": [
+   [
+    57,
+    688,
+    62,
+    245
+   ]
+  ],
+  "selected": [
+   "5.2"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "5.6": [
+    58
+   ],
+   "5.2": [
+    60,
+    61,
+    62
+   ]
+  },
+  "context": {
+   "5.6": [
+    57
+   ],
+   "5.2": [
+    57
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "5.2"
+    ],
+    "why": "Duality, tempered local factors and absolute values after twisting."
+   }
+  ]
+ },
+ "5.8": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "5.6"
+  ],
+  "proofRefs": {},
+  "context": {
+   "5.6": [
+    62
+   ]
+  },
+  "review": [
+   {
+    "role": "given",
+    "ids": [
+     "5.7"
+    ],
+    "why": "Existence of the residual space is inherited through 5.6."
+   }
+  ]
+ },
+ "5.9": {
+  "proofs": [
+   [
+    63,
+    282,
+    63,
+    746
+   ]
+  ],
+  "selected": [
+   "5.2",
+   "5.7"
+  ],
+  "nested": [],
+  "reading": [
+   "5.6",
+   "5.8"
+  ],
+  "proofRefs": {
+   "5.7": [
+    63
+   ],
+   "5.2": [
+    63
+   ]
+  },
+  "context": {
+   "5.8": [
+    62
+   ],
+   "5.2": [
+    63
+   ],
+   "5.6": [
+    63
+   ]
+  },
+  "review": [
+   {
+    "role": "branch",
+    "ids": [
+     "5.2"
+    ],
+    "why": "Absolute values in the unitary induction argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "5.7"
+    ],
+    "why": "Tensor factorization and the residual local description feed into the twisted Jacquet module."
+   }
+  ]
+ },
+ "5.10": {
+  "proofs": [
+   [
+    64,
+    197,
+    65,
+    225
+   ]
+  ],
+  "selected": [
+   "4.3",
+   "4.5",
+   "4.7",
+   "5.4",
+   "5.7",
+   "5.9"
+  ],
+  "nested": [],
+  "reading": [
+   "5.3",
+   "5.6",
+   "5.8"
+  ],
+  "proofRefs": {
+   "5.3": [
+    64
+   ],
+   "4.5": [
+    64
+   ],
+   "5.6": [
+    64
+   ],
+   "5.8": [
+    64
+   ],
+   "5.7": [
+    64
+   ],
+   "5.9": [
+    64,
+    65
+   ],
+   "4.3": [
+    64
+   ],
+   "4.7": [
+    65
+   ],
+   "5.4": [
+    65
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "4.3"
+    ],
+    "why": "Part (2) normalizes the generic character and (1) gives a single function with the prescribed level."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.5"
+    ],
+    "why": "Lifts the projective symplectic parameter to the similitude group with controlled multiplier."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.7"
+    ],
+    "why": "Cuspidality, decomposition and alternating-form rigidity identify the required excursion eigenspace."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "5.4"
+    ],
+    "why": "Restricts to the derived group without losing the coefficient."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "5.7"
+    ],
+    "why": "Part (3) gives nonvanishing of the Siegel–Whittaker coefficient."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "5.9"
+    ],
+    "why": "Identifies the descended group, controls local translated spans and gives the central character."
+   }
+  ]
+ },
+ "6.1": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "6.2": {
+  "proofs": [
+   [
+    66,
+    470,
+    69,
+    634
+   ]
+  ],
+  "selected": [
+   "2.3"
+  ],
+  "nested": [
+   "6.3"
+  ],
+  "reading": [
+   "2.1",
+   "6.1"
+  ],
+  "proofRefs": {
+   "2.3": [
+    67
+   ],
+   "6.3": [
+    68,
+    69
+   ],
+   "2.1": [
+    69
+   ]
+  },
+  "context": {
+   "6.1": [
+    65
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.3"
+    ],
+    "why": "Part (3) detects the required spherical line in the induced representation."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "6.3"
+    ],
+    "why": "Exactness carries the computed Jacquet module of an induced representation to a constraint on its subquotient."
+   }
+  ]
+ },
+ "6.3": {
+  "proofs": [
+   [
+    67,
+    330,
+    68,
+    709
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "6.1"
+  ],
+  "proofRefs": {},
+  "context": {},
+  "review": [
+   {
+    "role": "given",
+    "ids": [
+     "6.2"
+    ],
+    "why": "Use decomposition (6.1), the subspaces and induction data established in Step 1 of the enclosing argument for the closed orbit and stabilizer calculation, prior to the conclusion of 6.2."
+   }
+  ]
+ },
+ "6.4": {
+  "proofs": [
+   [
+    70,
+    286,
+    73,
+    662
+   ]
+  ],
+  "selected": [
+   "4.3",
+   "4.5",
+   "4.7",
+   "5.2",
+   "5.4",
+   "5.7",
+   "5.9",
+   "6.2",
+   "2.1"
+  ],
+  "nested": [
+   "6.5"
+  ],
+  "reading": [
+   "4.2",
+   "5.3",
+   "5.6",
+   "5.8"
+  ],
+  "proofRefs": {
+   "5.3": [
+    70,
+    71
+   ],
+   "4.5": [
+    70
+   ],
+   "5.6": [
+    70
+   ],
+   "5.7": [
+    70,
+    72
+   ],
+   "5.8": [
+    70
+   ],
+   "6.5": [
+    71,
+    72
+   ],
+   "5.2": [
+    71
+   ],
+   "5.9": [
+    72,
+    73
+   ],
+   "6.2": [
+    72,
+    73
+   ],
+   "4.3": [
+    72
+   ],
+   "4.7": [
+    73
+   ],
+   "4.2": [
+    73
+   ],
+   "5.4": [
+    73
+   ]
+  },
+  "context": {
+   "4.2": [
+    70
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "4.3"
+    ],
+    "why": "Normalizes the character and then finds a simultaneous level vector with nonzero coefficient."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "4.5"
+    ],
+    "why": "Only the Spin branch needs a lift with possible scalar inertia. The orthogonal branch uses the original parameter."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.7"
+    ],
+    "why": "Establishes cuspidality and decomposition and gives both the outer alternative and transport of its component."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "5.2"
+    ],
+    "why": "Absolute values after the local twist."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "5.4"
+    ],
+    "why": "The Spin branch restricts the similitude function. The orthogonal branch selects a constituent."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "5.7"
+    ],
+    "why": "Supplies the initial coefficient and the residual local spherical representation at inert places."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "5.9"
+    ],
+    "why": "Descent bounds the split local modules and relates the residual and descended actions."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "6.2"
+    ],
+    "why": "The inert branch identifies the nonsplit space and its inducing data, also used to recover the global quadratic algebra."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "6.5"
+    ],
+    "why": "Selects the form and nonvanishing coefficient and supplies the candidate quadratic algebra."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.1"
+    ],
+    "why": "After 4.7(4–5) supplies the decomposition, equivariance of the projections in 2.1(8)(a) preserves the prescribed similitude character level throughout U in Step 5."
+   }
+  ]
+ },
+ "6.5": {
+  "proofs": [
+   [
+    71,
+    173,
+    71,
+    606
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "5.8"
+  ],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "6.6": {
+  "proofs": [
+   [
+    74,
+    86,
+    77,
+    573
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.2",
+   "4.6",
+   "4.7",
+   "6.4"
+  ],
+  "nested": [
+   "6.7"
+  ],
+  "reading": [
+   "4.2"
+  ],
+  "proofRefs": {
+   "6.4": [
+    74
+   ],
+   "2.1": [
+    74
+   ],
+   "4.2": [
+    74,
+    75
+   ],
+   "6.7": [
+    76
+   ],
+   "4.7": [
+    76,
+    77
+   ],
+   "4.6": [
+    77
+   ],
+   "2.2": [
+    77
+   ]
+  },
+  "context": {
+   "5.5": [
+    73
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.1"
+    ],
+    "why": "The orthogonal excursion summand gives local Hecke classes by (8)."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "2.2"
+    ],
+    "why": "Semisimplicity and the consequences for the restricted representations are used in the second case."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "4.6"
+    ],
+    "why": "Supplies the cuspidal support at the retained level for the larger symplectic group."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.7"
+    ],
+    "why": "Generalized eigenfunctions give cuspidality and identification in the first case and the support parameter and final identification in the second."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "6.4"
+    ],
+    "why": "The split special orthogonal conclusion supplies the initial cusp function for either adjusted representation."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "6.7"
+    ],
+    "why": "Proves nonvanishing and the coefficient identities needed to extract the generalized eigenfunction."
+   }
+  ]
+ },
+ "6.7": {
+  "proofs": [
+   [
+    76,
+    86,
+    76,
+    468
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": [
+   {
+    "role": "given",
+    "ids": [
+     "6.6"
+    ],
+    "why": "The parent supplies the theta integral (6.17) and test functions (6.18) before the claim. Its conclusion is not used."
+   }
+  ]
+ },
+ "7.1": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "7.2": {
+  "proofs": [
+   [
+    79,
+    523,
+    80,
+    164
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "7.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "7.1": [
+    79
+   ]
+  },
+  "review": []
+ },
+ "7.3": {
+  "proofs": [
+   [
+    80,
+    231,
+    80,
+    338
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "7.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "7.1": [
+    80
+   ]
+  },
+  "review": []
+ },
+ "7.4": {
+  "proofs": [
+   [
+    80,
+    618,
+    82,
+    84
+   ]
+  ],
+  "selected": [
+   "7.2",
+   "7.3"
+  ],
+  "nested": [],
+  "reading": [
+   "7.1"
+  ],
+  "proofRefs": {
+   "7.2": [
+    80,
+    81
+   ],
+   "7.3": [
+    81
+   ]
+  },
+  "context": {
+   "7.1": [
+    80
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "7.2"
+    ],
+    "why": "Semisimple restriction yields a product of matrix algebras. The sign and Euler-factor calculations identify the pole via invariants."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "7.3"
+    ],
+    "why": "Makes each conjugate self-dual constituent determinant finite, allowing general linear reciprocity over the quadratic field."
+   }
+  ]
+ },
+ "7.5": {
+  "proofs": [
+   [
+    82,
+    396,
+    82,
+    637
+   ]
+  ],
+  "selected": [
+   "7.3",
+   "7.4"
+  ],
+  "nested": [],
+  "reading": [
+   "7.1"
+  ],
+  "proofRefs": {
+   "7.3": [
+    82
+   ],
+   "7.4": [
+    82
+   ]
+  },
+  "context": {
+   "7.1": [
+    82
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "7.3"
+    ],
+    "why": "Forces finite order of a chosen character extending the quadratic character."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "7.4"
+    ],
+    "why": "Parts (3) and (4) supply distinct tempered cuspidal data and the pole and cross-term properties before twisting."
+   }
+  ]
+ },
+ "7.6": {
+  "proofs": [
+   [
+    83,
+    631,
+    92,
+    473
+   ]
+  ],
+  "selected": [
+   "2.3"
+  ],
+  "nested": [],
+  "reading": [
+   "7.1"
+  ],
+  "proofRefs": {
+   "2.3": [
+    89
+   ]
+  },
+  "context": {
+   "7.1": [
+    82
+   ]
+  },
+  "review": [
+   {
+    "role": "branch",
+    "ids": [
+     "2.3"
+    ],
+    "why": "Spherical parameter of split induction."
+   }
+  ]
+ },
+ "8.1": {
+  "proofs": [
+   [
+    93,
+    383,
+    93,
+    746
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "8.2": {
+  "proofs": [
+   [
+    95,
+    178,
+    95,
+    480
+   ],
+   [
+    96,
+    652,
+    96,
+    745
+   ]
+  ],
+  "selected": [
+   "8.3"
+  ],
+  "nested": [],
+  "reading": [
+   "7.1"
+  ],
+  "proofRefs": {
+   "8.3": [
+    96
+   ],
+   "7.1": [
+    96
+   ]
+  },
+  "context": {
+   "7.1": [
+    94
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "8.3"
+    ],
+    "why": "The proof of (4) uses (3) and (4) for the group structure, additive entries and character. Separate (1)–(3) from (4) to avoid a cycle."
+   }
+  ]
+ },
+ "8.3": {
+  "proofs": [
+   [
+    96,
+    86,
+    96,
+    630
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "8.2": [
+    95
+   ]
+  },
+  "review": []
+ },
+ "8.4": {
+  "proofs": [
+   [
+    97,
+    342,
+    97,
+    567
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "7.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "7.1": [
+    97
+   ]
+  },
+  "review": []
+ },
+ "8.5": {
+  "proofs": [
+   [
+    98,
+    86,
+    100,
+    623
+   ]
+  ],
+  "selected": [
+   "8.1",
+   "8.2",
+   "8.3",
+   "8.4"
+  ],
+  "nested": [],
+  "reading": [
+   "7.1"
+  ],
+  "proofRefs": {
+   "8.4": [
+    98
+   ],
+   "8.1": [
+    99,
+    100
+   ],
+   "8.2": [
+    99
+   ],
+   "8.3": [
+    99,
+    100
+   ]
+  },
+  "context": {
+   "8.2": [
+    97
+   ],
+   "7.1": [
+    97
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "8.1"
+    ],
+    "why": "Applied after nondegeneracy of each commutator pairing is checked."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "8.2"
+    ],
+    "why": "Use the basis and the combined subgroup with its character, then apply (8.3) established on p. 95."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "8.3"
+    ],
+    "why": "Describes the final exchange groups and the triviality of the character on required commutators."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "8.4"
+    ],
+    "why": "Provides the weight quotients and additivity used in the first sequence."
+   }
+  ]
+ },
+ "8.6": {
+  "proofs": [
+   [
+    101,
+    277,
+    101,
+    746
+   ]
+  ],
+  "selected": [
+   "8.2",
+   "8.3",
+   "8.5"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "8.2": [
+    101
+   ],
+   "8.3": [
+    101
+   ],
+   "8.5": [
+    101
+   ]
+  },
+  "context": {
+   "8.2": [
+    100
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "8.2"
+    ],
+    "why": "Use the odd-rank subgroup and its character, including the compatibility of the restrictions in the integration argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "8.3"
+    ],
+    "why": "Connectedness and dimension identify the subgroup used in the iterated integral."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "8.5"
+    ],
+    "why": "Nonzero combined coefficient yields a nonzero generic descent."
+   }
+  ]
+ },
+ "8.7": {
+  "proofs": [],
+  "selected": [
+   "8.2"
+  ],
+  "nested": [],
+  "reading": [
+   "7.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "7.1": [
+    102
+   ],
+   "8.2": [
+    102
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "8.2"
+    ],
+    "why": "In addition to the basis, (2)(f) uses (8.5) on p. 95 to force the last vector to be fixed, as required for the inverse in (2)(h)."
+   }
+  ]
+ },
+ "8.8": {
+  "proofs": [
+   [
+    104,
+    174,
+    109,
+    164
+   ]
+  ],
+  "selected": [
+   "7.5"
+  ],
+  "nested": [],
+  "reading": [
+   "8.7"
+  ],
+  "proofRefs": {
+   "7.5": [
+    105,
+    106,
+    109
+   ]
+  },
+  "context": {
+   "8.7": [
+    103
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "7.5"
+    ],
+    "why": "Part (1) gives the norm and inverse-character identities for the operator relations."
+   }
+  ]
+ },
+ "8.9": {
+  "proofs": [
+   [
+    109,
+    511,
+    112,
+    194
+   ]
+  ],
+  "selected": [
+   "8.2",
+   "8.5",
+   "8.7",
+   "8.8"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "8.8": [
+    109
+   ],
+   "8.2": [
+    111
+   ],
+   "8.7": [
+    111
+   ],
+   "8.5": [
+    112
+   ]
+  },
+  "context": {
+   "8.7": [
+    109
+   ],
+   "8.8": [
+    109
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "8.2"
+    ],
+    "why": "Parts (3) and (4) give normalization, inclusions and restriction of the character."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "8.5"
+    ],
+    "why": "Provides nonvanishing before choosing the final test function."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "8.7"
+    ],
+    "why": "The unfolding uses the quotient and polarization together with conjugation equivariance from (2)(d) and the coefficient identity (8.17)."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "8.8"
+    ],
+    "why": "Only (W1)–(W3) are invoked for equivariance and rational invariance. The split local formula is separate."
+   }
+  ]
+ },
+ "9.1": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "9.2": {
+  "proofs": [
+   [
+    113,
+    86,
+    114,
+    386
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "9.1"
+  ],
+  "proofRefs": {
+   "9.1": [
+    113
+   ]
+  },
+  "context": {
+   "9.1": [
+    112
+   ]
+  },
+  "review": []
+ },
+ "9.3": {
+  "proofs": [],
+  "selected": [
+   "7.4",
+   "7.5",
+   "7.6",
+   "8.6",
+   "8.9"
+  ],
+  "nested": [],
+  "reading": [
+   "7.1",
+   "8.2",
+   "8.7"
+  ],
+  "proofRefs": {},
+  "context": {
+   "7.1": [
+    114
+   ],
+   "8.2": [
+    114
+   ],
+   "8.7": [
+    114
+   ],
+   "7.4": [
+    114
+   ],
+   "7.5": [
+    114
+   ],
+   "7.6": [
+    114
+   ],
+   "8.6": [
+    114
+   ],
+   "8.9": [
+    114
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "7.4"
+    ],
+    "why": "Parts (1) and (3) give the distinct irreducible constituents and their cuspidal images."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "7.5"
+    ],
+    "why": "Chooses the extending character and checks all residual hypotheses after the parity correction."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "7.6"
+    ],
+    "why": "Provides the space of residual functions attached to these data."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "8.6"
+    ],
+    "why": "Defines the odd Fourier descent and its target."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "8.9"
+    ],
+    "why": "Defines the even descent with the additional Schwartz argument."
+   }
+  ]
+ },
+ "9.4": {
+  "proofs": [
+   [
+    115,
+    197,
+    117,
+    341
+   ]
+  ],
+  "selected": [
+   "2.3",
+   "7.4",
+   "7.5",
+   "7.6",
+   "8.6",
+   "8.7",
+   "8.8",
+   "8.9",
+   "9.2"
+  ],
+  "nested": [
+   "9.5"
+  ],
+  "reading": [
+   "7.1",
+   "8.2",
+   "9.1",
+   "9.3"
+  ],
+  "proofRefs": {
+   "8.6": [
+    115
+   ],
+   "7.6": [
+    115
+   ],
+   "8.9": [
+    115,
+    116
+   ],
+   "2.3": [
+    115
+   ],
+   "7.1": [
+    115
+   ],
+   "8.2": [
+    115
+   ],
+   "7.4": [
+    115
+   ],
+   "9.1": [
+    116
+   ],
+   "9.2": [
+    116,
+    117
+   ],
+   "8.8": [
+    116
+   ],
+   "8.7": [
+    116
+   ],
+   "9.5": [
+    117
+   ]
+  },
+  "context": {
+   "9.3": [
+    114
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.3"
+    ],
+    "why": "The spherical constituent converts the local subquotient description to a class at almost all split places."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "7.4"
+    ],
+    "why": "Part (3) identifies the Satake parameters of the linear constituents."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "7.5"
+    ],
+    "why": "Part (1) is used only inside Claim 9.5. It is not a second application in the enclosing proof."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "7.6"
+    ],
+    "why": "Part (1) gives the initial nonvanishing and (2) identifies the local representation at split places."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "8.6"
+    ],
+    "why": "Gives equivariance and nonvanishing for odd rank."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "8.7"
+    ],
+    "why": "The even case needs the Heisenberg coordinates, (8.17) to recognize the subgroup, and (2)(j) to remove the translation character."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "8.8"
+    ],
+    "why": "The split Weil formula enters the even quotient calculation."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "8.9"
+    ],
+    "why": "Gives the even-rank transformation laws and nonvanishing."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "9.2"
+    ],
+    "why": "Computes the final quotient with the determinant factors in each parity."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "9.5"
+    ],
+    "why": "Integrating the even Weil factor reduces the question to the quotient of 9.2."
+   }
+  ]
+ },
+ "9.5": {
+  "proofs": [
+   [
+    116,
+    694,
+    117,
+    277
+   ]
+  ],
+  "selected": [
+   "7.5",
+   "8.8"
+  ],
+  "nested": [],
+  "reading": [
+   "8.7",
+   "9.1"
+  ],
+  "proofRefs": {
+   "8.8": [
+    116,
+    117
+   ],
+   "7.5": [
+    117
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "7.5"
+    ],
+    "why": "Unitarity and the relation between the two split components fix the twist."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "8.8"
+    ],
+    "why": "The split action in (W4) identifies evaluation and translation on the Schwartz model."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "9.4"
+    ],
+    "why": "Step 3 supplies the subgroup identification, factorization and restricted character used in the compact induction calculation, before the enclosing result is proved."
+   }
+  ]
+ },
+ "9.6": {
+  "proofs": [
+   [
+    117,
+    445,
+    117,
+    533
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "2.1",
+   "7.1"
+  ],
+  "proofRefs": {
+   "2.1": [
+    117
+   ]
+  },
+  "context": {
+   "7.1": [
+    117
+   ],
+   "2.1": [
+    117
+   ]
+  },
+  "review": []
+ },
+ "9.7": {
+  "proofs": [
+   [
+    117,
+    696,
+    119,
+    163
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.4",
+   "3.1",
+   "4.6",
+   "7.4",
+   "9.4",
+   "9.6"
+  ],
+  "nested": [],
+  "reading": [
+   "7.1",
+   "9.3"
+  ],
+  "proofRefs": {
+   "3.1": [
+    117
+   ],
+   "4.6": [
+    118
+   ],
+   "2.4": [
+    118
+   ],
+   "2.1": [
+    118
+   ],
+   "7.1": [
+    118
+   ],
+   "7.4": [
+    118
+   ],
+   "9.6": [
+    118
+   ],
+   "9.3": [
+    118
+   ],
+   "9.4": [
+    118,
+    119
+   ]
+  },
+  "context": {
+   "7.1": [
+    117
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "The parameter test, rank of the fixed center and finite-dimensional excursion decomposition are needed."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.4"
+    ],
+    "why": "Part (2) supplies a cuspidal support parameter up to a degree twist whose extension is checked here."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "3.1"
+    ],
+    "why": "Gives automorphy from a spherical eigenfunction at one place."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.6"
+    ],
+    "why": "Supplies the support with compatible level and Hecke eigenvalues."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "7.4"
+    ],
+    "why": "Part (2) is the essential identification from split-place data, for both support and excursion components."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "9.4"
+    ],
+    "why": "Part (2) uses the split comparisons and nonzero functional before projection to a summand."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "9.6"
+    ],
+    "why": "Gives compact support and the identification needed for the excursion decomposition."
+   }
+  ]
+ },
+ "9.8": {
+  "proofs": [
+   [
+    119,
+    422,
+    123,
+    714
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "7.4"
+  ],
+  "nested": [],
+  "reading": [
+   "7.1"
+  ],
+  "proofRefs": {
+   "2.1": [
+    119,
+    121
+   ],
+   "7.4": [
+    119,
+    121,
+    123
+   ],
+   "7.6": [
+    121
+   ]
+  },
+  "context": {
+   "7.1": [
+    119
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Use (8)(b) for almost-everywhere comparison and (4) for spherical eigenvalues."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "7.4"
+    ],
+    "why": "The determinant and duality conditions and density at split places enter the comparison."
+   },
+   {
+    "role": "method",
+    "ids": [
+     "7.6"
+    ],
+    "why": "Refers to the convergence and spherical intertwining computation in Step 1. The existence of residues is unnecessary."
+   }
+  ]
+ },
+ "9.9": {
+  "proofs": [
+   [
+    124,
+    243,
+    125,
+    257
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "4.3",
+   "4.5",
+   "9.6",
+   "9.7",
+   "9.8"
+  ],
+  "nested": [],
+  "reading": [
+   "4.2",
+   "7.1"
+  ],
+  "proofRefs": {
+   "4.2": [
+    124
+   ],
+   "2.1": [
+    124,
+    125
+   ],
+   "7.1": [
+    124
+   ],
+   "4.5": [
+    124
+   ],
+   "9.7": [
+    124
+   ],
+   "9.8": [
+    124
+   ],
+   "4.3": [
+    124
+   ],
+   "9.6": [
+    125
+   ]
+  },
+  "context": {
+   "2.1": [
+    124
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Pinning independence in (9) and derived pullback in (8)(c) identify the final function."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.3"
+    ],
+    "why": "Simultaneously imposes the local characters without killing the Whittaker coefficient."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.5"
+    ],
+    "why": "Separates lifting on a proper open from the one-point lift and gives the finite centralizer of the unitary lift."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "9.6"
+    ],
+    "why": "Identifies the cuspidal function space before restriction to the derived group."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "9.7"
+    ],
+    "why": "Part (2) gives the generic irreducible constituent in the correct excursion space."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "9.8"
+    ],
+    "why": "Part (1) controls the ordinary good places. Part (2) supplies the auxiliary determinant twist."
+   }
+  ]
+ },
+ "10.1": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "10.2": {
+  "proofs": [
+   [
+    127,
+    717,
+    128,
+    286
+   ]
+  ],
+  "selected": [
+   "10.1"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "10.1": [
+    127
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "10.1"
+    ],
+    "why": "Vanishing and universal local acyclicity conventions include the extension from the generic fibre."
+   }
+  ]
+ },
+ "10.3": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "10.4": {
+  "proofs": [
+   [
+    128,
+    620,
+    130,
+    159
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "10.3"
+  ],
+  "proofRefs": {},
+  "context": {
+   "10.3": [
+    128
+   ]
+  },
+  "review": []
+ },
+ "10.5": {
+  "proofs": [
+   [
+    130,
+    289,
+    130,
+    549
+   ]
+  ],
+  "selected": [
+   "10.4"
+  ],
+  "nested": [],
+  "reading": [
+   "10.3"
+  ],
+  "proofRefs": {
+   "10.4": [
+    130
+   ]
+  },
+  "context": {
+   "10.3": [
+    130
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "10.4"
+    ],
+    "why": "Uniqueness forces purely inseparable descent. The finite-exception statement is then applied after changing constants."
+   }
+  ]
+ },
+ "10.6": {
+  "proofs": [
+   [
+    130,
+    710,
+    131,
+    149
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "10.7": {
+  "proofs": [],
+  "selected": [
+   "10.6"
+  ],
+  "nested": [],
+  "reading": [
+   "10.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "10.1": [
+    131
+   ],
+   "10.6": [
+    131
+   ],
+   "22.9": [
+    131
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "10.6"
+    ],
+    "why": "Part (6) appeals to algebraicity and smoothness of the relative bundle stack."
+   }
+  ]
+ },
+ "10.8": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "10.7"
+  ],
+  "proofRefs": {},
+  "context": {
+   "10.7": [
+    133
+   ]
+  },
+  "review": []
+ },
+ "10.9": {
+  "proofs": [
+   [
+    135,
+    245,
+    135,
+    342
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "10.7",
+   "10.8"
+  ],
+  "proofRefs": {},
+  "context": {
+   "10.7": [
+    135
+   ],
+   "10.8": [
+    135
+   ]
+  },
+  "review": []
+ },
+ "10.10": {
+  "proofs": [
+   [
+    135,
+    479,
+    137,
+    627
+   ]
+  ],
+  "selected": [
+   "10.2",
+   "10.6"
+  ],
+  "nested": [],
+  "reading": [
+   "10.8"
+  ],
+  "proofRefs": {
+   "10.6": [
+    136
+   ],
+   "10.2": [
+    137
+   ]
+  },
+  "context": {
+   "10.8": [
+    135
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "10.2"
+    ],
+    "why": "Part (1) kills the stalk when the differential along the fiber is nonzero."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.6"
+    ],
+    "why": "Algebraicity and tangent-space interpretation permit the chart comparison."
+   }
+  ]
+ },
+ "10.11": {
+  "proofs": [
+   [
+    138,
+    277,
+    138,
+    745
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "10.12": {
+  "proofs": [
+   [
+    140,
+    170,
+    142,
+    585
+   ]
+  ],
+  "selected": [
+   "10.8",
+   "10.10",
+   "10.11"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "10.8": [
+    140
+   ],
+   "10.10": [
+    140
+   ],
+   "10.11": [
+    142
+   ]
+  },
+  "context": {
+   "10.8": [
+    139
+   ],
+   "10.10": [
+    139
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "10.8"
+    ],
+    "why": "Use the doubled charts and disjointness properties when gluing kernels."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.10"
+    ],
+    "why": "Disc locality allows the regular subsets to glue independently of the global torsor."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.11"
+    ],
+    "why": "Part (1) computes the Chern class from root degrees on the test family."
+   }
+  ]
+ },
+ "10.13": {
+  "proofs": [
+   [
+    143,
+    566,
+    146,
+    746
+   ]
+  ],
+  "selected": [
+   "10.1",
+   "10.4",
+   "10.5",
+   "10.9",
+   "10.10",
+   "10.11",
+   "10.12"
+  ],
+  "nested": [],
+  "reading": [
+   "10.7",
+   "10.8"
+  ],
+  "proofRefs": {
+   "10.1": [
+    143,
+    145
+   ],
+   "10.8": [
+    144
+   ],
+   "10.4": [
+    144
+   ],
+   "10.5": [
+    144
+   ],
+   "10.9": [
+    144
+   ],
+   "10.12": [
+    144,
+    145,
+    146
+   ],
+   "10.10": [
+    144,
+    145
+   ],
+   "10.11": [
+    145
+   ],
+   "10.7": [
+    146
+   ]
+  },
+  "context": {
+   "10.7": [
+    142
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "10.1"
+    ],
+    "why": "The shared argument uses the vanishing functor and extension of generic-fibre compatibilities."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.4"
+    ],
+    "why": "Use uniqueness of the Borel in the common argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.5"
+    ],
+    "why": "Choose the open on which nonvanishing holds for regular lattices."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.9"
+    ],
+    "why": "Choose an admissible leg chart inside that open."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "10.10"
+    ],
+    "why": "Use support on the regular locus and the evaluation section. Step 1 also supplies a local extension argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.11"
+    ],
+    "why": "Part (2) forces the Chern class action to vanish on the support."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.12"
+    ],
+    "why": "The endomorphism acts by a nonzero scalar on a summand, forcing vanishing."
+   },
+   {
+    "role": "joint",
+    "ids": [
+     "10.14"
+    ],
+    "why": "The single object is recovered from the family for trivial Z. Both assertions share a proof."
+   }
+  ]
+ },
+ "10.14": {
+  "proofs": [
+   [
+    143,
+    566,
+    146,
+    746
+   ]
+  ],
+  "selected": [
+   "10.1",
+   "10.4",
+   "10.5",
+   "10.9",
+   "10.10",
+   "10.11",
+   "10.12"
+  ],
+  "nested": [],
+  "reading": [
+   "10.7",
+   "10.8"
+  ],
+  "proofRefs": {
+   "10.13": [
+    143,
+    146
+   ],
+   "10.1": [
+    143,
+    145
+   ],
+   "10.8": [
+    144
+   ],
+   "10.4": [
+    144
+   ],
+   "10.5": [
+    144
+   ],
+   "10.9": [
+    144
+   ],
+   "10.12": [
+    144,
+    145,
+    146
+   ],
+   "10.10": [
+    144,
+    145
+   ],
+   "10.11": [
+    145
+   ],
+   "10.7": [
+    146
+   ]
+  },
+  "context": {
+   "10.7": [
+    143
+   ],
+   "10.13": [
+    143
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "10.1"
+    ],
+    "why": "Apply the same extension and specialization formalism to the family."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.4"
+    ],
+    "why": "Use uniqueness of the Borel in the common argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.5"
+    ],
+    "why": "Choose the open on which nonvanishing holds for regular lattices."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.9"
+    ],
+    "why": "Choose an admissible leg chart inside that open."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "10.10"
+    ],
+    "why": "Use support on the regular locus and the evaluation section. Step 1 also supplies a local extension argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.11"
+    ],
+    "why": "Part (2) forces the Chern class action to vanish on the support."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.12"
+    ],
+    "why": "The endomorphism acts by a nonzero scalar on a summand, forcing vanishing."
+   },
+   {
+    "role": "joint",
+    "ids": [
+     "10.13"
+    ],
+    "why": "Reference to the covector hypotheses of 10.13. The family proof also gives 10.13 without circular reasoning."
+   }
+  ]
+ },
+ "11.1": {
+  "proofs": [
+   [
+    147,
+    596,
+    148,
+    562
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "11.2": {
+  "proofs": [
+   [
+    149,
+    217,
+    151,
+    566
+   ]
+  ],
+  "selected": [
+   "11.1"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "11.1": [
+    149,
+    150
+   ]
+  },
+  "context": {
+   "11.1": [
+    148
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "11.1"
+    ],
+    "why": "The group and lattice properties ensure nonvanishing coroot differentials and the permitted lifts."
+   }
+  ]
+ },
+ "11.3": {
+  "proofs": [
+   [
+    152,
+    683,
+    158,
+    283
+   ]
+  ],
+  "selected": [
+   "10.1",
+   "10.6",
+   "11.2"
+  ],
+  "nested": [],
+  "reading": [
+   "10.7",
+   "11.1"
+  ],
+  "proofRefs": {
+   "10.6": [
+    156
+   ],
+   "10.8": [
+    156
+   ],
+   "10.1": [
+    156,
+    157
+   ],
+   "11.2": [
+    157,
+    158
+   ]
+  },
+  "context": {
+   "10.1": [
+    151
+   ],
+   "10.7": [
+    152
+   ],
+   "11.1": [
+    152
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "10.1"
+    ],
+    "why": "Use extension and the direct-summand property in the relative comparison."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.6"
+    ],
+    "why": "Gives smoothness of the bundle stack and deformation spaces."
+   },
+   {
+    "role": "method",
+    "ids": [
+     "10.8"
+    ],
+    "why": "Reuse the projectivity argument of part (14) for the new correspondence."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "11.2"
+    ],
+    "why": "Provides the open finite-nilradical condition and the allowed small coweights for the isolated modification."
+   }
+  ]
+ },
+ "12.1": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "10.1",
+   "11.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "11.1": [
+    158
+   ],
+   "10.1": [
+    159
+   ]
+  },
+  "review": []
+ },
+ "12.2": {
+  "proofs": [
+   [
+    160,
+    694,
+    166,
+    363
+   ]
+  ],
+  "selected": [
+   "11.1"
+  ],
+  "nested": [],
+  "reading": [
+   "12.1"
+  ],
+  "proofRefs": {
+   "11.1": [
+    161
+   ],
+   "12.1": [
+    163,
+    165,
+    166
+   ]
+  },
+  "context": {
+   "12.1": [
+    159,
+    160
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "11.1"
+    ],
+    "why": "Uses the basis of torus characters in (2) on the open cell."
+   }
+  ]
+ },
+ "12.3": {
+  "proofs": [
+   [
+    167,
+    397,
+    170,
+    224
+   ]
+  ],
+  "selected": [
+   "11.1",
+   "12.2"
+  ],
+  "nested": [],
+  "reading": [
+   "12.1",
+   "12.4"
+  ],
+  "proofRefs": {
+   "12.2": [
+    167,
+    168,
+    170
+   ],
+   "11.1": [
+    169
+   ]
+  },
+  "context": {
+   "12.1": [
+    166
+   ],
+   "12.2": [
+    166,
+    167
+   ],
+   "12.4": [
+    167
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "11.1"
+    ],
+    "why": "The grading cocharacter and its behavior under permutation of simple roots are used."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.2"
+    ],
+    "why": "Supplies the group, positive subgroup and functorial action on the root summands."
+   }
+  ]
+ },
+ "12.4": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "10.1",
+   "12.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "12.1": [
+    170
+   ],
+   "10.1": [
+    170
+   ]
+  },
+  "review": []
+ },
+ "12.5": {
+  "proofs": [
+   [
+    171,
+    468,
+    172,
+    554
+   ]
+  ],
+  "selected": [
+   "12.4"
+  ],
+  "nested": [],
+  "reading": [
+   "12.1"
+  ],
+  "proofRefs": {
+   "12.4": [
+    172
+   ]
+  },
+  "context": {
+   "12.4": [
+    171
+   ],
+   "12.1": [
+    171
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "12.4"
+    ],
+    "why": "Use the finite cofiber construction and its base change property."
+   }
+  ]
+ },
+ "12.6": {
+  "proofs": [
+   [
+    173,
+    422,
+    175,
+    746
+   ]
+  ],
+  "selected": [
+   "10.2",
+   "10.6",
+   "12.2",
+   "12.3"
+  ],
+  "nested": [],
+  "reading": [
+   "10.1",
+   "12.1"
+  ],
+  "proofRefs": {
+   "12.2": [
+    173,
+    175
+   ],
+   "10.6": [
+    173
+   ],
+   "12.3": [
+    173,
+    174,
+    175
+   ],
+   "10.2": [
+    175
+   ]
+  },
+  "context": {
+   "12.1": [
+    172
+   ],
+   "12.2": [
+    172
+   ],
+   "12.3": [
+    172
+   ],
+   "10.1": [
+    173
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "10.2"
+    ],
+    "why": "Parts (2) and (3) eliminate points with nonzero transverse or extension coordinates."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "10.6"
+    ],
+    "why": "Supplies algebraicity, tangent spaces and smoothness for the bundle-stack argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.2"
+    ],
+    "why": "Smoothness of the group scheme and the root-module formula are both used."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.3"
+    ],
+    "why": "Gives the family, cohomological base change and normalization of the linear coordinates."
+   }
+  ]
+ },
+ "12.7": {
+  "proofs": [
+   [
+    176,
+    312,
+    180,
+    216
+   ]
+  ],
+  "selected": [
+   "10.4",
+   "12.2",
+   "12.6"
+  ],
+  "nested": [],
+  "reading": [
+   "12.1",
+   "12.3"
+  ],
+  "proofRefs": {
+   "12.2": [
+    176,
+    178
+   ],
+   "12.6": [
+    176,
+    178
+   ],
+   "10.4": [
+    177
+   ]
+  },
+  "context": {
+   "12.1": [
+    176
+   ],
+   "12.6": [
+    176
+   ],
+   "12.3": [
+    176
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "10.4"
+    ],
+    "why": "Uniqueness of the Borel forces a trivial stabilizer and controls descent."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.2"
+    ],
+    "why": "Root module lattices and the description of the group give the integrality conditions."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "12.6"
+    ],
+    "why": "Part (3) fixes the field space and the coordinate bounds used at a closed point."
+   }
+  ]
+ },
+ "12.8": {
+  "proofs": [
+   [
+    180,
+    591,
+    185,
+    317
+   ]
+  ],
+  "selected": [
+   "12.3",
+   "12.5",
+   "12.6",
+   "12.7"
+  ],
+  "nested": [],
+  "reading": [
+   "12.1",
+   "12.4"
+  ],
+  "proofRefs": {
+   "12.6": [
+    180,
+    181,
+    182
+   ],
+   "12.3": [
+    181
+   ],
+   "12.5": [
+    184
+   ],
+   "12.7": [
+    184
+   ]
+  },
+  "context": {
+   "12.1": [
+    180
+   ],
+   "12.6": [
+    180
+   ],
+   "12.7": [
+    180
+   ],
+   "12.4": [
+    180
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "12.3"
+    ],
+    "why": "Part (2)(c) supplies the family of automorphisms inducing the comparison."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.5"
+    ],
+    "why": "Parts (3) and (4) identify the auxiliary complex and both specialized stalks."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.6"
+    ],
+    "why": "The chart, coordinates and weights give the locus and contraction used in the calculation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.7"
+    ],
+    "why": "The finiteness and geometric injectivity of (1) make the orbit map a universal homeomorphism onto its image."
+   }
+  ]
+ },
+ "12.9": {
+  "proofs": [
+   [
+    186,
+    120,
+    187,
+    97
+   ]
+  ],
+  "selected": [
+   "10.13",
+   "10.14",
+   "11.2",
+   "11.3",
+   "12.2",
+   "12.3",
+   "12.5",
+   "12.6",
+   "12.7",
+   "12.8"
+  ],
+  "nested": [],
+  "reading": [
+   "10.1",
+   "10.7",
+   "12.1",
+   "12.4"
+  ],
+  "proofRefs": {
+   "12.6": [
+    186
+   ],
+   "12.7": [
+    186
+   ],
+   "10.7": [
+    186
+   ],
+   "11.2": [
+    186
+   ],
+   "11.3": [
+    186,
+    187
+   ],
+   "10.13": [
+    186
+   ],
+   "10.14": [
+    186
+   ],
+   "12.8": [
+    186
+   ],
+   "12.5": [
+    186
+   ],
+   "12.3": [
+    186
+   ]
+  },
+  "context": {
+   "12.1": [
+    185
+   ],
+   "12.2": [
+    185
+   ],
+   "12.3": [
+    185
+   ],
+   "10.1": [
+    185
+   ],
+   "12.4": [
+    185
+   ],
+   "10.7": [
+    185
+   ],
+   "10.13": [
+    185
+   ],
+   "10.14": [
+    185
+   ],
+   "12.5": [
+    185
+   ]
+  },
+  "review": [
+   {
+    "role": "branch",
+    "ids": [
+     "10.13"
+    ],
+    "why": "In the vertical nonrational-Borel branch the first alternative uses the multi-leg identities for the dual of the derived group G. By 10.7(3)–(5) these act on the J stack via the dual projection. The one-leg test on J is separate."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "10.14"
+    ],
+    "why": "Alternative vertical input for an auxiliary reductive-group family with compatible identities."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "11.2"
+    ],
+    "why": "Part (1) gives finiteness of the annihilated nilradicals on a component."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "11.3"
+    ],
+    "why": "Part (3) treats a component on which no Borel Lie algebra is annihilated. It accounts for the restricted weight list."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "12.2"
+    ],
+    "why": "Specifies the group scheme and the precise compatible automorphism data of (5)."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "12.3"
+    ],
+    "why": "The family and its equivariance, including independence from lifts by (2)(d), define the action on the cofiber."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.5"
+    ],
+    "why": "Part (4) gives the comparison morphism and its naturality."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.6"
+    ],
+    "why": "Supplies the smooth function, support bound and field giving its differential."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.7"
+    ],
+    "why": "Gives the closed orbit and the dichotomy forcing the remaining nonrational case to be vertical."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.8"
+    ],
+    "why": "Part (4) converts the resulting support statement into invertibility."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Whittaker specialization",
+   "contract": "Use the prescribed horizontal or vertical family, the integral J-model, the positive extensions at κ of the twisted dualizing line, and a universally locally acyclic complex. The open must meet every special-fiber component. For the dual of J require one-leg direct summands of finite sums of locally acyclic factors times lisse factors over the base for a splitting independent of the representation. The theorem gives a restricted weight list with duals for this test. Vertically require in addition either the individual compatible all-leg system for the dual of G or membership as in 10.14 in the reductive-group family with lisse factors. Include naturality of the special-to-generic total cofiber map and equivariance for 12.2(5) automorphisms equipped with the sheaf isomorphism, permuting coordinates as in 12.3(3). In 24.2 verify the conditions. Apply the result twice in 24.4.",
+   "uses": [
+    "24.4"
+   ],
+   "exit": "Check the family assumptions via 24.2(4), then discharge the comparison using §§10–12.",
+   "cut": true
+  }
+ },
+ "13.1": {
+  "proofs": [],
+  "selected": [
+   "13.2"
+  ],
+  "nested": [],
+  "reading": [
+   "10.7"
+  ],
+  "proofRefs": {},
+  "context": {
+   "20.1": [
+    189
+   ],
+   "20.2": [
+    189
+   ],
+   "10.7": [
+    190
+   ],
+   "22.8": [
+    190
+   ],
+   "22.9": [
+    190,
+    192
+   ],
+   "13.2": [
+    191
+   ],
+   "17.10": [
+    191
+   ],
+   "13.4": [
+    191
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Part (g)(iv) needs 13.2 for existence, independence of the local test and microlocal exactness. Separate this assertion from the preliminary data of 13.1."
+   },
+   {
+    "role": "method",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Step 9 supplies the many-leg comparison in the classical topology."
+   },
+   {
+    "role": "method",
+    "ids": [
+     "17.10"
+    ],
+    "why": "The quasi-compactness argument uses only Step 3 with the initial group and curve data."
+   }
+  ]
+ },
+ "13.2": {
+  "proofs": [
+   [
+    192,
+    722,
+    197,
+    486
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "13.1": [
+    197
+   ]
+  },
+  "context": {
+   "13.1": [
+    192
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Use the earlier charts and support conditions. Step 8 needs (d)(vi), preservation of nilpotent support by perverse cohomology. Microlocal exactness in (g)(iv) follows later."
+   }
+  ]
+ },
+ "13.3": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "13.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "13.1": [
+    197
+   ]
+  },
+  "review": []
+ },
+ "13.4": {
+  "proofs": [
+   [
+    199,
+    230,
+    204,
+    191
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "13.3"
+  ],
+  "proofRefs": {
+   "13.1": [
+    199,
+    201,
+    203
+   ],
+   "13.3": [
+    200,
+    201
+   ],
+   "15.7": [
+    203
+   ]
+  },
+  "context": {
+   "13.1": [
+    198
+   ],
+   "13.3": [
+    198
+   ]
+  },
+  "review": [
+   {
+    "role": "method",
+    "ids": [
+     "15.7"
+    ],
+    "why": "Uses the intermediate-extension argument of Step 4 and constructions of Step 3. The global holonomicity hypothesis of the lemma is not assumed for arbitrary complexes here."
+   }
+  ]
+ },
+ "14.1": {
+  "proofs": [],
+  "selected": [
+   "14.3"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "13.1": [
+    204
+   ],
+   "14.3": [
+    204,
+    205
+   ],
+   "14.2": [
+    205
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Only the later coordinate description needs the distinguished gauge and affine coordinates of 14.3(3). The basic oper definition is available first."
+   }
+  ]
+ },
+ "14.2": {
+  "proofs": [
+   [
+    205,
+    476,
+    208,
+    410
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "14.1"
+  ],
+  "proofRefs": {
+   "14.1": [
+    205
+   ]
+  },
+  "context": {
+   "13.1": [
+    205
+   ]
+  },
+  "review": []
+ },
+ "14.3": {
+  "proofs": [
+   [
+    209,
+    700,
+    214,
+    634
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "14.1": [
+    210,
+    212
+   ]
+  },
+  "context": {
+   "14.1": [
+    208,
+    209
+   ]
+  },
+  "review": []
+ },
+ "14.4": {
+  "proofs": [
+   [
+    215,
+    135,
+    215,
+    240
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "14.5": {
+  "proofs": [],
+  "selected": [
+   "14.4"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "14.4": [
+    215
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.4"
+    ],
+    "why": "Gives the line and square isomorphism needed in the construction."
+   }
+  ]
+ },
+ "14.6": {
+  "proofs": [
+   [
+    217,
+    300,
+    218,
+    692
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "14.5"
+  ],
+  "proofRefs": {},
+  "context": {
+   "14.5": [
+    216
+   ]
+  },
+  "review": []
+ },
+ "14.7": {
+  "proofs": [
+   [
+    220,
+    263,
+    222,
+    556
+   ]
+  ],
+  "selected": [
+   "13.2",
+   "14.6"
+  ],
+  "nested": [],
+  "reading": [
+   "14.5"
+  ],
+  "proofRefs": {
+   "13.2": [
+    220
+   ],
+   "14.6": [
+    220,
+    221
+   ],
+   "14.5": [
+    221
+   ]
+  },
+  "context": {
+   "14.5": [
+    218,
+    219
+   ],
+   "14.6": [
+    219
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "The codimension of the symbol locus yields the requisite regular sequence."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.6"
+    ],
+    "why": "The lifted action and coordinate independence enter the localization and gluing arguments."
+   }
+  ]
+ },
+ "14.8": {
+  "proofs": [
+   [
+    223,
+    362,
+    225,
+    468
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "14.1",
+   "14.5"
+  ],
+  "proofRefs": {},
+  "context": {},
+  "review": [],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Critical center and opers",
+   "contract": "Specify the vacuum-center Wakimoto map to regular opers and its continuous completed extension to punctured opers on smooth critical modules. Require coordinate equivariance with the translation sign, pinned automorphism equivariance, the conformal degrees and signed leading symbols, Laurent coefficient identification for every mode, and both ordinary and chiral Poisson compatibility for the stated deformation and dual invariant form. The manuscript adds an argument about brackets and a missing argument for a source proposition. Agreement with the other center convention is a separate internal comparison in 14.9, not part of an arbitrary center isomorphism.",
+   "uses": [
+    "14.9",
+    "14.10",
+    "14.11",
+    "14.12",
+    "15.2"
+   ],
+   "exit": "Check the corrections and compatibility comparisons in pp. 223–227. A generic algebra isomorphism loses required data.",
+   "cut": true
+  }
+ },
+ "14.9": {
+  "proofs": [
+   [
+    225,
+    553,
+    226,
+    569
+   ]
+  ],
+  "selected": [
+   "14.8"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "14.8": [
+    225
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.8"
+    ],
+    "why": "Names the particular Wakimoto isomorphism being compared. Agreement is extra work beyond existence of a center isomorphism."
+   }
+  ]
+ },
+ "14.10": {
+  "proofs": [],
+  "selected": [
+   "14.8",
+   "14.9"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "14.8": [
+    227
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "14.8"
+    ],
+    "why": "Part (3) identifies the completed centre with functions on opers. Compatibility of the chosen map with the restriction matters."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.9"
+    ],
+    "why": "The comparison continuing onto p.227 identifies the completed-center normalization used by the cited theorem through density of the modes."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Critical Weyl module endomorphisms",
+   "contract": "For each dominant weight of G use the corresponding critical Weyl module and its endomorphisms as a module over the affine Lie algebra. The completed center acts surjectively, with the factor through restriction to the scheme of opers on the punctured disc with apparent singularity of that precise type an isomorphism onto the endomorphism algebra. Identify the external normalized map with 14.8(3) via 14.9 and the continuous dense-mode argument or state that agreement as a distinct premise. An identification on closed points only would not suffice.",
+   "uses": [
+    "14.12"
+   ],
+   "exit": "Identify the two normalizations by 14.9 and the completion argument. Check the external theorem separately.",
+   "cut": true
+  }
+ },
+ "14.11": {
+  "proofs": [],
+  "selected": [
+   "14.3",
+   "14.8"
+  ],
+  "nested": [],
+  "reading": [
+   "13.2",
+   "14.1",
+   "14.5"
+  ],
+  "proofRefs": {},
+  "context": {
+   "14.1": [
+    227
+   ],
+   "14.3": [
+    227
+   ],
+   "14.8": [
+    227
+   ],
+   "14.5": [
+    227
+   ],
+   "13.2": [
+    227
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Filtered oper ring."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.8"
+    ],
+    "why": "Identifies regular formal-disc functions with the vacuum center."
+   }
+  ]
+ },
+ "14.12": {
+  "proofs": [
+   [
+    228,
+    380,
+    231,
+    358
+   ]
+  ],
+  "selected": [
+   "13.2",
+   "14.3",
+   "14.7",
+   "14.8",
+   "14.10"
+  ],
+  "nested": [],
+  "reading": [
+   "14.1",
+   "14.5",
+   "14.11"
+  ],
+  "proofRefs": {
+   "14.1": [
+    228
+   ],
+   "14.3": [
+    228,
+    230,
+    231
+   ],
+   "14.7": [
+    228,
+    229,
+    230
+   ],
+   "14.8": [
+    229,
+    230
+   ],
+   "14.10": [
+    229
+   ],
+   "13.2": [
+    230,
+    231
+   ]
+  },
+  "context": {
+   "14.11": [
+    227
+   ],
+   "14.7": [
+    227
+   ],
+   "14.5": [
+    228
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "The Hitchin zero locus and local geometry support the symbol and freeness calculations."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Uses the affine embedding, filtered-coordinate relations and ranks of the free graded modules."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.7"
+    ],
+    "why": "Provides insertion, commuting local actions and the order filtration."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.8"
+    ],
+    "why": "The Taylor coefficients, coordinate equivariance and signed top symbols identify local insertions with the global coordinates."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.10"
+    ],
+    "why": "At a mark the center action factors through the correct apparent type, essential for the global algebra quotient."
+   }
+  ]
+ },
+ "14.13": {
+  "proofs": [
+   [
+    231,
+    446,
+    232,
+    377
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "14.11"
+  ],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "14.14": {
+  "proofs": [
+   [
+    232,
+    622,
+    234,
+    746
+   ]
+  ],
+  "selected": [
+   "13.1",
+   "13.2",
+   "14.3",
+   "14.12",
+   "14.13"
+  ],
+  "nested": [],
+  "reading": [
+   "14.11"
+  ],
+  "proofRefs": {
+   "14.12": [
+    232,
+    233
+   ],
+   "13.2": [
+    232,
+    233,
+    234
+   ],
+   "14.3": [
+    233
+   ],
+   "13.1": [
+    234
+   ],
+   "14.13": [
+    234
+   ]
+  },
+  "context": {
+   "14.11": [
+    232
+   ],
+   "14.12": [
+    232
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Use de Rham support and the exactness property of the microlocal test."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Regular sequence of symbols and smooth transverse intersection at the test point."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Freeness over the polynomial subalgebra gives control of the finite module computation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.12"
+    ],
+    "why": "The action with computed leading symbols and local graded freeness drives the filtered argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.13"
+    ],
+    "why": "Moves a candidate characteristic component to a point where the marked-point calculation contradicts it."
+   }
+  ]
+ },
+ "15.1": {
+  "proofs": [],
+  "selected": [
+   "14.6"
+  ],
+  "nested": [],
+  "reading": [
+   "14.5"
+  ],
+  "proofRefs": {},
+  "context": {
+   "14.5": [
+    235,
+    236,
+    237
+   ],
+   "14.6": [
+    236
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.6"
+    ],
+    "why": "Parts (3) and (1) identify the canonical infinitesimal lift, coordinate behavior and critical bracket."
+   }
+  ]
+ },
+ "15.2": {
+  "proofs": [
+   [
+    239,
+    125,
+    250,
+    482
+   ]
+  ],
+  "selected": [
+   "14.8",
+   "14.9",
+   "15.1"
+  ],
+  "nested": [],
+  "reading": [
+   "14.1",
+   "14.5"
+  ],
+  "proofRefs": {
+   "15.1": [
+    239,
+    240,
+    246,
+    248
+   ],
+   "14.8": [
+    239,
+    241,
+    243,
+    244
+   ],
+   "14.1": [
+    241,
+    244
+   ],
+   "14.9": [
+    243,
+    245,
+    248
+   ]
+  },
+  "context": {
+   "14.5": [
+    238
+   ],
+   "14.8": [
+    238
+   ],
+   "15.1": [
+    238
+   ],
+   "14.1": [
+    239
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.8"
+    ],
+    "why": "Uses conformal generators and symbols, the chiral Poisson comparison and pinned equivariance, beyond the underlying center isomorphism."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.9"
+    ],
+    "why": "The comparison with FG08 on p. 243 uses the final identification. The independent proof in Steps 7–9 uses intermediate calculations from the proof of 14.9 on pp. 245 and 248."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.1"
+    ],
+    "why": "Use the convolution model and the infinitesimal action of coordinate changes."
+   }
+  ]
+ },
+ "15.3": {
+  "proofs": [
+   [
+    255,
+    648,
+    263,
+    124
+   ]
+  ],
+  "selected": [
+   "14.3",
+   "14.6",
+   "14.7",
+   "14.12",
+   "15.1",
+   "15.2",
+   "15.4",
+   "15.5",
+   "15.6"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "14.1",
+   "14.5",
+   "14.11"
+  ],
+  "proofRefs": {
+   "15.1": [
+    255,
+    256,
+    257,
+    259,
+    260,
+    261
+   ],
+   "15.4": [
+    255
+   ],
+   "14.7": [
+    256,
+    260,
+    262
+   ],
+   "15.5": [
+    256,
+    257,
+    258,
+    259,
+    262
+   ],
+   "15.6": [
+    257
+   ],
+   "13.1": [
+    257
+   ],
+   "15.2": [
+    257,
+    259,
+    262
+   ],
+   "14.1": [
+    257
+   ],
+   "14.6": [
+    259
+   ],
+   "14.12": [
+    262
+   ],
+   "14.3": [
+    262
+   ]
+  },
+  "context": {
+   "13.1": [
+    250,
+    251
+   ],
+   "14.11": [
+    250
+   ],
+   "14.5": [
+    250
+   ],
+   "14.7": [
+    251
+   ],
+   "15.6": [
+    251
+   ],
+   "15.2": [
+    251
+   ]
+  },
+  "review": [
+   {
+    "role": "branch",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Part (3)(c) allows removal of a zero-weight mark."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.6"
+    ],
+    "why": "Coordinate changes respect the localized action by uniqueness."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.7"
+    ],
+    "why": "Insertion, specialization and decomposition at coincident marks compare the fibers."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.12"
+    ],
+    "why": "Identifies the horizontal center action and supplies the generators and uniqueness giving global algebra linearity."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.1"
+    ],
+    "why": "The modification and convolution formulas control the transport in the Hecke calculation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.2"
+    ],
+    "why": "Computes the transform on generators with equivariance and convolution compatibility."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.4"
+    ],
+    "why": "The deferred proof needs both the local chart and coefficient setup and the identity (15.30)."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.5"
+    ],
+    "why": "Intertwining of localization with transport, derivatives and mark inclusions permits descent from the framed presentation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.6"
+    ],
+    "why": "Supplies the resolution by sections away from the modification, applied on the chosen charts."
+   }
+  ]
+ },
+ "15.4": {
+  "proofs": [],
+  "selected": [
+   "14.7",
+   "15.1"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "15.3": [
+    251
+   ],
+   "14.7": [
+    251
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.7"
+    ],
+    "why": "Part (i) identifies the pulled-back induced module and (iii) controls compatibility with insertion."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.1"
+    ],
+    "why": "The composition law (15.2), established on p. 236, yields (15.30)."
+   }
+  ]
+ },
+ "15.5": {
+  "proofs": [
+   [
+    252,
+    546,
+    253,
+    340
+   ]
+  ],
+  "selected": [
+   "14.6",
+   "14.7",
+   "15.1",
+   "15.4"
+  ],
+  "nested": [],
+  "reading": [
+   "14.5"
+  ],
+  "proofRefs": {
+   "14.7": [
+    252
+   ],
+   "14.6": [
+    252
+   ],
+   "15.1": [
+    253
+   ]
+  },
+  "context": {
+   "15.1": [
+    252
+   ],
+   "15.4": [
+    252
+   ],
+   "14.5": [
+    252
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.6"
+    ],
+    "why": "Coordinate independence removes the choice of local coordinate in localization."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.7"
+    ],
+    "why": "Parts (i)–(iv) give the localization formulas, insertion and multiplicity behavior."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.1"
+    ],
+    "why": "Apply the infinitesimal transport calculation for the local action."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.4"
+    ],
+    "why": "Use the chart, trivialization and relative coefficient module together with (15.30)."
+   }
+  ]
+ },
+ "15.6": {
+  "proofs": [
+   [
+    253,
+    699,
+    255,
+    626
+   ]
+  ],
+  "selected": [
+   "13.2",
+   "14.7",
+   "15.1",
+   "15.5"
+  ],
+  "nested": [],
+  "reading": [
+   "14.5",
+   "15.4"
+  ],
+  "proofRefs": {
+   "15.4": [
+    254
+   ],
+   "15.5": [
+    254
+   ],
+   "14.7": [
+    254
+   ],
+   "13.2": [
+    255
+   ]
+  },
+  "context": {
+   "15.1": [
+    253
+   ],
+   "15.4": [
+    253
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Part (i) controls codimension and regularity of the symbol sequence."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.7"
+    ],
+    "why": "Gives the associated graded description of induction and of the localization map."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.1"
+    ],
+    "why": "Beyond the conventions for the lifted action, (15.2) ensures the lift is a morphism."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.5"
+    ],
+    "why": "Part (2) identifies the image of the section relations under localization."
+   }
+  ]
+ },
+ "15.7": {
+  "proofs": [
+   [
+    263,
+    486,
+    279,
+    580
+   ]
+  ],
+  "selected": [
+   "13.1"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "13.1": [
+    264,
+    270,
+    276
+   ],
+   "15.2": [
+    277
+   ]
+  },
+  "context": {
+   "13.1": [
+    263
+   ],
+   "15.2": [
+    263
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Use the chart exhaustion, equivariance and Hecke normalizations."
+   },
+   {
+    "role": "method",
+    "ids": [
+     "15.2"
+    ],
+    "why": "Reuses the commutativity argument of Step 3 for a connected centerless dual. The vacuum convolution isomorphism is not needed to deduce this symmetry."
+   }
+  ]
+ },
+ "15.8": {
+  "proofs": [
+   [
+    280,
+    296,
+    282,
+    462
+   ]
+  ],
+  "selected": [
+   "13.1",
+   "13.4",
+   "14.3",
+   "14.14",
+   "15.3",
+   "15.7"
+  ],
+  "nested": [],
+  "reading": [
+   "14.11"
+  ],
+  "proofRefs": {
+   "15.3": [
+    280
+   ],
+   "14.14": [
+    280,
+    282
+   ],
+   "13.1": [
+    280,
+    281
+   ],
+   "15.7": [
+    280,
+    281
+   ],
+   "14.3": [
+    281
+   ],
+   "13.4": [
+    281
+   ]
+  },
+  "context": {
+   "14.11": [
+    279
+   ],
+   "13.1": [
+    279
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "13.1"
+    ],
+    "why": "The comparison uses support conventions and compatibility of ordered and simultaneous Hecke operations."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Local constancy across balls and the argument for several legs permit extension and compatibility along diagonals."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Part (3)(c) gives the unique extension of the connection across the marks."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.14"
+    ],
+    "why": "Gives holonomicity, nilpotent support, the microlocal calculation and higher Tor vanishing for the specific quotients."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.3"
+    ],
+    "why": "Supplies the unquotiented algebra-linear isomorphism over the complement of the marks."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.7"
+    ],
+    "why": "Supplies the de Rham comparison and the proof's intermediate-extension argument."
+   }
+  ]
+ },
+ "15.9": {
+  "proofs": [],
+  "selected": [
+   "13.1",
+   "13.4"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "13.4": [
+    282
+   ],
+   "13.1": [
+    282
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Part (d) supplies stability under perverse truncations and subquotients."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Part (iii)(a) ensures stability under fixed-leg Hecke functors."
+   }
+  ]
+ },
+ "15.10": {
+  "proofs": [
+   [
+    284,
+    86,
+    286,
+    313
+   ]
+  ],
+  "selected": [
+   "13.4"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "15.9"
+  ],
+  "proofRefs": {
+   "13.4": [
+    284
+   ],
+   "13.1": [
+    284
+   ]
+  },
+  "context": {
+   "15.9": [
+    283
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Part (iii) gives transport, including across diagonals, and stability under the transforms."
+   }
+  ]
+ },
+ "15.11": {
+  "proofs": [
+   [
+    287,
+    171,
+    309,
+    150
+   ]
+  ],
+  "selected": [
+   "15.7"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1"
+  ],
+  "proofRefs": {
+   "15.7": [
+    287,
+    292,
+    293,
+    296,
+    297,
+    300,
+    302,
+    303,
+    307,
+    308,
+    309
+   ],
+   "13.1": [
+    288
+   ],
+   "15.12": [
+    307
+   ]
+  },
+  "context": {
+   "13.1": [
+    286
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "15.7"
+    ],
+    "why": "Use de Rham comparison and the proof's differential graded models on individual charts."
+   }
+  ]
+ },
+ "15.12": {
+  "proofs": [],
+  "selected": [
+   "15.7",
+   "15.9",
+   "15.11"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "15.11": [
+    309,
+    310,
+    311,
+    313,
+    314
+   ],
+   "15.7": [
+    309,
+    310,
+    313,
+    314
+   ],
+   "15.9": [
+    310,
+    311
+   ],
+   "15.2": [
+    313
+   ]
+  },
+  "review": [
+   {
+    "role": "method",
+    "ids": [
+     "15.2"
+    ],
+    "why": "Uses the tensor-transposition argument after (15.12) alone."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.7"
+    ],
+    "why": "Part (2) supplies the fixed-leg identification for (15.95). Steps 3 and 4 also provide the pattern for direct images and associativity."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.9"
+    ],
+    "why": "Use the degree-two Chern class operation and its compatibility with the projection formula."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.11"
+    ],
+    "why": "Equivalence and convolution compatibility identify the sheaf and differential-module constructions."
+   }
+  ]
+ },
+ "15.13": {
+  "proofs": [
+   [
+    314,
+    501,
+    315,
+    349
+   ]
+  ],
+  "selected": [
+   "15.12"
+  ],
+  "nested": [],
+  "reading": [
+   "15.9"
+  ],
+  "proofRefs": {},
+  "context": {
+   "15.12": [
+    314
+   ],
+   "15.9": [
+    314
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "15.12"
+    ],
+    "why": "Supplies the graded description of kernel morphisms and their induced action."
+   }
+  ]
+ },
+ "15.14": {
+  "proofs": [
+   [
+    315,
+    404,
+    317,
+    325
+   ]
+  ],
+  "selected": [
+   "15.12",
+   "15.13"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "15.13": [
+    316
+   ]
+  },
+  "context": {
+   "15.12": [
+    315
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "15.12"
+    ],
+    "why": "Use the graded algebra and its convolution action by perfect kernels."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.13"
+    ],
+    "why": "Part (2) forces the relevant degree-two transition maps to vanish."
+   }
+  ]
+ },
+ "15.15": {
+  "proofs": [
+   [
+    317,
+    438,
+    323,
+    499
+   ]
+  ],
+  "selected": [
+   "13.4",
+   "15.11",
+   "15.12"
+  ],
+  "nested": [],
+  "reading": [
+   "13.3"
+  ],
+  "proofRefs": {
+   "15.11": [
+    317,
+    319,
+    321,
+    322,
+    323
+   ],
+   "13.3": [
+    318,
+    322
+   ],
+   "15.12": [
+    319,
+    323
+   ],
+   "13.4": [
+    322
+   ]
+  },
+  "context": {
+   "15.12": [
+    317
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Part (ii) transports singular-support constraints across the modification."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.11"
+    ],
+    "why": "Uses the direct-image framework and the regular holonomic correspondence in the perverse argument."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.12"
+    ],
+    "why": "Use the action and identification of the Hecke kernels in the construction of the nonzero object."
+   }
+  ]
+ },
+ "15.16": {
+  "proofs": [
+   [
+    323,
+    622,
+    323,
+    714
+   ]
+  ],
+  "selected": [
+   "13.1",
+   "13.4",
+   "15.14",
+   "15.15"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "15.10": [
+    323
+   ],
+   "15.14": [
+    323
+   ],
+   "15.15": [
+    323
+   ],
+   "13.1": [
+    323
+   ],
+   "13.4": [
+    323
+   ]
+  },
+  "context": {
+   "15.10": [
+    323
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Stability under perverse cohomology preserves the support condition."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Preserves nilpotent support under the Hecke transform."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "15.10"
+    ],
+    "why": "Assume a choice of d satisfying 15.10(1–4). Existence is needed when choosing d in applications."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.14"
+    ],
+    "why": "Rules out annihilation of any nonzero object satisfying that vanishing."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.15"
+    ],
+    "why": "Gives the object testing regular support and off-degree perverse cohomology."
+   }
+  ]
+ },
+ "15.17": {
+  "proofs": [
+   [
+    324,
+    376,
+    325,
+    166
+   ]
+  ],
+  "selected": [
+   "13.1",
+   "14.2",
+   "14.3",
+   "14.12",
+   "14.14",
+   "15.8",
+   "15.10",
+   "15.16"
+  ],
+  "nested": [],
+  "reading": [
+   "14.11"
+  ],
+  "proofRefs": {
+   "14.11": [
+    324
+   ],
+   "15.8": [
+    324,
+    325
+   ],
+   "14.3": [
+    324,
+    325
+   ],
+   "14.14": [
+    324
+   ],
+   "15.10": [
+    324
+   ],
+   "13.1": [
+    324
+   ],
+   "15.16": [
+    324
+   ],
+   "14.2": [
+    324
+   ]
+  },
+  "context": {
+   "14.11": [
+    324
+   ],
+   "14.12": [
+    324
+   ],
+   "14.3": [
+    324
+   ],
+   "15.8": [
+    324
+   ],
+   "13.1": [
+    324
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Gives relative irreducibility, de Rham support and the eigensheaf conventions."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.2"
+    ],
+    "why": "Produces the oper reduction and the prescribed apparent singularities."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Extension across marks is unique and compatible with the residual specialization."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.12"
+    ],
+    "why": "Use the algebra action defining specialization and the higher Tor groups."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.14"
+    ],
+    "why": "Holonomicity and the exclusion of generic regular support for positive Tor provide one side of the contradiction."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.8"
+    ],
+    "why": "First use (4) on a local Artin factor. Only after Tor vanishing use (1) and (3) on the residue field."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.10"
+    ],
+    "why": "Part (3) gives a unipotent endomorphism on the relevant subquotients."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.16"
+    ],
+    "why": "Part (1) forces a nonzero higher Tor sheaf to have generic regular support."
+   }
+  ]
+ },
+ "16.1": {
+  "proofs": [],
+  "selected": [
+   "13.2"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "13.1": [
+    325
+   ],
+   "13.2": [
+    325
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Uses the well-defined transverse functor."
+   }
+  ]
+ },
+ "16.2": {
+  "proofs": [
+   [
+    326,
+    314,
+    327,
+    277
+   ]
+  ],
+  "selected": [
+   "13.4"
+  ],
+  "nested": [],
+  "reading": [
+   "16.1"
+  ],
+  "proofRefs": {
+   "13.4": [
+    327
+   ]
+  },
+  "context": {
+   "16.1": [
+    325
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Local pullback and the adjoint form of the Hecke comparison control movement and collision of legs."
+   }
+  ]
+ },
+ "16.3": {
+  "proofs": [
+   [
+    327,
+    407,
+    331,
+    466
+   ]
+  ],
+  "selected": [
+   "13.2",
+   "13.4",
+   "16.2"
+  ],
+  "nested": [
+   "16.4"
+  ],
+  "reading": [
+   "13.1",
+   "16.1"
+  ],
+  "proofRefs": {
+   "16.2": [
+    327,
+    328,
+    331
+   ],
+   "13.1": [
+    327
+   ],
+   "13.2": [
+    328
+   ],
+   "13.4": [
+    328
+   ],
+   "16.4": [
+    330
+   ]
+  },
+  "context": {
+   "16.1": [
+    327
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Transverse tests detect the modified fields and persist along the regular locus."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Part (iv) supplies the Hecke comparison in the adjoint support argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.2"
+    ],
+    "why": "Gives the finite étale surjection and recovers a degree-zero constituent on the original stack."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "16.4"
+    ],
+    "why": "Gives nonzero tests on the adjoint pushforward prior to the covering-group correction."
+   }
+  ]
+ },
+ "16.4": {
+  "proofs": [
+   [
+    329,
+    466,
+    330,
+    623
+   ]
+  ],
+  "selected": [
+   "13.2",
+   "13.4"
+  ],
+  "nested": [],
+  "reading": [
+   "16.1"
+  ],
+  "proofRefs": {
+   "13.4": [
+    330
+   ],
+   "13.2": [
+    330
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Parts (iii) and (iv) detect nonzero microlocal value at the regular pair."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Moves framed legs and permits collision while preserving nilpotent support."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "16.3"
+    ],
+    "why": "Use (16.3) from the preparatory part of the proof to test equality of pulled-back covectors."
+   }
+  ]
+ },
+ "16.5": {
+  "proofs": [
+   [
+    331,
+    710,
+    332,
+    177
+   ]
+  ],
+  "selected": [
+   "13.1",
+   "13.4",
+   "15.16"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "13.1": [
+    331
+   ],
+   "15.10": [
+    332
+   ],
+   "13.4": [
+    332
+   ],
+   "15.16": [
+    332
+   ]
+  },
+  "context": {
+   "13.1": [
+    331
+   ],
+   "15.10": [
+    331
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Use stability of nilpotent singular support under perverse subquotients."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Part (iii) supplies the local pullback description on balls."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "15.10"
+    ],
+    "why": "The statement takes d with the properties in 15.10(1–4) as input."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.16"
+    ],
+    "why": "Part (2) gives perversity on the full diagonal and preserves invertibility."
+   }
+  ]
+ },
+ "16.6": {
+  "proofs": [
+   [
+    332,
+    405,
+    333,
+    149
+   ]
+  ],
+  "selected": [
+   "13.2",
+   "15.16",
+   "16.3",
+   "16.5",
+   "15.10"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1"
+  ],
+  "proofRefs": {
+   "16.5": [
+    332
+   ],
+   "15.16": [
+    332
+   ],
+   "16.3": [
+    332
+   ],
+   "13.2": [
+    332
+   ]
+  },
+  "context": {
+   "13.1": [
+    332
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Part (iii) gives exactness on the nilpotent-support subcategory."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.16"
+    ],
+    "why": "Part (1) gives a generically regular field on a nonzero object with invertible operator."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.3"
+    ],
+    "why": "A suitable fixed-leg transform has nonzero canonical microlocal value, forcing the original value to be nonzero by the eigenidentity."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.5"
+    ],
+    "why": "Gives the ambient exact category and the shifted exactness needed for kernels and cokernels."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.10"
+    ],
+    "why": "Choose d in Step 1 to enter the category of 16.5."
+   }
+  ]
+ },
+ "16.7": {
+  "proofs": [
+   [
+    333,
+    483,
+    337,
+    595
+   ]
+  ],
+  "selected": [
+   "13.1",
+   "13.4",
+   "16.5",
+   "16.6",
+   "15.10"
+  ],
+  "nested": [
+   "16.8",
+   "16.9"
+  ],
+  "reading": [],
+  "proofRefs": {
+   "13.1": [
+    333
+   ],
+   "16.5": [
+    333,
+    334
+   ],
+   "16.6": [
+    333
+   ],
+   "13.4": [
+    334
+   ],
+   "16.8": [
+    336
+   ]
+  },
+  "context": {
+   "13.1": [
+    333
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Apply (c) to exclude trivial adjoint composition factors under the closure and centralizer hypotheses."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Part (iii) gives the locally constant description of morphisms for parallel transport."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.5"
+    ],
+    "why": "Exactness and local transport of subobjects are needed for the action on Hom spaces and generated subobjects."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.6"
+    ],
+    "why": "Gives finite length in the eigenobject category."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "16.8"
+    ],
+    "why": "Averaging a linear form over the finite centralizer makes the generated object retract into the chosen subobject."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "16.9"
+    ],
+    "why": "The generated subobject is an eigen-subobject, required for the length and splitting argument even without a numbered cross-reference."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.10"
+    ],
+    "why": "Step 1(c) needs a choice of d to apply 16.5."
+   }
+  ]
+ },
+ "16.8": {
+  "proofs": [
+   [
+    335,
+    291,
+    335,
+    592
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": [
+   {
+    "role": "given",
+    "ids": [
+     "16.7"
+    ],
+    "why": "The local argument receives transport properties from Step 1(a) and (c) of the enclosing proof, before the conclusion of 16.7."
+   }
+  ]
+ },
+ "16.9": {
+  "proofs": [
+   [
+    336,
+    86,
+    336,
+    355
+   ]
+  ],
+  "selected": [
+   "16.5"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "16.5": [
+    336
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "16.5"
+    ],
+    "why": "Part (2) allows sums and propagation of equality from the diagonal fiber."
+   }
+  ]
+ },
+ "17.1": {
+  "proofs": [],
+  "selected": [
+   "14.3"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "14.5"
+  ],
+  "proofRefs": {},
+  "context": {
+   "13.1": [
+    338
+   ],
+   "14.5": [
+    338
+   ],
+   "14.3": [
+    338
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Part (3)(c) supplies the extended local system attached to each marked oper character."
+   }
+  ]
+ },
+ "17.2": {
+  "proofs": [
+   [
+    339,
+    224,
+    339,
+    598
+   ]
+  ],
+  "selected": [
+   "13.1"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "13.1": [
+    339
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Part (c) relates the no-trivial-factor criterion to finite centralizer and relative irreducibility."
+   }
+  ]
+ },
+ "17.3": {
+  "proofs": [
+   [
+    340,
+    170,
+    342,
+    325
+   ]
+  ],
+  "selected": [
+   "14.3",
+   "17.2"
+  ],
+  "nested": [],
+  "reading": [
+   "14.1"
+  ],
+  "proofRefs": {
+   "17.2": [
+    340,
+    341
+   ],
+   "14.3": [
+    340,
+    341,
+    342
+   ]
+  },
+  "context": {
+   "17.2": [
+    339
+   ],
+   "14.1": [
+    339
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Transformation rules and pole bounds put the oper parameters in the required bundle and control limits."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.2"
+    ],
+    "why": "Reduces to finitely many local systems and supplies their relative irreducibility."
+   }
+  ]
+ },
+ "17.4": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "13.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "13.1": [
+    342
+   ],
+   "15.7": [
+    342
+   ]
+  },
+  "review": [
+   {
+    "role": "method",
+    "ids": [
+     "15.7"
+    ],
+    "why": "Uses the intermediate-extension argument for permutation of kernels."
+   }
+  ]
+ },
+ "17.5": {
+  "proofs": [
+   [
+    343,
+    394,
+    348,
+    160
+   ]
+  ],
+  "selected": [
+   "13.4",
+   "14.3",
+   "14.14",
+   "15.7",
+   "15.8"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "14.11",
+   "17.4"
+  ],
+  "proofRefs": {
+   "15.7": [
+    343,
+    344,
+    345
+   ],
+   "17.4": [
+    343
+   ],
+   "13.4": [
+    343
+   ],
+   "13.1": [
+    346
+   ],
+   "14.14": [
+    346
+   ],
+   "15.8": [
+    346
+   ],
+   "14.3": [
+    347
+   ]
+  },
+  "context": {
+   "17.4": [
+    343
+   ],
+   "17.2": [
+    343
+   ],
+   "14.11": [
+    343
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Part (i) supplies local projective models for the correspondences."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Compatibility of the extension with specialization gives the residual local systems at the characters."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.14"
+    ],
+    "why": "Part (1) gives holonomicity of the localized quotient."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "15.7"
+    ],
+    "why": "Uses the local correspondence arguments and comparison of the normalized de Rham transform."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.8"
+    ],
+    "why": "Part (1) gives eigenidentities over the finite quotient with the necessary permutation compatibilities."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "17.2"
+    ],
+    "why": "The finite comparison set indexing the residual characters is supplied in the statement."
+   }
+  ]
+ },
+ "17.6": {
+  "proofs": [
+   [
+    349,
+    226,
+    350,
+    469
+   ]
+  ],
+  "selected": [
+   "13.2",
+   "14.3",
+   "14.7",
+   "14.12"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "14.1",
+   "14.5",
+   "14.11",
+   "17.1"
+  ],
+  "proofRefs": {
+   "14.7": [
+    349
+   ],
+   "14.5": [
+    349
+   ],
+   "14.12": [
+    349
+   ],
+   "14.3": [
+    350
+   ],
+   "13.2": [
+    350
+   ]
+  },
+  "context": {
+   "13.1": [
+    348
+   ],
+   "17.1": [
+    348
+   ],
+   "14.5": [
+    348
+   ],
+   "14.11": [
+    348
+   ],
+   "14.1": [
+    348
+   ],
+   "14.12": [
+    348
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Part (i) identifies the common zero locus and the regular sequence."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "The leading weights and finite graded freeness control the coordinate change to the chosen Taylor functions."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.7"
+    ],
+    "why": "Supplies flat filtered pieces, insertion and collision decomposition."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.12"
+    ],
+    "why": "Identifies the action on each summand and its highest symbol with a scaled Hitchin evaluation."
+   }
+  ]
+ },
+ "17.7": {
+  "proofs": [
+   [
+    350,
+    545,
+    350,
+    746
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "17.8": {
+  "proofs": [
+   [
+    351,
+    597,
+    353,
+    339
+   ]
+  ],
+  "selected": [
+   "13.2",
+   "13.4",
+   "17.1",
+   "17.5"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "17.4"
+  ],
+  "proofRefs": {
+   "13.1": [
+    351
+   ],
+   "13.4": [
+    351,
+    352,
+    353
+   ],
+   "17.4": [
+    352
+   ],
+   "17.5": [
+    352
+   ],
+   "17.1": [
+    353
+   ],
+   "13.2": [
+    353
+   ]
+  },
+  "context": {
+   "13.1": [
+    351
+   ],
+   "17.1": [
+    351
+   ],
+   "17.4": [
+    351
+   ],
+   "17.5": [
+    351
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "The nilpotent dimension bound upgrades coherent direct images to holonomic ones."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Local projective models and characteristic estimates apply to the coherent transforms."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "17.1"
+    ],
+    "why": "In addition to fiber conventions use existence of a good relative filtration from (a)(ii) in (d) and independence in (iii) for (17.5)."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "17.5"
+    ],
+    "why": "Bounded neighborhood and direct-image argument."
+   }
+  ]
+ },
+ "17.9": {
+  "proofs": [
+   [
+    353,
+    489,
+    354,
+    746
+   ]
+  ],
+  "selected": [
+   "17.1",
+   "17.7",
+   "17.8"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1"
+  ],
+  "proofRefs": {
+   "17.8": [
+    353
+   ],
+   "17.7": [
+    354
+   ]
+  },
+  "context": {
+   "13.1": [
+    353
+   ],
+   "17.1": [
+    353
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "17.1"
+    ],
+    "why": "The relative coherence and derived fiber conventions accompany the good filtration used in Step 1 and the characteristic support bound for kernels in Step 3."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.7"
+    ],
+    "why": "A finite-codimension quotient detects a purported nonzero local section."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.8"
+    ],
+    "why": "Part (d) controls the direct images on the restricted family."
+   }
+  ]
+ },
+ "17.10": {
+  "proofs": [
+   [
+    355,
+    280,
+    360,
+    593
+   ]
+  ],
+  "selected": [
+   "14.7",
+   "15.11",
+   "15.17",
+   "16.6",
+   "16.7",
+   "17.2",
+   "17.3",
+   "17.5",
+   "17.6",
+   "17.7",
+   "17.8",
+   "17.9"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "14.5",
+   "17.4"
+  ],
+  "proofRefs": {
+   "17.2": [
+    355,
+    360
+   ],
+   "17.4": [
+    355
+   ],
+   "15.17": [
+    355
+   ],
+   "17.6": [
+    355,
+    356,
+    357
+   ],
+   "17.3": [
+    355
+   ],
+   "17.5": [
+    356,
+    357,
+    360
+   ],
+   "17.8": [
+    356,
+    357,
+    360
+   ],
+   "17.7": [
+    356
+   ],
+   "17.9": [
+    356,
+    360
+   ],
+   "14.7": [
+    359,
+    360
+   ],
+   "14.5": [
+    359
+   ],
+   "15.11": [
+    360
+   ],
+   "16.6": [
+    360
+   ],
+   "16.7": [
+    360
+   ]
+  },
+  "context": {
+   "13.1": [
+    355
+   ],
+   "15.17": [
+    355
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.7"
+    ],
+    "why": "Ensures that the complex used for the resolution actually resolves the induced module."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.11"
+    ],
+    "why": "The regular holonomic equivalence represents the given sheaf in the module argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.17"
+    ],
+    "why": "Part (2)(c) gives the candidate eigenobjects with microlocal dimension one."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.6"
+    ],
+    "why": "Part (2) gives simplicity in the eigenobject category for the candidate."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.7"
+    ],
+    "why": "Part (3) turns the common constituent into an isomorphism compatible with the conjugated parameter."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.2"
+    ],
+    "why": "The candidate parameters retain the necessary monodromy and centralizer hypotheses."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.3"
+    ],
+    "why": "Monic polynomial constraints on the Taylor coordinates bound the characters in the family."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.5"
+    ],
+    "why": "The finite filtration tests the fibers and the nonzero factor on the original eigenobject yields a common constituent."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.6"
+    ],
+    "why": "Supplies the moving module, commuting operators, fiber decomposition and nilpotent characteristic control."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.7"
+    ],
+    "why": "Excludes a nonzero localized finite module all of whose closed fibers vanish."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.8"
+    ],
+    "why": "The relative base-change and projection assertions transport the fiber and nilpotence computations."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.9"
+    ],
+    "why": "Descends the fiberwise category bound through the projective parameter space."
+   }
+  ]
+ },
+ "18.1": {
+  "proofs": [
+   [
+    361,
+    569,
+    367,
+    344
+   ]
+  ],
+  "selected": [
+   "13.1",
+   "14.2",
+   "14.3",
+   "14.7",
+   "14.12",
+   "15.3",
+   "15.5",
+   "15.7",
+   "15.8",
+   "15.17",
+   "16.5",
+   "17.1",
+   "17.6",
+   "17.8",
+   "15.10"
+  ],
+  "nested": [],
+  "reading": [
+   "14.1",
+   "14.5",
+   "14.11"
+  ],
+  "proofRefs": {
+   "14.2": [
+    361
+   ],
+   "14.3": [
+    361,
+    364
+   ],
+   "15.17": [
+    362
+   ],
+   "15.3": [
+    362,
+    365,
+    366
+   ],
+   "15.8": [
+    362
+   ],
+   "17.1": [
+    362,
+    363
+   ],
+   "14.7": [
+    362,
+    365
+   ],
+   "14.12": [
+    362,
+    364,
+    365
+   ],
+   "15.5": [
+    362
+   ],
+   "14.5": [
+    363
+   ],
+   "17.6": [
+    363,
+    364
+   ],
+   "14.1": [
+    363
+   ],
+   "16.5": [
+    364
+   ],
+   "15.7": [
+    365
+   ],
+   "17.8": [
+    365,
+    366
+   ]
+  },
+  "context": {
+   "13.1": [
+    361
+   ],
+   "17.1": [
+    361
+   ],
+   "14.11": [
+    361
+   ],
+   "14.3": [
+    361
+   ],
+   "15.3": [
+    361
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Alongside the eigenobject and adjoint conditions, use the countable chart cover of 13.1(b) for the exceptional set in (18.3)."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.2"
+    ],
+    "why": "Part (3) translates the generic Borel reduction into dominant apparent types."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Gauge and extension uniqueness identify the underlying connection and distinguish the surviving type."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.7"
+    ],
+    "why": "Controls the vacuum insertion and the decomposition after specialization."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.12"
+    ],
+    "why": "Generation by Taylor coefficients and the corresponding action isolate the required specialization."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.3"
+    ],
+    "why": "Supplies algebra-linear eigenidentities away from the marks and compatibility with zero-weight marks."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.5"
+    ],
+    "why": "Independence under changes of auxiliary choices in localization."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.7"
+    ],
+    "why": "The shifted de Rham comparison transports the exactness check to Hecke transforms."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.8"
+    ],
+    "why": "Part (2) extends the induced identities after specializing the quotient."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.17"
+    ],
+    "why": "Parts (1) and (2) provide higher Tor vanishing, the eigenobject and its microlocal dimension."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.5"
+    ],
+    "why": "The exact ambient category controls subquotients in the family."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "17.1"
+    ],
+    "why": "Use relative induction, characteristic support and torsor conventions. The support bound after removing torsion requires monotonicity under quotients from p. 338."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "17.6"
+    ],
+    "why": "Operators and family argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.8"
+    ],
+    "why": "Ensures relative coherence, flatness comparisons and compatibility of the Hecke transforms with fibers."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.10"
+    ],
+    "why": "Step 4 uses the existence of d for the category in 16.5."
+   }
+  ]
+ },
+ "18.2": {
+  "proofs": [
+   [
+    367,
+    631,
+    369,
+    551
+   ]
+  ],
+  "selected": [
+   "15.7",
+   "15.10",
+   "16.5",
+   "16.6",
+   "17.8",
+   "18.1"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "17.1"
+  ],
+  "proofRefs": {
+   "18.1": [
+    367,
+    369
+   ],
+   "16.6": [
+    367,
+    368
+   ],
+   "15.10": [
+    368
+   ],
+   "16.5": [
+    368
+   ],
+   "17.8": [
+    368
+   ],
+   "15.7": [
+    368,
+    369
+   ]
+  },
+  "context": {
+   "13.1": [
+    367
+   ],
+   "17.1": [
+    367
+   ],
+   "18.1": [
+    367
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "15.7"
+    ],
+    "why": "Transports the isomorphisms through de Rham functorially for the comparison triangle."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.10"
+    ],
+    "why": "Part (2) makes the natural operator the identity on the perverse cohomology."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.5"
+    ],
+    "why": "Gives exactness on this category and control of the one-leg transforms."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.6"
+    ],
+    "why": "Part (3) supplies the finite-length abelian category and simplicity test even for separately specified eigenidentities."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.8"
+    ],
+    "why": "Parts (d) and (e) give holonomicity of direct images and compatibility of Hecke transforms with projection."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "18.1"
+    ],
+    "why": "Supplies the flat family after covering, its relative support bound, quotient description and a multiplicity-one fiber."
+   }
+  ]
+ },
+ "18.3": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "18.2": [
+    369
+   ]
+  },
+  "review": []
+ },
+ "19.1": {
+  "proofs": [],
+  "selected": [
+   "13.1"
+  ],
+  "nested": [],
+  "reading": [
+   "14.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "14.1": [
+    370
+   ],
+   "13.1": [
+    370
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Alongside the twisted coefficient spaces, part (b)(x) uses the Riemann–Roch computation (13.1) for the dimension of the Hitchin base."
+   }
+  ]
+ },
+ "19.2": {
+  "proofs": [
+   [
+    371,
+    681,
+    372,
+    555
+   ]
+  ],
+  "selected": [
+   "19.1"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {
+   "19.1": [
+    371
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "19.1"
+    ],
+    "why": "In addition to the discriminant and root data, use uniqueness in (19.1), smooth surjectivity in (19.2) and injectivity of the coroot in 19.1(a)(iii)."
+   }
+  ]
+ },
+ "19.3": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "19.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "19.1": [
+    372
+   ]
+  },
+  "review": []
+ },
+ "19.4": {
+  "proofs": [
+   [
+    373,
+    268,
+    373,
+    746
+   ]
+  ],
+  "selected": [
+   "19.1",
+   "19.2"
+  ],
+  "nested": [],
+  "reading": [
+   "19.3"
+  ],
+  "proofRefs": {
+   "19.1": [
+    373
+   ],
+   "19.3": [
+    373
+   ],
+   "19.2": [
+    373
+   ]
+  },
+  "context": {
+   "19.3": [
+    373
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "19.1"
+    ],
+    "why": "Evaluation surjectivity is used to establish connectedness of the regular-cover pullback."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.2"
+    ],
+    "why": "Reflection inertia follows from the local centralizer description."
+   }
+  ]
+ },
+ "19.5": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "19.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "19.1": [
+    374
+   ],
+   "13.1": [
+    374
+   ]
+  },
+  "review": []
+ },
+ "19.6": {
+  "proofs": [
+   [
+    374,
+    508,
+    376,
+    199
+   ]
+  ],
+  "selected": [
+   "19.2",
+   "19.4"
+  ],
+  "nested": [],
+  "reading": [
+   "19.3",
+   "19.5"
+  ],
+  "proofRefs": {
+   "19.4": [
+    374
+   ],
+   "19.3": [
+    375
+   ],
+   "19.2": [
+    375
+   ]
+  },
+  "context": {
+   "19.5": [
+    374
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "19.2"
+    ],
+    "why": "Character valuations in (3) force the centralizer section to be constant on the complete cover."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.4"
+    ],
+    "why": "Full Weyl monodromy and the open simple-discriminant locus enter the irreducibility and openness checks."
+   }
+  ]
+ },
+ "19.7": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "19.1",
+   "19.5"
+  ],
+  "proofRefs": {},
+  "context": {
+   "19.1": [
+    376
+   ],
+   "19.5": [
+    376
+   ]
+  },
+  "review": []
+ },
+ "19.8": {
+  "proofs": [
+   [
+    377,
+    86,
+    377,
+    232
+   ]
+  ],
+  "selected": [
+   "14.3"
+  ],
+  "nested": [],
+  "reading": [
+   "14.1",
+   "19.7"
+  ],
+  "proofRefs": {
+   "14.1": [
+    377
+   ],
+   "14.3": [
+    377
+   ]
+  },
+  "context": {
+   "19.7": [
+    376
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Part (3)(c) supplies the converse extension of connection and reduction."
+   }
+  ]
+ },
+ "19.9": {
+  "proofs": [
+   [
+    377,
+    492,
+    380,
+    485
+   ]
+  ],
+  "selected": [
+   "19.1",
+   "19.4"
+  ],
+  "nested": [],
+  "reading": [
+   "19.3",
+   "19.7"
+  ],
+  "proofRefs": {
+   "19.1": [
+    379,
+    380
+   ],
+   "19.3": [
+    379
+   ],
+   "19.4": [
+    379
+   ]
+  },
+  "context": {
+   "19.7": [
+    377
+   ],
+   "19.3": [
+    377
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "19.1"
+    ],
+    "why": "Control the complement of the good locus using regular slice values and evaluation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.4"
+    ],
+    "why": "Connected smooth minuscule curves are irreducible. Density of the good Hitchin locus also enters the dimension argument."
+   }
+  ]
+ },
+ "19.10": {
+  "proofs": [],
+  "selected": [
+   "19.6",
+   "19.9"
+  ],
+  "nested": [],
+  "reading": [
+   "19.7"
+  ],
+  "proofRefs": {},
+  "context": {
+   "19.7": [
+    380
+   ],
+   "19.6": [
+    380
+   ],
+   "19.9": [
+    380
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "19.6"
+    ],
+    "why": "Openness and inclusion of the good Higgs locus."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.9"
+    ],
+    "why": "Part (1) supplies integrality of the nonempty open used in the closure."
+   }
+  ]
+ },
+ "19.11": {
+  "proofs": [
+   [
+    381,
+    400,
+    383,
+    210
+   ]
+  ],
+  "selected": [
+   "19.6"
+  ],
+  "nested": [],
+  "reading": [
+   "14.1",
+   "19.10"
+  ],
+  "proofRefs": {
+   "19.6": [
+    381,
+    382
+   ],
+   "14.1": [
+    383
+   ]
+  },
+  "context": {
+   "19.10": [
+    381
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "19.6"
+    ],
+    "why": "Part (1) excludes the forbidden horizontal reduction, including over an enlarged characteristic-zero residue field."
+   }
+  ]
+ },
+ "19.12": {
+  "proofs": [
+   [
+    383,
+    393,
+    384,
+    459
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "19.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "19.1": [
+    383
+   ]
+  },
+  "review": []
+ },
+ "19.13": {
+  "proofs": [
+   [
+    384,
+    576,
+    387,
+    97
+   ]
+  ],
+  "selected": [
+   "19.2",
+   "19.4",
+   "19.6",
+   "19.9",
+   "19.12"
+  ],
+  "nested": [],
+  "reading": [
+   "19.3",
+   "19.7"
+  ],
+  "proofRefs": {
+   "19.2": [
+    384,
+    385
+   ],
+   "19.9": [
+    385,
+    386
+   ],
+   "19.4": [
+    385,
+    386
+   ],
+   "19.3": [
+    385
+   ],
+   "19.12": [
+    386
+   ],
+   "19.6": [
+    386
+   ]
+  },
+  "context": {
+   "19.7": [
+    384
+   ],
+   "19.4": [
+    384
+   ],
+   "19.9": [
+    384
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "19.2"
+    ],
+    "why": "Integral conjugacy and the valuation criterion identify the local quotient by the integral torus."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.4"
+    ],
+    "why": "The genus bound and realization of each reflection stabilizer are used in different steps."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.6"
+    ],
+    "why": "Trivial automorphisms identify the relevant fiber as a space of divisors."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.9"
+    ],
+    "why": "Supplies its modification description and irreducibility of the source."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.12"
+    ],
+    "why": "Degree-zero relations kill the obstruction and surjectivity permits changing the degree to the prescribed value."
+   }
+  ]
+ },
+ "19.14": {
+  "proofs": [
+   [
+    387,
+    341,
+    389,
+    688
+   ]
+  ],
+  "selected": [
+   "19.1",
+   "19.2",
+   "19.6",
+   "19.9",
+   "19.10",
+   "19.11",
+   "19.13"
+  ],
+  "nested": [],
+  "reading": [
+   "19.4"
+  ],
+  "proofRefs": {
+   "19.6": [
+    387,
+    388
+   ],
+   "19.10": [
+    387
+   ],
+   "19.11": [
+    387,
+    388,
+    389
+   ],
+   "19.9": [
+    387,
+    388
+   ],
+   "19.2": [
+    388
+   ],
+   "19.13": [
+    388,
+    389
+   ]
+  },
+  "context": {
+   "19.10": [
+    387
+   ],
+   "19.4": [
+    387
+   ],
+   "19.11": [
+    387
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "19.1"
+    ],
+    "why": "The first Kostant isomorphism of (19.1) gives uniqueness of the gauge on the complement, over the formal ring and over its fraction field."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.2"
+    ],
+    "why": "Controls possible local modifications at the boundary by torus valuations."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.6"
+    ],
+    "why": "Gives smoothness and the stack hypotheses used for dimensions and the Higgs divisor."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.9"
+    ],
+    "why": "Supplies integrality, dimension and the dense smooth part of the central fiber."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "19.10"
+    ],
+    "why": "The compactification gives the proper map to the family of connections."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.11"
+    ],
+    "why": "Identifies its open part and the induced flag away from finitely many points."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.13"
+    ],
+    "why": "Irreducibility of the good Higgs locus and the geometric generic fiber determine the function field in the connectedness argument."
+   }
+  ]
+ },
+ "19.15": {
+  "proofs": [],
+  "selected": [
+   "14.2",
+   "14.3",
+   "14.12",
+   "15.3",
+   "15.8",
+   "15.17"
+  ],
+  "nested": [],
+  "reading": [
+   "19.5"
+  ],
+  "proofRefs": {},
+  "context": {
+   "19.5": [
+    390
+   ],
+   "14.3": [
+    390
+   ],
+   "14.12": [
+    390
+   ],
+   "14.2": [
+    390
+   ],
+   "15.17": [
+    390
+   ],
+   "15.3": [
+    390
+   ],
+   "15.8": [
+    390
+   ],
+   "18.1": [
+    390
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.2"
+    ],
+    "why": "Part (3) gives the finite set of nonzero types and weights of the saturated reduction."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Apparent connections extend uniquely and the distinguished gauge rules out oper automorphisms."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.12"
+    ],
+    "why": "Supply the algebra action in the specialization at a character."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.3"
+    ],
+    "why": "Removing a mark of type zero leaves the one-leg construction unchanged."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.8"
+    ],
+    "why": "Uniqueness of extension identifies the eigenisomorphisms after that removal."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "15.17"
+    ],
+    "why": "Supplies the eigenobject when the adjoint has no trivial composition factor."
+   },
+   {
+    "role": "method",
+    "ids": [
+     "18.1"
+    ],
+    "why": "Reuse Step 1 for transport between lifts with normalized highest-weight vectors at module level."
+   }
+  ]
+ },
+ "19.16": {
+  "proofs": [
+   [
+    391,
+    185,
+    393,
+    516
+   ]
+  ],
+  "selected": [
+   "14.2",
+   "14.3",
+   "14.12",
+   "17.6",
+   "18.2",
+   "19.6",
+   "19.8",
+   "19.10",
+   "19.11",
+   "19.14",
+   "19.15"
+  ],
+  "nested": [],
+  "reading": [
+   "19.7"
+  ],
+  "proofRefs": {
+   "14.3": [
+    391,
+    392
+   ],
+   "19.15": [
+    391,
+    393
+   ],
+   "19.8": [
+    391,
+    392,
+    393
+   ],
+   "17.6": [
+    391,
+    392
+   ],
+   "14.12": [
+    392
+   ],
+   "19.7": [
+    392
+   ],
+   "19.6": [
+    393
+   ],
+   "19.11": [
+    393
+   ],
+   "14.2": [
+    393
+   ],
+   "19.14": [
+    393
+   ],
+   "18.2": [
+    393
+   ]
+  },
+  "context": {
+   "19.10": [
+    390
+   ],
+   "19.15": [
+    390
+   ],
+   "19.11": [
+    391
+   ],
+   "19.14": [
+    391
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "14.2"
+    ],
+    "why": "Part (2) gives a generic flag for every underlying connection, proving surjectivity onto the entire stack."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.3"
+    ],
+    "why": "Pole bounds and finite freeness control the nilpotence exponent in the specialization argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "14.12"
+    ],
+    "why": "Faithfulness transfers the nilpotence statement from operators to the oper algebra."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.6"
+    ],
+    "why": "Gives the family module with specialized summands and the extension of the operator identity to the collision."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "18.2"
+    ],
+    "why": "Part (2) compares eigenobjects along the resulting chain of complete-curve families."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.6"
+    ],
+    "why": "Openness permits the deformation to stay in the admissible locus after shrinking."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.8"
+    ],
+    "why": "The fiber description identifies the reduced vanishing locus, and connection isomorphisms extend over the marks."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "19.10"
+    ],
+    "why": "Supplies the compactification and properness for extending the lift."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.11"
+    ],
+    "why": "Lifts away from the collision and identifies the flag attached to the limit."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.14"
+    ],
+    "why": "The common image component and chains in high-degree normalized fibers give the final comparison."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "19.15"
+    ],
+    "why": "Use the attached eigenobject, the identification with the fixed system and independence of the representative."
+   }
+  ]
+ },
+ "20.1": {
+  "proofs": [],
+  "selected": [
+   "13.2"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "13.1": [
+    394
+   ],
+   "13.2": [
+    395
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "13.2"
+    ],
+    "why": "The test at the canonical pair in (c)(vi)–(viii) needs smoothness and the Lagrangian property from (i)–(ii) extended to the twist by (iv) for existence of the transverse function."
+   }
+  ]
+ },
+ "20.2": {
+  "proofs": [
+   [
+    396,
+    397,
+    404,
+    266
+   ]
+  ],
+  "selected": [
+   "13.1",
+   "13.2",
+   "13.4"
+  ],
+  "nested": [],
+  "reading": [
+   "20.1"
+  ],
+  "proofRefs": {
+   "13.4": [
+    398,
+    400
+   ],
+   "13.1": [
+    398,
+    402,
+    403
+   ],
+   "20.1": [
+    401,
+    403
+   ],
+   "13.2": [
+    401,
+    404
+   ]
+  },
+  "context": {
+   "20.1": [
+    395
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Uses the support criteria and the Hecke constructions in the chosen normalization."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Pure dimension enters the nilpotence argument and the single transverse test gives the numerical microlocal comparison."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Use the local modification chart and reuse Step 9 in the several-leg kernel comparison."
+   }
+  ]
+ },
+ "20.3": {
+  "proofs": [
+   [
+    404,
+    531,
+    405,
+    684
+   ]
+  ],
+  "selected": [
+   "13.1",
+   "15.17",
+   "16.6",
+   "17.10",
+   "19.16",
+   "20.2"
+  ],
+  "nested": [],
+  "reading": [
+   "19.15",
+   "20.1"
+  ],
+  "proofRefs": {
+   "13.1": [
+    404
+   ],
+   "15.17": [
+    404
+   ],
+   "16.6": [
+    404
+   ],
+   "17.10": [
+    404
+   ],
+   "19.15": [
+    404
+   ],
+   "19.16": [
+    405
+   ],
+   "20.2": [
+    405
+   ]
+  },
+  "context": {
+   "20.1": [
+    404
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "13.1"
+    ],
+    "why": "Part (c) gives the adjoint condition from reductive closure and finite centralizer."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "15.17"
+    ],
+    "why": "Part (2) gives the Betti eigenobject of microlocal dimension one."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "16.6"
+    ],
+    "why": "Part (2) turns that dimension into simplicity and scalar endomorphisms."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "17.10"
+    ],
+    "why": "Presents each simple Betti eigenobject by an apparent oper and an identification over the diagram cover."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "19.16"
+    ],
+    "why": "Part (3) identifies the eigenobjects of the two flags on the same connection."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "20.2"
+    ],
+    "why": "Parts (2) and (3) give the equivalence and numerical comparison. Part (4) and the multi-leg comparison argument transport the kernels."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Varying-form eigensheaf",
+   "contract": "Use a smooth connected projective curve of genus at least two over a field isomorphic to the complex numbers, with the connected diagram cover induced by the continuous parameter defined over a finite coefficient extension. Permit only E6 with C2, D4 with C3, and D4 with S3, acting faithfully. Require reductive closure and finite centralizer. Return a simple perverse étale eigenobject with nilpotent support and microlocal dimension one. Uniqueness is as an eigensheaf up to scalar. For a semilinear automorphism require a lift commuting with the diagram action and an identification of the transformed parameter over the cover. The transported eigenisomorphism is unique up to scalar, not a canonical scalar normalization.",
+   "uses": [
+    "23.2",
+    "23.4"
+   ],
+   "exit": "Separate existence from uniqueness and Betti–étale comparison. Do not use this as a general theorem for all split forms.",
+   "cut": true
+  }
+ },
+ "21.1": {
+  "proofs": [],
+  "selected": [
+   "11.1",
+   "12.2",
+   "12.3",
+   "12.5"
+  ],
+  "nested": [],
+  "reading": [
+   "2.1",
+   "12.1",
+   "12.4"
+  ],
+  "proofRefs": {},
+  "context": {
+   "11.1": [
+    407
+   ],
+   "2.1": [
+    407
+   ],
+   "24.1": [
+    407
+   ],
+   "12.2": [
+    407
+   ],
+   "12.1": [
+    407
+   ],
+   "12.3": [
+    407,
+    408
+   ],
+   "12.4": [
+    408
+   ],
+   "12.5": [
+    408
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "11.1"
+    ],
+    "why": "Supplies the enlargement, torus splitting and exceptional E7 cocharacter identity."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "12.2"
+    ],
+    "why": "Use the construction and properties of the integral group model on the relative curve."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "12.3"
+    ],
+    "why": "Supplies the family and the permutation action of a lifted automorphism on its coordinates."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.5"
+    ],
+    "why": "Part (2) specifies the functorial identification under permutation in the cofiber."
+   }
+  ]
+ },
+ "21.2": {
+  "proofs": [
+   [
+    409,
+    86,
+    409,
+    293
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "21.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "21.1": [
+    408
+   ]
+  },
+  "review": []
+ },
+ "21.3": {
+  "proofs": [
+   [
+    410,
+    132,
+    414,
+    499
+   ]
+  ],
+  "selected": [],
+  "nested": [
+   "21.4",
+   "21.5",
+   "21.6"
+  ],
+  "reading": [],
+  "proofRefs": {
+   "21.4": [
+    410
+   ],
+   "21.5": [
+    410
+   ],
+   "21.6": [
+    410,
+    414
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "local",
+    "ids": [
+     "21.4"
+    ],
+    "why": "The Brauer-kernel calculation is used through 21.5, as indicated in the proof plan."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "21.5"
+    ],
+    "why": "Cohomological extension and obstruction removal feed 21.6."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "21.6"
+    ],
+    "why": "The final step applies the finite wild-group lifting claim over the chosen tame quotient."
+   }
+  ]
+ },
+ "21.4": {
+  "proofs": [
+   [
+    411,
+    568,
+    412,
+    685
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": [
+   {
+    "role": "given",
+    "ids": [
+     "21.3"
+    ],
+    "why": "Use the totally ramified field and parameter change of (21.1) and (21.2) before the claim."
+   }
+  ]
+ },
+ "21.5": {
+  "proofs": [
+   [
+    413,
+    108,
+    413,
+    431
+   ]
+  ],
+  "selected": [
+   "21.4"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "21.4": [
+    413
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "21.4"
+    ],
+    "why": "The rank-one case of the second assertion uses the Brauer calculation."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "21.3"
+    ],
+    "why": "Use the field property of the completion and compatibility of changes with restriction and connecting maps established in Steps 2–4."
+   }
+  ]
+ },
+ "21.6": {
+  "proofs": [
+   [
+    413,
+    573,
+    413,
+    746
+   ]
+  ],
+  "selected": [
+   "21.5"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "21.5": [
+    413
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "21.5"
+    ],
+    "why": "The second part gives a lift after changing the parameter."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "21.3"
+    ],
+    "why": "Step 3 supplies preservation of the tame quotient, the residue-field representation and compatibility with restriction during the two changes."
+   }
+  ]
+ },
+ "21.7": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "21.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "21.1": [
+    415
+   ]
+  },
+  "review": []
+ },
+ "21.8": {
+  "proofs": [
+   [
+    415,
+    640,
+    417,
+    520
+   ]
+  ],
+  "selected": [
+   "21.3"
+  ],
+  "nested": [],
+  "reading": [
+   "21.1"
+  ],
+  "proofRefs": {
+   "21.3": [
+    415,
+    416,
+    417
+   ]
+  },
+  "context": {
+   "21.1": [
+    415
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "21.3"
+    ],
+    "why": "Supplies compatible local extensions, the tame single-root choice and the control needed for the unramified quotient."
+   }
+  ]
+ },
+ "21.9": {
+  "proofs": [],
+  "selected": [
+   "21.8"
+  ],
+  "nested": [],
+  "reading": [
+   "21.1",
+   "21.7"
+  ],
+  "proofRefs": {},
+  "context": {
+   "21.1": [
+    417
+   ],
+   "21.7": [
+    417
+   ],
+   "21.8": [
+    417
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "21.8"
+    ],
+    "why": "Choose the lift with the required divisor and both monodromy assertions. Later steps may take this choice as data."
+   }
+  ]
+ },
+ "21.10": {
+  "proofs": [
+   [
+    418,
+    422,
+    419,
+    239
+   ]
+  ],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "21.9"
+  ],
+  "proofRefs": {},
+  "context": {
+   "21.9": [
+    418
+   ]
+  },
+  "review": []
+ },
+ "21.11": {
+  "proofs": [
+   [
+    420,
+    305,
+    424,
+    454
+   ]
+  ],
+  "selected": [
+   "21.8",
+   "21.10"
+  ],
+  "nested": [],
+  "reading": [
+   "21.7",
+   "21.9"
+  ],
+  "proofRefs": {
+   "21.10": [
+    420,
+    422
+   ],
+   "21.9": [
+    421
+   ],
+   "21.8": [
+    423
+   ],
+   "21.7": [
+    424
+   ]
+  },
+  "context": {
+   "21.9": [
+    419
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "21.8"
+    ],
+    "why": "The two monodromy assertions identify the geometric image and the action on the connected-component torsor."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.10"
+    ],
+    "why": "The congruence for the degree and the geometric correction give equivariant identifications over the node gerbes."
+   }
+  ]
+ },
+ "21.12": {
+  "proofs": [
+   [
+    425,
+    678,
+    427,
+    664
+   ]
+  ],
+  "selected": [
+   "2.2",
+   "4.1",
+   "4.5",
+   "12.2",
+   "21.1",
+   "21.2",
+   "21.8",
+   "21.11"
+  ],
+  "nested": [],
+  "reading": [
+   "2.1",
+   "12.1",
+   "21.7"
+  ],
+  "proofRefs": {
+   "21.1": [
+    425,
+    427
+   ],
+   "4.5": [
+    426
+   ],
+   "2.1": [
+    426
+   ],
+   "2.2": [
+    426
+   ],
+   "21.8": [
+    426
+   ],
+   "21.2": [
+    426
+   ],
+   "4.1": [
+    426
+   ],
+   "21.7": [
+    426
+   ],
+   "21.11": [
+    426,
+    427
+   ],
+   "12.1": [
+    427
+   ],
+   "12.2": [
+    427
+   ]
+  },
+  "context": {
+   "21.1": [
+    424
+   ],
+   "12.1": [
+    425
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.2"
+    ],
+    "why": "Part (2) supplies equality of connected monodromy groups and the cyclic algebraic quotient. Finiteness of the compact quotient is checked separately."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "4.1"
+    ],
+    "why": "The even canonical divisor yields the square root in E7 combined with even multiplicities or the square auxiliary class."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.5"
+    ],
+    "why": "Uses (1) or (3) for the lift, (2) for the parameter criterion and (4) for semisimplicity. The complete-curve auxiliary inertia is finite of order prime to the characteristic."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "12.2"
+    ],
+    "why": "Part (5) controls normalization after base change in the varying case."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "21.1"
+    ],
+    "why": "Use type and coefficient assumptions, the enlarged dual and the coincidence of geometric and full root orbits in the varying case."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.2"
+    ],
+    "why": "Supplies positivity for the auxiliary point or sufficiently large multiplicities."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.8"
+    ],
+    "why": "Lifts the punctured curve and torsor with exact geometric image and arithmetic quotient."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.11"
+    ],
+    "why": "Supplies the smoothing, marked orbit and diagram covering. The choice of Q or Qg determines which monodromy survives."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Lift with auxiliary data",
+   "contract": "Apply 21.1 including the finite centralizer. For U complete choose a split diagram place of size greater than five with the adjoint congruence modulo ℓ² on a stable lattice and square divisor class. Also choose y0 outside Σ0. Lift with finite abelianized image and, in the complete case, prime-to-p finite central inertia. Retain the two valuation bases, compatible semilinear actions, cyclic arithmetic quotients, precise branch-dependent geometric image, nodal curve and connected cover conditions, positive degrees, multiplicity bounds, reduced auxiliary divisor and E7 square root. Preserve the orbit of length deg y0 with inverse Frobenius class, the trivialized quotients in the geometrically split case and the exact 12.1 conditions for both families.",
+   "uses": [
+    "22.1",
+    "22.2",
+    "22.3",
+    "22.10",
+    "22.11",
+    "23.4",
+    "24.1",
+    "24.2",
+    "24.3",
+    "24.4",
+    "24.6",
+    "25.6"
+   ],
+   "exit": "Verify monodromy, group scheme and descent data and the auxiliary-place inequalities.",
+   "cut": true
+  }
+ },
+ "22.1": {
+  "proofs": [
+   [
+    428,
+    330,
+    428,
+    535
+   ]
+  ],
+  "selected": [
+   "21.12"
+  ],
+  "nested": [],
+  "reading": [
+   "21.1"
+  ],
+  "proofRefs": {
+   "21.12": [
+    428
+   ]
+  },
+  "context": {
+   "21.12": [
+    428
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "Parts (1) and (4) control the connected closure, cyclic quotient and actual generic monodromy."
+   }
+  ]
+ },
+ "22.2": {
+  "proofs": [],
+  "selected": [
+   "21.12"
+  ],
+  "nested": [],
+  "reading": [
+   "21.1",
+   "22.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "22.1": [
+    428
+   ],
+   "21.12": [
+    428
+   ],
+   "21.1": [
+    428
+   ],
+   "22.3": [
+    429
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "21.12"
+    ],
+    "why": "Part (4) gives the geometric monodromy and triviality of the quotient torsor needed to choose the trivialization."
+   }
+  ]
+ },
+ "22.3": {
+  "proofs": [
+   [
+    429,
+    511,
+    431,
+    606
+   ]
+  ],
+  "selected": [
+   "22.1",
+   "21.12"
+  ],
+  "nested": [],
+  "reading": [
+   "22.2"
+  ],
+  "proofRefs": {},
+  "context": {
+   "22.2": [
+    429
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "22.1"
+    ],
+    "why": "Apply reductivity of the centralizer from (1)(a) in the derived fiber argument."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "The argument also requires reductivity of geometric monodromy from part (1), as used on p. 428."
+   }
+  ]
+ },
+ "22.4": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "12.3",
+   "12.4",
+   "21.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "21.1": [
+    431
+   ],
+   "12.3": [
+    432
+   ],
+   "12.4": [
+    432
+   ]
+  },
+  "review": []
+ },
+ "22.5": {
+  "proofs": [
+   [
+    434,
+    475,
+    438,
+    435
+   ]
+  ],
+  "selected": [
+   "12.5",
+   "12.6",
+   "13.2",
+   "20.2",
+   "22.6",
+   "22.7",
+   "22.8"
+  ],
+  "nested": [],
+  "reading": [
+   "22.4"
+  ],
+  "proofRefs": {
+   "22.6": [
+    434,
+    436
+   ],
+   "22.8": [
+    435
+   ],
+   "22.7": [
+    436,
+    437
+   ],
+   "20.2": [
+    436
+   ],
+   "12.6": [
+    437
+   ],
+   "23.3": [
+    437
+   ],
+   "13.2": [
+    437
+   ],
+   "12.5": [
+    438
+   ]
+  },
+  "context": {
+   "22.4": [
+    432
+   ],
+   "22.8": [
+    432
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "12.5"
+    ],
+    "why": "The filtration of complexes on the scaling quotient controls naturality and shifts."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.6"
+    ],
+    "why": "Uses the chart for a single curve and trivial diagram group."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Transverse tests and the local Hitchin zero geometry are used."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "20.2"
+    ],
+    "why": "The analytic comparison preserves nilpotent singular support."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.6"
+    ],
+    "why": "The section and equivalences on the unipotent torsor stack reduce the Hom calculation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.7"
+    ],
+    "why": "The regular-locus object represents the relevant functor and its duality comparison gives the shifts."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "22.8"
+    ],
+    "why": "Use the kernels and finite-set maps as well as faithfulness of total cohomology and negative-degree vanishing for the translation compatibility and gluing."
+   },
+   {
+    "role": "method",
+    "ids": [
+     "23.3"
+    ],
+    "why": "Reuses the second half of Step 1 and Steps 2–3 with altered grading and normalization. No varying-form assertion is required."
+   }
+  ]
+ },
+ "22.6": {
+  "proofs": [
+   [
+    433,
+    149,
+    433,
+    504
+   ]
+  ],
+  "selected": [
+   "12.3"
+  ],
+  "nested": [],
+  "reading": [
+   "22.4"
+  ],
+  "proofRefs": {
+   "12.3": [
+    433
+   ]
+  },
+  "context": {
+   "22.4": [
+    432
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "12.3"
+    ],
+    "why": "Part (2) controls torsors, isomorphisms and the affine automorphism space."
+   }
+  ]
+ },
+ "22.7": {
+  "proofs": [
+   [
+    434,
+    86,
+    434,
+    453
+   ]
+  ],
+  "selected": [
+   "12.5"
+  ],
+  "nested": [],
+  "reading": [
+   "12.4"
+  ],
+  "proofRefs": {
+   "12.5": [
+    434
+   ]
+  },
+  "context": {
+   "12.4": [
+    433
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "12.5"
+    ],
+    "why": "Uses the filtration and vanishing for complexes pulled back after omitting a coordinate."
+   }
+  ]
+ },
+ "22.8": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "21.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "21.1": [
+    438,
+    440,
+    441
+   ]
+  },
+  "review": []
+ },
+ "22.9": {
+  "proofs": [
+   [
+    442,
+    748,
+    449,
+    440
+   ]
+  ],
+  "selected": [
+   "22.8"
+  ],
+  "nested": [],
+  "reading": [
+   "20.1"
+  ],
+  "proofRefs": {
+   "22.8": [
+    443,
+    446,
+    448
+   ]
+  },
+  "context": {
+   "22.8": [
+    441,
+    442
+   ],
+   "20.1": [
+    441
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "22.8"
+    ],
+    "why": "Use the kernel and sign conventions and the faithfulness and pinning results on pp. 439–440 to determine the pinned automorphism and uniqueness in (22.13)."
+   }
+  ]
+ },
+ "22.10": {
+  "proofs": [
+   [
+    450,
+    447,
+    453,
+    281
+   ]
+  ],
+  "selected": [
+   "21.1",
+   "21.12",
+   "22.1",
+   "22.3",
+   "22.5",
+   "22.9"
+  ],
+  "nested": [],
+  "reading": [
+   "22.2",
+   "22.4"
+  ],
+  "proofRefs": {
+   "21.12": [
+    450,
+    452
+   ],
+   "22.5": [
+    450,
+    451,
+    452,
+    453
+   ],
+   "22.9": [
+    451,
+    452,
+    453
+   ],
+   "22.3": [
+    451,
+    452
+   ],
+   "22.1": [
+    452
+   ],
+   "22.2": [
+    452
+   ],
+   "22.4": [
+    452
+   ],
+   "21.1": [
+    453
+   ]
+  },
+  "context": {
+   "21.12": [
+    449
+   ],
+   "22.2": [
+    449,
+    450
+   ],
+   "22.1": [
+    449
+   ],
+   "22.4": [
+    449
+   ],
+   "22.9": [
+    449,
+    450
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "21.1"
+    ],
+    "why": "Use invariance of the cocharacter to identify the action on the vacuum."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "The smooth generic curve, coefficient field and arithmetic action satisfy the input for the equivalence and transport."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.1"
+    ],
+    "why": "Reductivity yields the finite isotypic decomposition and the automorphism specifies the twist."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.3"
+    ],
+    "why": "Compact direct image, base change and the derived model control constructibility, global sections and support."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.5"
+    ],
+    "why": "Gives the cofiber comparison, translation to the external normalization and invariance under the automorphism."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "22.9"
+    ],
+    "why": "Supplies the spectral action, its change under normalization and its transport with full higher compatibilities."
+   }
+  ],
+  "box": {
+   "kind": "Partial interface",
+   "title": "Geometrically split equivalence",
+   "contract": "In the geometrically split branch choose a nonempty stable puncture set. The characteristic-zero equivalence on the nilpotent categories is used to establish compact preservation and the vacuum Hom computation with !-global sections. One must still align the spectral action and central translation, pass to perfect objects on the derived fiber and obtain a natural shift-compatible ordinary global-section formula there. Require locally bounded constructible nilpotent output, multi-leg compatibilities on the punctured locus, degree support and semilinear pullback over inverse FrZ. The external repair mentioned on p. 451 remains unchecked. Nonzero trace requires the special orbit and the separate argument in 22.12.",
+   "uses": [
+    "22.12",
+    "24.4"
+   ],
+   "exit": "Trace the dependence on GR25 and FR25 and check the proposed Verdier-duality substitution via DF24. This is a risk flag, not a verified external proof. Keep 22.12 separate.",
+   "cut": false
+  }
+ },
+ "22.11": {
+  "proofs": [
+   [
+    453,
+    538,
+    454,
+    319
+   ]
+  ],
+  "selected": [
+   "2.2",
+   "21.12",
+   "22.3"
+  ],
+  "nested": [],
+  "reading": [
+   "22.2",
+   "22.10"
+  ],
+  "proofRefs": {
+   "21.12": [
+    453,
+    454
+   ],
+   "22.2": [
+    453
+   ],
+   "22.3": [
+    453
+   ],
+   "2.2": [
+    454
+   ]
+  },
+  "context": {
+   "21.12": [
+    453
+   ],
+   "22.2": [
+    453
+   ],
+   "22.10": [
+    453
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.2"
+    ],
+    "why": "Part (2) gives the weight-zero absolute values before the local cohomological factor."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "The orbit action, action on roots of unity and semisimple connected closure give the hypotheses for the weight calculation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.3"
+    ],
+    "why": "Part (1)(b) identifies the cotangent complex with the shifted generator space."
+   }
+  ]
+ },
+ "22.12": {
+  "proofs": [
+   [
+    454,
+    545,
+    455,
+    746
+   ]
+  ],
+  "selected": [
+   "22.1",
+   "22.3",
+   "22.10",
+   "22.11"
+  ],
+  "nested": [],
+  "reading": [
+   "21.1",
+   "22.2"
+  ],
+  "proofRefs": {
+   "21.1": [
+    454
+   ],
+   "22.3": [
+    455
+   ],
+   "22.1": [
+    455
+   ],
+   "22.2": [
+    455
+   ],
+   "22.11": [
+    455
+   ]
+  },
+  "context": {
+   "22.10": [
+    454
+   ],
+   "21.12": [
+    454
+   ],
+   "21.1": [
+    454
+   ]
+  },
+  "review": [
+   {
+    "role": "given",
+    "ids": [
+     "21.12"
+    ],
+    "why": "Use the specified orbit of the required length, including the prescribed action on its fibre."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.1"
+    ],
+    "why": "The action factors through the quotient by A. The isogeny on the connected torus modulo A eliminates nontrivial fixed weights."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.3"
+    ],
+    "why": "Its degree-zero endomorphism computation gives the common scalar. Its exterior algebra description gives the trace."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.10"
+    ],
+    "why": "Equations (22.21) and (22.23) are the essential natural comparison and transport used in Step 1. This proof depends on the conditional input even without a numbered proof link."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.11"
+    ],
+    "why": "Part (3) proves both exterior determinants are nonzero."
+   }
+  ]
+ },
+ "23.1": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "11.1",
+   "13.1",
+   "22.8"
+  ],
+  "proofRefs": {},
+  "context": {
+   "11.1": [
+    456
+   ],
+   "13.1": [
+    456
+   ],
+   "22.8": [
+    456
+   ]
+  },
+  "review": []
+ },
+ "23.2": {
+  "proofs": [
+   [
+    457,
+    314,
+    467,
+    540
+   ]
+  ],
+  "selected": [
+   "11.1",
+   "13.2",
+   "13.4",
+   "20.2",
+   "20.3",
+   "22.9"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "20.1",
+   "23.1"
+  ],
+  "proofRefs": {
+   "20.1": [
+    457
+   ],
+   "20.2": [
+    457,
+    459,
+    467
+   ],
+   "20.3": [
+    457,
+    459,
+    466
+   ],
+   "11.1": [
+    457
+   ],
+   "22.9": [
+    458,
+    464,
+    467
+   ],
+   "23.1": [
+    459
+   ],
+   "13.4": [
+    460,
+    461,
+    462,
+    463
+   ],
+   "13.1": [
+    462,
+    466
+   ],
+   "13.2": [
+    466
+   ]
+  },
+  "context": {
+   "23.1": [
+    456,
+    457
+   ],
+   "20.3": [
+    456
+   ],
+   "13.1": [
+    456,
+    457
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "11.1"
+    ],
+    "why": "Part (3) supplies integrality of the cocharacter used in the determinant calculation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Allows computation by transverse cycles along the connected regular set."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.4"
+    ],
+    "why": "Local pullback in the central variable and support under transforms permit extension across determinant classes."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "20.2"
+    ],
+    "why": "Fullness, comparison of supports, transfer of uniqueness and algebraic behavior under transport enter different steps."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "20.3"
+    ],
+    "why": "The simple eigenobject and its uniqueness and microlocal dimension are the inputs on the original group."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.9"
+    ],
+    "why": "Identifies the kernels and their compatibilities for extension and transport."
+   }
+  ]
+ },
+ "23.3": {
+  "proofs": [
+   [
+    467,
+    722,
+    470,
+    245
+   ]
+  ],
+  "selected": [
+   "11.1",
+   "12.3",
+   "12.6",
+   "13.2",
+   "20.2",
+   "22.7"
+  ],
+  "nested": [],
+  "reading": [
+   "12.1",
+   "12.4",
+   "13.1",
+   "20.1",
+   "23.1"
+  ],
+  "proofRefs": {
+   "20.1": [
+    468
+   ],
+   "20.2": [
+    468
+   ],
+   "11.1": [
+    468
+   ],
+   "12.1": [
+    468
+   ],
+   "12.6": [
+    468
+   ],
+   "13.2": [
+    468,
+    469
+   ],
+   "12.3": [
+    469,
+    470
+   ],
+   "22.7": [
+    470
+   ]
+  },
+  "context": {
+   "23.1": [
+    467
+   ],
+   "13.1": [
+    467
+   ],
+   "12.3": [
+    467
+   ],
+   "12.4": [
+    467
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "11.1"
+    ],
+    "why": "Part (3) identifies the cocharacter with the half sum of positive coroots in these types."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "12.3"
+    ],
+    "why": "The positive extensions and root-module pairing enter the chart computation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.6"
+    ],
+    "why": "Gives the smooth chart used for the function and conormal calculation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "13.2"
+    ],
+    "why": "Gives smooth Lagrangian behavior and independence of the transverse test."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "20.2"
+    ],
+    "why": "Part (3) preserves support and the numerical microlocal value."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.7"
+    ],
+    "why": "Parts (2) and (3) compare the vanishing cycles to the cofiber and its dual."
+   }
+  ]
+ },
+ "23.4": {
+  "proofs": [
+   [
+    470,
+    636,
+    471,
+    746
+   ]
+  ],
+  "selected": [
+   "11.1",
+   "12.3",
+   "20.3",
+   "21.1",
+   "21.12",
+   "22.1",
+   "22.9",
+   "23.2",
+   "23.3"
+  ],
+  "nested": [],
+  "reading": [
+   "13.1",
+   "23.1"
+  ],
+  "proofRefs": {
+   "21.1": [
+    470,
+    471
+   ],
+   "21.12": [
+    470,
+    471
+   ],
+   "22.9": [
+    470,
+    471
+   ],
+   "20.3": [
+    471
+   ],
+   "23.2": [
+    471
+   ],
+   "13.1": [
+    471
+   ],
+   "22.1": [
+    471
+   ],
+   "11.1": [
+    471
+   ],
+   "23.3": [
+    471
+   ],
+   "12.3": [
+    471
+   ]
+  },
+  "context": {
+   "21.1": [
+    470
+   ],
+   "21.12": [
+    470
+   ],
+   "23.1": [
+    470
+   ],
+   "22.9": [
+    470
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "11.1"
+    ],
+    "why": "Gives the equality of cocharacters in these types."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.3"
+    ],
+    "why": "Transport of the positive-extension map induces an action on the coefficient."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "20.3"
+    ],
+    "why": "Gives the simple eigenobject and compatible semilinear transport after checking the corrected monodromy."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "21.1"
+    ],
+    "why": "Use the allowed diagram types and equality of geometric and arithmetic root orbits."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "Use the genus and coefficient field and the full monodromy image from part (4). The parameter condition of 21.1 gives reductivity after transport by the pinned automorphism."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.1"
+    ],
+    "why": "Part (2) supplies finiteness of the centralizer for 20.3."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.9"
+    ],
+    "why": "Compares the two normalizations by the pinned involution and transports the kernel compatibilities."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "23.2"
+    ],
+    "why": "Gives the extension, the two different scopes of eigenidentities, the microlocal dimension and the lifted symmetry."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "23.3"
+    ],
+    "why": "Converts the microlocal dimension into total cofiber dimension one, enough for nonzero supertrace of an automorphism."
+   }
+  ]
+ },
+ "24.1": {
+  "proofs": [],
+  "selected": [
+   "21.12",
+   "22.1",
+   "22.9"
+  ],
+  "nested": [],
+  "reading": [
+   "12.1",
+   "12.2",
+   "21.1",
+   "22.2",
+   "22.8"
+  ],
+  "proofRefs": {},
+  "context": {
+   "21.1": [
+    472,
+    473
+   ],
+   "21.12": [
+    472
+   ],
+   "12.1": [
+    472
+   ],
+   "12.2": [
+    472
+   ],
+   "22.8": [
+    472
+   ],
+   "22.9": [
+    472
+   ],
+   "22.1": [
+    472
+   ],
+   "22.2": [
+    472
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "Provides the chosen semilinear curves, torsors and monodromy. The varying case removes the auxiliary generic puncture orbit."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "22.1"
+    ],
+    "why": "The geometrically split branch uses the reductive centralizer and Frobenius action in (1)."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.9"
+    ],
+    "why": "Parts (2) and (5) supply descent of the kernels and their transport under the action."
+   }
+  ]
+ },
+ "24.2": {
+  "proofs": [
+   [
+    474,
+    210,
+    481,
+    302
+   ]
+  ],
+  "selected": [
+   "10.1",
+   "10.14",
+   "12.6",
+   "21.12",
+   "22.8",
+   "22.9"
+  ],
+  "nested": [],
+  "reading": [
+   "24.1"
+  ],
+  "proofRefs": {
+   "12.6": [
+    474
+   ],
+   "10.1": [
+    474,
+    477,
+    478
+   ],
+   "22.8": [
+    474,
+    475,
+    476,
+    477,
+    478
+   ],
+   "22.9": [
+    475,
+    476,
+    477,
+    478,
+    481
+   ],
+   "10.8": [
+    476
+   ],
+   "10.10": [
+    477
+   ],
+   "24.1": [
+    477,
+    478,
+    479,
+    480
+   ],
+   "21.12": [
+    480
+   ],
+   "12.9": [
+    481
+   ],
+   "10.14": [
+    481
+   ]
+  },
+  "context": {
+   "24.1": [
+    473
+   ],
+   "10.1": [
+    473
+   ],
+   "12.9": [
+    474
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "10.1"
+    ],
+    "why": "Generic restriction, extension and relative universal local acyclicity support the comparison."
+   },
+   {
+    "role": "method",
+    "ids": [
+     "10.8"
+    ],
+    "why": "Reuse the integral orbit-closure construction in (12) and (13)."
+   },
+   {
+    "role": "method",
+    "ids": [
+     "10.10"
+    ],
+    "why": "Reuses Step 1 on local modifications and finite flat support. It does not apply the vanishing conclusion."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "10.14"
+    ],
+    "why": "The last paragraph supplies the alternative multi-leg criterion on the vertical base. E1 and the trivial diagram condition meet it."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.6"
+    ],
+    "why": "Gives smoothness and local finite presentation of the bundle stack over the base."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "12.9"
+    ],
+    "why": "Verify the hypotheses in (4). The comparison itself is applied in 24.4."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "Part (4) supplies the relative local systems on the open loci for extending the identities."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "22.8"
+    ],
+    "why": "Use the kernel normalization, parity convention and faithfulness on the kernels."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "22.9"
+    ],
+    "why": "Normalizations, descent and compatibility."
+   }
+  ]
+ },
+ "24.3": {
+  "proofs": [
+   [
+    482,
+    175,
+    486,
+    590
+   ]
+  ],
+  "selected": [
+   "12.2",
+   "12.3",
+   "12.4",
+   "12.5",
+   "21.12"
+  ],
+  "nested": [],
+  "reading": [
+   "21.1",
+   "24.1"
+  ],
+  "proofRefs": {
+   "21.12": [
+    482,
+    483
+   ],
+   "12.2": [
+    482,
+    484,
+    486
+   ],
+   "24.1": [
+    482,
+    483,
+    486
+   ],
+   "12.3": [
+    482,
+    483,
+    484,
+    485,
+    486
+   ],
+   "12.4": [
+    485
+   ],
+   "12.5": [
+    485
+   ],
+   "21.1": [
+    486
+   ]
+  },
+  "context": {
+   "24.1": [
+    481
+   ],
+   "21.12": [
+    481
+   ],
+   "12.2": [
+    481
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "12.2"
+    ],
+    "why": "The fiber description gives the integral reduction at the nodes and identifies the allowed root values."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.3"
+    ],
+    "why": "The extension coordinates and their behavior under the automorphism compare the two families."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "12.4"
+    ],
+    "why": "Apply the finite cofiber construction and (12.19) to obtain the projection compatibility in (24.9)."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.5"
+    ],
+    "why": "Part (1) eliminates contributions on loci where a coordinate is forgotten."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "The two branches of the nodal fiber, their stabilizers and compatible torsors determine the gluing map and orbit identifications."
+   }
+  ]
+ },
+ "24.4": {
+  "proofs": [
+   [
+    487,
+    86,
+    487,
+    347
+   ]
+  ],
+  "selected": [
+   "12.3",
+   "12.9",
+   "21.1",
+   "21.12",
+   "22.10",
+   "22.12",
+   "23.4",
+   "24.2",
+   "24.3"
+  ],
+  "nested": [],
+  "reading": [
+   "12.1",
+   "24.1"
+  ],
+  "proofRefs": {
+   "24.2": [
+    487
+   ],
+   "24.3": [
+    487
+   ],
+   "21.12": [
+    487
+   ],
+   "12.1": [
+    487
+   ],
+   "12.3": [
+    487
+   ],
+   "12.9": [
+    487
+   ],
+   "22.10": [
+    487
+   ],
+   "22.2": [
+    487
+   ],
+   "24.1": [
+    487
+   ],
+   "22.12": [
+    487
+   ],
+   "23.4": [
+    487
+   ]
+  },
+  "context": {
+   "24.1": [
+    486
+   ],
+   "24.3": [
+    486
+   ],
+   "21.1": [
+    486
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "12.3"
+    ],
+    "why": "Part (2) identifies the positive-extension families at the endpoints of both specializations."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.9"
+    ],
+    "why": "Applied twice to the selected member. Compatibility with the automorphism and coordinate permutation transfers the trace."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "21.1"
+    ],
+    "why": "Besides the type and cocharacter conventions, the varying branch needs the equality of κ and ρ∨ for D4 and E6 recorded in (2)(g) from 11.1(3), to use the nonvanishing of 23.4(3)."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "Supplies both degenerations satisfying the respective setup and the coherent choices used throughout."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "22.2"
+    ],
+    "why": "Require compatibility with the restriction of the same quotient-torsor trivialization in the split case."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "22.10"
+    ],
+    "why": "In the geometrically split case parts (2) and (4) give E1, E2 and E3. The trace assertion is separate."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "22.12"
+    ],
+    "why": "Provides nonzero initial supertrace for the specified marked orbit in the geometrically split case."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "23.4"
+    ],
+    "why": "The varying branch gets E1 and E3 from (1), E2 from (2) and nonzero trace from (3)."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "24.2"
+    ],
+    "why": "Parts (1), (3) and (4) extend the automorphism, preserve the family and check the two specialization hypotheses."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "24.3"
+    ],
+    "why": "Part (1) provides the intermediate family and (3) computes the nonzero multiplier."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Family with nonzero trace",
+   "contract": "Use the same 21.12 data and, for the split branch, matching trivializations chosen as in 24.6. Preserve the representation-indexed family with E1 all-leg identities, E2 larger one-leg identities, E3 twisted transport and diagram normalization. The trace is the geometric Frobenius supertrace on the total cofiber at the component-group regular representation. For an arbitrary initial family it is multiplied by q raised to d0 times the product of q raised to each cycle length minus one. For existence choose the split 22.10 and 22.12 input or the varying 23.4 input. A pointwise nonzero arithmetic trace is a later result of 24.6.",
+   "uses": [
+    "25.6"
+   ],
+   "exit": "Verify both applications of comparison and the branch-specific nonzero input. Leave the pointwise trace to 24.6.",
+   "cut": true
+  }
+ },
+ "24.5": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [
+   "21.1",
+   "24.1"
+  ],
+  "proofRefs": {},
+  "context": {
+   "21.1": [
+    487
+   ],
+   "24.1": [
+    488
+   ]
+  },
+  "review": []
+ },
+ "24.6": {
+  "proofs": [
+   [
+    489,
+    475,
+    499,
+    397
+   ]
+  ],
+  "selected": [
+   "12.2",
+   "12.3",
+   "12.5",
+   "21.1",
+   "21.12",
+   "22.1",
+   "22.8",
+   "22.9"
+  ],
+  "nested": [
+   "24.7"
+  ],
+  "reading": [
+   "12.1",
+   "24.5"
+  ],
+  "proofRefs": {
+   "12.2": [
+    489,
+    490,
+    491
+   ],
+   "21.1": [
+    489,
+    490,
+    492
+   ],
+   "21.12": [
+    489,
+    490,
+    491,
+    499
+   ],
+   "12.3": [
+    490
+   ],
+   "24.1": [
+    490,
+    492,
+    497,
+    499
+   ],
+   "12.5": [
+    490
+   ],
+   "12.1": [
+    490,
+    491
+   ],
+   "22.9": [
+    492,
+    497,
+    498
+   ],
+   "24.7": [
+    496,
+    497,
+    498,
+    499
+   ],
+   "24.5": [
+    497,
+    499
+   ],
+   "22.1": [
+    497
+   ],
+   "22.8": [
+    497,
+    498
+   ]
+  },
+  "context": {
+   "24.1": [
+    489
+   ],
+   "24.4": [
+    489
+   ],
+   "21.1": [
+    489
+   ],
+   "24.5": [
+    489
+   ]
+  },
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "12.2"
+    ],
+    "why": "Descent of the relative model and its root and central subgroups are used in the extension and translation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.3"
+    ],
+    "why": "Supplies the coordinates, permutation action and triviality of the relevant automorphism action on stalks."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "12.5"
+    ],
+    "why": "The equivariant filtration reduces a nonzero total trace to a nonzero trace at a Frobenius-fixed vertex."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "21.1"
+    ],
+    "why": "Use the pinned parahoric, descent and cocharacter conventions and the compatible action."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "Supplies the arithmetic action, divisor and auxiliary-point properties, including the E7 square root."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "22.1"
+    ],
+    "why": "In the geometrically split case the quotient of the centralizer by A satisfies the reductivity and isogeny conditions."
+   },
+   {
+    "role": "mixed",
+    "ids": [
+     "22.8"
+    ],
+    "why": "Besides kernel conventions, faithfulness of total cohomology identifies the automorphism and compares the two isomorphisms in H1 independently of 24.7."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.9"
+    ],
+    "why": "Supplies Frobenius transport and descent of kernels and compares their action on total cohomology."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "24.1"
+    ],
+    "why": "The family with the specified trivialization, E1, E3 and nonzero trace is supplied as input."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "24.4"
+    ],
+    "why": "Nonzero trace on the enlarged stack is an explicit hypothesis. This reference supplies its existence when instantiating the proposition."
+   },
+   {
+    "role": "local",
+    "ids": [
+     "24.7"
+    ],
+    "why": "The kernel identification and its compatibilities allow transport to the arithmetic Hecke stack."
+   }
+  ]
+ },
+ "24.7": {
+  "proofs": [
+   [
+    492,
+    488,
+    496,
+    217
+   ]
+  ],
+  "selected": [
+   "22.8",
+   "22.9"
+  ],
+  "nested": [],
+  "reading": [
+   "21.1",
+   "24.1"
+  ],
+  "proofRefs": {
+   "22.9": [
+    492,
+    493,
+    494,
+    495
+   ],
+   "22.8": [
+    492,
+    495
+   ],
+   "24.1": [
+    492,
+    493
+   ],
+   "21.1": [
+    492
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "22.8"
+    ],
+    "why": "Use faithful total cohomology and the normalization for inserting trivial modifications."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "22.9"
+    ],
+    "why": "Faithfulness on total cohomology and the extension across diagonals fix the comparison."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "24.6"
+    ],
+    "why": "Step 5 supplies (24.15) and the target of (24.17) before the claim. The claim does not presuppose the conclusion."
+   }
+  ]
+ },
+ "25.1": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "25.2": {
+  "proofs": [
+   [
+    499,
+    729,
+    517,
+    269
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.8",
+   "4.7"
+  ],
+  "nested": [],
+  "reading": [
+   "25.1"
+  ],
+  "proofRefs": {
+   "24.5": [
+    500
+   ],
+   "2.8": [
+    503
+   ],
+   "2.1": [
+    514,
+    516,
+    517
+   ],
+   "4.7": [
+    516
+   ]
+  },
+  "context": {
+   "24.5": [
+    499
+   ],
+   "25.1": [
+    499
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Parts (8) and (9) supply compact support after cuspidality, finite dimensionality and the excursion decomposition used to extract an eigenvector."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.8"
+    ],
+    "why": "Parts (1) and (2) provide the adjoint morphism and finite-type truncations for the trace correspondences."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "4.7"
+    ],
+    "why": "Part (3)(a) applies to the adjoint representation once the self-transpose exterior-power Hecke operators give its characteristic polynomial and the centralizer is finite."
+   },
+   {
+    "role": "given",
+    "ids": [
+     "24.5"
+    ],
+    "why": "Assume a Hecke family satisfying H1–H3 with its coefficient group and isogeny. H2 controls the disconnected case."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Cuspidality, eigenfunctional and extraction of an eigenvector",
+   "contract": "Fix the full 24.5 setting. The effective nonzero level contains all ramification. The model is pinned reductive at all unramified points and parahoric elsewhere. The parameter has finite centralizer. Z is reductive, centralizes geometric monodromy and is stable under Frobenius, its identity component is toral and one minus FrZ is an isogeny there. Require H1, H2 and H3 including the component-group convention. The resulting trace function on rational points must be nonzero. That function is cuspidal. Its pairing is an excursion eigenfunctional. Finite-dimensionality and commutativity yield a nonzero simultaneous eigenfunction at Kn, which need not be the same function. Obtain the pointwise nonzero arithmetic trace from 24.6 before applying this criterion.",
+   "uses": [
+    "25.6"
+   ],
+   "exit": "Check the excursion actions, compact support, and 4.7(3)(a). A Hecke eigenfunction alone does not supply excursion compatibility.",
+   "cut": true
+  }
+ },
+ "25.3": {
+  "proofs": [
+   [
+    517,
+    555,
+    521,
+    191
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.3"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.1": [
+    518
+   ],
+   "2.3": [
+    519
+   ]
+  },
+  "context": {},
+  "review": [
+   {
+    "role": "logic",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Use the excursion decomposition for the Levi cusp data and unramified comparison."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.3"
+    ],
+    "why": "Part (3) identifies the unramified class of the normalized global induction."
+   }
+  ]
+ },
+ "25.4": {
+  "proofs": [
+   [
+    521,
+    352,
+    524,
+    656
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "2.2",
+   "2.3",
+   "25.3"
+  ],
+  "nested": [],
+  "reading": [
+   "25.1"
+  ],
+  "proofRefs": {
+   "2.1": [
+    521,
+    523
+   ],
+   "2.2": [
+    522
+   ],
+   "25.3": [
+    522,
+    523
+   ]
+  },
+  "context": {
+   "25.1": [
+    521
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Admissibility and compact support allow constituent reduction. Unramified comparison controls the auxiliary global representation."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.2"
+    ],
+    "why": "Semisimplicity and the weight-zero absolute values exclude the forbidden root values in the irreducibility test."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "2.3"
+    ],
+    "why": "Step 2 uses the local parabolic-times-hyperspecial decomposition of (1) for the split local model. This implicit input could be supplied separately without the other clauses."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "25.3"
+    ],
+    "why": "Used for the supercuspidal support and again for the Borel in the auxiliary globalization."
+   }
+  ]
+ },
+ "25.5": {
+  "proofs": [],
+  "selected": [],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {},
+  "context": {},
+  "review": []
+ },
+ "25.6": {
+  "proofs": [
+   [
+    525,
+    257,
+    525,
+    631
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "21.12",
+   "24.4",
+   "24.6",
+   "25.2",
+   "25.4"
+  ],
+  "nested": [],
+  "reading": [
+   "21.1",
+   "24.1",
+   "25.1"
+  ],
+  "proofRefs": {
+   "21.1": [
+    525
+   ],
+   "21.12": [
+    525
+   ],
+   "24.1": [
+    525
+   ],
+   "24.6": [
+    525
+   ],
+   "24.4": [
+    525
+   ],
+   "25.2": [
+    525
+   ],
+   "25.4": [
+    525
+   ]
+  },
+  "context": {
+   "21.1": [
+    525
+   ],
+   "2.1": [
+    525
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Use the definition of occurrence and independence of the integral model for the same excursion system."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "21.12"
+    ],
+    "why": "The auxiliary point satisfies all three conditions. Congruence modulo ell squared gives torsion-free adjoint eigenvalues even at ell equal to two. The square class enters earlier geometry."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "24.4"
+    ],
+    "why": "Produces a geometric family with nonzero cofiber trace."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "24.6"
+    ],
+    "why": "Turns that family into a finite-level Hecke family with nonzero stalk trace, at depth one if U is complete."
+   },
+   {
+    "role": "logic",
+    "ids": [
+     "25.2"
+    ],
+    "why": "Produces a nonzero cuspidal occurrence space for the punctured system at this level."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "25.4"
+    ],
+    "why": "Only the complete-curve case removes the auxiliary copy of v. The preceding valuation argument checks the torsion-free hypothesis."
+   }
+  ]
+ },
+ "25.7": {
+  "proofs": [
+   [
+    526,
+    168,
+    526,
+    568
+   ]
+  ],
+  "selected": [
+   "2.1",
+   "5.5",
+   "5.10",
+   "6.4",
+   "6.6",
+   "9.9",
+   "25.6"
+  ],
+  "nested": [],
+  "reading": [],
+  "proofRefs": {
+   "2.1": [
+    526
+   ],
+   "5.5": [
+    526
+   ],
+   "9.9": [
+    526
+   ],
+   "5.10": [
+    526
+   ],
+   "6.6": [
+    526
+   ],
+   "6.4": [
+    526
+   ],
+   "25.6": [
+    526
+   ]
+  },
+  "context": {
+   "2.1": [
+    526
+   ]
+  },
+  "review": [
+   {
+    "role": "mixed",
+    "ids": [
+     "2.1"
+    ],
+    "why": "Transport through a pinned isomorphism by (8)(c) in both directions. Use (9) for pinning independence and occurrence."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "5.5"
+    ],
+    "why": "Split type A with n at least two, including rank one."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "5.10"
+    ],
+    "why": "Type B with n at least two, covering the low-rank B2 identification."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "6.4"
+    ],
+    "why": "Both split and quadratic even spin from rank four, including order-two diagram action in D4."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "6.6"
+    ],
+    "why": "Symplectic C from rank three. The lower-rank coincidences were removed."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "9.9"
+    ],
+    "why": "Nonsplit unitary A with degree parameter at least three, using the separable quadratic extension."
+   },
+   {
+    "role": "branch",
+    "ids": [
+     "25.6"
+    ],
+    "why": "Both triality of D4 with diagram image of order at least three and the exceptional types including twisted E6."
+   }
+  ],
+  "box": {
+   "kind": "Conditional result",
+   "title": "Uniform occurrence",
+   "contract": "Uniformly over global function fields allow every unramified nonempty open, including the whole curve, and a continuous parameter over the finite diagram image defined over a finite coefficient extension with reductive identity component and finite centralizer. Require a nonzero compactly supported cuspidal simultaneous excursion eigenfunction fixed by the integral group at every required place and by some compact open subgroup. There are eight printed cases and six distinct cited results. Split and quadratic D share 6.4. Triality and the exceptional list share 25.6. Account for the low-rank identifications, separable quadratic extension unramified over U and pinned-isomorphism transport.",
+   "uses": [
+    "1.3"
+   ],
+   "exit": "Discharge the eight cases using six distinct results with their precise type restrictions. The classical cases alone give a restricted theorem.",
+   "cut": true
+  }
+ }
+}

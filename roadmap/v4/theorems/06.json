@@ -1,0 +1,247 @@
+[
+ {
+  "id": "6.1",
+  "page": 65,
+  "title": "Local induction for orthogonal descent",
+  "summary": "Introduces the local quadratic spaces, character and corresponding twisted Jacquet modules, including the covering group.",
+  "area": "smooth-representations",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "quasi-split-forms",
+   "galois-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [],
+  "words": [
+   297,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "6.2",
+  "page": 65,
+  "title": "Local descent of unramified data",
+  "summary": "Distinguish split and nonsplit quadratic kernels and the passage to the similitude cover. Nonzero Jacquet modules and spherical subquotients have separate conclusions.",
+  "area": "smooth-representations",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "quasi-split-forms",
+   "galois-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "2.3",
+   "6.1",
+   "6.3"
+  ],
+  "sources": [
+   26,
+   90
+  ],
+  "words": [
+   430,
+   1069
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "6.3",
+  "page": 67,
+  "title": "Twisted Jacquet module of the induced representation",
+  "summary": "Local orbit calculation inside 6.2 for the induced representation and sign. It uses the parent construction but none of the final assertions of 6.2.",
+  "area": "smooth-representations",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "quasi-split-forms",
+   "galois-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "6.1"
+  ],
+  "sources": [
+   90
+  ],
+  "words": [
+   54,
+   1113
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "6.4",
+  "page": 69,
+  "title": "Occurrence for even orthogonal covers",
+  "summary": "Treat the orthogonal and Spin inputs separately before the common residual descent. Match the quadratic extension by testing split and inert places. The even orthogonal outer ambiguity is resolved on functions preserving level and the Whittaker character.",
+  "area": "smooth-representations",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "quasi-split-forms",
+   "galois-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "4.2",
+   "4.3",
+   "4.5",
+   "4.7",
+   "5.2",
+   "5.3",
+   "5.4",
+   "5.6",
+   "5.7",
+   "5.8",
+   "5.9",
+   "6.2",
+   "6.5"
+  ],
+  "sources": [
+   30,
+   88,
+   90,
+   102
+  ],
+  "words": [
+   327,
+   1900
+  ],
+  "lean": [],
+  "label": "Theorem"
+ },
+ {
+  "id": "6.5",
+  "page": 70,
+  "title": "Choose the quadratic kernel for descent",
+  "summary": "Local to the global descent argument. The coordinates realize a nondegenerate kernel and a nonzero coefficient. Equality with the prescribed quadratic algebra is proved later.",
+  "area": "smooth-representations",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "quasi-split-forms",
+   "galois-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "5.8"
+  ],
+  "sources": [
+   90
+  ],
+  "words": [
+   150,
+   519
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "6.6",
+  "page": 73,
+  "title": "Occurrence in type C",
+  "summary": "Split according to the occurrence of the trivial summand in the odd-dimensional standard parameter. Remove it or add it before the even orthogonal lift. The second case requires an additional cuspidal-support argument.",
+  "area": "smooth-representations",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "quasi-split-forms",
+   "galois-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "2.2",
+   "4.2",
+   "4.6",
+   "4.7",
+   "6.4",
+   "6.7"
+  ],
+  "sources": [
+   88,
+   90
+  ],
+  "words": [
+   80,
+   1953
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "6.7",
+  "page": 75,
+  "title": "Whittaker nonvanishing and the spherical eigenvalue",
+  "summary": "Inside the theta lift, evaluate at the translated Whittaker point and vary finitely many Hecke factors. The local identities already established in the enclosing proof are essential.",
+  "area": "smooth-representations",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "quasi-split-forms",
+   "galois-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [
+   90
+  ],
+  "words": [
+   63,
+   389
+  ],
+  "lean": [],
+  "label": "Claim"
+ }
+]

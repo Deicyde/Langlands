@@ -1,0 +1,289 @@
+[
+ {
+  "id": "3.1",
+  "page": 30,
+  "title": "Spherical Hecke action on functions",
+  "summary": "A finite orbit under a single spherical algebra gives a finite-codimension annihilator. Propagation to constant terms uses finiteness of the Satake map, with no initial growth hypothesis.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "hecke-algebras",
+   "automorphic-forms",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.3"
+  ],
+  "sources": [
+   25,
+   120
+  ],
+  "words": [
+   99,
+   712
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "3.2",
+  "page": 31,
+  "title": "Recognize semisimple Frobenius classes",
+  "summary": "Distinguish transfer of ramification via a faithful representation from comparison of classes. The second assertion requires a nonzero cuspidal function, lattice invariance and level at the extra place.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "hecke-algebras",
+   "automorphic-forms",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.1"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   145,
+   429
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "3.3",
+  "page": 32,
+  "title": "Assemble automorphic data for a Levi",
+  "summary": "Requires finite abelianized image and occurrence for every orbit factor. Enlarge by tori, transport local eigenvalues, twist and descend to a cusp form with finite central character. Includes the torus and complete-curve cases.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "hecke-algebras",
+   "automorphic-forms",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.1",
+   "2.7",
+   "3.1",
+   "3.2",
+   "3.4",
+   "3.5",
+   "3.6"
+  ],
+  "sources": [
+   31,
+   105,
+   120
+  ],
+  "words": [
+   246,
+   3668
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "3.4",
+  "page": 35,
+  "title": "Hecke classes before descent",
+  "summary": "A local claim for the product function already constructed in 3.3. Powers of Frobenius correspond to residues in the restriction-of-scalars factors.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "hecke-algebras",
+   "automorphic-forms",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.1"
+  ],
+  "sources": [
+   31
+  ],
+  "words": [
+   18,
+   462
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "3.5",
+  "page": 35,
+  "title": "Hecke classes after descent",
+  "summary": "Compares the spherical actions under the second projection using the normalized induced vector and Cartan decomposition.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "hecke-algebras",
+   "automorphic-forms",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.1",
+   "3.4"
+  ],
+  "sources": [],
+  "words": [
+   16,
+   385
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "3.6",
+  "page": 37,
+  "title": "Twists by finite central cocycles",
+  "summary": "A finite-image central cocycle induces a compatible twist at unramified places. Taking powers controls the Jordan decomposition. The global ramification correction is outside this claim.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "hecke-algebras",
+   "automorphic-forms",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.1"
+  ],
+  "sources": [],
+  "words": [
+   92,
+   145
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "3.7",
+  "page": 39,
+  "title": "Return from a Levi to the target",
+  "summary": "Eisenstein continuation and extraction of a nonzero coefficient at the desired twist retain the prescribed eigenvalues. The full Levi case is the cuspidal branch.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "shtukas",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "hecke-algebras",
+   "automorphic-forms",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.1",
+   "2.3",
+   "3.1"
+  ],
+  "sources": [
+   25,
+   120
+  ],
+  "words": [
+   125,
+   986
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "3.8",
+  "page": 41,
+  "title": "Reduce reciprocity to simply connected occurrence",
+  "summary": "Assumes uniform occurrence. For a fixed parameter it uses only the factors of the selected Levi. The final paragraph on p. 42 checks why a classical nontriality target never requires a triality factor in the chosen Levi. Finite centralizer modulo the fixed center makes that Levi the full group.",
+  "area": "automorphic-forms",
+  "also": [
+   "exceptional-algebra",
+   "parameters",
+   "reductive-groups",
+   "shtukas",
+   "smooth-representations"
+  ],
+  "kind": "assembly",
+  "needs": [
+   "galois-parameters",
+   "hecke-algebras",
+   "automorphic-forms",
+   "excursion-operators",
+   "root-data",
+   "quasi-split-forms"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [
+   "2.1",
+   "2.6",
+   "2.7",
+   "3.3",
+   "3.7"
+  ],
+  "sources": [],
+  "words": [
+   137,
+   413
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]

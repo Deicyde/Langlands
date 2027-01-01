@@ -1,0 +1,301 @@
+[
+ {
+  "id": "16.1",
+  "page": 325,
+  "title": "Adjoint bundles and the canonical pair",
+  "summary": "Introduces adjoint bundles, central degrees, iterated Hecke functors and the transverse test at a regular nilpotent pair.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "13.2"
+  ],
+  "sources": [],
+  "words": [
+   367,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "16.2",
+  "page": 325,
+  "title": "Descent under centre cohomology hypotheses",
+  "summary": "With both specified center cohomology groups zero the map to the adjoint stack is a finite étale torsor. Contributions are indexed by the lifting class and the zero degree returns the original group.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.4",
+   "16.1"
+  ],
+  "sources": [
+   155
+  ],
+  "words": [
+   237,
+   792
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "16.3",
+  "page": 327,
+  "title": "Detection for the twisted exceptional forms",
+  "summary": "Only the faithful nonconstant E6 and triality cases are covered. Verify the center cohomology vanishings before passing to the adjoint group. A degree correction returns to an honest representation of the original dual.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "13.2",
+   "13.4",
+   "16.1",
+   "16.2",
+   "16.4"
+  ],
+  "sources": [
+   10,
+   57,
+   97,
+   119
+  ],
+  "words": [
+   107,
+   1726
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "16.4",
+  "page": 329,
+  "title": "Perverse sheaf on the adjoint bundle stack",
+  "summary": "The inner claim chooses a generically regular field minimizing the defect, modifies at its zeros and moves the legs to the chosen framed point. The output representation still belongs to the simply connected dual.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.2",
+   "13.4",
+   "16.1"
+  ],
+  "sources": [
+   10,
+   119
+  ],
+  "words": [
+   56,
+   698
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "16.5",
+  "page": 331,
+  "title": "Control the natural endomorphism of an eigensystem",
+  "summary": "The category selected by invertibility of the natural endomorphism is stable under subquotients. Multi-leg restriction is controlled locally by fixed-leg exactness.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "13.4",
+   "15.16"
+  ],
+  "sources": [],
+  "words": [
+   178,
+   183
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "16.6",
+  "page": 332,
+  "title": "Detection at the canonical pair",
+  "summary": "Under the three faithful actions the microlocal functor detects nonzero eigenobjects. Its exactness then gives the length bound and the simplicity criterion in the eigenobject category, even in the weaker category of separate identities.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "13.2",
+   "15.10",
+   "15.16",
+   "16.3",
+   "16.5"
+  ],
+  "sources": [],
+  "words": [
+   213,
+   471
+  ],
+  "lean": [],
+  "label": "Corollary"
+ },
+ {
+  "id": "16.7",
+  "page": 333,
+  "title": "Reconstruction in the eigensheaf category",
+  "summary": "Distinguish simplicity with eigenstructure from semisimplicity of the underlying perverse sheaf. A common simple constituent on an open is sufficient for comparison of simple eigenobjects up to a parameter isomorphism.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "13.4",
+   "15.10",
+   "16.5",
+   "16.6",
+   "16.8",
+   "16.9"
+  ],
+  "sources": [
+   102,
+   116,
+   127,
+   132
+  ],
+  "words": [
+   321,
+   1892
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "16.8",
+  "page": 335,
+  "title": "Invariant functionals preserve subobjects",
+  "summary": "The local invariant-linear-form assertion uses the chosen monodromy generators and the previously established transport properties inside 16.7. It does not assert arbitrary functionals preserve the subobject.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [],
+  "sources": [
+   102,
+   132
+  ],
+  "words": [
+   36,
+   319
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "16.9",
+  "page": 335,
+  "title": "Restrict eigenisomorphisms to the generated object",
+  "summary": "Stability under fixed-leg operations is promoted to the full family by connectedness and the local pullback description.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "perverse-sheaves",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "16.5"
+  ],
+  "sources": [],
+  "words": [
+   26,
+   239
+  ],
+  "lean": [],
+  "label": "Claim"
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "id": "18.1",
+  "page": 361,
+  "title": "Flags in a family of bundles with connection",
+  "summary": "The connection is fixed and its adjoint has no trivial composition factor. A projective flag family, possibly after finite covering, gives a relative module with a uniform characteristic bound. Multiplicity one first holds away from a countable subset.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "function-fields",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "14.1",
+   "14.2",
+   "14.3",
+   "14.5",
+   "14.7",
+   "14.11",
+   "14.12",
+   "15.3",
+   "15.5",
+   "15.7",
+   "15.8",
+   "15.10",
+   "15.17",
+   "16.5",
+   "17.1",
+   "17.6",
+   "17.8"
+  ],
+  "sources": [
+   142
+  ],
+  "words": [
+   484,
+   4030
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "18.2",
+  "page": 367,
+  "title": "Comparison along a complete curve",
+  "summary": "In the specified diagram types, use the weaker eigenidentity category and divisibility of the degree-zero Picard group to compare classes. Simplicity and a single multiplicity-one fiber promote equality of classes to isomorphism.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "function-fields",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "15.7",
+   "15.10",
+   "16.5",
+   "16.6",
+   "17.1",
+   "17.8",
+   "18.1"
+  ],
+  "sources": [],
+  "words": [
+   297,
+   1073
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "18.3",
+  "page": 369,
+  "title": "Role of the characteristic variety hypothesis",
+  "summary": "The counterexample works because near infinity the leading relation is the local base coordinate times the cotangent coordinate, whereas specializing first gives the unit relation. The degree-zero direct image has independent differential monomials on the generator. Fiber bounds cannot replace the relative bound.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "function-fields",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "curves-divisors"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [],
+  "sources": [],
+  "words": [
+   287,
+   0
+  ],
+  "lean": [],
+  "label": "Remark"
+ }
+]

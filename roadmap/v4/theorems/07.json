@@ -1,0 +1,197 @@
+[
+ {
+  "id": "7.1",
+  "page": 77,
+  "title": "Quadratic extension and unitary groups",
+  "summary": "Fixes unitary groups for a separable quadratic field, including a constant extension and characteristic two. The additive and Asai conventions matter in both parities.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "galois-parameters",
+   "eisenstein-series"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [],
+  "words": [
+   854,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "7.2",
+  "page": 79,
+  "title": "Restriction of a unitary parameter",
+  "summary": "Semisimplicity under restriction and the signs of conjugate self-duality feed the invariant-space and split versus inert Euler factor calculations.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "galois-parameters",
+   "eisenstein-series"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.1"
+  ],
+  "sources": [],
+  "words": [
+   226,
+   361
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "7.3",
+  "page": 80,
+  "title": "Characters over the quadratic extension",
+  "summary": "Finiteness for norm-trivial characters uses compactness and, in the nonarchimedean coefficient case, the stated finite coefficient field and ramification hypothesis.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "galois-parameters",
+   "eisenstein-series"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.1"
+  ],
+  "sources": [],
+  "words": [
+   59,
+   133
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "7.4",
+  "page": 80,
+  "title": "Decompose the unitary parameter",
+  "summary": "A finite centralizer forces multiplicity-free restriction with the proper sign. The linear correspondence over the quadratic field is invoked externally here. Pole and nonvanishing assertions are for partial functions.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "galois-parameters",
+   "eisenstein-series"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.1",
+   "7.2",
+   "7.3"
+  ],
+  "sources": [
+   30,
+   90,
+   101
+  ],
+  "words": [
+   317,
+   978
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "7.5",
+  "page": 82,
+  "title": "Choose the auxiliary unitary character",
+  "summary": "Extension of the quadratic character supplies a parity-changing twist. Restoring omitted Euler factors uses temperedness at those places.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "galois-parameters",
+   "eisenstein-series"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.1",
+   "7.3",
+   "7.4"
+  ],
+  "sources": [],
+  "words": [
+   306,
+   307
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "7.6",
+  "page": 82,
+  "title": "Residual representation on the larger unitary group",
+  "summary": "A conditional residue theorem. Pairwise distinct tempered conjugate self-dual inducing data and the specified poles and nonvanishing are hypotheses. The kernel comparison and factorization precede its split-place formula.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "reductive-groups"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "quasi-split-forms",
+   "galois-parameters",
+   "eisenstein-series"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.3",
+   "7.1"
+  ],
+  "sources": [
+   24,
+   25,
+   37,
+   90,
+   120,
+   121,
+   149
+  ],
+  "words": [
+   544,
+   5929
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]

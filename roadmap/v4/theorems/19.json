@@ -1,0 +1,567 @@
+[
+ {
+  "id": "19.1",
+  "page": 370,
+  "title": "Hitchin and oper data for varying forms",
+  "summary": "Specializes to connected covers with faithful E6 or triality action, the minuscule weight orbit and the simple-discriminant locus.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "14.1"
+  ],
+  "sources": [
+   136
+  ],
+  "words": [
+   733,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "19.2",
+  "page": 371,
+  "title": "Formal local Lie algebra calculation",
+  "summary": "The local discriminant condition gives regularity, control of integral conjugacy and a reflection at a simple zero. The order test concerns every geometric character.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "19.1"
+  ],
+  "sources": [],
+  "words": [
+   135,
+   637
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "19.3",
+  "page": 372,
+  "title": "Curve over a Hitchin point",
+  "summary": "Constructs the covering and minuscule quotient over the regular semisimple locus and identifies torus coordinates over chosen lifts.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "19.1"
+  ],
+  "sources": [],
+  "words": [
+   273,
+   0
+  ],
+  "lean": [],
+  "label": "Construction"
+ },
+ {
+  "id": "19.4",
+  "page": 373,
+  "title": "The open Hitchin locus",
+  "summary": "Connectedness of the total regular cover makes the fiber monodromy image normal. A reflection then gives the full Weyl group in these types. Transitivity supplies the connected minuscule curve and ramification computes its genus.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "19.1",
+   "19.2",
+   "19.3"
+  ],
+  "sources": [],
+  "words": [
+   90,
+   583
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "19.5",
+  "page": 374,
+  "title": "Families of bundles with additional structure",
+  "summary": "Interpolates between connections and Higgs bundles by a scalar parameter. The smooth locus used later carries additional conditions.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "19.1"
+  ],
+  "sources": [
+   81
+  ],
+  "words": [
+   267,
+   0
+  ],
+  "lean": [],
+  "label": "Construction"
+ },
+ {
+  "id": "19.6",
+  "page": 374,
+  "title": "Properties of the family construction",
+  "summary": "Uses full Weyl monodromy to exclude parabolic reductions. Control of automorphisms in the Higgs fiber and deformation theory yield the stated open and smooth loci.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "19.2",
+   "19.3",
+   "19.4",
+   "19.5"
+  ],
+  "sources": [
+   40,
+   126
+  ],
+  "words": [
+   147,
+   1111
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "19.7",
+  "page": 376,
+  "title": "Spaces of oper flags",
+  "summary": "The moving configuration is initially restricted to distinct marked points. The resulting functor carries the minuscule data.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "19.1",
+   "19.5"
+  ],
+  "sources": [],
+  "words": [
+   331,
+   0
+  ],
+  "lean": [],
+  "label": "Construction"
+ },
+ {
+  "id": "19.8",
+  "page": 376,
+  "title": "Infinitesimal oper flag calculation",
+  "summary": "Regular connection isomorphisms extend uniquely in characteristic zero. The configuration fiber at scale one is the oper scheme with the prescribed apparent singularities.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "14.1",
+   "14.3",
+   "19.7"
+  ],
+  "sources": [],
+  "words": [
+   102,
+   173
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "19.9",
+  "page": 377,
+  "title": "Geometry of the oper flag space",
+  "summary": "Proves integrality by controlling components and the Higgs fiber. The description on the part with simple discriminant uses the minuscule covering and specific local modifications.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "19.1",
+   "19.3",
+   "19.4",
+   "19.7"
+  ],
+  "sources": [],
+  "words": [
+   223,
+   2160
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "19.10",
+  "page": 380,
+  "title": "Oper flags with prescribed support",
+  "summary": "Compactifies the open oper space by the reduced closure in a relative Quot construction. Properness is used for limits. Distinguish the open and compactified symbols.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "19.6",
+   "19.7",
+   "19.9"
+  ],
+  "sources": [
+   126
+  ],
+  "words": [
+   269,
+   0
+  ],
+  "lean": [],
+  "label": "Construction"
+ },
+ {
+  "id": "19.11",
+  "page": 381,
+  "title": "Properties of supported oper flags",
+  "summary": "The boundary of the closure still yields a generic oper flag. A valuation argument and saturation compare the special reduction with the original one away from finitely many points.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "14.1",
+   "19.6",
+   "19.10"
+  ],
+  "sources": [
+   34,
+   142
+  ],
+  "words": [
+   247,
+   1248
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "19.12",
+  "page": 383,
+  "title": "Weyl and diagram actions on minimal weights",
+  "summary": "A lattice calculation for the specified minuscule weights proves both generation in degree zero and surjectivity of degree. Transitivity across Weyl orbits is essential.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "19.1"
+  ],
+  "sources": [],
+  "words": [
+   93,
+   731
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "19.13",
+  "page": 384,
+  "title": "Degree bound for oper flags",
+  "summary": "For degree at least twice the minuscule curve genus plus one, the divisor calculation gives surjectivity and irreducible complex fibers on the good Higgs locus. The geometric generic assertion uses a separate passage to an open.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "19.2",
+   "19.3",
+   "19.4",
+   "19.6",
+   "19.7",
+   "19.9",
+   "19.12"
+  ],
+  "sources": [
+   142,
+   143
+  ],
+  "words": [
+   73,
+   1637
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "19.14",
+  "page": 387,
+  "title": "Normalization of the oper flag space",
+  "summary": "Normalization, control of the boundary and the proper direct image yield connected fibers on a single component. A point of a fiber records an isomorphism with the fixed connection.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "19.1",
+   "19.2",
+   "19.4",
+   "19.6",
+   "19.9",
+   "19.10",
+   "19.11",
+   "19.13"
+  ],
+  "sources": [
+   123,
+   142
+  ],
+  "words": [
+   258,
+   1868
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "19.15",
+  "page": 390,
+  "title": "Marked points for the flag comparison",
+  "summary": "Defines the object attached to a generic flag. The eigenobject assertion needs the separate exclusion of trivial adjoint composition factors. Independence of extra marks and lifts uses substantive comparisons.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "14.2",
+   "14.3",
+   "14.12",
+   "15.3",
+   "15.8",
+   "15.17",
+   "19.5"
+  ],
+  "sources": [],
+  "words": [
+   481,
+   0
+  ],
+  "lean": [],
+  "label": "Definition"
+ },
+ {
+  "id": "19.16",
+  "page": 390,
+  "title": "Compare flags on a relatively irreducible system",
+  "summary": "Moving minuscule marks and the filtered action realize arbitrary generic flags in the normalized compactification at sufficiently high degree. Only the final independence statement requires the adjoint condition.",
+  "area": "geometric-langlands",
+  "also": [
+   "d-modules",
+   "exceptional-algebra",
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "local-systems",
+   "root-data"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "14.2",
+   "14.3",
+   "14.12",
+   "17.6",
+   "18.2",
+   "19.6",
+   "19.7",
+   "19.8",
+   "19.10",
+   "19.11",
+   "19.14",
+   "19.15"
+  ],
+  "sources": [
+   41,
+   51,
+   77
+  ],
+  "words": [
+   304,
+   2009
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]

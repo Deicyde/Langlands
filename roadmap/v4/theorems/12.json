@@ -1,0 +1,316 @@
+[
+ {
+  "id": "12.1",
+  "page": 158,
+  "title": "Horizontal and vertical comparison data",
+  "summary": "Three regimes. Vertical requires mixed characteristic, a smooth family, positive logarithmic degree and connected quotients. Horizontal requires characteristic zero, a nodal quotient and positive degree on each component. The single-curve regime has no specialization map.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "whittaker",
+   "nearby-cycles",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.1",
+   "11.1"
+  ],
+  "sources": [],
+  "words": [
+   797,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "12.2",
+  "page": 159,
+  "title": "The vertical comparison geometry",
+  "summary": "Constructs the smooth affine model and controls its coordinates, including base change and automorphisms. Parts (1), (2), (3) and (5) extend to the horizontal and single-curve cases. The special description in (4) concerns the vertical generic fiber.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "whittaker",
+   "nearby-cycles",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "11.1",
+   "12.1"
+  ],
+  "sources": [
+   2,
+   44,
+   142
+  ],
+  "words": [
+   887,
+   4214
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "12.3",
+  "page": 166,
+  "title": "Construct the comparison spaces",
+  "summary": "The cohomology and trivializations yield the family of positive extensions and connected automorphisms. Coordinate permutations arise by functoriality of the twist.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "whittaker",
+   "nearby-cycles",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "11.1",
+   "12.1",
+   "12.2",
+   "12.4"
+  ],
+  "sources": [
+   142
+  ],
+  "words": [
+   679,
+   1886
+  ],
+  "lean": [],
+  "label": "Definition-Proposition"
+ },
+ {
+  "id": "12.4",
+  "page": 170,
+  "title": "Define the coefficient functor",
+  "summary": "Defines the total cofiber for equivariant complexes by coordinate sections and finite cofibers. This also accounts for its base-change behavior.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "whittaker",
+   "nearby-cycles",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.1",
+   "12.1"
+  ],
+  "sources": [
+   134
+  ],
+  "words": [
+   480,
+   0
+  ],
+  "lean": [],
+  "label": "Definition"
+ },
+ {
+  "id": "12.5",
+  "page": 171,
+  "title": "Exactness and operations for the coefficient functor",
+  "summary": "Establishes formal cofiber properties and the natural specialization morphism. Invertibility for the family in 12.9 needs further geometric work.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "whittaker",
+   "nearby-cycles",
+   "etale-sheaves",
+   "perverse-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "12.1",
+   "12.4"
+  ],
+  "sources": [],
+  "words": [
+   360,
+   724
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "12.6",
+  "page": 172,
+  "title": "Compare the geometric models",
+  "summary": "Constructs a smooth chart adapted to positive extensions. The cofiber support estimate uses two vanishing criteria and the field coordinates use duality.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "whittaker",
+   "nearby-cycles",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.1",
+   "10.2",
+   "10.6",
+   "12.1",
+   "12.2",
+   "12.3"
+  ],
+  "sources": [
+   3,
+   82,
+   142
+  ],
+  "words": [
+   569,
+   1616
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "12.7",
+  "page": 176,
+  "title": "Sheaves in the two degeneration settings",
+  "summary": "Studies the finite geometrically injective orbit and failure of Borel descent. The horizontal argument and the vertical local integrality argument are distinct, including the larger diagram-action case.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "whittaker",
+   "nearby-cycles",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.4",
+   "12.1",
+   "12.2",
+   "12.3",
+   "12.6"
+  ],
+  "sources": [
+   2
+  ],
+  "words": [
+   230,
+   2633
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "12.8",
+  "page": 180,
+  "title": "Specialization of the comparison data",
+  "summary": "Uses equivariance, a perverse reduction and compactly supported cohomology. The last implication requires support on the specified orbit. The cofiber identity alone does not impose that support.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "whittaker",
+   "nearby-cycles",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "12.1",
+   "12.3",
+   "12.4",
+   "12.5",
+   "12.6",
+   "12.7"
+  ],
+  "sources": [
+   82,
+   134,
+   142
+  ],
+  "words": [
+   345,
+   3009
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "12.9",
+  "page": 185,
+  "title": "Whittaker comparison under specialization",
+  "summary": "Require a leg open meeting every special component and an étale-local splitting independent of the representation. The one-leg summand condition on the enlarged dual has a restricted weight test. In the vertical case additionally require the multi-leg identities for the dual of the derived group or the reductive-family alternative. Equivariance includes the coordinate permutation and a chosen isomorphism on the complex.",
+  "area": "sheaf-theory",
+  "also": [
+   "geometric-langlands"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "whittaker",
+   "nearby-cycles",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.1",
+   "10.7",
+   "10.13",
+   "10.14",
+   "11.2",
+   "11.3",
+   "12.1",
+   "12.2",
+   "12.3",
+   "12.4",
+   "12.5",
+   "12.6",
+   "12.7",
+   "12.8"
+  ],
+  "sources": [],
+  "words": [
+   455,
+   734
+  ],
+  "lean": [],
+  "label": "Theorem"
+ }
+]

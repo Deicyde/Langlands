@@ -1,0 +1,423 @@
+[
+ {
+  "id": "22.1",
+  "page": 428,
+  "title": "Arithmetic and geometric image of the lift",
+  "summary": "Separates the torus identity component and finite-order action for a geometrically split form from finite centralizer in the adjoint group in the varying case. The isogeny is on the quotient by A.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.1",
+   "21.12"
+  ],
+  "sources": [
+   141
+  ],
+  "words": [
+   164,
+   281
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "22.2",
+  "page": 428,
+  "title": "Centralizer data in the split case",
+  "summary": "Fixes the geometrically split spectral data, punctured and complete stacks, derived fiber and centralizer action. The fiber may have nontrivial negative cohomology.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.1",
+   "21.12",
+   "22.1"
+  ],
+  "sources": [
+   10
+  ],
+  "words": [
+   327,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "22.3",
+  "page": 429,
+  "title": "Quotient description of the parameter stack",
+  "summary": "Computes the derived fiber using the relative tangent complex and describes its graded algebra, invariants and affine direct image. The compactness conclusion is for perfect inputs.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.12",
+   "22.1",
+   "22.2"
+  ],
+  "sources": [
+   10,
+   71,
+   72,
+   99,
+   146
+  ],
+  "words": [
+   246,
+   1233
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "22.4",
+  "page": 431,
+  "title": "Characteristic zero geometry of the split case",
+  "summary": "Defines the vacuum object in the chosen shift and the positive extension family on a characteristic-zero curve.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "12.3",
+   "12.4",
+   "21.1"
+  ],
+  "sources": [],
+  "words": [
+   234,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "22.5",
+  "page": 432,
+  "title": "Geometric calculation for split eigensheaves",
+  "summary": "The Whittaker comparison uses a shift and nilpotent support. The central translation compares two vacua, not two arbitrary kernels. The later varying-form argument supplies only local chart computations.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "12.5",
+   "12.6",
+   "13.2",
+   "20.2",
+   "22.4",
+   "22.6",
+   "22.7",
+   "22.8"
+  ],
+  "sources": [
+   20,
+   68,
+   70,
+   97,
+   115,
+   116,
+   124
+  ],
+  "words": [
+   345,
+   2508
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "22.6",
+  "page": 432,
+  "title": "Dimension of the positive root contribution",
+  "summary": "Constructs an equivariant section of the positive torsor stack, with the smooth quotient giving the asserted equivalence.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "12.3",
+   "22.4"
+  ],
+  "sources": [],
+  "words": [
+   100,
+   411
+  ],
+  "lean": [],
+  "label": "Definition-Lemma"
+ },
+ {
+  "id": "22.7",
+  "page": 433,
+  "title": "Total cofiber calculation",
+  "summary": "Identifies the total cofiber via the regular orbit and duality. The analytic vanishing-cycle statement uses the sum of the coordinates and the stated shift.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "12.4",
+   "12.5"
+  ],
+  "sources": [],
+  "words": [
+   165,
+   346
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "22.8",
+  "page": 438,
+  "title": "Auxiliary group and torus on a curve",
+  "summary": "Sets the source lattice with a negative coweight and the Satake normalizations. Parity and half Tate twists must be retained for the enlarged group.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.1"
+  ],
+  "sources": [
+   51,
+   66,
+   82,
+   155
+  ],
+  "words": [
+   1907,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "22.9",
+  "page": 441,
+  "title": "Universal systems and the Hecke action",
+  "summary": "Spectral action in (1) is for a projective characteristic-zero curve. The remaining normalization, pinned symmetry and kernel comparisons have their own ranges. Reversing direction requires the dualizing automorphism.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "20.1",
+   "22.8"
+  ],
+  "sources": [
+   10,
+   18,
+   48,
+   66,
+   82,
+   102,
+   119,
+   155
+  ],
+  "words": [
+   1169,
+   4592
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "22.10",
+  "page": 449,
+  "title": "Geometrically split eigensheaf construction",
+  "summary": "Geometrically split case with nonempty stable punctures and a perfect input on the derived fiber. Require compactness, natural vacuum Hom with shifts, compatible multi-leg identities off the punctures, central degree support and semilinear transport. Step 1 on p. 451 uses a characteristic-zero nilpotent-support equivalence. The proposed external proof repair is unverified.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.1",
+   "21.12",
+   "22.1",
+   "22.2",
+   "22.3",
+   "22.4",
+   "22.5",
+   "22.9"
+  ],
+  "sources": [
+   10,
+   53,
+   57,
+   66,
+   70
+  ],
+  "words": [
+   485,
+   1677
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "22.11",
+  "page": 453,
+  "title": "Orbit of the auxiliary place",
+  "summary": "Uses the marked orbit to compute the exterior-generator action and its absolute values. Both determinant signs are needed. The weight argument uses purity of the lifted adjoint representation.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "2.2",
+   "21.12",
+   "22.2",
+   "22.3",
+   "22.10"
+  ],
+  "sources": [
+   10
+  ],
+  "words": [
+   194,
+   399
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "22.12",
+  "page": 454,
+  "title": "Split family at the closed point",
+  "summary": "For the component-group regular representation the two supertraces are nonzero. Naturality in every perfect input and compatibility with shifts leave a common nonzero scalar, which cannot change nonvanishing.",
+  "area": "geometric-langlands",
+  "also": [
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "spectral-action",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.1",
+   "22.1",
+   "22.2",
+   "22.3",
+   "22.10",
+   "22.11"
+  ],
+  "sources": [],
+  "words": [
+   153,
+   650
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]

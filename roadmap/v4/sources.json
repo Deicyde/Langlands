@@ -1,0 +1,5153 @@
+[
+ {
+  "ref": 1,
+  "key": "AV02",
+  "authors": "D. Abramovich and A. Vistoli",
+  "title": "Compactifying the space of stable maps, J. Amer. Math. Soc. 15 (2002), no. 1, 27–75",
+  "year": 2002,
+  "url": "",
+  "area": "function-fields",
+  "summary": "[AV02] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 423",
+    "what": "[AV02] Check the exact input for control at the auxiliary closed point against the cited source.",
+    "used_by": [
+     "21.11"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 2,
+  "key": "ALRR26",
+  "authors": "P. N. Achar",
+  "title": "J. Louren¸co, T. Richarz, and S. Riche, Fixed points under pinning-preserving automorphisms of reductive group schemes, Ann. Sc. Norm. Super. Pisa Cl. Sci. (2026), published online, https://doi.org/10.2422/2036-2145.202412_005. We follow the numbering of arXiv:2212.10182",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2212.10182",
+  "area": "sheaf-theory",
+  "summary": "[ALRR26] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 161",
+    "what": "[ALRR26] Check the exact input for the vertical comparison geometry against the cited source.",
+    "used_by": [
+     "12.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 176",
+    "what": "[ALRR26] Check the exact input for sheaves in the two degeneration settings against the cited source.",
+    "used_by": [
+     "12.7"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 3,
+  "key": "AHR19",
+  "authors": "J. Alper",
+  "title": "J. Hall, and D. Rydh, The ´etale local structure of algebraic stacks, arXiv:1912.06162",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1912.06162",
+  "area": "sheaf-theory",
+  "summary": "[AHR19] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 174",
+    "what": "[AHR19] Check the exact input for compare the geometric models against the cited source.",
+    "used_by": [
+     "12.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 4,
+  "key": "ARH21",
+  "authors": "E. Arasteh Rad and U. Hartl",
+  "title": "Uniformizing the moduli stacks of global G-shtukas, Int. Math. Res. Not. IMRN (2021), no. 21, 16121–16192",
+  "year": 2021,
+  "url": "",
+  "area": "parameters",
+  "summary": "[ARH21] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 21",
+    "what": "[ARH21] Check the exact input for adjoint and abelian quotients of the source against the cited source.",
+    "used_by": [
+     "2.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 503, 504",
+    "what": "[ARH21] Check the exact input for from a cuspidal function to occurrence against the cited source.",
+    "used_by": [
+     "25.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 5,
+  "key": "LR26",
+  "authors": "arhancanli",
+  "title": "Langlands research, GitHub repository, commit 4df0448 (2026), https://github.com/ arhancanli/langlands-research",
+  "year": 2026,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[LR26] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 3",
+    "what": "[LR26] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 6,
+  "key": "Ari16",
+  "authors": "D. Arinkin",
+  "title": "Irreducible connections admit generic oper structures, arXiv:1602.08989",
+  "year": 2016,
+  "url": "https://arxiv.org/abs/1602.08989",
+  "area": "d-modules",
+  "summary": "[Ari16] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 205",
+    "what": "[Ari16] Check the exact input for oper data and marked points against the cited source.",
+    "used_by": [
+     "14.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 206",
+    "what": "[Ari16] Check the exact input for negative simple root vectors in oper coordinates against the cited source.",
+    "used_by": [
+     "14.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 7,
+  "key": "ABC+24a",
+  "authors": "D. Arinkin",
+  "title": "D. Beraldo, L. Chen, J. Færgeman, D. Gaitsgory, K. Lin, S. Raskin, and N. Rozenblyum, Proof of the geometric Langlands conjecture II: Kac–Moody localization and the FLE, with an appendix by J. Campbell, L. Chen, D. Gaitsgory, K. Lin, S. Raskin, and N. Rozenblyum, arXiv:2405.03648",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2405.03648",
+  "area": "geometric-langlands",
+  "summary": "[ABC+24a] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 243",
+    "what": "[ABC+24a] Check the exact input for local input for the critical hecke transform against the cited source.",
+    "used_by": [
+     "15.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 8,
+  "key": "ABC+24b",
+  "authors": "D. Arinkin",
+  "title": "D. Beraldo, L. Chen, J. Færgeman, D. Gaitsgory, K. Lin, S. Raskin, and N. Rozenblyum, Proof of the geometric Langlands conjecture IV: ambidexterity, arXiv:2409.08670",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2409.08670",
+  "area": "foundations",
+  "summary": "[ABC+24b] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 9,
+  "key": "AG15",
+  "authors": "D. Arinkin and D. Gaitsgory",
+  "title": "Singular support of coherent sheaves and the geometric Langlands conjecture, Selecta Math. (N.S.) 21 (2015), no. 1, 1–199",
+  "year": 2015,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[AG15] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 296, 304, 305, 306, 307",
+    "what": "[AG15] Check the exact input for regularity on an exhaustion of a smooth stack against the cited source.",
+    "used_by": [
+     "15.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 312, 313",
+    "what": "[AG15] Check the exact input for framing and coordinate at a point against the cited source.",
+    "used_by": [
+     "15.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 10,
+  "key": "AGK+20",
+  "authors": "D. Arinkin",
+  "title": "D. Gaitsgory, D. Kazhdan, S. Raskin, N. Rozenblyum, and Y. Varshavsky, The stack of local systems with restricted variation and geometric Langlands theory with nilpotent singular support, arXiv:2010.01906",
+  "year": 2020,
+  "url": "https://arxiv.org/abs/2010.01906",
+  "area": "geometric-langlands",
+  "summary": "[AGK+20] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 3",
+    "what": "[AGK+20] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 330",
+    "what": "[AGK+20] Check the exact input for detection for the twisted exceptional forms against the cited source.",
+    "used_by": [
+     "16.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 330",
+    "what": "[AGK+20] Check the exact input for perverse sheaf on the adjoint bundle stack against the cited source.",
+    "used_by": [
+     "16.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 393, 394",
+    "what": "[AGK+20] Check the exact input for étale and complex coefficient conventions against the cited source.",
+    "used_by": [
+     "20.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 400, 401",
+    "what": "[AGK+20] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 428",
+    "what": "[AGK+20] Check the exact input for centralizer data in the split case against the cited source.",
+    "used_by": [
+     "22.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 429, 430",
+    "what": "[AGK+20] Check the exact input for quotient description of the parameter stack against the cited source.",
+    "used_by": [
+     "22.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 444, 445, 446, 447",
+    "what": "[AGK+20] Check the exact input for universal systems and the hecke action against the cited source.",
+    "used_by": [
+     "22.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 450, 451, 452",
+    "what": "[AGK+20] Check the exact input for geometrically split eigensheaf construction against the cited source.",
+    "used_by": [
+     "22.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 453",
+    "what": "[AGK+20] Check the exact input for orbit of the auxiliary place against the cited source.",
+    "used_by": [
+     "22.11"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 11,
+  "key": "ABBGM05",
+  "authors": "S. Arkhipov",
+  "title": "R. Bezrukavnikov, A. Braverman, D. Gaitsgory, and I. Mirkovi´c, Modules over the small quantum group and semi-infinite flag manifold, Transform. Groups 10 (2005), no. 3–4, 279–362",
+  "year": 2005,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[ABBGM05] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 318",
+    "what": "[ABBGM05] Check the exact input for produce a nonzero object with prescribed action against the cited source.",
+    "used_by": [
+     "15.15"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 12,
+  "key": "ABG04",
+  "authors": "S. Arkhipov",
+  "title": "R. Bezrukavnikov, and V. Ginzburg, Quantum groups, the loop Grassmannian, and the Springer resolution, J. Amer. Math. Soc. 17 (2004), no. 3, 595–678. We follow the numbering of arXiv:math/0304173",
+  "year": 2004,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[ABG04] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 312",
+    "what": "[ABG04] Check the exact input for framing and coordinate at a point against the cited source.",
+    "used_by": [
+     "15.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 13,
+  "key": "Art03",
+  "authors": "J. Arthur",
+  "title": "The principle of functoriality, Bull. Amer. Math. Soc. (N.S.) 40 (2003), no. 1, 39–53",
+  "year": 2003,
+  "url": "",
+  "area": "foundations",
+  "summary": "[Art03] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 14,
+  "key": "AGV73",
+  "authors": "M. Artin",
+  "title": "A. Grothendieck, and J.-L. Verdier, Th´eorie des topos et cohomologie ´etale des sch´emas. Tome 3, S´eminaire de G´eom´etrie Alg´ebrique du Bois-Marie 1963–1964 (SGA 4), Lecture Notes in Math. 305, Springer-Verlag, Berlin–New York (1973)",
+  "year": 1973,
+  "url": "",
+  "area": "reductive-groups",
+  "summary": "[AGV73] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 153",
+    "what": "[AGV73] Check the exact input for compare isolated modifications and their sheaves against the cited source.",
+    "used_by": [
+     "11.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 15,
+  "key": "Arz08",
+  "authors": "I. V. Arzhantsev",
+  "title": "Invariant ideals and Matsushima’s criterion, Comm. Algebra 36 (2008), no. 12, 4368–4374",
+  "year": 2008,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[Arz08] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 358",
+    "what": "[Arz08] Check the exact input for generation by opers with apparent singularities against the cited source.",
+    "used_by": [
+     "17.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 16,
+  "key": "Ati71",
+  "authors": "M. F. Atiyah",
+  "title": "Riemann surfaces and spin structures, Ann. Sci. ´Ecole Norm. Sup. (4) 4 (1971), no. 1, 47–62",
+  "year": 1971,
+  "url": "",
+  "area": "function-fields",
+  "summary": "[Ati71] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 43",
+    "what": "[Ati71] Check the exact input for differentials with prescribed divisor parity against the cited source.",
+    "used_by": [
+     "4.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 17,
+  "key": "Bar24",
+  "authors": "O. Barrett",
+  "title": "The singular support of an ℓ-adic sheaf, Tunis. J. Math. 6 (2024), no. 4, 703–734. We follow the numbering of arXiv:2309.02587",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2309.02587",
+  "area": "geometric-langlands",
+  "summary": "[Bar24] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 394",
+    "what": "[Bar24] Check the exact input for étale and complex coefficient conventions against the cited source.",
+    "used_by": [
+     "20.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 402, 403",
+    "what": "[Bar24] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 18,
+  "key": "BL95",
+  "authors": "A. Beauville and Y. Laszlo",
+  "title": "Un lemme de descente, C. R. Acad. Sci. Paris S´er. I Math. 320 (1995), no. 3, 335–340",
+  "year": 1995,
+  "url": "",
+  "area": "sheaf-theory",
+  "summary": "[BL95] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 24",
+    "what": "[BL95] Check the exact input for excursion operators on automorphic functions against the cited source.",
+    "used_by": [
+     "2.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 129",
+    "what": "[BL95] Check the exact input for lie algebra calculation for the generic borel against the cited source.",
+    "used_by": [
+     "10.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 136",
+    "what": "[BL95] Check the exact input for pullback along the modification chain against the cited source.",
+    "used_by": [
+     "10.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 199",
+    "what": "[BL95] Check the exact input for singular support with moving hecke legs against the cited source.",
+    "used_by": [
+     "13.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 216",
+    "what": "[BL95] Check the exact input for localization using the critical line bundle against the cited source.",
+    "used_by": [
+     "14.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 444",
+    "what": "[BL95] Check the exact input for universal systems and the hecke action against the cited source.",
+    "used_by": [
+     "22.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 479",
+    "what": "[BL95] Check the exact input for verify the hypotheses of comparison against the cited source.",
+    "used_by": [
+     "24.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 19,
+  "key": "Bei16",
+  "authors": "A. Beilinson",
+  "title": "Constructible sheaves are holonomic, Selecta Math. (N.S.) 22 (2016), no. 4, 1797–1819",
+  "year": 2016,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Bei16] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 394",
+    "what": "[Bei16] Check the exact input for étale and complex coefficient conventions against the cited source.",
+    "used_by": [
+     "20.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 20,
+  "key": "BBD82",
+  "authors": "A. A. Beilinson",
+  "title": "J. Bernstein, and P. Deligne, Faisceaux pervers, in Analyse et topologie sur les espaces singuliers, I (Luminy, 1981), Ast´erisque 100, Soc. Math. France, Paris (1982), pp. 5–171",
+  "year": 1982,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[BBD82] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 141",
+    "what": "[BBD82] Check the exact input for root bounds for folded chains against the cited source.",
+    "used_by": [
+     "10.12"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 203",
+    "what": "[BBD82] Check the exact input for singular support with moving hecke legs against the cited source.",
+    "used_by": [
+     "13.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 278",
+    "what": "[BBD82] Check the exact input for holonomic complexes and de rham comparison against the cited source.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 394",
+    "what": "[BBD82] Check the exact input for étale and complex coefficient conventions against the cited source.",
+    "used_by": [
+     "20.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 402",
+    "what": "[BBD82] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 435",
+    "what": "[BBD82] Check the exact input for geometric calculation for split eigensheaves against the cited source.",
+    "used_by": [
+     "22.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 21,
+  "key": "BD",
+  "authors": "A. Beilinson and V. Drinfeld",
+  "title": "Quantization of Hitchin’s integrable system and Hecke eigensheaves, preprint, https://math.uchicago.edu/~drinfeld/langlands/QuantizationHitchin.pdf",
+  "year": "",
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[BD] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 136",
+    "what": "[BD] Check the exact input for pullback along the modification chain against the cited source.",
+    "used_by": [
+     "10.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 193",
+    "what": "[BD] Check the exact input for nilpotent covectors on a smooth chart against the cited source.",
+    "used_by": [
+     "13.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 199",
+    "what": "[BD] Check the exact input for singular support with moving hecke legs against the cited source.",
+    "used_by": [
+     "13.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 216",
+    "what": "[BD] Check the exact input for localization using the critical line bundle against the cited source.",
+    "used_by": [
+     "14.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 223, 224, 225",
+    "what": "[BD] Check the exact input for feigin–frenkel centre at critical level against the cited source.",
+    "used_by": [
+     "14.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 236, 237, 238",
+    "what": "[BD] Check the exact input for loop algebra and the affine grassmannian against the cited source.",
+    "used_by": [
+     "15.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 239, 240, 242, 243, 246, 248",
+    "what": "[BD] Check the exact input for local input for the critical hecke transform against the cited source.",
+    "used_by": [
+     "15.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 260, 261",
+    "what": "[BD] Check the exact input for hecke transforms of localized modules against the cited source.",
+    "used_by": [
+     "15.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 263, 264, 265, 266, 267, 269, 270, 271, 272, 273, 274, 276, 277, 278",
+    "what": "[BD] Check the exact input for holonomic complexes and de rham comparison against the cited source.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 287, 288, 289, 290, 292, 293, 294, 296, 297, 298, 299, 300, 301, 302, 304, 307",
+    "what": "[BD] Check the exact input for regularity on an exhaustion of a smooth stack against the cited source.",
+    "used_by": [
+     "15.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 344, 345",
+    "what": "[BD] Check the exact input for the finite set attached to a local system against the cited source.",
+    "used_by": [
+     "17.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 22,
+  "key": "Ber21",
+  "authors": "D. Beraldo",
+  "title": "On the geometric Ramanujan conjecture, arXiv:2103.17211",
+  "year": 2021,
+  "url": "https://arxiv.org/abs/2103.17211",
+  "area": "geometric-langlands",
+  "summary": "[Ber21] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 296, 297",
+    "what": "[Ber21] Check the exact input for regularity on an exhaustion of a smooth stack against the cited source.",
+    "used_by": [
+     "15.11"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 23,
+  "key": "BKS18",
+  "authors": "D. Beraldo",
+  "title": "D. Kazhdan, and T. M. Schlank, Contractibility of the space of generic opers for classical groups, arXiv:1801.00655",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/1801.00655",
+  "area": "foundations",
+  "summary": "[BKS18] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 24,
+  "key": "Ber84",
+  "authors": "J. Bernstein",
+  "title": "P-invariant distributions on GL(N) and the classification of unitary representations of GL(N) (non-Archimedean case), in Lie group representations, II (College Park, Md., 1982/1983), Lecture Notes in Math. 1041, Springer-Verlag, Berlin–New York (1984), pp. 50–102",
+  "year": 1984,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Ber84] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 61",
+    "what": "[Ber84] Check the exact input for residual representation for descent against the cited source.",
+    "used_by": [
+     "5.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 88, 89, 91",
+    "what": "[Ber84] Check the exact input for residual representation on the larger unitary group against the cited source.",
+    "used_by": [
+     "7.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 25,
+  "key": "BL24",
+  "authors": "J. Bernstein and E. Lapid",
+  "title": "On the meromorphic continuation of Eisenstein series, J. Amer. Math. Soc. 37 (2024), no. 1, 187–234. We follow the numbering of arXiv:1911.02342",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/1911.02342",
+  "area": "automorphic-forms",
+  "summary": "[BL24] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 30, 31",
+    "what": "[BL24] Check the exact input for spherical hecke action on functions against the cited source.",
+    "used_by": [
+     "3.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 40",
+    "what": "[BL24] Check the exact input for return from a levi to the target against the cited source.",
+    "used_by": [
+     "3.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 58",
+    "what": "[BL24] Check the exact input for residual representation for descent against the cited source.",
+    "used_by": [
+     "5.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 84, 85, 86, 87, 90",
+    "what": "[BL24] Check the exact input for residual representation on the larger unitary group against the cited source.",
+    "used_by": [
+     "7.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 26,
+  "key": "BZ77",
+  "authors": "J. Bernstein and A. V. Zelevinsky",
+  "title": "Induced representations of reductive p-adic groups. I, Ann. Sci. ´Ecole Norm. Sup. (4) 10 (1977), no. 4, 441–472",
+  "year": 1977,
+  "url": "",
+  "area": "smooth-representations",
+  "summary": "[BZ77] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 69",
+    "what": "[BZ77] Check the exact input for local descent of unramified data against the cited source.",
+    "used_by": [
+     "6.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 112",
+    "what": "[BZ77] Check the exact input for local characters and indices against the cited source.",
+    "used_by": [
+     "9.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 113, 114",
+    "what": "[BZ77] Check the exact input for local calculation with smooth characters against the cited source.",
+    "used_by": [
+     "9.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 117",
+    "what": "[BZ77] Check the exact input for translation and local properties of descent against the cited source.",
+    "used_by": [
+     "9.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 117",
+    "what": "[BZ77] Check the exact input for integral model for the quotient module against the cited source.",
+    "used_by": [
+     "9.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 27,
+  "key": "BF08",
+  "authors": "R. Bezrukavnikov and M. Finkelberg",
+  "title": "Equivariant Satake category and Kostant–Whittaker reduction, Mosc. Math. J. 8 (2008), no. 1, 39–72. We follow the numbering of arXiv:0707.3799",
+  "year": 2008,
+  "url": "https://arxiv.org/abs/0707.3799",
+  "area": "geometric-langlands",
+  "summary": "[BF08] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 312",
+    "what": "[BF08] Check the exact input for framing and coordinate at a point against the cited source.",
+    "used_by": [
+     "15.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 28,
+  "key": "Bla93",
+  "authors": "L. Blasco",
+  "title": "Paires duales r´eductives en caract´eristique 2, M´em. Soc. Math. France (N.S.) 52 (1993), 1–73",
+  "year": 1993,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Bla93] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 103",
+    "what": "[Bla93] Check the exact input for even rank descent data against the cited source.",
+    "used_by": [
+     "8.7"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 29,
+  "key": "BFHKT24",
+  "authors": "G. B¨ockle",
+  "title": "T. Feng, M. Harris, C. B. Khare, and J. A. Thorne, Cyclic base change of cuspidal automorphic representations over function fields, Compos. Math. 160 (2024), no. 9, 1959–2004",
+  "year": 2024,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[BFHKT24] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 3",
+    "what": "[BFHKT24] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 30,
+  "key": "BHKT19",
+  "authors": "G. B¨ockle",
+  "title": "M. Harris, C. Khare, and J. A. Thorne, bG-local systems on smooth projective curves are potentially automorphic, Acta Math. 223 (2019), no. 1, 1–111",
+  "year": 2019,
+  "url": "",
+  "area": "smooth-representations",
+  "summary": "[BHKT19] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 3",
+    "what": "[BHKT19] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 52",
+    "what": "[BHKT19] Check the exact input for recognize a parameter using representations against the cited source.",
+    "used_by": [
+     "4.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 72",
+    "what": "[BHKT19] Check the exact input for occurrence for even orthogonal covers against the cited source.",
+    "used_by": [
+     "6.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 81",
+    "what": "[BHKT19] Check the exact input for decompose the unitary parameter against the cited source.",
+    "used_by": [
+     "7.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 117",
+    "what": "[BHKT19] Check the exact input for identify the unitary output against the cited source.",
+    "used_by": [
+     "9.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 124",
+    "what": "[BHKT19] Check the exact input for special unitary occurrence against the cited source.",
+    "used_by": [
+     "9.9"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 31,
+  "key": "Bor79",
+  "authors": "A. Borel",
+  "title": "Automorphic L-functions, in Automorphic forms, representations and L-functions (Corvallis, Ore., 1977), Part 2, Proc. Sympos. Pure Math. 33, Amer. Math. Soc., Providence, RI (1979), pp. 27–61",
+  "year": 1979,
+  "url": "",
+  "area": "parameters",
+  "summary": "[Bor79] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 7, 8",
+    "what": "[Bor79] Check the exact input for parameters, excursion spaces and occurrence against the cited source.",
+    "used_by": [
+     "2.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 13",
+    "what": "[Bor79] Check the exact input for unramified twists and spherical characters against the cited source.",
+    "used_by": [
+     "2.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 18",
+    "what": "[Bor79] Check the exact input for pass to a levi and control the central twist against the cited source.",
+    "used_by": [
+     "2.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 19",
+    "what": "[Bor79] Check the exact input for separate the adjoint factors of the dual levi against the cited source.",
+    "used_by": [
+     "2.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 34, 35, 37, 38",
+    "what": "[Bor79] Check the exact input for assemble automorphic data for a levi against the cited source.",
+    "used_by": [
+     "3.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 35",
+    "what": "[Bor79] Check the exact input for hecke classes before descent against the cited source.",
+    "used_by": [
+     "3.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 32,
+  "key": "Bor91",
+  "authors": "A. Borel",
+  "title": "Linear algebraic groups, 2nd ed., Grad. Texts in Math. 126, Springer-Verlag, New York (1991)",
+  "year": 1991,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Bor91] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 107",
+    "what": "[Bor91] Check the exact input for the auxiliary character in even rank against the cited source.",
+    "used_by": [
+     "8.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 138",
+    "what": "[Bor91] Check the exact input for root calculation in the adjoint action against the cited source.",
+    "used_by": [
+     "10.11"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 33,
+  "key": "BS68",
+  "authors": "A. Borel and T. A. Springer",
+  "title": "Rationality properties of linear algebraic groups. II, Tohoku Math. J. (2) 20 (1968), no. 4, 443–497",
+  "year": 1968,
+  "url": "",
+  "area": "sheaf-theory",
+  "summary": "[BS68] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 129",
+    "what": "[BS68] Check the exact input for lie algebra calculation for the generic borel against the cited source.",
+    "used_by": [
+     "10.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 34,
+  "key": "Bou05",
+  "authors": "N. Bourbaki",
+  "title": "Lie groups and Lie algebras. Chapters 7–9, Elements of Mathematics (Berlin), Springer- Verlag, Berlin (2005)",
+  "year": 2005,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Bou05] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 382",
+    "what": "[Bou05] Check the exact input for properties of supported oper flags against the cited source.",
+    "used_by": [
+     "19.11"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 35,
+  "key": "BT84",
+  "authors": "F. Bruhat and J. Tits",
+  "title": "Groupes r´eductifs sur un corps local. II. Sch´emas en groupes. Existence d’une donn´ee radicielle valu´ee, Inst. Hautes ´Etudes Sci. Publ. Math. 60 (1984), 5–184",
+  "year": 1984,
+  "url": "",
+  "area": "parameters",
+  "summary": "[BT84] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 20, 21",
+    "what": "[BT84] Check the exact input for adjoint and abelian quotients of the source against the cited source.",
+    "used_by": [
+     "2.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 36,
+  "key": "CR23",
+  "authors": "J. Campbell and S. Raskin",
+  "title": "Langlands duality on the Beilinson–Drinfeld Grassmannian, arXiv:2310.19734",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2310.19734",
+  "area": "geometric-langlands",
+  "summary": "[CR23] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 312, 313",
+    "what": "[CR23] Check the exact input for framing and coordinate at a point against the cited source.",
+    "used_by": [
+     "15.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 37,
+  "key": "Cas80",
+  "authors": "W. Casselman",
+  "title": "The unramified principal series of p-adic groups. I. The spherical function, Compos. Math. 40 (1980), no. 3, 387–406",
+  "year": 1980,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Cas80] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 85",
+    "what": "[Cas80] Check the exact input for residual representation on the larger unitary group against the cited source.",
+    "used_by": [
+     "7.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 120",
+    "what": "[Cas80] Check the exact input for compare the representations over e and f against the cited source.",
+    "used_by": [
+     "9.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 525",
+    "what": "[Cas80] Check the exact input for a rank one example against the cited source.",
+    "used_by": [
+     "25.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 38,
+  "key": "CS80",
+  "authors": "W. Casselman and J. Shalika",
+  "title": "The unramified principal series of p-adic groups. II. The Whittaker function, Compos. Math. 41 (1980), no. 2, 207–231",
+  "year": 1980,
+  "url": "",
+  "area": "parameters",
+  "summary": "[CS80] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 44",
+    "what": "[CS80] Check the exact input for adjust the level simultaneously against the cited source.",
+    "used_by": [
+     "4.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 39,
+  "key": "CX26",
+  "authors": "D. Choi and S. Xu",
+  "title": "Geometric separation of variables for Hodge moduli, arXiv:2612.40665",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.40665",
+  "area": "foundations",
+  "summary": "[CX26] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 40,
+  "key": "CM93",
+  "authors": "D. H. Collingwood and W. M. McGovern",
+  "title": "Nilpotent orbits in semisimple Lie algebras, Van Nostrand Reinhold Math. Ser., Van Nostrand Reinhold Co., New York (1993)",
+  "year": 1993,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[CM93] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 375",
+    "what": "[CM93] Check the exact input for properties of the family construction against the cited source.",
+    "used_by": [
+     "19.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 41,
+  "key": "CTS79",
+  "authors": "J.-L. Colliot-Th´el`ene and J.-J. Sansuc",
+  "title": "Fibr´es quadratiques et composantes connexes r´eelles, Math. Ann. 244 (1979), no. 2, 105–134",
+  "year": 1979,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[CTS79] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 392",
+    "what": "[CTS79] Check the exact input for compare flags on a relatively irreducible system against the cited source.",
+    "used_by": [
+     "19.16"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 42,
+  "key": "CTS21",
+  "authors": "J.-L. Colliot-Th´el`ene and A. N. Skorobogatov",
+  "title": "The Brauer–Grothendieck group, Ergeb. Math. Grenzgeb. (3) 71, Springer, Cham (2021)",
+  "year": 2021,
+  "url": "",
+  "area": "function-fields",
+  "summary": "[CTS21] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 411, 412",
+    "what": "[CTS21] Check the exact input for galois groups and local lifting against the cited source.",
+    "used_by": [
+     "21.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 411, 412",
+    "what": "[CTS21] Check the exact input for control the brauer obstruction against the cited source.",
+    "used_by": [
+     "21.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 43,
+  "key": "Con11",
+  "authors": "B. Conrad",
+  "title": "Lifting global representations with local properties, preprint (2011), https://math. stanford.edu/~conrad/papers/locchar.pdf",
+  "year": 2011,
+  "url": "",
+  "area": "foundations",
+  "summary": "[Con11] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 44,
+  "key": "Con14",
+  "authors": "B. Conrad",
+  "title": "Reductive group schemes, in Autour des sch´emas en groupes. Vol. I, Panor. Synth`eses 42/43, Soc. Math. France, Paris (2014), pp. 93–444",
+  "year": 2014,
+  "url": "",
+  "area": "sheaf-theory",
+  "summary": "[Con14] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 161, 163",
+    "what": "[Con14] Check the exact input for the vertical comparison geometry against the cited source.",
+    "used_by": [
+     "12.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 45,
+  "key": "DHKM24",
+  "authors": "J.-F. Dat",
+  "title": "D. Helm, R. Kurinczuk, and G. Moss, Finiteness for Hecke algebras of p-adic groups, J. Amer. Math. Soc. 37 (2024), no. 3, 929–949",
+  "year": 2024,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[DHKM24] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 522, 523",
+    "what": "[DHKM24] Check the exact input for remove the auxiliary place for full level against the cited source.",
+    "used_by": [
+     "25.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 46,
+  "key": "dC22",
+  "authors": "H. del Castillo",
+  "title": "Langlands functoriality conjecture for SO∗ 2n in positive characteristic, arXiv:2201.03119",
+  "year": 2022,
+  "url": "https://arxiv.org/abs/2201.03119",
+  "area": "foundations",
+  "summary": "[dC22] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 47,
+  "key": "Del80",
+  "authors": "P. Deligne",
+  "title": "La conjecture de Weil. II, Inst. Hautes ´Etudes Sci. Publ. Math. 52 (1980), 137–252",
+  "year": 1980,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Del80] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 12",
+    "what": "[Del80] Check the exact input for arithmetic and geometric monodromy closures against the cited source.",
+    "used_by": [
+     "2.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 19",
+    "what": "[Del80] Check the exact input for pass to a levi and control the central twist against the cited source.",
+    "used_by": [
+     "2.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 504",
+    "what": "[Del80] Check the exact input for from a cuspidal function to occurrence against the cited source.",
+    "used_by": [
+     "25.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 519",
+    "what": "[Del80] Check the exact input for local calculation with the modulus character against the cited source.",
+    "used_by": [
+     "25.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 523",
+    "what": "[Del80] Check the exact input for remove the auxiliary place for full level against the cited source.",
+    "used_by": [
+     "25.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 48,
+  "key": "Del90",
+  "authors": "P. Deligne",
+  "title": "Cat´egories tannakiennes, in The Grothendieck Festschrift, Vol. II, Progr. Math. 87, Birkh¨auser Boston, Boston, MA (1990), pp. 111–195",
+  "year": 1990,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Del90] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 27",
+    "what": "[Del90] Check the exact input for excursion operators on automorphic functions against the cited source.",
+    "used_by": [
+     "2.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 239, 242",
+    "what": "[Del90] Check the exact input for local input for the critical hecke transform against the cited source.",
+    "used_by": [
+     "15.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 277",
+    "what": "[Del90] Check the exact input for holonomic complexes and de rham comparison against the cited source.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 313",
+    "what": "[Del90] Check the exact input for framing and coordinate at a point against the cited source.",
+    "used_by": [
+     "15.12"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 396",
+    "what": "[Del90] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 447",
+    "what": "[Del90] Check the exact input for universal systems and the hecke action against the cited source.",
+    "used_by": [
+     "22.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 494",
+    "what": "[Del90] Check the exact input for trace and hecke compatibility over the finite field against the cited source.",
+    "used_by": [
+     "24.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 494",
+    "what": "[Del90] Check the exact input for normalize the satake identification against the cited source.",
+    "used_by": [
+     "24.7"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 49,
+  "key": "Del02",
+  "authors": "P. Deligne",
+  "title": "Cat´egories tensorielles, Mosc. Math. J. 2 (2002), no. 2, 227–248",
+  "year": 2002,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[Del02] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 346",
+    "what": "[Del02] Check the exact input for the finite set attached to a local system against the cited source.",
+    "used_by": [
+     "17.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 50,
+  "key": "DK73",
+  "authors": "P. Deligne and N. Katz",
+  "title": "Groupes de monodromie en g´eom´etrie alg´ebrique. II, S´eminaire de G´eom´etrie Alg´ebrique du Bois-Marie 1967–1969 (SGA 7 II), Lecture Notes in Math. 340, Springer-Verlag, Berlin–New York (1973)",
+  "year": 1973,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[DK73] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 403",
+    "what": "[DK73] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 51,
+  "key": "DM82",
+  "authors": "P. Deligne and J. S. Milne",
+  "title": "Tannakian categories, in Hodge cycles, motives, and Shimura varieties, Lecture Notes in Math. 900, Springer-Verlag, Berlin–New York (1982), pp. 101–228",
+  "year": 1982,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[DM82] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 27",
+    "what": "[DM82] Check the exact input for excursion operators on automorphic functions against the cited source.",
+    "used_by": [
+     "2.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 239, 242, 244",
+    "what": "[DM82] Check the exact input for local input for the critical hecke transform against the cited source.",
+    "used_by": [
+     "15.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 277",
+    "what": "[DM82] Check the exact input for holonomic complexes and de rham comparison against the cited source.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 313",
+    "what": "[DM82] Check the exact input for framing and coordinate at a point against the cited source.",
+    "used_by": [
+     "15.12"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 392",
+    "what": "[DM82] Check the exact input for compare flags on a relatively irreducible system against the cited source.",
+    "used_by": [
+     "19.16"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 396, 397",
+    "what": "[DM82] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 440",
+    "what": "[DM82] Check the exact input for auxiliary group and torus on a curve against the cited source.",
+    "used_by": [
+     "22.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 494",
+    "what": "[DM82] Check the exact input for trace and hecke compatibility over the finite field against the cited source.",
+    "used_by": [
+     "24.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 494",
+    "what": "[DM82] Check the exact input for normalize the satake identification against the cited source.",
+    "used_by": [
+     "24.7"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 52,
+  "key": "DM69",
+  "authors": "P. Deligne and D. Mumford",
+  "title": "The irreducibility of the space of curves of given genus, Inst. Hautes ´Etudes Sci. Publ. Math. 36 (1969), 75–109",
+  "year": 1969,
+  "url": "",
+  "area": "function-fields",
+  "summary": "[DM69] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 421",
+    "what": "[DM69] Check the exact input for control at the auxiliary closed point against the cited source.",
+    "used_by": [
+     "21.11"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 53,
+  "key": "DF24",
+  "authors": "G. Dhillon and J. Færgeman",
+  "title": "Singular support for G-categories, arXiv:2410.18360v3",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2410.18360",
+  "area": "geometric-langlands",
+  "summary": "[DF24] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 322, 323",
+    "what": "[DF24] Check the exact input for produce a nonzero object with prescribed action against the cited source.",
+    "used_by": [
+     "15.15"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 451",
+    "what": "[DF24] Check the exact input for geometrically split eigensheaf construction against the cited source.",
+    "used_by": [
+     "22.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 54,
+  "key": "DDX26",
+  "authors": "P. Dimakis",
+  "title": "D. Dinh, and S. Xu, Lagrangian correspondences for moduli spaces of Higgs bundles and holomorphic connections, arXiv:2604.14127",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2604.14127",
+  "area": "foundations",
+  "summary": "[DDX26] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 55,
+  "key": "Din24",
+  "authors": "D. Dinh",
+  "title": "From λ-connections to PSL2(C)-opers with apparent singularities, arXiv:2411.03244",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2411.03244",
+  "area": "foundations",
+  "summary": "[Din24] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 56,
+  "key": "Dri80",
+  "authors": "V. G. Drinfeld",
+  "title": "Langlands’ conjecture for GL(2) over functional fields, in Proceedings of the International Congress of Mathematicians (Helsinki, 1978), Acad. Sci. Fennica, Helsinki (1980), pp. 565–574",
+  "year": 1980,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Dri80] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 2",
+    "what": "[Dri80] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 57,
+  "key": "FR25",
+  "authors": "J. Færgeman and S. Raskin",
+  "title": "Non-vanishing of geometric Whittaker coefficients for reductive groups, J. Amer. Math. Soc. 38 (2025), no. 4, 919–995. We follow the numbering of arXiv:2207.02955",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2207.02955",
+  "area": "geometric-langlands",
+  "summary": "[FR25] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 318, 322",
+    "what": "[FR25] Check the exact input for produce a nonzero object with prescribed action against the cited source.",
+    "used_by": [
+     "15.15"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 327",
+    "what": "[FR25] Check the exact input for detection for the twisted exceptional forms against the cited source.",
+    "used_by": [
+     "16.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 451",
+    "what": "[FR25] Check the exact input for geometrically split eigensheaf construction against the cited source.",
+    "used_by": [
+     "22.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 58,
+  "key": "FFR10",
+  "authors": "B. Feigin",
+  "title": "E. Frenkel, and L. Rybnikov, Opers with irregular singularity and spectra of the shift of argument subalgebra, Duke Math. J. 155 (2010), no. 2, 337–363",
+  "year": 2010,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[FFR10] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 231",
+    "what": "[FFR10] Check the exact input for oper algebra action on the localized module against the cited source.",
+    "used_by": [
+     "14.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 59,
+  "key": "FFT10",
+  "authors": "B. Feigin",
+  "title": "E. Frenkel, and V. Toledano Laredo, Gaudin models with irregular singularities, Adv. Math. 223 (2010), no. 3, 873–948",
+  "year": 2010,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[FFT10] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 222",
+    "what": "[FFT10] Check the exact input for properties of the localized module against the cited source.",
+    "used_by": [
+     "14.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 222",
+    "what": "[FFT10] Check the exact input for feigin–frenkel centre at critical level against the cited source.",
+    "used_by": [
+     "14.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 60,
+  "key": "Fre05",
+  "authors": "E. Frenkel",
+  "title": "Wakimoto modules, opers and the center at the critical level, Adv. Math. 195 (2005), no. 2, 297–404",
+  "year": 2005,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[Fre05] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 223, 224, 225",
+    "what": "[Fre05] Check the exact input for feigin–frenkel centre at critical level against the cited source.",
+    "used_by": [
+     "14.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 225, 226",
+    "what": "[Fre05] Check the exact input for identify the two centre isomorphisms against the cited source.",
+    "used_by": [
+     "14.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 245, 248",
+    "what": "[Fre05] Check the exact input for local input for the critical hecke transform against the cited source.",
+    "used_by": [
+     "15.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 61,
+  "key": "FG04",
+  "authors": "E. Frenkel and D. Gaitsgory",
+  "title": "D-modules on the affine Grassmannian and representations of affine Kac–Moody algebras, Duke Math. J. 125 (2004), no. 2, 279–327",
+  "year": 2004,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[FG04] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 239, 240",
+    "what": "[FG04] Check the exact input for local input for the critical hecke transform against the cited source.",
+    "used_by": [
+     "15.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 62,
+  "key": "FG06",
+  "authors": "E. Frenkel and D. Gaitsgory",
+  "title": "Local geometric Langlands correspondence and affine Kac–Moody algebras, in Algebraic geometry and number theory, Progr. Math. 253, Birkh¨auser Boston, Boston, MA (2006), pp. 69–260",
+  "year": 2006,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[FG06] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 224, 225",
+    "what": "[FG06] Check the exact input for feigin–frenkel centre at critical level against the cited source.",
+    "used_by": [
+     "14.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 225, 226",
+    "what": "[FG06] Check the exact input for identify the two centre isomorphisms against the cited source.",
+    "used_by": [
+     "14.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 243",
+    "what": "[FG06] Check the exact input for local input for the critical hecke transform against the cited source.",
+    "used_by": [
+     "15.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 63,
+  "key": "FG08",
+  "authors": "E. Frenkel and D. Gaitsgory",
+  "title": "Geometric realizations of Wakimoto modules at the critical level, Duke Math. J. 143 (2008), no. 1, 117–203",
+  "year": 2008,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[FG08] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 225, 226",
+    "what": "[FG08] Check the exact input for identify the two centre isomorphisms against the cited source.",
+    "used_by": [
+     "14.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 239, 243, 244",
+    "what": "[FG08] Check the exact input for local input for the critical hecke transform against the cited source.",
+    "used_by": [
+     "15.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 64,
+  "key": "FG10",
+  "authors": "E. Frenkel and D. Gaitsgory",
+  "title": "Weyl modules and opers without monodromy, in Arithmetic and geometry around quantization, Progr. Math. 279, Birkh¨auser Boston, Boston, MA (2010), pp. 101–121",
+  "year": 2010,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[FG10] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 227",
+    "what": "[FG10] Check the exact input for local centre with marked points against the cited source.",
+    "used_by": [
+     "14.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 65,
+  "key": "FT06",
+  "authors": "E. Frenkel and C. Teleman",
+  "title": "Self-extensions of Verma modules and differential forms on opers, Compos. Math. 142 (2006), no. 2, 477–500",
+  "year": 2006,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[FT06] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 239",
+    "what": "[FT06] Check the exact input for local input for the critical hecke transform against the cited source.",
+    "used_by": [
+     "15.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 66,
+  "key": "GKRV22",
+  "authors": "D. Gaitsgory",
+  "title": "D. Kazhdan, N. Rozenblyum, and Y. Varshavsky, A toy model for the Drinfeld–Lafforgue shtuka construction, Indag. Math. (N.S.) 33 (2022), no. 1, 39–189",
+  "year": 2022,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[GKRV22] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 438",
+    "what": "[GKRV22] Check the exact input for auxiliary group and torus on a curve against the cited source.",
+    "used_by": [
+     "22.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 443, 444, 445",
+    "what": "[GKRV22] Check the exact input for universal systems and the hecke action against the cited source.",
+    "used_by": [
+     "22.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 451",
+    "what": "[GKRV22] Check the exact input for geometrically split eigensheaf construction against the cited source.",
+    "used_by": [
+     "22.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 67,
+  "key": "GLR26",
+  "authors": "D. Gaitsgory",
+  "title": "V. Lafforgue, and S. Raskin, The unramified Arthur–Ramanujan conjecture, arXiv:2612.29494",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.29494",
+  "area": "automorphic-forms",
+  "summary": "[GLR26] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 3",
+    "what": "[GLR26] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 68,
+  "key": "GR24a",
+  "authors": "D. Gaitsgory and S. Raskin",
+  "title": "Proof of the geometric Langlands conjecture I: construction of the functor, arXiv:2405.03599",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2405.03599",
+  "area": "geometric-langlands",
+  "summary": "[GR24a] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 434",
+    "what": "[GR24a] Check the exact input for geometric calculation for split eigensheaves against the cited source.",
+    "used_by": [
+     "22.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 69,
+  "key": "GR24b",
+  "authors": "D. Gaitsgory and S. Raskin",
+  "title": "Proof of the geometric Langlands conjecture V: the multiplicity one theorem, arXiv:2409.09856",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2409.09856",
+  "area": "foundations",
+  "summary": "[GR24b] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 70,
+  "key": "GR25",
+  "authors": "D. Gaitsgory and S. Raskin",
+  "title": "Geometric Langlands in positive characteristic from characteristic zero, arXiv:2508.02237",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2508.02237",
+  "area": "geometric-langlands",
+  "summary": "[GR25] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 3",
+    "what": "[GR25] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 394",
+    "what": "[GR25] Check the exact input for étale and complex coefficient conventions against the cited source.",
+    "used_by": [
+     "20.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 434, 436",
+    "what": "[GR25] Check the exact input for geometric calculation for split eigensheaves against the cited source.",
+    "used_by": [
+     "22.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 450, 451",
+    "what": "[GR25] Check the exact input for geometrically split eigensheaf construction against the cited source.",
+    "used_by": [
+     "22.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 71,
+  "key": "GR17a",
+  "authors": "D. Gaitsgory and N. Rozenblyum",
+  "title": "A study in derived algebraic geometry. Vol. I. Correspondences and duality, Math. Surveys Monogr. 221, Amer. Math. Soc., Providence, RI (2017)",
+  "year": 2017,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[GR17a] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 430, 431",
+    "what": "[GR17a] Check the exact input for quotient description of the parameter stack against the cited source.",
+    "used_by": [
+     "22.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 72,
+  "key": "GR17b",
+  "authors": "D. Gaitsgory and N. Rozenblyum",
+  "title": "A study in derived algebraic geometry. Vol. II. Deformations, Lie theory and formal geometry, Math. Surveys Monogr. 221, Amer. Math. Soc., Providence, RI (2017)",
+  "year": 2017,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[GR17b] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 296, 297, 306",
+    "what": "[GR17b] Check the exact input for regularity on an exhaustion of a smooth stack against the cited source.",
+    "used_by": [
+     "15.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 317, 318",
+    "what": "[GR17b] Check the exact input for produce a nonzero object with prescribed action against the cited source.",
+    "used_by": [
+     "15.15"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 430, 431",
+    "what": "[GR17b] Check the exact input for quotient description of the parameter stack against the cited source.",
+    "used_by": [
+     "22.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 73,
+  "key": "GV25",
+  "authors": "D. Gaitsgory and Y. Varshavsky",
+  "title": "Local terms for the categorical trace, Adv. Math. 470 (2025), Paper No. 110223, 67 pp",
+  "year": 2025,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[GV25] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 507, 508, 509, 510, 511",
+    "what": "[GV25] Check the exact input for from a cuspidal function to occurrence against the cited source.",
+    "used_by": [
+     "25.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 74,
+  "key": "GHSBP24",
+  "authors": "W. T. Gan",
+  "title": "M. Harris, W. Sawin, and R. Beuzart-Plessis, Local parameters of supercuspidal representations, Forum Math. Pi 12 (2024), Paper No. e13, 41 pp",
+  "year": 2024,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[GHSBP24] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 522",
+    "what": "[GHSBP24] Check the exact input for remove the auxiliary place for full level against the cited source.",
+    "used_by": [
+     "25.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 75,
+  "key": "Gar96",
+  "authors": "M. A. Garuti",
+  "title": "Prolongement de revˆetements galoisiens en g´eom´etrie rigide, Compos. Math. 104 (1996), no. 3, 305–331",
+  "year": 1996,
+  "url": "",
+  "area": "foundations",
+  "summary": "[Gar96] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 76,
+  "key": "GL17",
+  "authors": "A. Genestier and V. Lafforgue",
+  "title": "Chtoucas restreints pour les groupes r´eductifs et param´etrisation de Langlands locale, arXiv:1709.00978",
+  "year": 2017,
+  "url": "https://arxiv.org/abs/1709.00978",
+  "area": "automorphic-forms",
+  "summary": "[GL17] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 11",
+    "what": "[GL17] Check the exact input for parameters, excursion spaces and occurrence against the cited source.",
+    "used_by": [
+     "2.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 517, 518, 519",
+    "what": "[GL17] Check the exact input for local calculation with the modulus character against the cited source.",
+    "used_by": [
+     "25.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 521, 522, 523, 524",
+    "what": "[GL17] Check the exact input for remove the auxiliary place for full level against the cited source.",
+    "used_by": [
+     "25.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 77,
+  "key": "GP26",
+  "authors": "P. Gille and R. Parimala",
+  "title": "A local-global principle for twisted flag varieties, Invent. Math. 244 (2026), no. 2, 617–641",
+  "year": 2026,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[GP26] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 392",
+    "what": "[GP26] Check the exact input for compare flags on a relatively irreducible system against the cited source.",
+    "used_by": [
+     "19.16"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 78,
+  "key": "GRS11",
+  "authors": "D. Ginzburg",
+  "title": "S. Rallis, and D. Soudry, The descent map from automorphic representations of GL(n) to classical groups, World Scientific Publishing Co. Pte. Ltd., Hackensack, NJ (2011)",
+  "year": 2011,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[GRS11] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 103",
+    "what": "[GRS11] Check the exact input for even rank descent data against the cited source.",
+    "used_by": [
+     "8.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 112",
+    "what": "[GRS11] Check the exact input for local characters and indices against the cited source.",
+    "used_by": [
+     "9.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 79,
+  "key": "SGA1",
+  "authors": "A. Grothendieck",
+  "title": "Revˆetements ´etales et groupe fondamental (SGA 1), S´eminaire de G´eom´etrie Alg´ebrique du Bois Marie 1960–61, with two expos´es by M. Raynaud, updated and annotated reprint of the 1971 original, Doc. Math. (Paris) 3, Soc. Math. France, Paris (2003)",
+  "year": 2003,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[SGA1] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 267",
+    "what": "[SGA1] Check the exact input for holonomic complexes and de rham comparison against the cited source.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 80,
+  "key": "HR10",
+  "authors": "T. J. Haines and S. Rostami",
+  "title": "The Satake isomorphism for special maximal parahoric Hecke algebras, Represent. Theory 14 (2010), 264–284",
+  "year": 2010,
+  "url": "",
+  "area": "parameters",
+  "summary": "[HR10] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 8",
+    "what": "[HR10] Check the exact input for parameters, excursion spaces and occurrence against the cited source.",
+    "used_by": [
+     "2.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 13",
+    "what": "[HR10] Check the exact input for unramified twists and spherical characters against the cited source.",
+    "used_by": [
+     "2.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 81,
+  "key": "HR19",
+  "authors": "J. Hall and D. Rydh",
+  "title": "Coherent Tannaka duality and algebraicity of Hom-stacks, Algebra Number Theory 13 (2019), no. 7, 1633–1675",
+  "year": 2019,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[HR19] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 130",
+    "what": "[HR19] Check the exact input for families of proper flat curves against the cited source.",
+    "used_by": [
+     "10.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 191",
+    "what": "[HR19] Check the exact input for twisted bundles and the hitchin map against the cited source.",
+    "used_by": [
+     "13.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 374",
+    "what": "[HR19] Check the exact input for families of bundles with additional structure against the cited source.",
+    "used_by": [
+     "19.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 394",
+    "what": "[HR19] Check the exact input for étale and complex coefficient conventions against the cited source.",
+    "used_by": [
+     "20.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 82,
+  "key": "HS23",
+  "authors": "D. Hansen and P. Scholze",
+  "title": "Relative perversity, Commun. Amer. Math. Soc. 3 (2023), 631–668",
+  "year": 2023,
+  "url": "",
+  "area": "sheaf-theory",
+  "summary": "[HS23] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 28",
+    "what": "[HS23] Check the exact input for excursion operators on automorphic functions against the cited source.",
+    "used_by": [
+     "2.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 126",
+    "what": "[HS23] Check the exact input for vanishing cycles and higgs covectors against the cited source.",
+    "used_by": [
+     "10.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 153",
+    "what": "[HS23] Check the exact input for compare isolated modifications and their sheaves against the cited source.",
+    "used_by": [
+     "11.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 175",
+    "what": "[HS23] Check the exact input for compare the geometric models against the cited source.",
+    "used_by": [
+     "12.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 180, 182, 184",
+    "what": "[HS23] Check the exact input for specialization of the comparison data against the cited source.",
+    "used_by": [
+     "12.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 402, 403",
+    "what": "[HS23] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 439",
+    "what": "[HS23] Check the exact input for auxiliary group and torus on a curve against the cited source.",
+    "used_by": [
+     "22.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 443, 448",
+    "what": "[HS23] Check the exact input for universal systems and the hecke action against the cited source.",
+    "used_by": [
+     "22.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 474, 475, 478, 480",
+    "what": "[HS23] Check the exact input for verify the hypotheses of comparison against the cited source.",
+    "used_by": [
+     "24.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 495, 496",
+    "what": "[HS23] Check the exact input for trace and hecke compatibility over the finite field against the cited source.",
+    "used_by": [
+     "24.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 495",
+    "what": "[HS23] Check the exact input for normalize the satake identification against the cited source.",
+    "used_by": [
+     "24.7"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 83,
+  "key": "Har75",
+  "authors": "G. Harder",
+  "title": "¨Uber die Galoiskohomologie halbeinfacher algebraischer Gruppen. III, J. Reine Angew. Math. 274/275 (1975), 125–138",
+  "year": 1975,
+  "url": "",
+  "area": "parameters",
+  "summary": "[Har75] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 11",
+    "what": "[Har75] Check the exact input for parameters, excursion spaces and occurrence against the cited source.",
+    "used_by": [
+     "2.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 26",
+    "what": "[Har75] Check the exact input for excursion operators on automorphic functions against the cited source.",
+    "used_by": [
+     "2.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 117",
+    "what": "[Har75] Check the exact input for the unitary hasse kernel and cusp forms against the cited source.",
+    "used_by": [
+     "9.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 84,
+  "key": "Heb23",
+  "authors": "A. H´ebert",
+  "title": "Kato’s irreducibility criterion for Kac–Moody groups over local fields, Represent. Theory 27 (2023), 1208–1227",
+  "year": 2023,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Heb23] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 524",
+    "what": "[Heb23] Check the exact input for remove the auxiliary place for full level against the cited source.",
+    "used_by": [
+     "25.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 524",
+    "what": "[Heb23] Check the exact input for a rank one example against the cited source.",
+    "used_by": [
+     "25.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 85,
+  "key": "Hei10",
+  "authors": "J. Heinloth",
+  "title": "Uniformization of G-bundles, Math. Ann. 347 (2010), no. 3, 499–528",
+  "year": 2010,
+  "url": "",
+  "area": "stacks",
+  "summary": "[Hei10] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 191",
+    "what": "[Hei10] Check the exact input for twisted bundles and the hitchin map against the cited source.",
+    "used_by": [
+     "13.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 206",
+    "what": "[Hei10] Check the exact input for negative simple root vectors in oper coordinates against the cited source.",
+    "used_by": [
+     "14.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 86,
+  "key": "HTT08",
+  "authors": "R. Hotta",
+  "title": "K. Takeuchi, and T. Tanisaki, D-modules, perverse sheaves, and representation theory, Progr. Math. 236, Birkh¨auser Boston, Boston, MA (2008)",
+  "year": 2008,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[HTT08] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 191",
+    "what": "[HTT08] Check the exact input for twisted bundles and the hitchin map against the cited source.",
+    "used_by": [
+     "13.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 199, 200, 203",
+    "what": "[HTT08] Check the exact input for singular support with moving hecke legs against the cited source.",
+    "used_by": [
+     "13.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 234",
+    "what": "[HTT08] Check the exact input for support bounds for higher tor against the cited source.",
+    "used_by": [
+     "14.14"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 264, 266, 267, 273, 277, 278",
+    "what": "[HTT08] Check the exact input for holonomic complexes and de rham comparison against the cited source.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 288, 289, 290, 291, 292, 293, 308",
+    "what": "[HTT08] Check the exact input for regularity on an exhaustion of a smooth stack against the cited source.",
+    "used_by": [
+     "15.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 309",
+    "what": "[HTT08] Check the exact input for framing and coordinate at a point against the cited source.",
+    "used_by": [
+     "15.12"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 317, 318, 320, 321",
+    "what": "[HTT08] Check the exact input for produce a nonzero object with prescribed action against the cited source.",
+    "used_by": [
+     "15.15"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 324",
+    "what": "[HTT08] Check the exact input for construct an eigensheaf from a marked oper against the cited source.",
+    "used_by": [
+     "15.17"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 338",
+    "what": "[HTT08] Check the exact input for families of critical modules against the cited source.",
+    "used_by": [
+     "17.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 344, 345",
+    "what": "[HTT08] Check the exact input for the finite set attached to a local system against the cited source.",
+    "used_by": [
+     "17.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 352",
+    "what": "[HTT08] Check the exact input for coherent modules in a family against the cited source.",
+    "used_by": [
+     "17.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 355",
+    "what": "[HTT08] Check the exact input for generation by opers with apparent singularities against the cited source.",
+    "used_by": [
+     "17.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 87,
+  "key": "Hu26a",
+  "authors": "B. Hu",
+  "title": "Arthur multiplicities over global function fields, draft notes, GitHub repository, commit fee59b7 (December 27, 2026), https://github.com/Rogerhu12/Langlands",
+  "year": 2026,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Hu26a] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 3",
+    "what": "[Hu26a] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 88,
+  "key": "Hu26b",
+  "authors": "B. Hu",
+  "title": "Automorphic realization of Langlands parameters for split groups over global function fields, I. Arithmetic foundations and the main theorems, Hexagon:2611.00398",
+  "year": 2026,
+  "url": "",
+  "area": "smooth-representations",
+  "summary": "[Hu26b] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 2, 3",
+    "what": "[Hu26b] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 73",
+    "what": "[Hu26b] Check the exact input for occurrence for even orthogonal covers against the cited source.",
+    "used_by": [
+     "6.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 76",
+    "what": "[Hu26b] Check the exact input for occurrence in type c against the cited source.",
+    "used_by": [
+     "6.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 89,
+  "key": "Hu26c",
+  "authors": "B. Hu",
+  "title": "Automorphic realization of Langlands parameters for split groups over global function fields, II. The geometric construction, Hexagon:2611.00399",
+  "year": 2026,
+  "url": "",
+  "area": "sheaf-theory",
+  "summary": "[Hu26c] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 2, 3",
+    "what": "[Hu26c] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 127",
+    "what": "[Hu26c] Check the exact input for vanishing cycles and higgs covectors against the cited source.",
+    "used_by": [
+     "10.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 415",
+    "what": "[Hu26c] Check the exact input for two traits for specialization against the cited source.",
+    "used_by": [
+     "21.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 417, 418",
+    "what": "[Hu26c] Check the exact input for lift the curve with marked points against the cited source.",
+    "used_by": [
+     "21.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 420",
+    "what": "[Hu26c] Check the exact input for control at the auxiliary closed point against the cited source.",
+    "used_by": [
+     "21.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 473",
+    "what": "[Hu26c] Check the exact input for two stages of specialization against the cited source.",
+    "used_by": [
+     "24.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 474",
+    "what": "[Hu26c] Check the exact input for verify the hypotheses of comparison against the cited source.",
+    "used_by": [
+     "24.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 500, 501, 502, 503, 507",
+    "what": "[Hu26c] Check the exact input for from a cuspidal function to occurrence against the cited source.",
+    "used_by": [
+     "25.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 90,
+  "key": "Hu26d",
+  "authors": "B. Hu",
+  "title": "Automorphic realization of Langlands parameters for split groups over global function fields, III. Classical groups, Hexagon:2611.00402",
+  "year": 2026,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Hu26d] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 2, 3",
+    "what": "[Hu26d] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 56",
+    "what": "[Hu26d] Check the exact input for occurrence in split type a against the cited source.",
+    "used_by": [
+     "5.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 57, 58, 59, 60, 62",
+    "what": "[Hu26d] Check the exact input for residual representation for descent against the cited source.",
+    "used_by": [
+     "5.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 63",
+    "what": "[Hu26d] Check the exact input for stabilizer of the descent character against the cited source.",
+    "used_by": [
+     "5.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 64",
+    "what": "[Hu26d] Check the exact input for occurrence in type b against the cited source.",
+    "used_by": [
+     "5.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 67, 68",
+    "what": "[Hu26d] Check the exact input for local descent of unramified data against the cited source.",
+    "used_by": [
+     "6.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 67, 68",
+    "what": "[Hu26d] Check the exact input for twisted jacquet module of the induced representation against the cited source.",
+    "used_by": [
+     "6.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 70, 71",
+    "what": "[Hu26d] Check the exact input for occurrence for even orthogonal covers against the cited source.",
+    "used_by": [
+     "6.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 71",
+    "what": "[Hu26d] Check the exact input for choose the quadratic kernel for descent against the cited source.",
+    "used_by": [
+     "6.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 74, 75, 76, 77",
+    "what": "[Hu26d] Check the exact input for occurrence in type c against the cited source.",
+    "used_by": [
+     "6.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 76",
+    "what": "[Hu26d] Check the exact input for whittaker nonvanishing and the spherical eigenvalue against the cited source.",
+    "used_by": [
+     "6.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 81",
+    "what": "[Hu26d] Check the exact input for decompose the unitary parameter against the cited source.",
+    "used_by": [
+     "7.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 91, 92",
+    "what": "[Hu26d] Check the exact input for residual representation on the larger unitary group against the cited source.",
+    "used_by": [
+     "7.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 91,
+  "key": "Hum90",
+  "authors": "J. E. Humphreys",
+  "title": "Reflection groups and Coxeter groups, Cambridge Stud. Adv. Math. 29, Cambridge Univ. Press, Cambridge (1990)",
+  "year": 1990,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Hum90] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 524",
+    "what": "[Hum90] Check the exact input for remove the auxiliary place for full level against the cited source.",
+    "used_by": [
+     "25.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 92,
+  "key": "HS16",
+  "authors": "J. Hundley and E. Sayag",
+  "title": "Descent construction for GSpin groups, Mem. Amer. Math. Soc. 243 (2016), no. 1148",
+  "year": 2016,
+  "url": "",
+  "area": "foundations",
+  "summary": "[HS16] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 93,
+  "key": "Ill05",
+  "authors": "L. Illusie",
+  "title": "Grothendieck’s existence theorem in formal geometry, in Fundamental algebraic geometry: Grothendieck’s FGA explained, Math. Surveys Monogr. 123, Amer. Math. Soc., Providence, RI (2005), pp. 179–233",
+  "year": 2005,
+  "url": "",
+  "area": "function-fields",
+  "summary": "[Ill05] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 416",
+    "what": "[Ill05] Check the exact input for choose auxiliary points on the curve against the cited source.",
+    "used_by": [
+     "21.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 94,
+  "key": "JL70",
+  "authors": "H. Jacquet and R. P. Langlands",
+  "title": "Automorphic forms on GL(2), Lecture Notes in Math. 114, Springer-Verlag, Berlin–New York (1970)",
+  "year": 1970,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[JL70] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 103",
+    "what": "[JL70] Check the exact input for even rank descent data against the cited source.",
+    "used_by": [
+     "8.7"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 95,
+  "key": "Jan98",
+  "authors": "J. C. Jantzen",
+  "title": "Representations of Lie algebras in prime characteristic, in Representation theories and algebraic geometry (Montreal, PQ, 1997), NATO Adv. Sci. Inst. Ser. C: Math. Phys. Sci. 514, Kluwer Acad. Publ., Dordrecht (1998), pp. 185–235",
+  "year": 1998,
+  "url": "",
+  "area": "reductive-groups",
+  "summary": "[Jan98] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 149",
+    "what": "[Jan98] Check the exact input for geometry of modifications for the auxiliary group against the cited source.",
+    "used_by": [
+     "11.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 96,
+  "key": "KW76",
+  "authors": "V. Kac and B. Weisfeiler",
+  "title": "Coadjoint action of a semi-simple algebraic group and the center of the enveloping algebra in characteristic p, Indag. Math. 38 (1976), no. 2, 136–151",
+  "year": 1976,
+  "url": "",
+  "area": "reductive-groups",
+  "summary": "[KW76] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 149",
+    "what": "[KW76] Check the exact input for geometry of modifications for the auxiliary group against the cited source.",
+    "used_by": [
+     "11.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 97,
+  "key": "KS90",
+  "authors": "M. Kashiwara and P. Schapira",
+  "title": "Sheaves on manifolds, Grundlehren Math. Wiss. 292, Springer-Verlag, Berlin (1990)",
+  "year": 1990,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[KS90] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 189, 191",
+    "what": "[KS90] Check the exact input for twisted bundles and the hitchin map against the cited source.",
+    "used_by": [
+     "13.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 195, 196, 197",
+    "what": "[KS90] Check the exact input for nilpotent covectors on a smooth chart against the cited source.",
+    "used_by": [
+     "13.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 200, 202",
+    "what": "[KS90] Check the exact input for singular support with moving hecke legs against the cited source.",
+    "used_by": [
+     "13.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 295, 306",
+    "what": "[KS90] Check the exact input for regularity on an exhaustion of a smooth stack against the cited source.",
+    "used_by": [
+     "15.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 329",
+    "what": "[KS90] Check the exact input for detection for the twisted exceptional forms against the cited source.",
+    "used_by": [
+     "16.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 402, 403, 404",
+    "what": "[KS90] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 437",
+    "what": "[KS90] Check the exact input for geometric calculation for split eigensheaves against the cited source.",
+    "used_by": [
+     "22.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 470",
+    "what": "[KS90] Check the exact input for étale complexes on the varying form against the cited source.",
+    "used_by": [
+     "23.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 98,
+  "key": "Kat81",
+  "authors": "S. Kato",
+  "title": "Irreducibility of principal series representations for Hecke algebras of affine type, J. Fac. Sci. Univ. Tokyo Sect. IA Math. 28 (1981), no. 3, 929–943",
+  "year": 1981,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Kat81] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 524",
+    "what": "[Kat81] Check the exact input for remove the auxiliary place for full level against the cited source.",
+    "used_by": [
+     "25.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 524",
+    "what": "[Kat81] Check the exact input for a rank one example against the cited source.",
+    "used_by": [
+     "25.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 99,
+  "key": "KR25",
+  "authors": "A. A. Khan and D. Rydh",
+  "title": "Virtual Cartier divisors and blow-ups, Selecta Math. (N.S.) 31 (2025), no. 4, Paper No. 67, 28 pp",
+  "year": 2025,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[KR25] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 430",
+    "what": "[KR25] Check the exact input for quotient description of the parameter stack against the cited source.",
+    "used_by": [
+     "22.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 100,
+  "key": "Kos63",
+  "authors": "B. Kostant",
+  "title": "Lie group representations on polynomial rings, Amer. J. Math. 85 (1963), no. 3, 327–404",
+  "year": 1963,
+  "url": "",
+  "area": "stacks",
+  "summary": "[Kos63] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 191",
+    "what": "[Kos63] Check the exact input for twisted bundles and the hitchin map against the cited source.",
+    "used_by": [
+     "13.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 101,
+  "key": "Laf02",
+  "authors": "L. Lafforgue",
+  "title": "Chtoucas de Drinfeld et correspondance de Langlands, Invent. Math. 147 (2002), no. 1, 1–241",
+  "year": 2002,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Laf02] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 2",
+    "what": "[Laf02] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 12",
+    "what": "[Laf02] Check the exact input for arithmetic and geometric monodromy closures against the cited source.",
+    "used_by": [
+     "2.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 54, 55",
+    "what": "[Laf02] Check the exact input for general linear cuspidal data from the constituents against the cited source.",
+    "used_by": [
+     "5.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 58",
+    "what": "[Laf02] Check the exact input for residual representation for descent against the cited source.",
+    "used_by": [
+     "5.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 81",
+    "what": "[Laf02] Check the exact input for decompose the unitary parameter against the cited source.",
+    "used_by": [
+     "7.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 119, 120",
+    "what": "[Laf02] Check the exact input for compare the representations over e and f against the cited source.",
+    "used_by": [
+     "9.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 102,
+  "key": "Laf18",
+  "authors": "V. Lafforgue",
+  "title": "Chtoucas pour les groupes r´eductifs et param´etrisation de Langlands globale, J. Amer. Math. Soc. 31 (2018), no. 3, 719–891",
+  "year": 2018,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Laf18] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 2, 3",
+    "what": "[Laf18] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 9, 10, 11",
+    "what": "[Laf18] Check the exact input for parameters, excursion spaces and occurrence against the cited source.",
+    "used_by": [
+     "2.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 21, 22",
+    "what": "[Laf18] Check the exact input for adjoint and abelian quotients of the source against the cited source.",
+    "used_by": [
+     "2.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 22, 23, 24, 25, 26, 27, 28, 29",
+    "what": "[Laf18] Check the exact input for excursion operators on automorphic functions against the cited source.",
+    "used_by": [
+     "2.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 31",
+    "what": "[Laf18] Check the exact input for recognize semisimple frobenius classes against the cited source.",
+    "used_by": [
+     "3.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 55",
+    "what": "[Laf18] Check the exact input for whittaker characters and similitude levels against the cited source.",
+    "used_by": [
+     "5.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 73",
+    "what": "[Laf18] Check the exact input for occurrence for even orthogonal covers against the cited source.",
+    "used_by": [
+     "6.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 285",
+    "what": "[Laf18] Check the exact input for natural endomorphism at a framed point against the cited source.",
+    "used_by": [
+     "15.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 333, 335",
+    "what": "[Laf18] Check the exact input for reconstruction in the eigensheaf category against the cited source.",
+    "used_by": [
+     "16.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 335",
+    "what": "[Laf18] Check the exact input for generate from a perverse subobject against the cited source.",
+    "used_by": [
+     "16.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 443, 448",
+    "what": "[Laf18] Check the exact input for universal systems and the hecke action against the cited source.",
+    "used_by": [
+     "22.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 488",
+    "what": "[Laf18] Check the exact input for finite level bundle stacks against the cited source.",
+    "used_by": [
+     "24.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 492, 493, 494, 495, 497, 498",
+    "what": "[Laf18] Check the exact input for trace and hecke compatibility over the finite field against the cited source.",
+    "used_by": [
+     "24.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 493, 494, 495",
+    "what": "[Laf18] Check the exact input for normalize the satake identification against the cited source.",
+    "used_by": [
+     "24.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 503, 504, 510, 512, 514, 515, 516, 517",
+    "what": "[Laf18] Check the exact input for from a cuspidal function to occurrence against the cited source.",
+    "used_by": [
+     "25.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 103,
+  "key": "Lan70",
+  "authors": "R. P. Langlands",
+  "title": "Problems in the theory of automorphic forms, in Lectures in modern analysis and applications III, Lecture Notes in Math. 170, Springer-Verlag, Berlin–New York (1970), pp. 18–61",
+  "year": 1970,
+  "url": "",
+  "area": "foundations",
+  "summary": "[Lan70] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 104,
+  "key": "Lan79",
+  "authors": "R. P. Langlands",
+  "title": "On the notion of an automorphic representation. A supplement to the preceding paper, in Automorphic forms, representations and L-functions (Corvallis, Ore., 1977), Part 1, Proc. Sympos. Pure Math. 33, Amer. Math. Soc., Providence, RI (1979), pp. 203–207",
+  "year": 1979,
+  "url": "",
+  "area": "parameters",
+  "summary": "[Lan79] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 2",
+    "what": "[Lan79] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 15, 16",
+    "what": "[Lan79] Check the exact input for attach one parameter at all required places against the cited source.",
+    "used_by": [
+     "2.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 49",
+    "what": "[Lan79] Check the exact input for constant terms at full level against the cited source.",
+    "used_by": [
+     "4.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 105,
+  "key": "Lan97",
+  "authors": "R. P. Langlands",
+  "title": "Representations of abelian algebraic groups, Pacific J. Math. 181 (1997), no. 3, 231–250",
+  "year": 1997,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Lan97] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 36, 37, 38",
+    "what": "[Lan97] Check the exact input for assemble automorphic data for a levi against the cited source.",
+    "used_by": [
+     "3.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 106,
+  "key": "LS97",
+  "authors": "Y. Laszlo and C. Sorger",
+  "title": "The line bundles on the moduli of parabolic G-bundles over curves and their sections, Ann. Sci. ´Ecole Norm. Sup. (4) 30 (1997), no. 4, 499–525",
+  "year": 1997,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[LS97] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 215",
+    "what": "[LS97] Check the exact input for line bundle for critical twisting against the cited source.",
+    "used_by": [
+     "14.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 107,
+  "key": "LH23",
+  "authors": "S. D. Li-Huerta",
+  "title": "Local-global compatibility over function fields, arXiv:2301.09711",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2301.09711",
+  "area": "parameters",
+  "summary": "[LH23] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 11",
+    "what": "[LH23] Check the exact input for parameters, excursion spaces and occurrence against the cited source.",
+    "used_by": [
+     "2.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 108,
+  "key": "LZ12",
+  "authors": "Y. Liu and W. Zheng",
+  "title": "Enhanced six operations and base change theorem for higher Artin stacks, arXiv:1211.5948",
+  "year": 2012,
+  "url": "https://arxiv.org/abs/1211.5948",
+  "area": "automorphic-forms",
+  "summary": "[LZ12] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 502, 505",
+    "what": "[LZ12] Check the exact input for from a cuspidal function to occurrence against the cited source.",
+    "used_by": [
+     "25.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 109,
+  "key": "Lom09",
+  "authors": "L. A. Lomel´ı",
+  "title": "Functoriality for the classical groups over function fields, Int. Math. Res. Not. IMRN (2009), no. 22, 4271–4335",
+  "year": 2009,
+  "url": "",
+  "area": "foundations",
+  "summary": "[Lom09] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 110,
+  "key": "Lom19",
+  "authors": "L. A. Lomel´ı",
+  "title": "Rationality and holomorphy of Langlands–Shahidi L-functions over function fields, Math. Z. 291 (2019), no. 1–2, 711–739",
+  "year": 2019,
+  "url": "",
+  "area": "foundations",
+  "summary": "[Lom19] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 111,
+  "key": "Lom26",
+  "authors": "L. A. Lomel´ı",
+  "title": "Ramanujan conjecture and Riemann hypothesis for the unitary groups over function fields, arXiv:2610.23985",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.23985",
+  "area": "foundations",
+  "summary": "[Lom26] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 112,
+  "key": "LZ22",
+  "authors": "Q. Lu and W. Zheng",
+  "title": "Categorical traces and a relative Lefschetz–Verdier formula, Forum Math. Sigma 10 (2022), Paper No. e10, 24 pp",
+  "year": 2022,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[LZ22] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 502, 503, 504, 506, 507",
+    "what": "[LZ22] Check the exact input for from a cuspidal function to occurrence against the cited source.",
+    "used_by": [
+     "25.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 113,
+  "key": "Lur09",
+  "authors": "J. Lurie",
+  "title": "Higher topos theory, Ann. of Math. Stud. 170, Princeton Univ. Press, Princeton, NJ (2009)",
+  "year": 2009,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Lur09] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 296",
+    "what": "[Lur09] Check the exact input for regularity on an exhaustion of a smooth stack against the cited source.",
+    "used_by": [
+     "15.11"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 114,
+  "key": "Mac95",
+  "authors": "I. G. Macdonald",
+  "title": "Symmetric functions and Hall polynomials, 2nd ed., with contributions by A. Zelevinsky, Oxford Math. Monogr., Oxford Univ. Press, New York (1995)",
+  "year": 1995,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[Mac95] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 346",
+    "what": "[Mac95] Check the exact input for the finite set attached to a local system against the cited source.",
+    "used_by": [
+     "17.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 115,
+  "key": "Mas16",
+  "authors": "D. B. Massey",
+  "title": "Natural commuting of vanishing cycles and the Verdier dual, Pacific J. Math. 284 (2016), no. 2, 431–437",
+  "year": 2016,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Mas16] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 437",
+    "what": "[Mas16] Check the exact input for geometric calculation for split eigensheaves against the cited source.",
+    "used_by": [
+     "22.5"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 116,
+  "key": "MS22",
+  "authors": "L. G. Maxim and J. Sch¨urmann",
+  "title": "Constructible sheaf complexes in complex geometry and applications, in Handbook of geometry and topology of singularities III, Springer, Cham (2022), pp. 679–791",
+  "year": 2022,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[MS22] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 191",
+    "what": "[MS22] Check the exact input for twisted bundles and the hitchin map against the cited source.",
+    "used_by": [
+     "13.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 195",
+    "what": "[MS22] Check the exact input for nilpotent covectors on a smooth chart against the cited source.",
+    "used_by": [
+     "13.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 234",
+    "what": "[MS22] Check the exact input for support bounds for higher tor against the cited source.",
+    "used_by": [
+     "14.14"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 337",
+    "what": "[MS22] Check the exact input for reconstruction in the eigensheaf category against the cited source.",
+    "used_by": [
+     "16.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 403, 404",
+    "what": "[MS22] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 437",
+    "what": "[MS22] Check the exact input for geometric calculation for split eigensheaves against the cited source.",
+    "used_by": [
+     "22.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 470",
+    "what": "[MS22] Check the exact input for étale complexes on the varying form against the cited source.",
+    "used_by": [
+     "23.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 117,
+  "key": "MRR23",
+  "authors": "A. Mayeux",
+  "title": "T. Richarz, and M. Romagny, N´eron blowups and low-degree cohomological applications, Algebr. Geom. 10 (2023), no. 6, 729–753",
+  "year": 2023,
+  "url": "",
+  "area": "sheaf-theory",
+  "summary": "[MRR23] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 490",
+    "what": "[MRR23] Check the exact input for trace and hecke compatibility over the finite field against the cited source.",
+    "used_by": [
+     "24.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 118,
+  "key": "Mil80",
+  "authors": "J. S. Milne",
+  "title": "´Etale cohomology, Princeton Math. Ser. 33, Princeton Univ. Press, Princeton, NJ (1980)",
+  "year": 1980,
+  "url": "",
+  "area": "parameters",
+  "summary": "[Mil80] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 45, 46",
+    "what": "[Mil80] Check the exact input for torus coefficients for the lifting obstruction against the cited source.",
+    "used_by": [
+     "4.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 119,
+  "key": "MV07",
+  "authors": "I. Mirkovi´c and K. Vilonen",
+  "title": "Geometric Langlands duality and representations of algebraic groups over commutative rings, Ann. of Math. (2) 166 (2007), no. 1, 95–143",
+  "year": 2007,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[MV07] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 191",
+    "what": "[MV07] Check the exact input for twisted bundles and the hitchin map against the cited source.",
+    "used_by": [
+     "13.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 203",
+    "what": "[MV07] Check the exact input for singular support with moving hecke legs against the cited source.",
+    "used_by": [
+     "13.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 277",
+    "what": "[MV07] Check the exact input for holonomic complexes and de rham comparison against the cited source.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 282",
+    "what": "[MV07] Check the exact input for hecke calculation after specialization of the oper algebra against the cited source.",
+    "used_by": [
+     "15.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 284",
+    "what": "[MV07] Check the exact input for natural endomorphism at a framed point against the cited source.",
+    "used_by": [
+     "15.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 330",
+    "what": "[MV07] Check the exact input for detection for the twisted exceptional forms against the cited source.",
+    "used_by": [
+     "16.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 330",
+    "what": "[MV07] Check the exact input for perverse sheaf on the adjoint bundle stack against the cited source.",
+    "used_by": [
+     "16.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 342",
+    "what": "[MV07] Check the exact input for construct oper data from a local system against the cited source.",
+    "used_by": [
+     "17.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 396, 397, 398",
+    "what": "[MV07] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 444",
+    "what": "[MV07] Check the exact input for universal systems and the hecke action against the cited source.",
+    "used_by": [
+     "22.9"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 120,
+  "key": "MW95",
+  "authors": "C. Mœglin and J.-L. Waldspurger",
+  "title": "Spectral decomposition and Eisenstein series. Une paraphrase de l’´Ecriture, Cambridge Tracts in Math. 113, Cambridge Univ. Press, Cambridge (1995)",
+  "year": 1995,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[MW95] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 8",
+    "what": "[MW95] Check the exact input for parameters, excursion spaces and occurrence against the cited source.",
+    "used_by": [
+     "2.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 15",
+    "what": "[MW95] Check the exact input for attach one parameter at all required places against the cited source.",
+    "used_by": [
+     "2.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 30, 31",
+    "what": "[MW95] Check the exact input for spherical hecke action on functions against the cited source.",
+    "used_by": [
+     "3.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 39",
+    "what": "[MW95] Check the exact input for assemble automorphic data for a levi against the cited source.",
+    "used_by": [
+     "3.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 40",
+    "what": "[MW95] Check the exact input for return from a levi to the target against the cited source.",
+    "used_by": [
+     "3.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 49, 50",
+    "what": "[MW95] Check the exact input for constant terms at full level against the cited source.",
+    "used_by": [
+     "4.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 57",
+    "what": "[MW95] Check the exact input for self-dual input with a similitude character against the cited source.",
+    "used_by": [
+     "5.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 58, 59",
+    "what": "[MW95] Check the exact input for residual representation for descent against the cited source.",
+    "used_by": [
+     "5.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 84, 85, 90",
+    "what": "[MW95] Check the exact input for residual representation on the larger unitary group against the cited source.",
+    "used_by": [
+     "7.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 117",
+    "what": "[MW95] Check the exact input for the unitary hasse kernel and cusp forms against the cited source.",
+    "used_by": [
+     "9.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 119",
+    "what": "[MW95] Check the exact input for identify the unitary output against the cited source.",
+    "used_by": [
+     "9.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 120",
+    "what": "[MW95] Check the exact input for compare the representations over e and f against the cited source.",
+    "used_by": [
+     "9.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 518, 519",
+    "what": "[MW95] Check the exact input for local calculation with the modulus character against the cited source.",
+    "used_by": [
+     "25.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 121,
+  "key": "Mor82",
+  "authors": "L. E. Morris",
+  "title": "Eisenstein series for reductive groups over global function fields. I. The cusp form case, Canad. J. Math. 34 (1982), no. 1, 91–168",
+  "year": 1982,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Mor82] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 58",
+    "what": "[Mor82] Check the exact input for residual representation for descent against the cited source.",
+    "used_by": [
+     "5.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 85",
+    "what": "[Mor82] Check the exact input for residual representation on the larger unitary group against the cited source.",
+    "used_by": [
+     "7.6"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 122,
+  "key": "Mor99",
+  "authors": "L. Morris",
+  "title": "Level zero G-types, Compos. Math. 118 (1999), no. 2, 135–157",
+  "year": 1999,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Mor99] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 522, 523",
+    "what": "[Mor99] Check the exact input for remove the auxiliary place for full level against the cited source.",
+    "used_by": [
+     "25.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 123,
+  "key": "Mum74",
+  "authors": "D. Mumford",
+  "title": "Abelian varieties, 2nd ed., with appendices by C. P. Ramanujam and Y. Manin, Tata Inst. Fund. Res. Stud. Math. 5, Oxford Univ. Press, London (1974)",
+  "year": 1974,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[Mum74] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 341",
+    "what": "[Mum74] Check the exact input for local systems with prescribed zariski closure against the cited source.",
+    "used_by": [
+     "17.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 389",
+    "what": "[Mum74] Check the exact input for normalization of the oper flag space against the cited source.",
+    "used_by": [
+     "19.14"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 124,
+  "key": "NT25",
+  "authors": "D. Nadler and J. Taylor",
+  "title": "The Whittaker functional is a shifted microstalk, Transform. Groups 30 (2025), no. 3, 1425–1450. We cite the corrected version arXiv:2206.09216",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2206.09216",
+  "area": "geometric-langlands",
+  "summary": "[NT25] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 437",
+    "what": "[NT25] Check the exact input for geometric calculation for split eigensheaves against the cited source.",
+    "used_by": [
+     "22.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 467, 468, 470",
+    "what": "[NT25] Check the exact input for étale complexes on the varying form against the cited source.",
+    "used_by": [
+     "23.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 125,
+  "key": "NY19",
+  "authors": "D. Nadler and Z. Yun",
+  "title": "Spectral action in Betti geometric Langlands, Israel J. Math. 232 (2019), no. 1, 299–349",
+  "year": 2019,
+  "url": "",
+  "area": "stacks",
+  "summary": "[NY19] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 199",
+    "what": "[NY19] Check the exact input for singular support with moving hecke legs against the cited source.",
+    "used_by": [
+     "13.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 284",
+    "what": "[NY19] Check the exact input for natural endomorphism at a framed point against the cited source.",
+    "used_by": [
+     "15.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 126,
+  "key": "Nit05",
+  "authors": "N. Nitsure",
+  "title": "Construction of Hilbert and Quot schemes, in Fundamental algebraic geometry: Grothendieck’s FGA explained, Math. Surveys Monogr. 123, Amer. Math. Soc., Providence, RI (2005), pp. 105–137",
+  "year": 2005,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[Nit05] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 206, 208",
+    "what": "[Nit05] Check the exact input for negative simple root vectors in oper coordinates against the cited source.",
+    "used_by": [
+     "14.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 341",
+    "what": "[Nit05] Check the exact input for local systems with prescribed zariski closure against the cited source.",
+    "used_by": [
+     "17.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 358",
+    "what": "[Nit05] Check the exact input for generation by opers with apparent singularities against the cited source.",
+    "used_by": [
+     "17.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 374",
+    "what": "[Nit05] Check the exact input for properties of the family construction against the cited source.",
+    "used_by": [
+     "19.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 380",
+    "what": "[Nit05] Check the exact input for oper flags with prescribed support against the cited source.",
+    "used_by": [
+     "19.10"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 127,
+  "key": "OAI26a",
+  "authors": "OpenAI",
+  "title": "Frobenius structures on tame Hecke eigensheaves, preprint (2026), https: //github.com/openai/math/blob/main/preprints/Frobenius-Structures-on-Tame-Hecke- Eigensheaves-October-5-2026/tame-hecke-frobenius.pdf",
+  "year": 2026,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[OAI26a] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 333",
+    "what": "[OAI26a] Check the exact input for reconstruction in the eigensheaf category against the cited source.",
+    "used_by": [
+     "16.7"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 128,
+  "key": "OAI26b",
+  "authors": "OpenAI",
+  "title": "The restricted geometric Langlands equivalence in positive characteristic, preprint (2026), https://github.com/openai/math/blob/main/preprints/The-Restricted-Geometric- Langlands-Equivalence-in-Positive-Characteristic-September-24-2026/paper.pdf",
+  "year": 2026,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[OAI26b] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 3",
+    "what": "[OAI26b] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 129,
+  "key": "Pri00",
+  "authors": "R. J. Pries",
+  "title": "Construction of covers with formal and rigid geometry, in Courbes semi-stables et groupe fondamental en g´eom´etrie alg´ebrique (Luminy, 1998), Progr. Math. 187, Birkh¨auser, Basel (2000), pp. 157–167",
+  "year": 2000,
+  "url": "",
+  "area": "function-fields",
+  "summary": "[Pri00] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 416",
+    "what": "[Pri00] Check the exact input for choose auxiliary points on the curve against the cited source.",
+    "used_by": [
+     "21.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 130,
+  "key": "Rai25",
+  "authors": "A. Rai",
+  "title": "Comparison of the two notions of characteristic cycles, J. Singul. 28 (2025), 39–54",
+  "year": 2025,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Rai25] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 403, 404",
+    "what": "[Rai25] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 131,
+  "key": "Ren26",
+  "authors": "D. Renard",
+  "title": "Representations of p-adic reductive groups, arXiv:2607.08308",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2607.08308",
+  "area": "automorphic-forms",
+  "summary": "[Ren26] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 61",
+    "what": "[Ren26] Check the exact input for residual representation for descent against the cited source.",
+    "used_by": [
+     "5.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 121",
+    "what": "[Ren26] Check the exact input for compare the representations over e and f against the cited source.",
+    "used_by": [
+     "9.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 132,
+  "key": "Ric88",
+  "authors": "R. W. Richardson",
+  "title": "Conjugacy classes of n-tuples in Lie algebras and algebraic groups, Duke Math. J. 57 (1988), no. 1, 1–35",
+  "year": 1988,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Ric88] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 335",
+    "what": "[Ric88] Check the exact input for reconstruction in the eigensheaf category against the cited source.",
+    "used_by": [
+     "16.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 335",
+    "what": "[Ric88] Check the exact input for generate from a perverse subobject against the cited source.",
+    "used_by": [
+     "16.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 133,
+  "key": "Ric14",
+  "authors": "T. Richarz",
+  "title": "A new approach to the geometric Satake equivalence, Doc. Math. 19 (2014), 209–246",
+  "year": 2014,
+  "url": "",
+  "area": "sheaf-theory",
+  "summary": "[Ric14] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 131, 132",
+    "what": "[Ric14] Check the exact input for hecke correspondences in a family against the cited source.",
+    "used_by": [
+     "10.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 141, 142",
+    "what": "[Ric14] Check the exact input for root bounds for folded chains against the cited source.",
+    "used_by": [
+     "10.12"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 134,
+  "key": "Ric19",
+  "authors": "T. Richarz",
+  "title": "Spaces with Gm-action, hyperbolic localization and nearby cycles, J. Algebraic Geom. 28 (2019), no. 2, 251–289",
+  "year": 2019,
+  "url": "",
+  "area": "sheaf-theory",
+  "summary": "[Ric19] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 170",
+    "what": "[Ric19] Check the exact input for define the coefficient functor against the cited source.",
+    "used_by": [
+     "12.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 183",
+    "what": "[Ric19] Check the exact input for specialization of the comparison data against the cited source.",
+    "used_by": [
+     "12.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 484",
+    "what": "[Ric19] Check the exact input for dualizing sheaf in the specialization family against the cited source.",
+    "used_by": [
+     "24.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 135,
+  "key": "RS20",
+  "authors": "T. Richarz and J. Scholbach",
+  "title": "The intersection motive of the moduli stack of shtukas, Forum Math. Sigma 8 (2020), Paper No. e8, 99 pp",
+  "year": 2020,
+  "url": "",
+  "area": "sheaf-theory",
+  "summary": "[RS20] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 134",
+    "what": "[RS20] Check the exact input for folded chains and diagonals against the cited source.",
+    "used_by": [
+     "10.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 156",
+    "what": "[RS20] Check the exact input for compare isolated modifications and their sheaves against the cited source.",
+    "used_by": [
+     "11.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 136,
+  "key": "Ric17",
+  "authors": "S. Riche",
+  "title": "Kostant section, universal centralizer, and a modular derived Satake equivalence, Math. Z. 286 (2017), no. 1–2, 223–261",
+  "year": 2017,
+  "url": "",
+  "area": "stacks",
+  "summary": "[Ric17] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 191",
+    "what": "[Ric17] Check the exact input for twisted bundles and the hitchin map against the cited source.",
+    "used_by": [
+     "13.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 193",
+    "what": "[Ric17] Check the exact input for nilpotent covectors on a smooth chart against the cited source.",
+    "used_by": [
+     "13.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 210",
+    "what": "[Ric17] Check the exact input for weights of the marked oper algebra against the cited source.",
+    "used_by": [
+     "14.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 371",
+    "what": "[Ric17] Check the exact input for hitchin and oper data for varying forms against the cited source.",
+    "used_by": [
+     "19.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 469",
+    "what": "[Ric17] Check the exact input for étale complexes on the varying form against the cited source.",
+    "used_by": [
+     "23.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 137,
+  "key": "Rio14",
+  "authors": "J. Riou",
+  "title": "Expos´e XVI. Classes de Chern, morphismes de Gysin, puret´e absolue, in Travaux de Gabber sur l’uniformisation locale et la cohomologie ´etale des sch´emas quasi-excellents, Ast´erisque 363–364, Soc. Math. France, Paris (2014), pp. 301–349",
+  "year": 2014,
+  "url": "",
+  "area": "reductive-groups",
+  "summary": "[Rio14] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 153, 154",
+    "what": "[Rio14] Check the exact input for compare isolated modifications and their sheaves against the cited source.",
+    "used_by": [
+     "11.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 138,
+  "key": "RS16",
+  "authors": "B. Roberts and R. Schmidt",
+  "title": "Some results on Bessel functionals for GSp(4), Doc. Math. 21 (2016), 467–553",
+  "year": 2016,
+  "url": "",
+  "area": "foundations",
+  "summary": "[RS16] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ },
+ {
+  "ref": 139,
+  "key": "Sai04",
+  "authors": "M. Sa¨ıdi",
+  "title": "Wild ramification and a vanishing cycles formula, J. Algebra 273 (2004), no. 1, 108–128",
+  "year": 2004,
+  "url": "",
+  "area": "function-fields",
+  "summary": "[Sai04] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 416",
+    "what": "[Sai04] Check the exact input for choose auxiliary points on the curve against the cited source.",
+    "used_by": [
+     "21.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 140,
+  "key": "Ser56",
+  "authors": "J.-P. Serre",
+  "title": "G´eom´etrie alg´ebrique et g´eom´etrie analytique, Ann. Inst. Fourier (Grenoble) 6 (1956), 1–42",
+  "year": 1956,
+  "url": "",
+  "area": "stacks",
+  "summary": "[Ser56] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 191",
+    "what": "[Ser56] Check the exact input for twisted bundles and the hitchin map against the cited source.",
+    "used_by": [
+     "13.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 340",
+    "what": "[Ser56] Check the exact input for local systems with prescribed zariski closure against the cited source.",
+    "used_by": [
+     "17.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 404",
+    "what": "[Ser56] Check the exact input for uniqueness of the étale eigensheaf against the cited source.",
+    "used_by": [
+     "20.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 141,
+  "key": "Ser07",
+  "authors": "J.-P. Serre",
+  "title": "Bounds for the orders of the finite subgroups of G(k), in Group representation theory, EPFL Press, Lausanne (2007), pp. 405–450",
+  "year": 2007,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Ser07] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 428",
+    "what": "[Ser07] Check the exact input for arithmetic and geometric image of the lift against the cited source.",
+    "used_by": [
+     "22.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 142,
+  "key": "Sta",
+  "authors": "The Stacks project authors",
+  "title": "The Stacks project, https://stacks.math.columbia.edu",
+  "year": "",
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Sta] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 135",
+    "what": "[Sta] Check the exact input for folded chains and diagonals against the cited source.",
+    "used_by": [
+     "10.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 155, 156",
+    "what": "[Sta] Check the exact input for compare isolated modifications and their sheaves against the cited source.",
+    "used_by": [
+     "11.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 161, 165",
+    "what": "[Sta] Check the exact input for the vertical comparison geometry against the cited source.",
+    "used_by": [
+     "12.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 167, 168",
+    "what": "[Sta] Check the exact input for construct the comparison spaces against the cited source.",
+    "used_by": [
+     "12.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 174",
+    "what": "[Sta] Check the exact input for compare the geometric models against the cited source.",
+    "used_by": [
+     "12.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 181",
+    "what": "[Sta] Check the exact input for specialization of the comparison data against the cited source.",
+    "used_by": [
+     "12.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 213",
+    "what": "[Sta] Check the exact input for weights of the marked oper algebra against the cited source.",
+    "used_by": [
+     "14.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 231",
+    "what": "[Sta] Check the exact input for oper algebra action on the localized module against the cited source.",
+    "used_by": [
+     "14.12"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 235",
+    "what": "[Sta] Check the exact input for loop algebra and the affine grassmannian against the cited source.",
+    "used_by": [
+     "15.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 256",
+    "what": "[Sta] Check the exact input for hecke transforms of localized modules against the cited source.",
+    "used_by": [
+     "15.3"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 267, 268",
+    "what": "[Sta] Check the exact input for holonomic complexes and de rham comparison against the cited source.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 292, 298",
+    "what": "[Sta] Check the exact input for regularity on an exhaustion of a smooth stack against the cited source.",
+    "used_by": [
+     "15.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 310",
+    "what": "[Sta] Check the exact input for framing and coordinate at a point against the cited source.",
+    "used_by": [
+     "15.12"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 352",
+    "what": "[Sta] Check the exact input for coherent modules in a family against the cited source.",
+    "used_by": [
+     "17.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 358",
+    "what": "[Sta] Check the exact input for generation by opers with apparent singularities against the cited source.",
+    "used_by": [
+     "17.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 363, 367",
+    "what": "[Sta] Check the exact input for flags in a family of bundles with connection against the cited source.",
+    "used_by": [
+     "18.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 382, 383",
+    "what": "[Sta] Check the exact input for properties of supported oper flags against the cited source.",
+    "used_by": [
+     "19.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 387",
+    "what": "[Sta] Check the exact input for degree bound for oper flags against the cited source.",
+    "used_by": [
+     "19.13"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 389",
+    "what": "[Sta] Check the exact input for normalization of the oper flag space against the cited source.",
+    "used_by": [
+     "19.14"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 416, 417",
+    "what": "[Sta] Check the exact input for choose auxiliary points on the curve against the cited source.",
+    "used_by": [
+     "21.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 421, 422, 423",
+    "what": "[Sta] Check the exact input for control at the auxiliary closed point against the cited source.",
+    "used_by": [
+     "21.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 477, 480",
+    "what": "[Sta] Check the exact input for verify the hypotheses of comparison against the cited source.",
+    "used_by": [
+     "24.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 482",
+    "what": "[Sta] Check the exact input for dualizing sheaf in the specialization family against the cited source.",
+    "used_by": [
+     "24.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 143,
+  "key": "Ste65",
+  "authors": "R. Steinberg",
+  "title": "Regular elements of semi-simple algebraic groups, Inst. Hautes ´Etudes Sci. Publ. Math. 25 (1965), 49–80",
+  "year": 1965,
+  "url": "",
+  "area": "d-modules",
+  "summary": "[Ste65] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 205",
+    "what": "[Ste65] Check the exact input for negative simple root vectors in oper coordinates against the cited source.",
+    "used_by": [
+     "14.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 231",
+    "what": "[Ste65] Check the exact input for geometry of the open nilpotent locus against the cited source.",
+    "used_by": [
+     "14.13"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 385",
+    "what": "[Ste65] Check the exact input for degree bound for oper flags against the cited source.",
+    "used_by": [
+     "19.13"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 144,
+  "key": "Ste68",
+  "authors": "R. Steinberg",
+  "title": "Endomorphisms of linear algebraic groups, Mem. Amer. Math. Soc., no. 80, Amer. Math. Soc., Providence, RI (1968)",
+  "year": 1968,
+  "url": "",
+  "area": "function-fields",
+  "summary": "[Ste68] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 409",
+    "what": "[Ste68] Check the exact input for auxiliary data for split simple groups against the cited source.",
+    "used_by": [
+     "21.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 145,
+  "key": "Sum74",
+  "authors": "H. Sumihiro",
+  "title": "Equivariant completion, J. Math. Kyoto Univ. 14 (1974), no. 1, 1–28",
+  "year": 1974,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Sum74] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 293",
+    "what": "[Sum74] Check the exact input for regularity on an exhaustion of a smooth stack against the cited source.",
+    "used_by": [
+     "15.11"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 146,
+  "key": "TV08",
+  "authors": "B. To¨en and G. Vezzosi",
+  "title": "Homotopical algebraic geometry. II. Geometric stacks and applications, Mem. Amer. Math. Soc. 193 (2008), no. 902",
+  "year": 2008,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[TV08] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 430",
+    "what": "[TV08] Check the exact input for quotient description of the parameter stack against the cited source.",
+    "used_by": [
+     "22.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 147,
+  "key": "vD26",
+  "authors": "R. van Dijk",
+  "title": "Cuspidal occurrence and multiplicity of unramified Langlands parameters over function fields, Hexagon:2612.05039",
+  "year": 2026,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[vD26] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 3",
+    "what": "[vD26] Check the exact input for langlands transfer over global fields (context only) against the cited source.",
+    "used_by": [
+     "1.1"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 148,
+  "key": "Var04",
+  "authors": "Y. Varshavsky",
+  "title": "Moduli spaces of principal F-bundles, Selecta Math. (N.S.) 10 (2004), no. 1, 131–166",
+  "year": 2004,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Var04] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 504",
+    "what": "[Var04] Check the exact input for from a cuspidal function to occurrence against the cited source.",
+    "used_by": [
+     "25.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 149,
+  "key": "Wal03",
+  "authors": "J.-L. Waldspurger",
+  "title": "La formule de Plancherel pour les groupes p-adiques (d’apr`es Harish-Chandra), J. Inst. Math. Jussieu 2 (2003), no. 2, 235–333",
+  "year": 2003,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Wal03] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 58, 61",
+    "what": "[Wal03] Check the exact input for residual representation for descent against the cited source.",
+    "used_by": [
+     "5.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 85, 87, 88, 89",
+    "what": "[Wal03] Check the exact input for residual representation on the larger unitary group against the cited source.",
+    "used_by": [
+     "7.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 120, 121, 122",
+    "what": "[Wal03] Check the exact input for compare the representations over e and f against the cited source.",
+    "used_by": [
+     "9.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 150,
+  "key": "Wei64",
+  "authors": "A. Weil",
+  "title": "Sur certains groupes d’op´erateurs unitaires, Acta Math. 111 (1964), 143–211",
+  "year": 1964,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Wei64] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 93",
+    "what": "[Wei64] Check the exact input for integration along split unipotent groups against the cited source.",
+    "used_by": [
+     "8.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 103",
+    "what": "[Wei64] Check the exact input for even rank descent data against the cited source.",
+    "used_by": [
+     "8.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 104, 107, 108",
+    "what": "[Wei64] Check the exact input for the auxiliary character in even rank against the cited source.",
+    "used_by": [
+     "8.8"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 151,
+  "key": "Xue20a",
+  "authors": "C. Xue",
+  "title": "Finiteness of cohomology groups of stacks of shtukas as modules over Hecke algebras, and applications, ´Epijournal G´eom. Alg´ebrique 4 (2020), Paper No. 6, 42 pp",
+  "year": 2020,
+  "url": "",
+  "area": "automorphic-forms",
+  "summary": "[Xue20a] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 519",
+    "what": "[Xue20a] Check the exact input for local calculation with the modulus character against the cited source.",
+    "used_by": [
+     "25.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 152,
+  "key": "Xue20b",
+  "authors": "C. Xue",
+  "title": "Cohomology with integral coefficients of stacks of shtukas, arXiv:2001.05805",
+  "year": 2020,
+  "url": "https://arxiv.org/abs/2001.05805",
+  "area": "automorphic-forms",
+  "summary": "[Xue20b] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 520",
+    "what": "[Xue20b] Check the exact input for local calculation with the modulus character against the cited source.",
+    "used_by": [
+     "25.3"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 153,
+  "key": "Xue20c",
+  "authors": "C. Xue",
+  "title": "Smoothness of cohomology sheaves of stacks of shtukas, arXiv:2012.12833",
+  "year": 2020,
+  "url": "https://arxiv.org/abs/2012.12833",
+  "area": "parameters",
+  "summary": "[Xue20c] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, context pp. 11",
+    "what": "[Xue20c] Check the exact input for parameters, excursion spaces and occurrence against the cited source.",
+    "used_by": [
+     "2.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 23",
+    "what": "[Xue20c] Check the exact input for excursion operators on automorphic functions against the cited source.",
+    "used_by": [
+     "2.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 510, 514, 515",
+    "what": "[Xue20c] Check the exact input for from a cuspidal function to occurrence against the cited source.",
+    "used_by": [
+     "25.2"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 154,
+  "key": "Zel80",
+  "authors": "A. V. Zelevinsky",
+  "title": "Induced representations of reductive p-adic groups. II. On irreducible representations of GL(n), Ann. Sci. ´Ecole Norm. Sup. (4) 13 (1980), no. 2, 165–210",
+  "year": 1980,
+  "url": "",
+  "area": "smooth-representations",
+  "summary": "[Zel80] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 115",
+    "what": "[Zel80] Check the exact input for translation and local properties of descent against the cited source.",
+    "used_by": [
+     "9.4"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 155,
+  "key": "Zhu17a",
+  "authors": "X. Zhu",
+  "title": "An introduction to affine Grassmannians and the geometric Satake equivalence, in Geometry of moduli spaces and representation theory, IAS/Park City Math. Ser. 24, Amer. Math. Soc., Providence, RI (2017), pp. 59–154",
+  "year": 2017,
+  "url": "",
+  "area": "geometric-langlands",
+  "summary": "[Zhu17a] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": [
+   {
+    "place": "Liu v4, proof pp. 24, 25, 26, 27, 28",
+    "what": "[Zhu17a] Check the exact input for excursion operators on automorphic functions against the cited source.",
+    "used_by": [
+     "2.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 129",
+    "what": "[Zhu17a] Check the exact input for lie algebra calculation for the generic borel against the cited source.",
+    "used_by": [
+     "10.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 131, 132, 133",
+    "what": "[Zhu17a] Check the exact input for hecke correspondences in a family against the cited source.",
+    "used_by": [
+     "10.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 136",
+    "what": "[Zhu17a] Check the exact input for pullback along the modification chain against the cited source.",
+    "used_by": [
+     "10.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 141",
+    "what": "[Zhu17a] Check the exact input for root bounds for folded chains against the cited source.",
+    "used_by": [
+     "10.12"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 191",
+    "what": "[Zhu17a] Check the exact input for twisted bundles and the hitchin map against the cited source.",
+    "used_by": [
+     "13.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 199, 203",
+    "what": "[Zhu17a] Check the exact input for singular support with moving hecke legs against the cited source.",
+    "used_by": [
+     "13.4"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 207",
+    "what": "[Zhu17a] Check the exact input for negative simple root vectors in oper coordinates against the cited source.",
+    "used_by": [
+     "14.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 216",
+    "what": "[Zhu17a] Check the exact input for localization using the critical line bundle against the cited source.",
+    "used_by": [
+     "14.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 235",
+    "what": "[Zhu17a] Check the exact input for loop algebra and the affine grassmannian against the cited source.",
+    "used_by": [
+     "15.1"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 270, 271, 277",
+    "what": "[Zhu17a] Check the exact input for holonomic complexes and de rham comparison against the cited source.",
+    "used_by": [
+     "15.7"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 284",
+    "what": "[Zhu17a] Check the exact input for natural endomorphism at a framed point against the cited source.",
+    "used_by": [
+     "15.10"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 293, 308",
+    "what": "[Zhu17a] Check the exact input for regularity on an exhaustion of a smooth stack against the cited source.",
+    "used_by": [
+     "15.11"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 318",
+    "what": "[Zhu17a] Check the exact input for produce a nonzero object with prescribed action against the cited source.",
+    "used_by": [
+     "15.15"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 327",
+    "what": "[Zhu17a] Check the exact input for descent under centre cohomology hypotheses against the cited source.",
+    "used_by": [
+     "16.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 343, 344",
+    "what": "[Zhu17a] Check the exact input for the finite set attached to a local system against the cited source.",
+    "used_by": [
+     "17.5"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 396, 397, 398",
+    "what": "[Zhu17a] Check the exact input for comparison on the complex curve against the cited source.",
+    "used_by": [
+     "20.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, context pp. 439, 440",
+    "what": "[Zhu17a] Check the exact input for auxiliary group and torus on a curve against the cited source.",
+    "used_by": [
+     "22.8"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 443, 444, 445, 447",
+    "what": "[Zhu17a] Check the exact input for universal systems and the hecke action against the cited source.",
+    "used_by": [
+     "22.9"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 458, 461",
+    "what": "[Zhu17a] Check the exact input for lift the varying parameter against the cited source.",
+    "used_by": [
+     "23.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 475, 477, 478, 479, 480",
+    "what": "[Zhu17a] Check the exact input for verify the hypotheses of comparison against the cited source.",
+    "used_by": [
+     "24.2"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 493, 494, 495, 496, 498",
+    "what": "[Zhu17a] Check the exact input for trace and hecke compatibility over the finite field against the cited source.",
+    "used_by": [
+     "24.6"
+    ],
+    "sure": false
+   },
+   {
+    "place": "Liu v4, proof pp. 493, 494, 495",
+    "what": "[Zhu17a] Check the exact input for normalize the satake identification against the cited source.",
+    "used_by": [
+     "24.7"
+    ],
+    "sure": false
+   }
+  ]
+ },
+ {
+  "ref": 156,
+  "key": "Zhu17b",
+  "authors": "X. Zhu",
+  "title": "Frenkel–Gross’ irregular connection and Heinloth–Ngˆo–Yun’s are the same, Selecta Math. (N.S.) 23 (2017), no. 1, 245–274",
+  "year": 2017,
+  "url": "",
+  "area": "foundations",
+  "summary": "[Zhu17b] Locations refer to Liu. External statements and hypotheses require independent verification.",
+  "results": []
+ }
+]

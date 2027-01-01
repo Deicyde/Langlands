@@ -1,0 +1,238 @@
+{
+ "columns": [
+  "2",
+  "3",
+  "5",
+  "7+"
+ ],
+ "rows": [
+  {
+   "id": "A",
+   "label": "Aₙ"
+  },
+  {
+   "id": "B",
+   "label": "Bₙ"
+  },
+  {
+   "id": "C",
+   "label": "Cₙ"
+  },
+  {
+   "id": "D",
+   "label": "Dₙ"
+  },
+  {
+   "id": "2A",
+   "label": "²Aₙ"
+  },
+  {
+   "id": "2D",
+   "label": "²Dₙ"
+  },
+  {
+   "id": "3D4",
+   "label": "³D₄, ⁶D₄"
+  },
+  {
+   "id": "G2",
+   "label": "G₂"
+  },
+  {
+   "id": "F4",
+   "label": "F₄"
+  },
+  {
+   "id": "E6",
+   "label": "E₆"
+  },
+  {
+   "id": "2E6",
+   "label": "²E₆"
+  },
+  {
+   "id": "E7",
+   "label": "E₇"
+  },
+  {
+   "id": "E8",
+   "label": "E₈"
+  }
+ ],
+ "cases": [
+  {
+   "id": "case-a",
+   "title": "Split type A",
+   "cells": [
+    "A:2",
+    "A:3",
+    "A:5",
+    "A:7+"
+   ],
+   "roots": [
+    "5.5"
+   ],
+   "milestone": "M2",
+   "theorems": 19,
+   "share": 0.06703
+  },
+  {
+   "id": "case-2a",
+   "title": "Unitary groups",
+   "cells": [
+    "2A:2",
+    "2A:3",
+    "2A:5",
+    "2A:7+"
+   ],
+   "roots": [
+    "9.9"
+   ],
+   "milestone": "M2",
+   "theorems": 37,
+   "share": 0.13893
+  },
+  {
+   "id": "case-b",
+   "title": "Type B",
+   "cells": [
+    "B:2",
+    "B:3",
+    "B:5",
+    "B:7+"
+   ],
+   "roots": [
+    "5.10"
+   ],
+   "milestone": "M2",
+   "theorems": 23,
+   "share": 0.08173
+  },
+  {
+   "id": "case-c",
+   "title": "Type C",
+   "cells": [
+    "C:2",
+    "C:3",
+    "C:5",
+    "C:7+"
+   ],
+   "roots": [
+    "6.6"
+   ],
+   "milestone": "M2",
+   "theorems": 29,
+   "share": 0.10274
+  },
+  {
+   "id": "case-d",
+   "title": "Type D with diagram image of order at most two",
+   "cells": [
+    "D:2",
+    "D:3",
+    "D:5",
+    "D:7+",
+    "2D:2",
+    "2D:3",
+    "2D:5",
+    "2D:7+"
+   ],
+   "roots": [
+    "6.4"
+   ],
+   "milestone": "M2",
+   "theorems": 27,
+   "share": 0.09578
+  },
+  {
+   "id": "case-3d4",
+   "title": "Triality and exceptional types",
+   "cells": [
+    "3D4:2",
+    "3D4:3",
+    "3D4:5",
+    "3D4:7+",
+    "G2:2",
+    "G2:3",
+    "G2:5",
+    "G2:7+",
+    "F4:2",
+    "F4:3",
+    "F4:5",
+    "F4:7+",
+    "E6:2",
+    "E6:3",
+    "E6:5",
+    "E6:7+",
+    "2E6:2",
+    "2E6:3",
+    "2E6:5",
+    "2E6:7+",
+    "E7:2",
+    "E7:3",
+    "E7:5",
+    "E7:7+",
+    "E8:2",
+    "E8:3",
+    "E8:5",
+    "E8:7+"
+   ],
+   "roots": [
+    "25.6"
+   ],
+   "milestone": "M8",
+   "theorems": 154,
+   "share": 0.8298
+  }
+ ],
+ "dispatch": [
+  {
+   "type": "Aₙ₋₁, n ≥ 2",
+   "action": "trivial",
+   "group": "SLₙ",
+   "root": "5.5"
+  },
+  {
+   "type": "Aₙ₋₁, n ≥ 3",
+   "action": "order 2",
+   "group": "SUₙ(E/F)",
+   "root": "9.9"
+  },
+  {
+   "type": "Bₙ, n ≥ 2",
+   "action": "trivial",
+   "group": "Spin₂ₙ₊₁",
+   "root": "5.10"
+  },
+  {
+   "type": "Cₙ, n ≥ 3",
+   "action": "trivial",
+   "group": "Sp₂ₙ",
+   "root": "6.6"
+  },
+  {
+   "type": "Dₙ, n ≥ 4",
+   "action": "trivial",
+   "group": "Spin₂ₙ",
+   "root": "6.4"
+  },
+  {
+   "type": "Dₙ, n ≥ 4",
+   "action": "order 2",
+   "group": "Spin of the quadratic form with norm plane E/F",
+   "root": "6.4"
+  },
+  {
+   "type": "D₄",
+   "action": "order 3 or 6",
+   "group": "³D₄, ⁶D₄",
+   "root": "25.6"
+  },
+  {
+   "type": "Exceptional",
+   "action": "any",
+   "group": "G₂, F₄, E₆, ²E₆, E₇, E₈",
+   "root": "25.6"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+[
+ {
+  "id": "23.1",
+  "page": 456,
+  "title": "A varying form over a characteristic zero curve",
+  "summary": "Fixes the varying-form groups and connected diagram cover, the enlarged group, the two Hecke directions and compatible automorphisms.",
+  "area": "geometric-langlands",
+  "also": [
+   "reductive-groups",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "quasi-split-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "11.1",
+   "13.1",
+   "22.8"
+  ],
+  "sources": [],
+  "words": [
+   285,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "23.2",
+  "page": 456,
+  "title": "Extend the eigenobject to the enlarged stack",
+  "summary": "Extends the simple eigenobject to the enlarged bundle stack. Full compatible identities are proved for representations factoring through the original L-group. For arbitrary representations of the enlarged dual only the specified one-leg assertion is given.",
+  "area": "geometric-langlands",
+  "also": [
+   "reductive-groups",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "quasi-split-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "11.1",
+   "13.1",
+   "13.2",
+   "13.4",
+   "20.1",
+   "20.2",
+   "20.3",
+   "22.9",
+   "23.1"
+  ],
+  "sources": [
+   155
+  ],
+  "words": [
+   316,
+   6782
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "23.3",
+  "page": 467,
+  "title": "Étale complexes on the varying form",
+  "summary": "Computes equality of total dimensions via a transverse function and the sum of coordinate functions. It does not assert an automorphism-equivariant identification of the two complexes.",
+  "area": "geometric-langlands",
+  "also": [
+   "reductive-groups",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "quasi-split-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "11.1",
+   "12.1",
+   "12.3",
+   "12.4",
+   "12.6",
+   "13.1",
+   "13.2",
+   "20.1",
+   "20.2",
+   "22.7",
+   "23.1"
+  ],
+  "sources": [
+   97,
+   116,
+   124,
+   136
+  ],
+  "words": [
+   103,
+   1602
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "23.4",
+  "page": 470,
+  "title": "Eigensheaf family for a varying form",
+  "summary": "Varying case only. Change Hecke direction and the parameter together. Full identities on the original L-group, single-leg identities for the enlarged dual and an automorphism on a one-dimensional total cofiber are distinct conclusions.",
+  "area": "geometric-langlands",
+  "also": [
+   "reductive-groups",
+   "sheaf-theory"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "hecke-eigensheaves",
+   "etale-sheaves",
+   "quasi-split-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "11.1",
+   "12.3",
+   "13.1",
+   "20.3",
+   "21.1",
+   "21.12",
+   "22.1",
+   "22.9",
+   "23.1",
+   "23.2",
+   "23.3"
+  ],
+  "sources": [],
+  "words": [
+   273,
+   821
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]

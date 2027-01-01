@@ -21,6 +21,7 @@ Adapted from AnabLab/section-conjecture (Apache-2.0).
 """
 import json
 import os
+import posixpath
 import re
 import sys
 import time
@@ -55,7 +56,7 @@ def statement(path, line):
 
 
 def theorem_list(R, ids):
-    return "\n".join(f"- Theorem {i} (page {R.theorems[i]['page']}): {R.theorems[i]['title']}" for i in ids)
+    return "\n".join(f"- {R.theorems[i].get('label', 'Theorem')} {i} (page {R.theorems[i]['page']}): {R.theorems[i]['title']}" for i in ids)
 
 
 def goal_spec(R, goal, commit):
@@ -107,7 +108,7 @@ def task_spec(R, t):
     folder = os.path.dirname(t["file"])
     # relative links in the file become full links in the issue
     out = [re.sub(r"\]\((?!https?://)([^)\s]+)\)",
-                  lambda m: f"]({MAIN}/{os.path.normpath(os.path.join(folder, m[1]))})", t["body"])]
+                  lambda m: f"]({MAIN}/{posixpath.normpath(posixpath.join(folder.replace(os.sep, '/'), m[1]))})", t["body"])]
     if t["theorems"]:
         out.append("**Theorems of the paper**\n\n" + theorem_list(R, t["theorems"]))
     if t["sources"]:

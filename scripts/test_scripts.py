@@ -511,6 +511,48 @@ class Lists(unittest.TestCase):
 
 
 class TheRoadmap(unittest.TestCase):
+    def test_v4_proposal(self):
+        old, new = roadmap.load(), roadmap.load(v4=True)
+        self.assertEqual(new.check(), [])
+        self.assertEqual(len(new.theorems), 212)
+        self.assertEqual(new.theorems["2.1"]["label"], "Set-up")
+        self.assertEqual(set(new.inputs("1.2")), {"1.3", "2.4", "2.5"})
+        self.assertNotIn("2.4", new.theorems["2.5"]["cites"])
+        self.assertNotIn("23.3", new.theorems["22.5"]["cites"])
+        edges = new.dependencies
+        for source, target, role in [
+            ("2.5", "2.4", "given"), ("22.5", "23.3", "method"),
+            ("24.6", "24.4", "given"), ("10.14", "10.13", "joint"),
+            ("8.3", "8.2", "definition"),
+        ]:
+            self.assertEqual(edges[source]["edges"][target]["role"], role)
+            self.assertNotIn(target, new.inputs(source))
+        for target in new.inputs("1.2"):
+            self.assertEqual(new.inputs(target, boxed=True), [])
+        self.assertTrue(new.inputs("2.1", boxed=True))
+        self.assertTrue(edges["2.9"]["edges"]["2.1"]["staged"])
+        self.assertNotIn("2.1", new.inputs("2.9"))
+        self.assertIn("2.9", new.evidence["2.1"]["box"]["uses"])
+        self.assertIn("2.1", new.inputs("25.7"))
+        self.assertEqual({k for k, e in edges["25.7"]["edges"].items() if e["role"] == "branch"},
+                         {r for case in new.cases.values() for r in case["roots"]})
+        order = roadmap.path(new, "1.2")
+        self.assertEqual(set(new.theorems) - set(order), {"1.1", "18.3", "25.5"})
+        pos = {i: j for j, i in enumerate(order)}
+        self.assertTrue(all(pos[k] < pos[i] for i in order for k in new.theorems[i]["cites"]))
+        self.assertEqual(new.goals["Functoriality.langlands_functoriality"]["theorems"], ["1.2"])
+        self.assertEqual(set(sync_issues.wanted(old, [], "")), set(sync_issues.wanted(new, [], "")))
+
+    def test_v4_dependency_checks(self):
+        new = roadmap.load(v4=True)
+        new.dependencies["1.2"]["edges"]["2.1"]["role"] = "logic"
+        new.evidence["1.3"]["box"]["uses"] = []
+        new.dependencies["2.1"]["cut"] = True
+        failures = str(new.check())
+        self.assertIn("proof inputs and evidence disagree", failures)
+        self.assertIn("incorrect list of direct consumers", failures)
+        self.assertIn("inconsistent stopping condition", failures)
+
     def test_circles_are_found(self):
         R = roadmap.load()
         self.assertIsNone(R.cycle({"a": ["b", "c"], "b": ["c"], "c": []}))

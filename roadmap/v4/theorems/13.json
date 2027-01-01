@@ -1,0 +1,143 @@
+[
+ {
+  "id": "13.1",
+  "page": 187,
+  "title": "Twisted bundles and the Hitchin map",
+  "summary": "Besides notation this text records subsidiary proofs. The cover by quasi-compact opens, multi-leg Satake and exactness of the microlocal functor rely on separate arguments which can be isolated from the remaining statements of those theorems.",
+  "area": "stacks",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "10.7",
+   "13.2"
+  ],
+  "sources": [
+   81,
+   85,
+   86,
+   97,
+   100,
+   116,
+   119,
+   136,
+   140,
+   155
+  ],
+  "words": [
+   2849,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "13.2",
+  "page": 192,
+  "title": "Nilpotent covectors on a smooth chart",
+  "summary": "Proves isotropy and the geometric codimension and regularity results before establishing independence of the test function and chart. No prior well-defined microlocal functor is needed.",
+  "area": "stacks",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [],
+  "sources": [
+   21,
+   97,
+   116,
+   136
+  ],
+  "words": [
+   635,
+   3394
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "13.3",
+  "page": 197,
+  "title": "Orbit in the affine Grassmannian",
+  "summary": "Defines moving and framed modifications for general kernels. At level zero the direction of relative position is reversed under inversion.",
+  "area": "stacks",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "13.1"
+  ],
+  "sources": [],
+  "words": [
+   329,
+   0
+  ],
+  "lean": [],
+  "label": "Construction"
+ },
+ {
+  "id": "13.4",
+  "page": 198,
+  "title": "Singular support with moving Hecke legs",
+  "summary": "Local deformation and singular support estimates control transforms, products and extension across legs. Only independent constructions inside the later de Rham comparison are needed.",
+  "area": "stacks",
+  "also": [
+   "sheaf-theory"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "bun-g",
+   "hecke-stacks",
+   "singular-support"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "13.1",
+   "13.3"
+  ],
+  "sources": [
+   18,
+   20,
+   21,
+   86,
+   97,
+   119,
+   125,
+   155
+  ],
+  "words": [
+   807,
+   3826
+  ],
+  "lean": [],
+  "label": "Lemma"
+ }
+]

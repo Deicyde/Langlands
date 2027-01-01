@@ -1,0 +1,346 @@
+[
+ {
+  "id": "5.1",
+  "page": 54,
+  "title": "Irreducible constituents of the input system",
+  "summary": "Fixes distinct finite-determinant constituents, a finite coefficient extension and finite-order class field characters. An unrestricted semisimple representation would be too general.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [],
+  "words": [
+   95,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "5.2",
+  "page": 54,
+  "title": "General linear cuspidal data from the constituents",
+  "summary": "The reciprocity input applies constituent by constituent. Require unitary cuspidality, distinctness, twisted duality, all-place temperedness and exact unramified comparison. The scalar-inertia clause uses a common global finite-order twist and also controls the squared twist of the multiplier.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations",
+   "weights"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "automorphic-forms",
+   "smooth-representations",
+   "weights-purity"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "5.1"
+  ],
+  "sources": [
+   101
+  ],
+  "words": [
+   182,
+   432
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "5.3",
+  "page": 55,
+  "title": "Whittaker characters and similitude levels",
+  "summary": "Sets the common Whittaker and level conventions. The auxiliary twist is needed only for a complete good curve with possible scalar ramification at one chosen point.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "4.2",
+   "5.1",
+   "5.2"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   340,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "5.4",
+  "page": 55,
+  "title": "Level control for general linear and spin groups",
+  "summary": "Pull the cusp function back to the simply connected derived subgroup. The similitude character disappears and the same Whittaker integral detects nonvanishing.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "4.2",
+   "5.3"
+  ],
+  "sources": [],
+  "words": [
+   127,
+   97
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "5.5",
+  "page": 55,
+  "title": "Occurrence in split type A",
+  "summary": "Lift the projective parameter, realize its irreducible linear lift and choose the function with all required local conditions before restricting to the special linear group.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "4.3",
+   "4.5",
+   "4.7",
+   "5.1",
+   "5.2",
+   "5.3",
+   "5.4"
+  ],
+  "sources": [
+   90
+  ],
+  "words": [
+   67,
+   395
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "5.6",
+  "page": 56,
+  "title": "Self-dual input with a similitude character",
+  "summary": "Constructs inducing data and the family of sections before forming the residual representation. The residue notation anticipates its well-definedness theorem.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "5.1",
+   "5.2",
+   "5.7"
+  ],
+  "sources": [
+   120
+  ],
+  "words": [
+   407,
+   0
+  ],
+  "lean": [],
+  "label": "Construction"
+ },
+ {
+  "id": "5.7",
+  "page": 57,
+  "title": "Residual representation for descent",
+  "summary": "The pole and constant-term analysis proves a nonzero equivariant residue, then controls its integrability, coefficient, local quotients and factorization. The notation from 5.6 alone confers none of these properties.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "5.2"
+  ],
+  "sources": [
+   24,
+   25,
+   90,
+   101,
+   120,
+   121,
+   131,
+   149
+  ],
+  "words": [
+   398,
+   2891
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "5.8",
+  "page": 62,
+  "title": "Fourier coefficients for the descent",
+  "summary": "Defines the descent spaces with specified character, quadratic kernel and stabilizer. No nonvanishing is built into the integral.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "5.6"
+  ],
+  "sources": [],
+  "words": [
+   265,
+   0
+  ],
+  "lean": [],
+  "label": "Construction"
+ },
+ {
+  "id": "5.9",
+  "page": 62,
+  "title": "Stabilizer of the descent character",
+  "summary": "Relates the descent to twisted Jacquet modules. Splitness and the unitary inducing characters in the local conclusion depend on the indicated eigenvalue arrangement.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "5.2",
+   "5.6",
+   "5.7",
+   "5.8"
+  ],
+  "sources": [
+   90
+  ],
+  "words": [
+   335,
+   573
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "5.10",
+  "page": 64,
+  "title": "Occurrence in type B",
+  "summary": "For odd Spin use the alternating lift and its descent. The multiplier accompanies the standard representation in the cuspidality and parameter tests.",
+  "area": "automorphic-forms",
+  "also": [
+   "parameters",
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "4.3",
+   "4.5",
+   "4.7",
+   "5.3",
+   "5.4",
+   "5.6",
+   "5.7",
+   "5.8",
+   "5.9"
+  ],
+  "sources": [
+   90
+  ],
+  "words": [
+   67,
+   773
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]

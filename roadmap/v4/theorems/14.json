@@ -1,0 +1,439 @@
+[
+ {
+  "id": "14.1",
+  "page": 204,
+  "title": "Oper data and marked points",
+  "summary": "Defines oper singularity types, weights and graded coordinates. Existence of gauges and the affine-space description require justification.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "13.1",
+   "14.3"
+  ],
+  "sources": [
+   6
+  ],
+  "words": [
+   667,
+   0
+  ],
+  "lean": [],
+  "label": "Definition"
+ },
+ {
+  "id": "14.2",
+  "page": 205,
+  "title": "Negative simple root vectors in oper coordinates",
+  "summary": "Existence of an oper reduction with allowed apparent singularities goes through a deformation argument. The local vanishing orders determine the dominant weights.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "13.1",
+   "14.1"
+  ],
+  "sources": [
+   6,
+   85,
+   126,
+   143,
+   155
+  ],
+  "words": [
+   216,
+   2132
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "14.3",
+  "page": 208,
+  "title": "Weights of the marked oper algebra",
+  "summary": "Establishes local normal form and the polynomial obstruction equations, then the global filtered ring, freeness and regular sequence statements.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [],
+  "sources": [
+   136,
+   142
+  ],
+  "words": [
+   829,
+   3379
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "14.4",
+  "page": 215,
+  "title": "Line bundle for critical twisting",
+  "summary": "Constructs the square root of the determinant line for the critical twist using the orthogonal structure. No earlier numbered result is invoked.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [],
+  "sources": [
+   106
+  ],
+  "words": [
+   27,
+   120
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "14.5",
+  "page": 215,
+  "title": "Localization using the critical line bundle",
+  "summary": "Fixes that line and the induced local modules, critical central extension and vacuum. The later operator formulas are not assumptions.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.4"
+  ],
+  "sources": [
+   18,
+   21,
+   155
+  ],
+  "words": [
+   1056,
+   0
+  ],
+  "lean": [],
+  "label": "Construction"
+ },
+ {
+  "id": "14.6",
+  "page": 216,
+  "title": "Change of coefficients for localization",
+  "summary": "Lifts loop-algebra vector fields on the determinant square root, verifies the critical cocycle and change-of-coordinate behavior. The coefficient algebra here is more general than in the construction.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.5"
+  ],
+  "sources": [],
+  "words": [
+   195,
+   900
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "14.7",
+  "page": 218,
+  "title": "Properties of the localized module",
+  "summary": "Constructs localization, filtrations and insertion maps, retaining the completed collision formula. The local coordinate argument requires compatibility with changes of frame.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "13.2",
+   "14.5",
+   "14.6"
+  ],
+  "sources": [
+   59
+  ],
+  "words": [
+   837,
+   1692
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "14.8",
+  "page": 222,
+  "title": "Feigin–Frenkel centre at critical level",
+  "summary": "The external statement includes the signed graded symbols, conformal degrees, translation sign, all Laurent modes, continuous completion, ordinary and chiral brackets with specified forms and pinning equivariance. The proof adds a Miura bracket comparison and a Wakimoto argument. These repairs are internal work even when the underlying theorem is taken as external.",
+  "area": "d-modules",
+  "also": [
+   "affine-grassmannians"
+  ],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules",
+   "affine-grassmannian"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.1",
+   "14.5"
+  ],
+  "sources": [
+   21,
+   59,
+   60,
+   62
+  ],
+  "words": [
+   326,
+   1794
+  ],
+  "lean": [],
+  "label": "Theorem"
+ },
+ {
+  "id": "14.9",
+  "page": 225,
+  "title": "Identify the two centre isomorphisms",
+  "summary": "Compares vacuum-center isomorphisms via the two Wakimoto maps. The passage to the completed center immediately thereafter also needs continuity and density of the modes.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.8"
+  ],
+  "sources": [
+   60,
+   62,
+   63
+  ],
+  "words": [
+   24,
+   884
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "14.10",
+  "page": 227,
+  "title": "Local centre with marked points",
+  "summary": "The endomorphism statement is external. It requires the critical Weyl module of dominant weight and scheme-theoretic restriction at the apparent singularity. Identifying the actual completed-center map needs the preceding comparison.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.8",
+   "14.9"
+  ],
+  "sources": [
+   64
+  ],
+  "words": [
+   60,
+   0
+  ],
+  "lean": [],
+  "label": "Theorem"
+ },
+ {
+  "id": "14.11",
+  "page": 227,
+  "title": "Global localization at marked points",
+  "summary": "Fixes a filtered global oper ring, its distinguished coordinates, the induced module and the nilpotent scheme used in localization.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "13.2",
+   "14.1",
+   "14.3",
+   "14.5",
+   "14.8"
+  ],
+  "sources": [],
+  "words": [
+   258,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "14.12",
+  "page": 227,
+  "title": "Oper algebra action on the localized module",
+  "summary": "Builds the global algebra action from insertions, including collisions, then its symbol calculation and faithfulness. The local graded description requires regular nilpotence at the marks.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "13.2",
+   "14.1",
+   "14.3",
+   "14.5",
+   "14.7",
+   "14.8",
+   "14.10",
+   "14.11"
+  ],
+  "sources": [
+   58,
+   142
+  ],
+  "words": [
+   505,
+   2181
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "14.13",
+  "page": 231,
+  "title": "Geometry of the open nilpotent locus",
+  "summary": "A density statement for generic regular nilpotence versus regularity at finitely many marks. It is not a claim that every field is regular at every mark.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "14.11"
+  ],
+  "sources": [
+   143
+  ],
+  "words": [
+   64,
+   682
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "14.14",
+  "page": 232,
+  "title": "Support bounds for higher Tor",
+  "summary": "Filtered Tor comparison exploits freeness and regular sequences, then a density argument rules out higher Tor on the generically regular locus. This is more local than a blanket flatness statement.",
+  "area": "d-modules",
+  "also": [],
+  "kind": "algebra",
+  "needs": [
+   "opers",
+   "kac-moody",
+   "d-modules"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M4",
+  "cites": [
+   "13.1",
+   "13.2",
+   "14.3",
+   "14.11",
+   "14.12",
+   "14.13"
+  ],
+  "sources": [
+   86,
+   116
+  ],
+  "words": [
+   174,
+   1568
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]
