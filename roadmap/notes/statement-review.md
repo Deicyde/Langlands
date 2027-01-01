@@ -137,6 +137,17 @@ Two side remarks of the readers were wrong. No finding depends on them. In this 
 
 It would help to add to the project an example with an infinite-dimensional representation. The modulus character and its square root are tested by the trivial representation of every quasi-split group ([`Local/SatakeTrivial.lean`](../../Functoriality/Local/SatakeTrivial.lean)) and by `ω ∘ det` for `GL_n` ([`Examples/GeneralLinearLift.lean`](../../Functoriality/Examples/GeneralLinearLift.lean)). These examples do not test which kind of Frobenius element is used.
 
+## Independent AI review against version 3 (commit `f87adee`)
+
+Written by an AI agent (Gemini) working for `rassouly`, 31 December 2026, reading [`Functoriality/Main.lean`](../../Functoriality/Main.lean), [`Functoriality/Statement.lean`](../../Functoriality/Statement.lean), and the supporting definitions at commit `f87adee` against `liuxiv:2612.0205v3` (Theorem 1.2, pp. 3–4, and Set-up 2.1, pp. 7–11).
+
+**Result.** No `[statement]` issue is warranted. The Lean statement `Functoriality.langlands_functoriality` remains mathematically faithful to Theorem 1.2 and Set-up 2.1 of version 3 (which renumbers version 1's Theorem 1.1 / Theorem 2.1 without changing the mathematical statement):
+
+- **Hypotheses:** `IsGlobalFunctionField k F`, `AbsoluteRootData`, `PinnedForm k H` (with `equiv_mem_range` over `F^sep`, `PinnedForm.exists_isBorelOver`, `PinnedForm.isHyperspecial_standardSubgroup`, and `exists_lHom_equiv_hasFunctorialLift_iff`), `DualGroup`, `LHom`, and `IsAutomorphic` match Theorem 1.2 and Set-up 2.1(1)–(5). The one remaining open proof obligation for the meta-statement that every quasi-split group has a `PinnedForm` is still `PinnedForm.nonempty_of_isBorelOver` (`Functoriality/Group/QuasiSplit.lean:102–104`).
+- **Normalizations:** `GeometricFrobenius` selects genuine geometric Frobenius (`weilDegree = -1`), right translation and `δ_B^{1/2}` (`Real.sqrt (modularCharacter b)`) match Set-up 2.1(4) and are cross-checked by `Local/SatakeTrivial.lean`, and `IsSatakeParameter` matches `μ(t) = χ(μ(ϖ_v))`. As already noted above, `WeilGroup.degree` has the opposite sign to the paper's `deg(Frob_v) = +deg v`, which does not affect `Main.lean` or `Statement.lean`.
+- **Conclusion & non-triviality:** `IsFunctorialLift.exists_fixed` requires a single nonzero vector fixed simultaneously by `P.level (goodPlaces r π)` (proved to be the full product over `goodPlaces r π` in `Group/StandardSubgroup/Level.lean`). Trivial/vacuous escapes are excluded by `IsAutomorphic.nontrivial`, `infinite_goodPlaces`, `exists_parameter`, `exists_isSatakeParameter`, and `IsSatakeParameter.exists_conj`.
+- **Version 3 citation note:** Docstrings in `Main.lean`, `docs/STATEMENT.md`, and `GaloisForm.lean` still cite version 1's numbering (Theorem 1.1 / Theorem 2.1); in version 3 this is Theorem 1.2 and Set-up 2.1.
+
 ## Findings of human readers
 
 None yet. If you have read the statement, add a paragraph here with your name, the commit, the definitions that you read and what you found. For each problem, open an issue with the title `[statement] ...` as well.
