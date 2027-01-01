@@ -18,6 +18,7 @@
  "Functoriality.exists_absoluteRootData": {"milestone": "M0", "area": "reductive-groups", "level": "large", "theorems": ["2.1"]},
  "Functoriality.exists_basis_ideal27": {"milestone": "M5", "area": "foundations", "level": "standard", "theorems": ["21.10"]},
  "Functoriality.exists_forall_smul_eq_zero": {"milestone": "M1", "area": "foundations", "level": "standard", "theorems": ["4.4"]},
+ "Functoriality.exists_hecke_surjective_invariants_normalizedInduction": {"milestone": "M1", "area": "automorphic-forms", "level": "large", "theorems": ["3.2"]},
  "Functoriality.exists_isLocalComponent": {"milestone": "M0", "area": "automorphic-forms", "level": "large", "theorems": ["2.1"]},
  "Functoriality.exists_isSatakeParameter": {"milestone": "M0", "area": "smooth-representations", "level": "large", "theorems": ["2.1"]},
  "Functoriality.exists_pow_lt_factorial_div": {"milestone": "M5", "area": "foundations", "level": "starter", "theorems": ["22.3"]},

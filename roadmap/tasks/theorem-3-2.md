@@ -7,6 +7,7 @@ level: standard
 theorems: 3.2
 sources: 64, 131
 needs: cusp-forms, parabolic-induction
+status: done
 ---
 Put Theorem 3.2 into Lean: every irreducible subquotient of the induction of a twisted cuspidal automorphic representation is automorphic, also where the Eisenstein series have poles. The theorem cites nothing else in the paper.
 

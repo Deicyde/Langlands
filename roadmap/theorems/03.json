@@ -65,7 +65,10 @@
    194,
    1618
   ],
-  "lean": []
+  "lean": [
+   "Functoriality.exists_hecke_surjective_invariants_normalizedInduction",
+   "Functoriality.isAutomorphic_of_subquotient_normalizedInduction"
+  ]
  },
  {
   "id": "3.3",
