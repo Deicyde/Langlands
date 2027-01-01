@@ -187,7 +187,9 @@
    218,
    3811
   ],
-  "lean": []
+  "lean": [
+   "Functoriality.exists_localGaloisLift"
+  ]
  },
  {
   "id": "4.6",
