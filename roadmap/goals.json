@@ -13,6 +13,8 @@
  "Functoriality.PinnedForm.exists_isBorelOver": {"milestone": "M0", "area": "reductive-groups", "level": "standard", "theorems": ["2.1"]},
  "Functoriality.PinnedForm.isHyperspecial_standardSubgroup": {"milestone": "M0", "area": "reductive-groups", "level": "large", "theorems": ["2.1"]},
  "Functoriality.PinnedForm.nonempty_of_isBorelOver": {"milestone": "M0", "area": "reductive-groups", "level": "large", "theorems": ["2.1"]},
+ "Functoriality.balancedJacquet_iso_bzDerivative": {"milestone": "M2", "area": "smooth-representations", "level": "large", "theorems": ["6.12"]},
+ "Functoriality.balancedJacquet_zero_trivial_firstColumn": {"milestone": "M2", "area": "smooth-representations", "level": "large", "theorems": ["6.12"]},
  "Functoriality.cubicMap_eq_iff": {"milestone": "M5", "area": "foundations", "level": "starter", "theorems": ["21.9"]},
  "Functoriality.existsUnique_linearMap_of_specializations": {"milestone": "M1", "area": "foundations", "level": "standard", "theorems": ["45.14"]},
  "Functoriality.exists_absoluteRootData": {"milestone": "M0", "area": "reductive-groups", "level": "large", "theorems": ["2.1"]},

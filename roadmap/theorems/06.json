@@ -481,7 +481,10 @@
    477,
    1241
   ],
-  "lean": []
+  "lean": [
+   "Functoriality.balancedJacquet_iso_bzDerivative",
+   "Functoriality.balancedJacquet_zero_trivial_firstColumn"
+  ]
  },
  {
   "id": "6.13",
