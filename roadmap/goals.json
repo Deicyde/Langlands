@@ -19,6 +19,7 @@
  "Functoriality.exists_basis_ideal27": {"milestone": "M5", "area": "foundations", "level": "standard", "theorems": ["21.10"]},
  "Functoriality.exists_forall_smul_eq_zero": {"milestone": "M1", "area": "foundations", "level": "standard", "theorems": ["4.4"]},
  "Functoriality.exists_isLocalComponent": {"milestone": "M0", "area": "automorphic-forms", "level": "large", "theorems": ["2.1"]},
+ "Functoriality.exists_isLafforgueDecomposition": {"milestone": "M1", "area": "shtukas", "level": "large", "theorems": ["4.1", "4.2", "4.3", "4.10", "6.3"]},
  "Functoriality.exists_isSatakeParameter": {"milestone": "M0", "area": "smooth-representations", "level": "large", "theorems": ["2.1"]},
  "Functoriality.exists_pow_lt_factorial_div": {"milestone": "M5", "area": "foundations", "level": "starter", "theorems": ["22.3"]},
  "Functoriality.exists_smul_eq_of_eval_eq": {"milestone": "M6", "area": "foundations", "level": "starter", "theorems": ["26.14"]},
