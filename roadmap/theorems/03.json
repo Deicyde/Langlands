@@ -33,7 +33,13 @@
    554,
    2503
   ],
-  "lean": []
+  "lean": [
+   "Functoriality.finite_compl_goodPlaces",
+   "Functoriality.LHom.isSemisimple_map",
+   "Functoriality.LHom.isSemisimplePart_map",
+   "Functoriality.LHom.exists_heckePullback",
+   "Functoriality.LHom.isSatakeParameterAt_map_iff_hasSphericalCharacterAt"
+  ]
  },
  {
   "id": "3.2",
