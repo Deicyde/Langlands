@@ -6,6 +6,7 @@ milestone: M1
 level: large
 theorems: 4.5
 sources: 119
+status: done
 ---
 Put Theorem 4.5 into Lean. Finitely many continuous surjections from absolute Galois groups of Laurent series fields onto profinite groups with finite wild inertia lift simultaneously to characteristic zero, after one finite totally ramified extension of the Witt vectors.
 
