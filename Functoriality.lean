@@ -9,6 +9,7 @@ public import Functoriality.Dual.Construction
 public import Functoriality.Dual.Existence
 public import Functoriality.Dual.Hom
 public import Functoriality.Dual.LGroup
+public import Functoriality.Dual.Parameter.PairedClosure
 public import Functoriality.Dual.PinnedAction
 public import Functoriality.Dual.PinnedIso
 public import Functoriality.Dual.PinnedIsoExistence
