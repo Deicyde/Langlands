@@ -69,6 +69,11 @@ section { margin: 40px 0; }
 .cases thead th { text-align: center; padding: 0 0 4px; }
 .cases thead th:first-child { width: 76px; text-align: left; }
 .cases td { padding: 0; }
+.cases.dispatch { table-layout: auto; font-size: 13px; }
+.cases.dispatch thead th { text-align: left; }
+.cases.dispatch td, .cases.dispatch th { padding: 6px 6px 6px 0; white-space: normal; }
+.cases.dispatch td:last-child { min-width: 80px; padding-right: 0; }
+.cases.dispatch button { height: auto; min-height: 34px; padding: 5px 8px; font-size: 13px; }
 .cases button { display: block; width: 100%; height: 30px; border: 0; border-radius: 4px; cursor: pointer; font-size: 14px;
   color: var(--qi); background: var(--q1); font-variant-numeric: tabular-nums; }
 .cases button:hover { box-shadow: inset 0 0 0 2px var(--ink); }
@@ -107,7 +112,7 @@ table.list { width: 100%; border-collapse: collapse; }
 .tag { white-space: nowrap; }
 .more { margin-top: 14px; }
 
-.map { display: grid; gap: 2px; grid-template-columns: 24px repeat(45, minmax(0, 1fr)); font-size: 10px; color: var(--ink2); }
+.map { display: grid; gap: 2px; grid-template-columns: 24px repeat(var(--sections, 45), minmax(0, 1fr)); font-size: 10px; color: var(--ink2); }
 .map > * { grid-column: calc(var(--s) + 1); grid-row: calc(var(--n) + 1); }
 .map .head { display: grid; place-items: center; min-height: 16px; font-variant-numeric: tabular-nums; }
 .cell { position: relative; aspect-ratio: 1; border: 0; padding: 0; border-radius: 3px; background: var(--s0); cursor: pointer; }
@@ -167,7 +172,7 @@ footer p + p { margin-top: 6px; }
   .wrap { padding: 0 14px; }
   .card { padding: 14px; }
   h1 { font-size: 24px; margin-top: 24px; }
-  .map { grid-template-columns: 24px repeat(14, minmax(0, 1fr)); }
+  .map { grid-template-columns: 24px repeat(var(--entries, 14), minmax(0, 1fr)); }
   .map > * { grid-column: calc(var(--n) + 1); grid-row: calc(var(--s) + 1); }
   .controls label { flex: 1 1 130px; }
   .controls select, .controls input { width: 100%; }
@@ -258,13 +263,21 @@ footer p + p { margin-top: 6px; }
 (() => {
 'use strict';
 const D = JSON.parse(document.getElementById('data').textContent);
+const mainId = D.v4 ? '1.2' : '2.1';
+if (D.v4) {
+  document.title += ' · v4 proposal';
+  document.querySelector('#plan .intro').textContent =
+    'Theorem 1.2 follows from reciprocity (1.3) and Propositions 2.4 and 2.5. Proposition 3.8 reduces reciprocity to occurrence for simple groups. Theorem 25.7 assembles the cases below. The same results cover every characteristic. Low ranks use B₁ = C₁ = A₁, C₂ = B₂ and D₃ = A₃.';
+  document.querySelector('#map .intro').textContent =
+    'Each square is a numbered entry, including set-ups and claims. Select one to distinguish selected inputs, local claims and provisional reading links. Conditional interfaces remain proof obligations.';
+}
 const T = D.theorems, index = new Map(T.map((t, i) => [t.id, i]));
 const $ = id => document.getElementById(id);
 const num = n => n.toLocaleString('en-US');
-const count = (n, one, many = one + 's') => `${num(n)} ${n === 1 ? one : many}`;
-const STATE = {'': 'not in Lean', stated: 'stated', reduced: 'reduced to open goals', proved: 'proved'};
+const count = (n, one, many = one + 's') => D.v4 && one === 'theorem' ? num(n) + (n === 1 ? ' entry' : ' entries') : `${num(n)} ${n === 1 ? one : many}`;
+const STATE = {'': D.v4 ? 'no v4 link' : 'not in Lean', stated: 'stated', reduced: 'reduced to open goals', proved: 'proved'};
 const COLOR = {'': 'var(--s0)', stated: 'var(--s1)', reduced: 'var(--s2)', proved: 'var(--s3)'};
-const FAR = {now: 'can be stated now', soon: 'after a few definitions', far: 'needs a theory that Lean lacks'};
+const FAR = D.v4 ? {now:'linked',soon:'near-term candidate',far:'further assessment needed'} : {now: 'can be stated now', soon: 'after a few definitions', far: 'needs a theory that Lean lacks'};
 const READY = {ready: 'yes', partial: 'partly', missing: 'no'};
 const KIND = {proof: 'Proof', definition: 'Definition', statement: 'Statement', theorem: 'Theorem', upstream: 'Upstream',
   audit: 'Reading', infra: 'Tools'};
@@ -343,28 +356,79 @@ function inLean(n) {
 }
 
 /* Head */
-const all = tally(T.keys()), free = D.work.filter(w => w.state === 'available' || w.state === 'shared');
+const unclaimed = w => w.state === 'shared' || (w.state === 'available' &&
+  (!D.v4 || (D.github && !w.related?.length && !['In review', 'In progress'].includes(w.board))));
+const all = tally(T.keys()), free = D.work.filter(unclaimed);
 const goals = D.work.filter(w => w.kind === 'proof');
 {
-  $('lede').append('In a ', link('https://jihaoliu.org/abs/2612.0205/', 'paper of 2,596 pages'),
+  if (D.v4) $('lede').append('In ', link('https://jihaoliu.org/abs/2612.0205v4/', 'version 4 of his 532-page paper'),
+    ', Jihao Liu gives a proof that automorphic representations transfer along maps of L-groups, over every global function field. This proposed roadmap tracks Theorem 1.2 in Lean. ',
+    T[index.get(mainId)].state === 'proved' ? 'The repository records a proof.' : 'The main theorem is stated, and its proof is open.');
+  else $('lede').append('In a ', link('https://jihaoliu.org/abs/2612.0205/', 'paper of 2,596 pages'),
     ', Jihao Liu gives a proof that automorphic representations transfer along maps of L-groups, over every global function field. ',
-    T[index.get('2.1')].state === 'proved' ? 'This project has checked the theorem in Lean.'
+    T[index.get(mainId)].state === 'proved' ? 'This project has checked the theorem in Lean.'
       : 'This project aims to check it in Lean. The main theorem is stated, and its proof is open. We know of no independent confirmation of the paper.');
   const ci = D.ci.state === 'success' ? '✓ main builds' : D.ci.state ? '✕ CI fails on main' : '';
-  const parts = [link(D.url, 'Repository'), link(`${D.url}/blob/main/CONTRIBUTING.md`, 'How to contribute'),
-    link(`${D.url}/blob/main/docs/STATEMENT.md`, 'The statement explained'),
+  const parts = [D.snapshot && ('Tasks ' + D.generated.slice(0, 16).replace('T', ' ') + ' UTC · PRs ' + (D.prTime || D.generated).slice(11, 16) + ' UTC'), link(D.url, 'Repository'), link(`${D.url}/blob/main/CONTRIBUTING.md`, 'How to contribute'),
+    link(`${D.url}/blob/main/docs/STATEMENT.md`, D.v4 ? 'Repository statement (v1)' : 'The statement explained'),
     ci && (D.ci.url ? link(D.ci.url, ci) : ci), el('span', {title: D.generated}, `updated ${ago(D.generated)}`)].filter(Boolean);
   $('meta').append(...parts.flatMap((p, i) => i ? [' · ', p] : [p]));
+  if (D.v4) {
+    const status = el('span', {'aria-live':'polite'});
+    const releases = 'https://jihaoliu.org/abs/2612.0205/';
+    const live = D.snapshot && location.origin === 'http://127.0.0.1:48727';
+    const bar = el('p.meta', null, link(releases, 'Liu · version history'), ' · ', status);
+    $('meta').after(bar);
+    let known = D.release, busy = false;
+    function reportRelease(state, cached) {
+      const current = state?.latest?.version;
+      const date = state?.checked?.slice(0,16).replace('T',' ');
+      const newer = Number.isInteger(current) && current > 4;
+      const changed = current === 4 && state.latest.hash && D.baseHash && state.latest.hash !== D.baseHash;
+      status.replaceChildren(...[
+        newer ? link(releases + 'v' + current + '/', 'New paper v' + current + ' available') :
+          changed ? 'The v4 file changed' : current === 4 ? 'Last observed paper: v4' : 'Paper version unconfirmed',
+        newer || changed ? ' · Review changes before using this v4 roadmap.' : ' · Roadmap pinned to v4.',
+        date && ' Last successful check: ' + date + ' UTC.',
+        cached && ' Cached information only.',
+        state?.stale && ' Update check failed.',
+        D.snapshot && !live && ' For automatic checks, run Open Langlands v4 Live.cmd.',
+      ].filter(Boolean));
+      status.style.fontWeight = newer || changed ? '600' : '';
+    }
+    const check = async () => {
+      if (busy) return;
+      busy = true;
+      try {
+        const response = await fetch('/paper', {cache:'no-store', signal:AbortSignal.timeout(22000)});
+        if (!response.ok) throw Error();
+        const value = await response.json();
+        if (!Number.isInteger(value?.latest?.version) || value.latest.version < (known?.latest?.version || 4)) throw Error();
+        known = value;
+        reportRelease(known, !!value.stale);
+      } catch {
+        reportRelease({...known, stale:true}, true);
+      } finally { busy = false; }
+    };
+    reportRelease(known, !!known);
+    if (live) {
+      bar.append(' ', el('button.plain', {type:'button', onclick:check}, 'Check now'));
+      check();
+      setInterval(() => { if (!document.hidden) check(); }, 30 * 60 * 1000);
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
+    }
+  }
   const tile = (label, value, of, note) => el('div.card.tile', null, el('div.label', null, label),
     el('div.value', null, value, of && el('small', null, ` of ${of}`)), el('div.note', null, note));
   const have = T.length - all[''], ready = s => D.concepts.filter(c => c.status === s).length;
-  const week = D.merged.filter(p => Date.now() - new Date(p.date) < 7 * 864e5).length;
+  const week = D.merged.filter(p => (D.snapshot ? Date.parse(D.generated) : Date.now()) - new Date(p.date) < 7 * 864e5).length;
   $('tiles').append(
-    tile('Theorems in Lean', num(have), num(T.length), all.proved ? `${all.proved} proved` : 'stated, none proved yet'),
-    tile('Open goals', num(goals.length), '', 'statements in Lean that need a proof'),
-    tile('Free tasks', num(free.length), '', `open goals included; ${free.filter(w => w.level === 'starter').length} are good first tasks`),
-    tile('Prerequisites in Lean', num(ready('ready')), num(D.concepts.length), `${ready('partial')} partly, ${ready('missing')} missing`),
-    tile('Open pull requests', num(D.pulls.length), '', `${week || 'none'} merged in the last 7 days`));
+    tile(D.v4 ? 'Entries linked to Lean' : 'Theorems in Lean', num(have), num(T.length),
+      D.v4 ? (D.hasDecls ? all.proved + ' proved among linked entries' : 'mapping coverage · proof scan unavailable') : all.proved ? `${all.proved} proved` : 'stated, none proved yet'),
+    tile(D.v4 ? 'Repository goals' : 'Open goals', D.v4 && !D.hasGoals ? '—' : num(goals.length), '', 'statements in Lean that need a proof'),
+    tile(D.v4 ? 'Potentially free tasks' : 'Free tasks', D.v4 && !D.github ? '—' : num(free.length), '', D.v4 && !D.github ? 'claims unavailable offline' : `open goals included; ${free.filter(w => w.level === 'starter').length} are good first tasks`),
+    tile(D.v4 ? 'Shared prerequisites' : 'Prerequisites in Lean', num(ready('ready')), num(D.concepts.length), `${ready('partial')} partly, ${ready('missing')} missing`),
+    tile(D.v4 ? 'Repository pull requests' : 'Open pull requests', D.v4 && !D.github ? '—' : num(D.pulls.length), '', D.v4 && !D.github ? 'offline' : `${week || 'none'} merged in the last 7 days`));
 }
 
 /* Plan */
@@ -373,6 +437,27 @@ const stateLegend = () => Object.keys(STATE).map(s => swatch(COLOR[s], STATE[s])
   const step = [.05, .15, .35, .7, 1.01], bin = s => step.findIndex(x => s < x) + 1;
   const at = {};
   D.cases.forEach(c => c.cells.forEach(x => { at[x] = c; }));
+  if (D.v4) {
+    const table = $('cases');
+    table.classList.add('dispatch');
+    table.previousElementSibling.textContent = 'Occurrence by type and diagram action';
+    const rows = D.dispatch.map(r => {
+      const i = index.get(r.root), t = T[i], c = D.cases.find(x => x.roots.includes(r.root));
+      const button = el('button.b' + bin(c.share), {type:'button', onclick: () => {
+        select(i);
+        highlight(r.group + ' · ' + t.label + ' ' + r.root + ' · reading graph', c.need);
+        history.replaceState(null, '', '#theorem-' + r.root);
+        go('map');
+      }}, (t.label === 'Theorem' ? 'Thm. ' : 'Prop. ') + r.root);
+      tipOn(button, () => [r.group, t.title, c.need.length + ' indexed entries in the reading graph',
+        'Includes shared prerequisites and alternative branches.']);
+      return el('tr', null, el('th', {scope:'row'}, r.type), el('td', null, r.action),
+        el('td', null, r.group), el('td', null, button));
+    });
+    table.append(el('thead', null, el('tr', null, ['Type', 'Image Δ', 'Group', 'Result'].map(h =>
+      el('th', {scope:'col'}, h)))), el('tbody', null, rows));
+    $('cases-legend').append('Theorem 25.7 · p. 526. All characteristics, including 2. The full curve U = X is allowed. Δ denotes the image of the Galois action on the Dynkin diagram. Darker shades indicate longer reading paths. Select a result to inspect it.');
+  } else {
   const head = el('tr', null, el('th', {scope: 'col'}, 'Type'),
     D.columns.map(c => el('th', {scope: 'col'}, c === '7+' ? 'p ≥ 7' : `p = ${c}`)));
   const rows = D.rows.map(r => {
@@ -399,8 +484,29 @@ const stateLegend = () => Object.keys(STATE).map(s => swatch(COLOR[s], STATE[s])
   const names = ['under 5%', '15%', '35%', '70%', 'more'];
   $('cases-legend').append('Share of the paper’s text:', ...names.map((t, i) => swatch(`var(--q${i + 1})`, i && i < 4 ? `up to ${t}` : t)));
 
+  }
+  if (D.v4) {
+    const summary = el('div.body', null);
+    const jump = id => el('button.plain',{type:'button',onclick:() => {
+      select(index.get(id)); history.replaceState(null,'','#theorem-' + id); go('map');
+    }},id);
+    const row = (label, root, inputs) => summary.append(el('div',null,label,' · ',jump(root),' ← ',
+      inputs.flatMap((id,k) => k ? [', ',jump(id)] : [jump(id)])));
+    row('Transfer', '1.2', ['2.4','2.5','1.3']);
+    row('Reciprocity', '1.3', ['3.8','25.7']);
+    row('Exceptional groups and triality', '25.6', ['21.12','24.4','24.6','25.2']);
+    summary.append(el('div',null,'Only for U = X · ',jump('25.4')),
+      el('div',null,'Geometrically split · ',jump('22.10'),' + ',jump('22.12'),'   /   Varying · ',jump('23.4')),
+      el('div',null,'Both feed ',jump('24.4'),'. The split branch also needs the nonzero trace calculation.'));
+    $('cases-legend').after(el('details',{open:true,style:{'margin-top':'18px'}},
+      el('summary',null,'Main reduction · selected steps'),summary));
+    $('map-grid').setAttribute('aria-label','Numbered entries by section');
+    document.querySelector('#prerequisites .intro').textContent =
+      'The 49 concept records and their Lean status come from the shared repository catalogue. Their links to v4 are estimates.';
+  }
   $('stones-legend').append(...stateLegend());
   const widest = Math.max(...D.milestones.map(m => m.theorems.length));
+  if (D.v4) $('stones-legend').previousElementSibling.textContent = 'Proposed v4 milestones';
   $('stones').append(...D.milestones.map(m => {
     const n = tally(m.theorems), size = m.theorems.length;
     const bar = el('div.seg', {style: {width: `${100 * size / widest}%`}, role: 'img', 'aria-label': `${size} theorems, ${inLean(n)}`},
@@ -415,43 +521,48 @@ const stateLegend = () => Object.keys(STATE).map(s => swatch(COLOR[s], STATE[s])
 
 /* Work to do */
 {
-  const f = {show: 'free', kind: '', area: '', milestone: '', level: '', text: ''};
+  const f = {show: D.v4 ? 'all' : 'free', kind: '', area: '', milestone: '', level: '', text: ''};
   let open = false;
   const order = {available: 0, shared: 0, claimed: 1, reserved: 2, waiting: 3}, level = {starter: 0, standard: 1, large: 2};
   const work = [...D.work].sort((a, b) => order[a.state] - order[b.state] || (a.milestone || 'Z').localeCompare(b.milestone || 'Z')
     || level[a.level] - level[b.level] || a.title.localeCompare(b.title));
   const present = k => [...new Set(work.map(w => w[k]).filter(Boolean))];
-  $('work-intro').append(D.issues || work.some(w => w.issue)
+  if (D.v4) $('work-intro').append('Repository tasks retain their v1 numbering. Links from the v4 map identify related work only. ',
+    D.github ? 'Free tasks include shared audits. We exclude unclaimed tasks with a known pull request mention. Check the issue before starting.' : 'Offline preview. Claims are unknown.');
+  else $('work-intro').append(D.issues || work.some(w => w.issue)
     ? 'Claim a task with the comment ' : 'Every free task gets an issue. Claim it with the comment ', el('code', null, '/claim'),
     ' on its issue. ', link(`${D.url}/blob/main/AGENTS.md`, 'AGENTS.md'), ' explains the rest, for people and for AI agents.');
   function stateOf(w) {
     if (w.state === 'claimed') return ['claimed by ', link(`https://github.com/${encodeURIComponent(w.by)}`, w.by)];
     if (w.state === 'waiting') return [`waits for: ${w.waits.join('; ')}`];
+    if (D.v4 && !D.github && w.state === 'available') return ['claim unknown'];
+    if (w.state === 'available' && !unclaimed(w)) return ['check related work'];
     return [{available: 'free', shared: 'free, several people may do it', reserved: 'for maintainers'}[w.state]];
   }
   function draw() {
     const words = f.text.toLowerCase().split(/\s+/).filter(Boolean);
-    const rows = work.filter(w => (f.show !== 'free' || order[w.state] === 0) && ['kind', 'area', 'milestone', 'level'].every(k => !f[k] || w[k] === f[k])
-      && words.every(x => `${w.title} ${w.text} ${w.file} ${w.theorems.join(' ')} #${w.issue}`.toLowerCase().includes(x)));
+    const rows = work.filter(w => (f.show !== 'free' || unclaimed(w)) && ['kind', 'area', 'milestone', 'level'].every(k => !f[k] || w[k] === f[k])
+      && words.every(x => `${w.title} ${w.text} ${w.file} ${w.theorems.join(' ')} ${w.by} ${(w.related || []).map(p => '#' + p.number).join(' ')} #${w.issue}`.toLowerCase().includes(x)));
     const cut = open ? rows.length : 12;
     $('work-table').replaceChildren(
       el('thead', null, el('tr', null, ['Task', 'Kind', 'Area', 'Milestone', 'Level', 'State'].map(h => el('th', {scope: 'col'}, h)))),
       el('tbody', null, rows.slice(0, cut).map(w => el('tr', null,
-        el('td', null, link(w.url, w.title), w.issue ? ` #${w.issue}` : '', el('div.sub', null, w.text)),
-        el('td.nowrap', null, KIND[w.kind] || w.kind), el('td', null, area[w.area] || ''), el('td.nowrap', null, w.milestone),
-        el('td.nowrap', null, w.level === 'starter' ? 'good first task' : w.level), el('td', null, stateOf(w)))),
+        el('td', null, link(w.url, w.title), w.issue ? ` #${w.issue}` : '', w.board ? [' · ', ball(w.board === 'In review' ? 'ready' : w.board === 'In progress' ? 'partial' : 'missing'), ' ', w.board] : '', el('div.sub', null, w.text)),
+        el('td.nowrap', null, KIND[w.kind] || w.kind), el('td', null, area[w.area] || ''), el('td.nowrap', null, D.v4 && w.milestone ? 'v1 · ' + w.milestone : w.milestone),
+        el('td.nowrap', null, w.level === 'starter' ? 'good first task' : w.level), el('td', null, stateOf(w),
+          w.related && w.related.map(p => el('div.sub', null, link(p.url, '#' + p.number + ' · ' + p.by)))))),
       !rows.length && el('tr', null, el('td', {colspan: 6}, 'Nothing matches these filters.'))));
     $('work-more').replaceChildren(rows.length > cut ? el('p.more', null,
       el('button.btn', {type: 'button', onclick: () => { open = true; draw(); }}, `Show all ${num(rows.length)}`)) : '');
   }
   const set = k => v => { f[k] = v; draw(); };
   $('work-controls').append(
-    picker('Show', [['free', 'Free tasks'], ['all', 'All open work']], set('show')),
+    picker('Show', [['free', 'Free tasks'], ['all', 'All open work']], set('show'), f.show),
     picker('Kind', [['', 'Any'], ...Object.entries(KIND).filter(([k]) => present('kind').includes(k))], set('kind')),
     picker('Area', [['', 'Any'], ...D.areas.filter(a => present('area').includes(a.id)).map(a => [a.id, a.title])], set('area')),
     picker('Milestone', [['', 'Any'], ...present('milestone').sort().map(m => [m, m])], set('milestone')),
     picker('Level', [['', 'Any'], ['starter', 'Good first task'], ['standard', 'Standard'], ['large', 'Large']], set('level')),
-    el('label', null, 'Search', el('input', {type: 'search', placeholder: 'root, Satake, 4.8 …', oninput: e => set('text')(e.target.value)})));
+    el('label', null, 'Search', el('input', {type: 'search', placeholder: D.v4 ? 'assignee, #PR, 2.4 …' : 'root, Satake, 4.8 …', oninput: e => set('text')(e.target.value)})));
   draw();
 }
 
@@ -464,8 +575,8 @@ function highlight(label, ids, from) {
   for (const c of document.querySelectorAll('[data-highlight]')) if (c !== from) c.value = '';
   grid.classList.toggle('dim', !!on);
   cells.forEach((c, i) => c.classList.toggle('on', !!on && on.has(i)));
-  $('banner').replaceChildren(...(on ? [el('span', null, label), el('button.plain', {type: 'button', onclick: () => highlight()}, 'Show all theorems')]
-    : [el('span', {style: {color: 'var(--ink2)'}}, `${num(T.length)} theorems in 45 sections`)]));
+  $('banner').replaceChildren(...(on ? [el('span', null, label), el('button.plain', {type: 'button', onclick: () => highlight()}, D.v4 ? 'Show all entries' : 'Show all theorems')]
+    : [el('span', {style: {color: 'var(--ink2)'}}, `${num(T.length)} ${D.v4 ? 'numbered entries in 25 sections' : 'theorems in 45 sections'}`)]));
 }
 function select(i, scroll) {
   if (selected >= 0) { cells[selected].setAttribute('aria-pressed', 'false'); cells[selected].tabIndex = -1; }
@@ -474,7 +585,9 @@ function select(i, scroll) {
   drawPanel(i);
   if (scroll) go('map');
 }
-const ref = i => el('button.plain', {type: 'button', title: T[i].title, onclick: () => select(i)}, T[i].id);
+const ref = i => el('button.plain', {type: 'button', title: T[i].title, onclick: () => {
+  select(i); history.replaceState(null, '', '#theorem-' + T[i].id);
+}}, T[i].id);
 const list = (items, f) => items.flatMap((x, n) => n ? [', ', f(x)] : [f(x)]);
 function longList(items, f, max = 24) {
   if (items.length <= max) return list(items, f);
@@ -484,10 +597,38 @@ function longList(items, f, max = 24) {
 }
 function workList(work, max = 5) {
   const ul = el('ul.needs');
-  const fill = n => ul.replaceChildren(...work.slice(0, n).map(w => el('li', null, link(w.url, w.title))),
+  const fill = n => ul.replaceChildren(...work.slice(0, n).map(w => el('li', null, link(w.url, w.title), D.v4 ? [w.by && ' · ' + w.by, ...(w.related || []).map(p => [' · ',link(p.url, '#' + p.number)])] : '')),
     ...(work.length > n ? [el('li', null, el('button.plain', {type: 'button', onclick: () => fill(work.length)}, `and ${work.length - n} more`))] : []));
   fill(max);
   return ul;
+}
+const roles = {logic: 'Logical input', branch: 'Branch input', local: 'Local claim',
+  mixed: 'Multiple uses including a logical input', definition: 'Definition or notation', method: 'Proof method only',
+  given: 'Given hypothesis or condition', joint: 'Joint proof', context: 'Context only', open: 'Needs review'};
+function auditPanel(i) {
+  const d = T[i].audit;
+  const rows = Object.entries(d.edges);
+  const links = (r) => rows.filter(([,a]) => a.role === r);
+  const proof = reach(i, j => T[j].inputs);
+  const pending = [i, ...proof].some(j => Object.values(T[j].audit.edges).some(e => e.role === 'open'));
+  const boxed = reach(i, j => j !== i && T[j].audit.cut ? [] : T[j].inputs);
+  const cuts = [...boxed].filter(j => T[j].audit.cut);
+  const button = (text, set) => el('button.plain', {type:'button', onclick: () => {
+    highlight(T[i].id + ' · ' + text, [i, ...set]); go('map');
+  }}, text);
+  return el('div', null,
+    el('p.where', null, d.note),
+    pending && el('p.where', null, 'Incomplete review. Counts below omit unresolved links.'),
+    el('p', null, button('Proof inputs (' + proof.size + ')', proof), ' · ',
+      button('Stop at black boxes (' + boxed.size + ')', boxed)),
+    cuts.length > 0 && el('p.where', null, 'Assumed at this cut: ', longList(cuts, ref)),
+    d.cut && el('p.where', null, 'This result can be assumed as a conditional input. Its proof remains open.'),
+    T[i].pieces.length && !d.cut ? el('p.where', null, 'Partial interface. Keep the remaining obligations visible.') : null,
+    el('ul.pieces', null, Object.entries(roles).filter(([r]) => links(r).length).map(([r,title]) =>
+      el('li', null, el('details', {open: ['branch','open'].includes(r)},
+        el('summary', null, title + ' (' + links(r).length + ')'),
+        el('div.body', null, links(r).map(([k,a]) =>
+          el('div', null, ref(index.get(k)), ' · pp. ' + a.pages.join(', ') + ' · ', a.why, a.staged ? ' Separate these earlier inputs from the later conclusion.' : ''))))))));
 }
 function drawPanel(i) {
   const t = T[i], down = below(i), up = above(i), stone = D.milestones.find(m => m.id === t.milestone);
@@ -496,34 +637,78 @@ function drawPanel(i) {
   const fact = (name, ...v) => el('div', null, el('dt', null, name), el('dd', null, ...v));
   $('panel').replaceChildren(
     el('div', null,
-      el('p.where', null, `Theorem ${t.id}, page ${num(t.page)} · ${area[t.area]} · ${t.milestone} ${stone.title}`),
-      el('h3', null, t.title), el('p', null, t.summary),
-      t.pieces.length > 0 && [el('p.where', {style: {'margin-top': '14px'}}, 'Parts that can be stated on their own (check them against the paper first)'),
+      el('p.where', null, `${t.label || 'Theorem'} ${t.id}, page ${num(t.page)} · ${area[t.area]} · ${t.milestone} ${stone.title}`),
+      el('h3', null, t.title), D.v4 && t.audit ? auditPanel(i) : el('p', null, t.summary),
+      t.pieces.length > 0 && [el('p.where', {style: {'margin-top': '14px'}}, D.v4 ? 'Conditional interface and discharge plan' : 'Parts that can be stated on their own (check them against the paper first)'),
         el('ul.pieces', null, t.pieces.map(p => el('li', null, p.text, p.lean.length > 0 && [' ', p.lean.map(n => el('code', null, n.replace('Functoriality.', '') + ' '))])))]),
     el('dl.facts', {style: {margin: 0}},
       fact('In Lean', t.state ? [STATE[t.state], ': ', ...list(t.lean, n => el('code', null, n.replace('Functoriality.', '')))]
-        : `not yet; ${t.distance === 'now' ? 'it can be stated now' : t.distance === 'soon' ? 'it can be stated after a few definitions' : 'its statement needs a theory that Lean lacks'}`),
+        : D.v4 ? 'No confirmed mapping to a declaration.' : `not yet; ${t.distance === 'now' ? 'it can be stated now' : t.distance === 'soon' ? 'it can be stated after a few definitions' : 'its statement needs a theory that Lean lacks'}`),
       t.needs.length > 0 && fact('Its statement uses', el('ul.needs', null, t.needs.map(c => el('li', null, ball(concept[c].status), concept[c].title,
         concept[c].status !== 'ready' && ` (${concept[c].status === 'partial' ? 'partly in Lean' : 'missing in Lean'})`)))),
-      fact('Cites', t.cites.length ? [longList(t.cites, ref), '. ', `It rests on ${count(down.size, 'theorem')} in all: `,
-        show(`Theorem ${t.id} rests on ${count(down.size, 'theorem')}`, [...down, i]), '.'] : 'no other theorem of the paper'),
-      fact('Cited by', usedBy[i].length ? [longList(usedBy[i], ref), '. ', `${count(up.size, 'theorem')} rest${up.size === 1 ? 's' : ''} on it: `,
-        show(`${count(up.size, 'theorem')} rest${up.size === 1 ? 's' : ''} on Theorem ${t.id}`, [...up, i]), '.'] : 'no other theorem of the paper'),
-      t.sources.length > 0 && fact('Uses results from', list(t.sources, r => {
+      D.v4 && fact('Direct proof inputs', t.inputs.length ? longList(t.inputs,ref) : 'None recorded'),
+      D.v4 && Object.values(t.audit.edges).some(a => a.staged && a.role === 'mixed') &&
+        fact('Earlier results required', longList(T.flatMap((u,j) => {
+          const a = t.audit.edges[u.id];
+          return a && a.staged && a.role === 'mixed' ? [j] : [];
+        }), ref)),
+      D.v4 && T.some(u => u.audit.edges[t.id]?.staged && u.audit.edges[t.id].role === 'mixed') &&
+        fact('Uses an earlier part', longList(T.flatMap((u,j) => {
+          const a = u.audit.edges[t.id];
+          return a && a.staged && a.role === 'mixed' ? [j] : [];
+        }), ref)),
+      D.v4 && Object.values(t.audit.edges).some(a => a.staged && a.role === 'mixed') &&
+        fact('Earlier results required', longList(T.flatMap((u,j) => {
+          const a = t.audit.edges[u.id];
+          return a && a.staged && a.role === 'mixed' ? [j] : [];
+        }), ref)),
+      D.v4 && T.some(u => u.audit.edges[t.id]?.staged && u.audit.edges[t.id].role === 'mixed') &&
+        fact('Uses an earlier part', longList(T.flatMap((u,j) => {
+          const a = u.audit.edges[t.id];
+          return a && a.staged && a.role === 'mixed' ? [j] : [];
+        }), ref)),
+      D.v4 && Object.values(t.audit.edges).some(a => a.staged && a.role === 'mixed') &&
+        fact('Earlier results required', longList(T.flatMap((u,j) => {
+          const a = t.audit.edges[u.id];
+          return a && a.staged && a.role === 'mixed' ? [j] : [];
+        }), ref)),
+      D.v4 && T.some(u => u.audit.edges[t.id]?.staged && u.audit.edges[t.id].role === 'mixed') &&
+        fact('Uses an earlier part', longList(T.flatMap((u,j) => {
+          const a = u.audit.edges[t.id];
+          return a && a.staged && a.role === 'mixed' ? [j] : [];
+        }), ref)),
+      D.v4 && Object.values(t.audit.edges).some(a => a.staged && a.role === 'mixed') &&
+        fact('Earlier results required', longList(T.flatMap((u,j) => {
+          const a = t.audit.edges[u.id];
+          return a && a.staged && a.role === 'mixed' ? [j] : [];
+        }), ref)),
+      D.v4 && T.some(u => u.audit.edges[t.id]?.staged && u.audit.edges[t.id].role === 'mixed') &&
+        fact('Uses an earlier part', longList(T.flatMap((u,j) => {
+          const a = u.audit.edges[t.id];
+          return a && a.staged && a.role === 'mixed' ? [j] : [];
+        }), ref)),
+      D.v4 && fact('Direct proof consumers'    , longList(T.flatMap((u,j) => u.inputs.includes(i) ? [j] : []), ref)),
+      D.v4 ? fact('Reading graph', show('Reading graph for ' + t.id, [...down, i])) : fact('Cites', t.cites.length ? [longList(t.cites, ref), '. ', `It rests on ${count(down.size, 'theorem')} in all: `,
+        show(`${t.label || 'Theorem'} ${t.id} rests on ${count(down.size, 'theorem')}`, [...down, i]), '.'] : 'no other theorem of the paper'),
+      D.v4 ? fact('Reading graph consumers', usedBy[i].length ? longList(usedBy[i], ref) : 'None') : fact('Cited by', usedBy[i].length ? [longList(usedBy[i], ref), '. ', `${count(up.size, 'theorem')} rest${up.size === 1 ? 's' : ''} on it: `,
+        show(`${count(up.size, 'theorem')} rest${up.size === 1 ? 's' : ''} on ${t.label || 'Theorem'} ${t.id}`, [...up, i]), '.'] : 'no other theorem of the paper'),
+      t.sources.length > 0 && fact(D.v4 ? 'Citations (unchecked)' : 'Uses results from', list(t.sources, r => {
         const s = D.sources.find(x => x.ref === r);
-        return link(s && s.url, s ? `[${r}] ${s.authors.split(',')[0].split(' and ')[0]}` : `[${r}]`);
+        return link(s && s.url, s ? `[${s.key || r}] ${s.authors.split(',')[0].split(' and ')[0]}` : `[${r}]`);
       })),
-      work.length > 0 && fact('Open work', workList(work))));
+      work.length > 0 && fact(D.v4 ? 'Related repository work (v1 IDs)' : 'Open work', workList(work))));
 }
 {
   const sections = Math.max(...T.map(t => +t.id.split('.')[0])), most = Math.max(...T.map(t => +t.id.split('.')[1]));
+  grid.style.setProperty('--sections', sections);
+  grid.style.setProperty('--entries', most);
   for (let s = 1; s <= sections; s++) grid.append(el('span.head', {style: {'--s': s, '--n': 0}, title: `Section ${s}`}, s));
   for (let n = 1; n <= most; n++) grid.append(el('span.head', {style: {'--s': 0, '--n': n}, 'aria-hidden': 'true'}, `.${n}`));
   grid.append(el('span.head', {style: {'--s': 0, '--n': 0}, 'aria-hidden': 'true'}, '§'));
   T.forEach((t, i) => {
     const [s, n] = t.id.split('.');
     const c = el(`button.cell.${t.distance}${t.state ? `.lean.${t.state}` : ''}`, {type: 'button', style: {'--s': s, '--n': n}, tabindex: -1,
-      'aria-label': `Theorem ${t.id}: ${t.title}`, 'aria-pressed': 'false', onclick: () => {
+      'aria-label': `${t.label || 'Theorem'} ${t.id}: ${t.title}`, 'aria-pressed': 'false', onclick: () => {
         select(i); history.replaceState(null, '', `#theorem-${t.id}`); if (narrow.matches) go('panel'); }});
     tipOn(c, () => [`${t.id} ${t.title}`, `${t.state ? STATE[t.state] : FAR[t.distance]} · ${t.milestone} · used by ${usedBy[i].length}`]);
     cells.push(c); grid.append(c);
@@ -560,24 +745,38 @@ function drawPanel(i) {
   const search = el('input', {type: 'search', placeholder: 'nearby cycles, E₇, 9.7 …', 'data-highlight': '', oninput: () => {
     const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
     if (!words.length) return highlight(null, null, search);
-    const ids = [...T.keys()].filter(i => words.every(w => T[i].id === w || `${T[i].title} ${T[i].summary}`.toLowerCase().includes(w)));
+    const ids = search.value.trim() && index.has(search.value.trim()) ? [index.get(search.value.trim())] : [...T.keys()].filter(i => words.every(w => T[i].id === w || `${T[i].title} ${T[i].summary} ${T[i].audit?.note || ''}`.toLowerCase().includes(w)));
     highlight(`${count(ids.length, 'theorem')} with “${search.value.trim()}”`, ids, search);
     if (ids.length === 1) select(ids[0]);
   }});
-  $('map-controls').append(picker('Color', [['distance', 'How far from Lean'], ['state', 'State in Lean']], legend), pick,
+  $('map-controls').append(picker('Color', [['distance', D.v4 ? 'Estimated effort' : 'How far from Lean'], ['state', 'State in Lean']], legend), pick,
     el('label', null, 'Search', search));
+  if (D.v4) {
+    const a = picker('Dependencies', [['','All entries'],['box','Black boxes'],['cut','Full interfaces'],
+      ...Object.entries(roles)], v => {
+      if (!v) return highlight();
+      const ids = [...T.keys()].filter(j => v === 'box' ? T[j].pieces.length : v === 'cut' ? T[j].audit.cut :
+        Object.values(T[j].audit.edges).some(e => e.role === v));
+      highlight((roles[v] || (v === 'cut' ? 'Full interfaces' : 'Black boxes')) + ' · ' + ids.length + ' entries', ids, a.querySelector('select'));
+    });
+    a.querySelector('select').dataset.highlight = '';
+    $('map-controls').append(a);
+    const audit = document.querySelector('#map .intro');
+    audit.textContent = 'Select an entry to inspect the evidence by type. Proof paths include the union of branches. A black box leaves a conditional obligation. External citations await a separate review.';
+    if (D.progress) audit.append(el('div.sub', null, D.progress));
+  }
   legend('distance');
   highlight();
   const fromHash = scroll => { const m = /^#theorem-(\d+\.\d+)$/.exec(location.hash), i = m && index.get(m[1]); if (i != null) select(i, scroll); return i != null; };
-  if (!fromHash(true)) select(index.get('2.1'));
+  if (!fromHash(true)) select(index.get(mainId));
   addEventListener('hashchange', () => fromHash(true));
   $('map-table-button').addEventListener('click', e => {
     const box = $('map-table'), on = box.hidden;
     if (on && !box.firstChild) box.append(el('table.list', null,
-      el('thead', null, el('tr', null, ['Theorem', 'Page', 'What it is about', 'Area', 'Milestone', 'To state it', 'State', 'Rests on', 'Cited by'].map(h => el('th', {scope: 'col'}, h)))),
-      el('tbody', null, T.map((t, i) => el('tr', null, el('td.num', null, link(`#theorem-${t.id}`, t.id)), el('td.num', null, num(t.page)), el('td', null, t.title),
+      el('thead', null, el('tr', null, [D.v4 ? 'Entry' : 'Theorem', 'Page', 'What it is about', 'Area', 'Milestone', 'To state it', 'State', D.v4 ? 'Direct inputs' : 'Rests on', D.v4 ? 'Reading links in' : 'Cited by'].map(h => el('th', {scope: 'col'}, h)))),
+      el('tbody', null, T.map((t, i) => el('tr', null, el('td.num', null, link(`#theorem-${t.id}`, D.v4 ? t.label + ' ' + t.id : t.id)), el('td.num', null, num(t.page)), el('td', null, t.title),
         el('td', null, area[t.area]), el('td', null, t.milestone), el('td', null, FAR[t.distance]), el('td', null, STATE[t.state]),
-        el('td.num', null, below(i).size), el('td.num', null, usedBy[i].length))))));
+        el('td.num', null, D.v4 ? t.inputs.length : below(i).size), el('td.num', null, usedBy[i].length))))));
     box.hidden = !on;
     e.target.textContent = on ? 'Hide the table' : 'Show as a table';
     e.target.setAttribute('aria-expanded', String(on));
@@ -608,7 +807,7 @@ function drawPanel(i) {
       || uses[b.id].length - uses[a.id].length);
     const most = Math.max(1, ...rows.map(c => uses[c.id].length));
     $('concept-table').replaceChildren(
-      el('thead', null, el('tr', null, ['Prerequisite', 'In Lean', 'Theorems whose statement uses it', 'Upstream roadmaps, in layers'].map((h, i) =>
+      el('thead', null, el('tr', null, ['Prerequisite', 'In Lean', D.v4 ? 'Linked entries' : 'Theorems whose statement uses it', 'Upstream roadmaps, in layers'].map((h, i) =>
         el('th', {scope: 'col', style: {width: ['40%', '12%', '28%', '20%'][i]}}, h)))),
       el('tbody', null, rows.map(c => {
         const n = uses[c.id].length;
@@ -617,7 +816,7 @@ function drawPanel(i) {
             c.have.length > 0 && el('p', null, 'Exists: ', list(c.have, h => el('code', null, h))),
             c.upstream.length > 0 && el('p', null, 'Upstream: ', list(c.upstream, r => link(RM + r, r))),
             n > 0 && el('p', null, el('button.plain', {type: 'button', onclick: () => {
-              highlight(`${c.title}: ${count(n, 'theorem')}`, uses[c.id]); go('map'); }}, 'Show these theorems on the map')))),
+              highlight(`${c.title}: ${count(n, 'theorem')}`, uses[c.id]); go('map'); }}, D.v4 ? 'Show linked entries' : 'Show these theorems on the map')))),
             el('div.sub', null, area[c.area])),
           el('td.nowrap', {'data-name': 'In Lean:'}, ball(c.status), READY[c.status]),
           el('td', {'data-name': 'Used by:'}, el('div.bar', null, el('i', {style: {width: `${100 * n / most}%`}}), el('b', null, num(n)))),
@@ -625,7 +824,7 @@ function drawPanel(i) {
       })));
   }
   $('concept-controls').append(
-    picker('Count the theorems of', D.milestones.map((m, i) => [i, i === D.milestones.length - 1 ? 'the whole paper' : i ? `M0 to ${m.id}` : 'M0']).reverse(),
+    picker(D.v4 ? 'Count entries in' : 'Count the theorems of', D.milestones.map((m, i) => [i, i === D.milestones.length - 1 ? 'the whole paper' : i ? `M0 to ${m.id}` : 'M0']).reverse(),
       v => { upTo = +v; draw(); }),
     picker('Order', [['use', 'Most used first'], ['status', 'Missing first'], ['area', 'By area']], v => { by = v; draw(); }));
   draw();
@@ -634,17 +833,18 @@ function drawPanel(i) {
 /* Sources */
 {
   let open = false;
-  const rows = D.sources.filter(s => s.used).sort((a, b) => b.used - a.used || a.ref - b.ref), most = rows[0].used;
+  const rows = D.sources.filter(s => D.v4 || s.used).sort((a, b) => b.used - a.used || a.ref - b.ref), most = rows[0].used;
   const total = k => D.sources.reduce((n, s) => n + s[k], 0);
-  $('source-intro').append(`The proof relies on ${num(rows.length)} publications. The roadmap lists ${num(total('results'))} results that it takes from them. `,
+  if (D.v4) $('source-intro').append('Entries point to citations in Liu v4. Each use needs an independent check against the source. Labels follow the printed bibliography. External verification is deferred.');
+  else $('source-intro').append(`The proof relies on ${num(rows.length)} publications. The roadmap lists ${num(total('results'))} results that it takes from them. `,
     total('checked') ? `${num(total('checked'))} of these entries have been ` : 'None of these entries has been ',
     link(`${D.url}/blob/main/roadmap/tasks/audit-source-locations.md`, 'compared with the source'), `${total('checked') ? '' : ' yet'}; ${num(total('unsure'))} are uncertain.`);
   function draw() {
     $('source-table').replaceChildren(
-      el('thead', null, el('tr', null, ['Source', 'Theorems that use it', 'Entries checked'].map((h, i) =>
+      el('thead', null, el('tr', null, ['Source', D.v4 ? 'Indexed citations' : 'Theorems that use it', 'Entries checked'].map((h, i) =>
         el('th', {scope: 'col', style: {width: ['56%', '28%', '16%'][i]}}, h)))),
       el('tbody', null, rows.slice(0, open ? rows.length : 12).map(s => el('tr', null,
-        el('td', null, link(s.url, s.title), el('div.sub', null, `[${s.ref}] ${s.authors}, ${s.year}`)),
+        el('td', null, link(s.url, s.title), el('div.sub', null, `[${s.key || s.ref}] ${s.authors}, ${s.year}`)),
         el('td', {'data-name': 'Used by:'}, el('div.bar', null, el('i', {style: {width: `${100 * s.used / most}%`}}), el('b', null, s.used))),
         el('td', {'data-name': 'Entries checked:'}, s.results ? `${s.checked} of ${s.results}` : 'none listed', s.unsure > 0 && el('div.sub', null, `${s.unsure} uncertain`))))));
     $('source-more').replaceChildren(open ? '' : el('p.more', null, el('button.btn', {type: 'button', onclick: () => { open = true; draw(); }}, `Show all ${rows.length}`)));
@@ -696,7 +896,7 @@ function chart(title, points) {
   const line = k => D.history.map(r => ({x: +new Date(r.date), y: r[k]}));
   $('history').append(el('h3', null, 'Progress over time'), days.size > 1
     ? el('div.charts', null, chart('Open goals', line('open')), chart('Theorems of the paper that are proved', line('proved')))
-    : el('p.empty', null, 'The charts start when there are two days of history.'));
+    : el('p.empty', null, D.v4 ? 'The v4 map has no separate Lean history yet. Repository activity below covers all versions.' : 'The charts start when there are two days of history.'));
   if (days.size > 1) {
     const last = new Map(D.history.map(r => [r.date.slice(0, 10), r]));
     $('history').append(el('details', {style: {'margin-top': '14px'}}, el('summary', null, 'Show as a table'), el('div.scroll', null, el('table.list', {style: {'margin-top': '10px'}},
@@ -707,7 +907,7 @@ function chart(title, points) {
     items.length ? el('ul.items', null, items.slice(0, 15).map(x => el('li', null, f(x))),
       items.length > 15 && el('li', null, `and ${num(items.length - 15)} more`)) : el('p.empty', null, empty));
   const who = login => link(`https://github.com/${encodeURIComponent(login)}`, login);
-  const missing = D.github ? '' : 'This page was built without data from GitHub.';
+  const missing = D.snapshot ? 'Reports unavailable in the local snapshot.' : D.github ? '' : 'This page was built without data from GitHub.';
   const claims = D.work.filter(w => w.by);
   const people = {};
   D.merged.forEach(p => { (people[p.by] = people[p.by] || []).push(p); });
@@ -720,7 +920,7 @@ function chart(title, points) {
     ranked.length > 0 && card('Contributors', ranked, ([login, prs]) => [who(login), el('div.sub', null, `${count(prs.length, 'merged pull request')}, the last one ${ago(prs[0].date)}`)], '') || '');
 }
 $('footer').append(
-  el('p', null, 'Computed from ', D.commit ? link(`${D.url}/tree/${D.commit}`, `commit ${D.commit.slice(0, 8)}`) : 'the repository', ` on ${new Date(D.generated).toLocaleString('en-GB', {dateStyle: 'long', timeStyle: 'short'})}. The summaries were written by AI agents who read the paper; `,
+  D.v4 ? el('p', null, 'Local v4 proposal. Repository work and prerequisite status are shared with the existing project. Reading links, assumptions and proposed Lean targets remain subject to review.') : el('p', null, 'Computed from ', D.commit ? link(`${D.url}/tree/${D.commit}`, `commit ${D.commit.slice(0, 8)}`) : 'the repository', ` on ${new Date(D.generated).toLocaleString('en-GB', {dateStyle: 'long', timeStyle: 'short'})}. The summaries were written by AI agents who read the paper; `,
     link(`${D.url}/blob/main/roadmap/README.md`, 'how far to trust them'), '.'),
   el('p', null, 'This project is independent of the author of the paper. The paper itself is not in the repository.'));
 })();

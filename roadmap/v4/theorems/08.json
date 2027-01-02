@@ -1,0 +1,272 @@
+[
+ {
+  "id": "8.1",
+  "page": 93,
+  "title": "Integration along split unipotent groups",
+  "summary": "Root exchange via Fourier expansion requires the indicated split unipotent quotient, commutator pairing and realization of the linear forms. Only the stated direction is needed.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [
+   150
+  ],
+  "words": [
+   196,
+   275
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "8.2",
+  "page": 94,
+  "title": "Coordinates and subgroups for unitary descent",
+  "summary": "Bases and subgroup definitions precede the proof that the final character is well-defined. The two proof blocks must be distinguished.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.1",
+   "8.3"
+  ],
+  "sources": [],
+  "words": [
+   607,
+   491
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "8.3",
+  "page": 95,
+  "title": "Construct the filtration used in descent",
+  "summary": "Computes the intermediate parabolic quotients, the split unipotent subgroup and its dimension from matrix restrictions. It precedes the final character check in 8.2.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [],
+  "words": [
+   178,
+   534
+  ],
+  "lean": [],
+  "label": "Construction-Proposition"
+ },
+ {
+  "id": "8.4",
+  "page": 97,
+  "title": "Combinatorics of the paired basis",
+  "summary": "The filtered unipotent subgroup has linear successive quotients under the weight symmetry. No use of the later exchange argument.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.1"
+  ],
+  "sources": [],
+  "words": [
+   164,
+   297
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "8.5",
+  "page": 97,
+  "title": "Fourier coefficients on the larger unitary group",
+  "summary": "Two sequences of exchanges with a basis change in between transfer a nonzero degenerate coefficient to the combined subgroup.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.1",
+   "8.1",
+   "8.2",
+   "8.3",
+   "8.4"
+  ],
+  "sources": [],
+  "words": [
+   72,
+   1630
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "8.6",
+  "page": 100,
+  "title": "Odd rank descent",
+  "summary": "Odd rank only. The semidirect product and character restriction identify the combined coefficient with the generic coefficient of the descent.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "8.2",
+   "8.3",
+   "8.5"
+  ],
+  "sources": [],
+  "words": [
+   138,
+   297
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "8.7",
+  "page": 102,
+  "title": "Even rank descent data",
+  "summary": "Even rank requires Heisenberg data and a polarization. This is the framework for the Weil action.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.1",
+   "8.2"
+  ],
+  "sources": [
+   28,
+   78,
+   94,
+   150
+  ],
+  "words": [
+   798,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "8.8",
+  "page": 103,
+  "title": "The auxiliary character in even rank",
+  "summary": "Constructs the local and global Weil actions, with a specific split-place formula. The character restriction matters in verifying the relations.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.5",
+   "8.7"
+  ],
+  "sources": [
+   32,
+   150
+  ],
+  "words": [
+   416,
+   3203
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "8.9",
+  "page": 109,
+  "title": "Even rank descent",
+  "summary": "The even-rank descent intertwines the translated functions with the oscillator action. The transformed coefficient has a nonzero test function.",
+  "area": "automorphic-forms",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "automorphic-forms",
+   "smooth-representations"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "8.2",
+   "8.5",
+   "8.7",
+   "8.8"
+  ],
+  "sources": [],
+  "words": [
+   190,
+   1451
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]

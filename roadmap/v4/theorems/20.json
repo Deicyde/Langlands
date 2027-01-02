@@ -1,0 +1,125 @@
+[
+ {
+  "id": "20.1",
+  "page": 393,
+  "title": "Étale and complex coefficient conventions",
+  "summary": "Defines étale and Betti conventions. Simplicity is in the category with all eigenidentities. The underlying perverse sheaf may decompose and nilpotent support is initially not required on the étale side.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "hecke-eigensheaves",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "13.2"
+  ],
+  "sources": [
+   10,
+   17,
+   19,
+   20,
+   70,
+   81
+  ],
+  "words": [
+   808,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "20.2",
+  "page": 395,
+  "title": "Comparison on the complex curve",
+  "summary": "Separates the nilpotence test, étale realization of the Betti eigenidentities, numerical vanishing-cycle comparison and compatibility of Satake normalizations. The comparison needs the given continuous coefficient-valued parameter.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "hecke-eigensheaves",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "13.2",
+   "13.4",
+   "20.1"
+  ],
+  "sources": [
+   10,
+   17,
+   20,
+   48,
+   50,
+   51,
+   82,
+   97,
+   116,
+   119,
+   130,
+   155
+  ],
+  "words": [
+   773,
+   5751
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "20.3",
+  "page": 404,
+  "title": "Uniqueness of the étale eigensheaf",
+  "summary": "Restrict to faithful E6 with order two or D4 with order three or symmetric group, a connected cover, genus at least two and continuous parameter over finite coefficient data. Simplicity and uniqueness up to scalar are in the eigenobject category. The result includes microlocal dimension one, nilpotent support and transport for a commuting lift and parameter identification.",
+  "area": "geometric-langlands",
+  "also": [
+   "sheaf-theory",
+   "weights"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "etale-sheaves",
+   "hecke-eigensheaves",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "15.17",
+   "16.6",
+   "17.10",
+   "19.15",
+   "19.16",
+   "20.1",
+   "20.2"
+  ],
+  "sources": [
+   140
+  ],
+  "words": [
+   245,
+   909
+  ],
+  "lean": [],
+  "label": "Theorem"
+ }
+]

@@ -1,0 +1,450 @@
+[
+ {
+  "id": "10.1",
+  "page": 126,
+  "title": "Vanishing cycles and Higgs covectors",
+  "summary": "Defines the specialization cofiber, local acyclicity conventions and duality pairing. Retain the assertions on extension of maps from the generic fiber as substantive background.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [],
+  "sources": [
+   82,
+   89
+  ],
+  "words": [
+   855,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "10.2",
+  "page": 127,
+  "title": "Vanishing for universally locally acyclic complexes",
+  "summary": "Vanishing criteria compare smooth pullbacks with a nonzero differential along an orbit. Equivariance on the generic fiber suffices under the local acyclicity hypothesis.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.1"
+  ],
+  "sources": [],
+  "words": [
+   210,
+   249
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "10.3",
+  "page": 128,
+  "title": "Generic Borel of a Higgs field",
+  "summary": "Sets the curve and regularity conditions for varying the integral lattice of a coadjoint field in positive characteristic.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [],
+  "sources": [],
+  "words": [
+   256,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "10.4",
+  "page": 128,
+  "title": "Lie algebra calculation for the generic Borel",
+  "summary": "First proves uniqueness of the annihilated Borel under the simple-root condition. The curve statement addresses fields with a Borel not defined over the function field.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.3"
+  ],
+  "sources": [
+   18,
+   33,
+   155
+  ],
+  "words": [
+   111,
+   910
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "10.5",
+  "page": 130,
+  "title": "Consequences of an irrational Borel",
+  "summary": "Passes from finiteness over each algebraically closed extension to a uniform nonempty good open. Retains the Borel-annihilation condition.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.3",
+   "10.4"
+  ],
+  "sources": [],
+  "words": [
+   80,
+   354
+  ],
+  "lean": [],
+  "label": "Corollary"
+ },
+ {
+  "id": "10.6",
+  "page": 130,
+  "title": "Families of proper flat curves",
+  "summary": "Supplies algebraicity, smoothness and the tangent calculation for the bundle stack. The curve and quotient hypotheses enter the cohomological dimension argument.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [],
+  "sources": [
+   81
+  ],
+  "words": [
+   115,
+   176
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "10.7",
+  "page": 131,
+  "title": "Hecke correspondences in a family",
+  "summary": "Fixes the relative curve, splitting torsor, Hecke kernels, chart and differential. The generic-fiber intermediate extension and normalization must be retained for later fusion arguments.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g",
+   "geometric-satake"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.1",
+   "10.6"
+  ],
+  "sources": [
+   133,
+   155
+  ],
+  "words": [
+   1835,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "10.8",
+  "page": 133,
+  "title": "Folded chains and diagonals",
+  "summary": "Local charts for chains of modifications with a controlled coordinate on the leg curve. Internal representability and projectivity checks belong to this setup.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.7"
+  ],
+  "sources": [
+   135,
+   142
+  ],
+  "words": [
+   1257,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "10.9",
+  "page": 135,
+  "title": "Choose points on the open cover",
+  "summary": "Finds the required affine coordinate neighborhood inside a prescribed open meeting the special fiber.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.7",
+   "10.8"
+  ],
+  "sources": [],
+  "words": [
+   35,
+   141
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "10.10",
+  "page": 135,
+  "title": "Pullback along the modification chain",
+  "summary": "The regularity condition is local on the discs. Smooth comparison and a varying deformation detect the cofiber outside this closed locus. The section on the regular locus is a separate output.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.2",
+   "10.6",
+   "10.8"
+  ],
+  "sources": [
+   18,
+   21,
+   155
+  ],
+  "words": [
+   143,
+   1660
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "10.11",
+  "page": 138,
+  "title": "Root calculation in the adjoint action",
+  "summary": "The product of root Chern classes computes the indicated degree after reduction to a Borel. A nowhere-zero section annihilating some Borel at each point yields a separate vanishing criterion.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [],
+  "sources": [
+   32
+  ],
+  "words": [
+   155,
+   389
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "10.12",
+  "page": 139,
+  "title": "Root bounds for folded chains",
+  "summary": "The chain construction gives a generically computed representation endomorphism. Its scalar on the top constituent is nonzero with characteristic-zero coefficients.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.8",
+   "10.10",
+   "10.11"
+  ],
+  "sources": [
+   20,
+   133,
+   155
+  ],
+  "words": [
+   700,
+   1937
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "10.13",
+  "page": 142,
+  "title": "Vanishing for a single object at an irrational Borel covector",
+  "summary": "The written proof specializes the stronger family argument to the trivial auxiliary group. Smooth projective connected fibers, tensor and fusion compatibility, simple-root nondegeneracy and a Borel not defined over the function field are essential.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.1",
+   "10.4",
+   "10.5",
+   "10.7",
+   "10.8",
+   "10.9",
+   "10.10",
+   "10.11",
+   "10.12"
+  ],
+  "sources": [],
+  "words": [
+   264,
+   2117
+  ],
+  "lean": [],
+  "label": "Theorem"
+ },
+ {
+  "id": "10.14",
+  "page": 143,
+  "title": "Vanishing for a representation-indexed family",
+  "summary": "The joint proof handles a reductive, possibly disconnected auxiliary group by a formal sum over irreducibles with maps finite on each summand. It requires the stated compatibility in both variables and trivial auxiliary action on the diagram data for the alternative formulation.",
+  "area": "sheaf-theory",
+  "also": [
+   "stacks"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "singular-support",
+   "etale-sheaves",
+   "bun-g"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.1",
+   "10.4",
+   "10.5",
+   "10.7",
+   "10.8",
+   "10.9",
+   "10.10",
+   "10.11",
+   "10.12"
+  ],
+  "sources": [],
+  "words": [
+   353,
+   0
+  ],
+  "lean": [],
+  "label": "Corollary"
+ }
+]

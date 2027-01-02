@@ -1,0 +1,298 @@
+[
+ {
+  "id": "2.1",
+  "page": 7,
+  "title": "Parameters, excursion assertions and the occurrence predicate",
+  "summary": "This setup is heterogeneous. Parts (1)–(7) include conventions and reductions. Part (8) incorporates mathematical compatibility assertions. Part (9) fixes a quantified occurrence predicate.",
+  "area": "parameters",
+  "also": [
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "weil-group",
+   "satake-parameters",
+   "excursion-operators",
+   "shtukas"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.9"
+  ],
+  "sources": [
+   31,
+   76,
+   80,
+   83,
+   102,
+   107,
+   120,
+   153
+  ],
+  "words": [
+   3250,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "2.2",
+  "page": 11,
+  "title": "Arithmetic and geometric monodromy closures",
+  "summary": "The abelian quotient of geometric versus arithmetic closure and purity of finite-determinant constituents are proved from monodromy and external input. No earlier numbered lemma is required.",
+  "area": "parameters",
+  "also": [],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "weil-group",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.1"
+  ],
+  "sources": [
+   47,
+   101
+  ],
+  "words": [
+   271,
+   414
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "2.3",
+  "page": 12,
+  "title": "Unramified twists and spherical characters",
+  "summary": "The local lemma transfers hyperspecial level through a Levi and compares normalized induction and Satake eigencharacters. Its proof uses local structure and integration, without a prior numbered theorem.",
+  "area": "parameters",
+  "also": [
+   "smooth-representations"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "weil-group",
+   "satake-parameters",
+   "hecke-algebras"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [
+   "2.1"
+  ],
+  "sources": [
+   31,
+   80
+  ],
+  "words": [
+   284,
+   609
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "2.4",
+  "page": 14,
+  "title": "Attach one parameter at all required places",
+  "summary": "For cusp forms first remove the central character on the fixed lattice and project nontrivially. For general representations use cuspidal support and exact local invariants. Preserve the Levi-level compatibility as well as (1).",
+  "area": "parameters",
+  "also": [
+   "automorphic-forms",
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "weil-group",
+   "satake-parameters",
+   "automorphic-forms",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [
+   "2.1",
+   "2.3"
+  ],
+  "sources": [
+   104,
+   120
+  ],
+  "words": [
+   258,
+   1597
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "2.5",
+  "page": 17,
+  "title": "Transport a matching parameter on the joint good locus",
+  "summary": "A source satisfying equation (2.4) is given. One needs finite geometric image of the complex cocycle, a reductive closure argument after restricting to a finite-index subgroup and a Jordan decomposition at every place of U.",
+  "area": "parameters",
+  "also": [],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "weil-group",
+   "satake-parameters",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M1",
+  "cites": [
+   "2.1"
+  ],
+  "sources": [],
+  "words": [
+   228,
+   619
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "2.6",
+  "page": 18,
+  "title": "Pass to a Levi and control the central twist",
+  "summary": "A maximal torus of the centralizer selects a Levi. After stripping a degree character, the residual parameter extends to the profinite group and has the required small centralizer.",
+  "area": "parameters",
+  "also": [],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "weil-group",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.1",
+   "2.2"
+  ],
+  "sources": [
+   31,
+   47
+  ],
+  "words": [
+   152,
+   687
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "2.7",
+  "page": 19,
+  "title": "Separate the adjoint factors of the dual Levi",
+  "summary": "Decompose the adjoint dual into diagram orbits, with finite separable stabilizer fields. Frobenius reciprocity controls Lie centralizers. The torus case gives no factors.",
+  "area": "parameters",
+  "also": [],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "weil-group",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.1"
+  ],
+  "sources": [
+   31
+  ],
+  "words": [
+   267,
+   384
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "2.8",
+  "page": 20,
+  "title": "Adjoint and abelian quotients of the source",
+  "summary": "Extension to integral models and quasi-compactness for truncations provide boundedness at a fixed level. The abelian factor cannot be dropped from the truncation argument.",
+  "area": "parameters",
+  "also": [],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "weil-group",
+   "satake-parameters"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [],
+  "sources": [
+   4,
+   35,
+   102
+  ],
+  "words": [
+   130,
+   1310
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "2.9",
+  "page": 22,
+  "title": "Excursion operators on automorphic functions",
+  "summary": "Change of level and change of group are separate. The latter requires a Satake comparison and a finite étale pullback above the trivial abelian shtuka. The derived inclusion has the stated simply connected restriction.",
+  "area": "parameters",
+  "also": [
+   "shtukas"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "weil-group",
+   "satake-parameters",
+   "shtukas",
+   "excursion-operators"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M1",
+  "cites": [
+   "2.8"
+  ],
+  "sources": [
+   18,
+   48,
+   51,
+   82,
+   83,
+   102,
+   153,
+   155
+  ],
+  "words": [
+   174,
+   5988
+  ],
+  "lean": [],
+  "label": "Lemma"
+ }
+]

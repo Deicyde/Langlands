@@ -1,0 +1,179 @@
+{
+ "tasks": {
+  "attractors": [],
+  "audit-automorphic-definition": [
+   "1.2"
+  ],
+  "audit-main-statement": [
+   "1.2"
+  ],
+  "audit-source-locations": [
+   "2.4",
+   "2.5",
+   "3.8"
+  ],
+  "audit-sources-hu": [],
+  "audit-sources-openai": [],
+  "automorphic-forms-space": [
+   "1.2"
+  ],
+  "borels-annihilating-covector": [],
+  "bun-g-algebraic": [
+   "10.7",
+   "13.1"
+  ],
+  "chebotarev": [
+   "3.2"
+  ],
+  "class-field-theory": [
+   "7.5"
+  ],
+  "curve-weil-group": [
+   "2.1",
+   "2.4"
+  ],
+  "cusp-forms-finite": [
+   "2.1",
+   "2.4"
+  ],
+  "cusp-forms": [
+   "2.1",
+   "2.4"
+  ],
+  "data-for-gln": [
+   "1.2"
+  ],
+  "data-for-gm": [
+   "1.2"
+  ],
+  "define-excursion-operators": [
+   "2.1",
+   "2.4"
+  ],
+  "dual-group-unique": [
+   "1.2"
+  ],
+  "eisenstein-continuation": [
+   "2.4",
+   "3.7"
+  ],
+  "etale-operations": [
+   "10.1",
+   "12.9"
+  ],
+  "exceptional-integral-forms": [],
+  "galois-form": [
+   "1.2"
+  ],
+  "lafforgue-gl": [
+   "5.2"
+  ],
+  "lafforgue-parametrization": [
+   "2.1",
+   "2.4"
+  ],
+  "local-acyclicity": [
+   "10.1",
+   "12.9"
+  ],
+  "modification-stacks": [
+   "10.7",
+   "13.1"
+  ],
+  "nearby-cycles-functor": [
+   "10.1",
+   "12.9"
+  ],
+  "occurrence-statement": [
+   "2.1",
+   "3.8",
+   "25.7"
+  ],
+  "parabolic-induction": [
+   "2.4",
+   "3.7"
+  ],
+  "parabolic-subgroups": [
+   "2.4",
+   "3.7"
+  ],
+  "perverse-t-structure": [
+   "12.5",
+   "20.3"
+  ],
+  "satake-equivalence": [
+   "10.7",
+   "13.1"
+  ],
+  "specified-source": [
+   "1.2"
+  ],
+  "state-hyperbolic-localization": [],
+  "theorem-3-1": [],
+  "theorem-3-2": [],
+  "theorem-3-3": [],
+  "theorem-3-4": [],
+  "theorem-4-4": [],
+  "theorem-4-5": [],
+  "theorem-4-8": [],
+  "theorem-45-14": [],
+  "theorem-6-12": [],
+  "theta-characteristic-exists": [
+   "4.1"
+  ],
+  "torus-target": [
+   "1.2"
+  ],
+  "trivial-target": [
+   "1.2"
+  ],
+  "weil-representation": [
+   "8.8"
+  ],
+  "whittaker-functionals": [
+   "4.3",
+   "5.4"
+  ],
+  "z-extension": [
+   "3.3"
+  ]
+ },
+ "goals": {
+  "Functoriality.DualGroup.nonempty": [
+   "1.2"
+  ],
+  "Functoriality.IsGoodPlace.map_parameter_of_geometricFrobenius": [
+   "1.2"
+  ],
+  "Functoriality.IsLocalComponent.nonempty_equiv": [
+   "1.2"
+  ],
+  "Functoriality.IsSatakeParameter.exists_conj": [
+   "1.2"
+  ],
+  "Functoriality.PinnedForm.exists_isBorelOver": [
+   "1.2"
+  ],
+  "Functoriality.PinnedForm.isHyperspecial_standardSubgroup": [
+   "1.2"
+  ],
+  "Functoriality.PinnedForm.nonempty_of_isBorelOver": [
+   "1.2"
+  ],
+  "Functoriality.exists_absoluteRootData": [
+   "1.2"
+  ],
+  "Functoriality.exists_isLocalComponent": [
+   "1.2"
+  ],
+  "Functoriality.exists_isSatakeParameter": [
+   "1.2"
+  ],
+  "Functoriality.langlands_functoriality": [
+   "1.2"
+  ],
+  "Functoriality.nonempty_geometricFrobenius": [
+   "1.2"
+  ]
+ }
+}

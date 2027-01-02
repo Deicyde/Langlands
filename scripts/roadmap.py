@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Check the roadmap and ask it questions.
 
+    scripts/roadmap.py --v4 inputs 1.2   proof inputs in reading order (add --boxed to stop at contracts)
+    scripts/roadmap.py --v4 show 1.2  use the v4 proposal with any of the commands below
     scripts/roadmap.py check           is the roadmap consistent? (CI runs this)
     scripts/roadmap.py stats           numbers: theorems, milestones, concepts, tasks
     scripts/roadmap.py show ID ...     everything about a theorem (4.8), a source (130 or [130]), a
@@ -41,10 +43,12 @@ def words(s):
 class Roadmap:
     """The files of roadmap/. `problems` collects what is wrong with them."""
 
-    def __init__(self, root=ROOT):
+    def __init__(self, root=ROOT, *, v4=False):
+        self.v4 = v4
+        folder = "roadmap/v4" if v4 else "roadmap"
         self.root, self.problems = root, []
         self.theorems = {}
-        for path in sorted(glob.glob(os.path.join(root, "roadmap/theorems/*.json"))):
+        for path in sorted(glob.glob(os.path.join(root, folder, "theorems/*.json"))):
             for t in self.read(path):
                 if t["id"] in self.theorems:
                     self.problem(path, f"theorem {t['id']} appears twice")
@@ -52,19 +56,31 @@ class Roadmap:
                     self.problem(path, f"theorem {t['id']} belongs to another file")
                 self.theorems[t["id"]] = t
         self.theorems = {i: self.theorems[i] for i in sorted(self.theorems, key=key)}
-        self.sources = {str(s["ref"]): s for s in self.read("roadmap/sources.json")}
-        self.milestones = {m["id"]: m for m in self.read("roadmap/milestones.json")}
-        self.table = self.read("roadmap/cases.json")
+        self.sources = {str(s["ref"]): s for s in self.read(folder + "/sources.json")}
+        self.milestones = {m["id"]: m for m in self.read(folder + "/milestones.json")}
+        self.table = self.read(folder + "/cases.json")
         self.cases = {c["id"]: c for c in self.table["cases"]}
         concepts = self.read("roadmap/concepts.json")
         self.areas = {a["id"]: a for a in concepts["areas"]}
         self.concepts = {c["id"]: c for c in concepts["concepts"]}
-        self.pieces = {p["id"]: p for p in self.read("roadmap/pieces.json")}
+        self.pieces = {p["id"]: p for p in self.read(folder + "/pieces.json")}
         self.goals = self.read("roadmap/goals.json")
         self.tasks = {}
         for path in sorted(glob.glob(os.path.join(root, "roadmap/tasks/*.md"))):
             t = self.read_task(path)
             self.tasks[t["id"]] = t
+        if v4:
+            # Keep task identity, status, claims, prerequisites and goal metadata upstream.
+            # No v1 theorem or bibliography number is meaningful by default in v4.
+            mapping = self.read("roadmap/v4/crosswalk.json")
+            self.dependencies = self.read("roadmap/v4/dependencies.json")
+            self.evidence = self.read("roadmap/v4/evidence.json")
+            for name, g in self.goals.items():
+                g["theorems"] = mapping["goals"].get(name, [])
+            for name, task in self.tasks.items():
+                task["theorems"] = mapping["tasks"].get(name, [])
+                task["sources"] = []
+                task["body"] = "Original v1 task. Numbers below refer to v1.\n\n" + task["body"]
         self.decls = None
         path = os.path.join(root, ".lake/check/decls.json")
         if os.path.exists(path):
@@ -263,11 +279,79 @@ class Roadmap:
         c = self.cycle({i: t["needs"] for i, t in self.tasks.items()})
         if c:
             P("roadmap/tasks", "tasks need each other in a circle: " + " → ".join(c))
+        if self.v4:
+            self.check_v4()
         return self.problems
 
+    def inputs(self, i, *, boxed=False):
+        """Proof graph. Branches form a union, never a minimal set of hypotheses."""
+        if boxed and self.dependencies[i].get("cut"):
+            return []
+        return [k for k, v in self.dependencies[i]["edges"].items()
+                if not v.get("staged") and v["role"] in ("logic", "branch", "local", "mixed")]
 
-def load(root=ROOT):
-    return Roadmap(root)
+    def check_v4(self):
+        def error(text):
+            self.problem("roadmap/v4", text)
+
+        if set(self.dependencies) != set(self.theorems):
+            error("dependency review has missing or unknown entries")
+            return
+        for i, d in self.dependencies.items():
+            if d.get("cut") and not self.evidence.get(i, {}).get("box"):
+                error(f"{i}: no contract for this boundary")
+            e = self.evidence.get(i, {})
+            expected = set(e.get("proofRefs", {})) | set(e.get("context", {})) | set(e.get("nested", []))
+            if not expected <= d["edges"].keys():
+                error(f"{i}: reference missing from dependency review")
+            for j, v in d["edges"].items():
+                if j not in self.theorems or i == j:
+                    error(f"{i}: invalid reference {j}")
+                if v.get("role") not in {"logic", "branch", "local", "mixed", "method", "joint",
+                                         "definition", "given", "open", "context"}:
+                    error(f"{i}: invalid dependency role for {j}")
+                if not v.get("why") or not v.get("pages") or not all(1 <= p <= 532 for p in v["pages"]):
+                    error(f"{i}: incomplete evidence for {j}")
+            if set(self.inputs(i)) != set(e.get("selected", [])) | (set(e.get("nested", [])) & set(self.inputs(i))):
+                error(f"{i}: proof inputs and evidence disagree")
+            box = e.get("box", {})
+            if bool(d.get("cut")) != bool(box.get("cut")):
+                error(f"{i}: inconsistent stopping condition")
+            if box and set(box.get("uses", [])) != {j for j in self.dependencies if self.dependencies[j]["edges"].get(i, {}).get("role") in ("logic", "branch", "local", "mixed")}:
+                error(f"{i}: incorrect list of direct consumers")
+        cycle = self.cycle({i: self.inputs(i) for i in self.dependencies})
+        if cycle:
+            error("circular proof dependencies: " + " → ".join(cycle))
+        if set(self.theorems) != set(self.evidence):
+            error("evidence must cover every entry exactly once")
+        for i, t in self.theorems.items():
+            e = self.evidence.get(i)
+            if not e:
+                continue
+            edges = e["selected"] + e["nested"] + e["reading"]
+            if set(t["cites"]) != set(edges):
+                error(f"{i}: evidence does not explain the graph")
+            for j in e.get("box", {}).get("uses", []) + [k for r in e["review"] for k in r["ids"]]:
+                if j not in self.theorems:
+                    error(f"{i}: unknown review reference {j}")
+        dispatch = self.table.get("dispatch", [])
+        if len(dispatch) != 8 or {item["root"] for item in dispatch} != {j for c in self.cases.values() for j in c["roots"]}:
+            error("the eight rows of 25.7 must match the six occurrence inputs")
+        for m in self.milestones.values():
+            if not set(m["roots"]) <= self.theorems.keys():
+                error(f"{m['id']}: unknown milestone root")
+        cells = {cell for c in self.cases.values() for cell in c["cells"]}
+        if cells != {r["id"] + ":" + c for r in self.table["rows"] for c in self.table["columns"]}:
+            error("incomplete case table")
+        for s in self.sources.values():
+            targets = {i for r in s["results"] for i in r["used_by"]}
+            if targets != {i for i, t in self.theorems.items() if s["ref"] in t["sources"]}:
+                error(f"{s['key']}: source links disagree")
+
+
+
+def load(root=ROOT, *, v4=False):
+    return Roadmap(root, v4=v4)
 
 
 # -- output ----------------------------------------------------------------------------------
@@ -285,8 +369,13 @@ def line(R, i):
 
 def show_theorem(R, i):
     t = R.theorems[i]
-    print(f"Theorem {i} (page {t['page']}): {t['title']}")
+    print(f"{t.get('label', 'Theorem')} {i} (page {t['page']}): {t['title']}")
     print(wrap(t["summary"]))
+    if R.v4:
+        e = R.evidence[i]
+        print("  proof inputs:", ", ".join(R.inputs(i)) or "none recorded")
+        for j, v in R.dependencies[i]["edges"].items():
+            print(wrap(f"{v['role']} {j} (pp. {', '.join(map(str, v['pages']))}) — {v['why']}"))
     print(f"  {t['milestone']}, {R.areas[t['area']]['title']}, {t['kind']}; about {t['words'][0]} words of "
           f"statement and {t['words'][1]} of proof")
     print(f"  in Lean: {', '.join(t['lean']) or 'not yet'} {('(' + R.state(i) + ')') if t['lean'] else ''}")
@@ -296,7 +385,7 @@ def show_theorem(R, i):
     for c in t["other"]:
         print(f"    also     {c}")
     if t["cites"]:
-        print("  rests on:")
+        print("  reading graph:" if R.v4 else "  rests on:")
         for c in t["cites"]:
             print("  " + line(R, c))
     print(f"  used by {len(R.cited_by[i])}: {', '.join(R.cited_by[i][:30])}"
@@ -313,7 +402,9 @@ def show(R, what):
     ref = what.strip("[]")
     if what in R.theorems:
         show_theorem(R, what)
-    elif ref in R.sources:
+    elif ref in R.sources or (R.v4 and any(s["key"] == ref for s in R.sources.values())):
+        if ref not in R.sources:
+            ref = next(k for k, s in R.sources.items() if s["key"] == ref)
         s = R.sources[ref]
         print(f"[{ref}] {s['authors']}, {s['title']} ({s['year']}) {s['url'] or ''}")
         if s["summary"]:
@@ -366,16 +457,44 @@ def path(R, i):
 
 
 def main():
+    v4 = sys.argv[1:2] == ["--v4"]
+    if v4:
+        sys.argv.pop(1)
     cmd, args = (sys.argv[1:2] or ["help"])[0], sys.argv[2:]
+    if v4 and cmd == "inputs":
+        R = load(v4=True)
+        roots = [x for x in args if x != "--boxed"] or ["1.2"]
+        seen = set()
+
+        def walk(i):
+            if i in seen:
+                return
+            if i not in R.dependencies:
+                sys.exit("unknown entry " + i)
+            seen.add(i)
+            boxed = "--boxed" in args and i not in roots
+            for j in R.inputs(i, boxed=boxed):
+                walk(j)
+            suffix = " [assumed]" if boxed and R.dependencies[i].get("cut") else ""
+            if not suffix:
+                for j, edge in R.dependencies[i]["edges"].items():
+                    if edge.get("staged") and edge["role"] == "mixed":
+                        print(f"  [earlier input from {j} for {i}] {edge['why']}")
+            print(line(R, i) + suffix)
+
+        for root in roots:
+            walk(root)
+        return
     if cmd not in ("check", "stats", "show", "path", "ready", "tasks", "unchecked"):
         print(__doc__)
         sys.exit(0 if cmd in ("help", "-h", "--help") else 2)
-    R = load()
+    R = load(v4=v4)
     if cmd == "check":
         problems = R.check()
         for p in problems:
             print(f"::error::{p}")
-        print(f"{len(R.theorems)} theorems, {len(R.sources)} sources, {len(R.concepts)} concepts, "
+        unit = "entries" if R.v4 else "theorems"
+        print(f"{len(R.theorems)} {unit}, {len(R.sources)} sources, {len(R.concepts)} concepts, "
               f"{len(R.tasks)} tasks: " + (f"{len(problems)} problems" if problems else "no problems"))
         sys.exit(1 if problems else 0)
     if cmd == "stats":
@@ -392,7 +511,7 @@ def main():
             show(R, a)
             print()
     elif cmd == "path":
-        for i in path(R, args[0] if args else "2.1"):
+        for i in path(R, args[0] if args else ("1.2" if v4 else "2.1")):
             print(line(R, i))
     elif cmd == "ready":
         for distance in ("now", "soon"):

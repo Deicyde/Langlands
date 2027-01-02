@@ -1,0 +1,317 @@
+[
+ {
+  "id": "9.1",
+  "page": 112,
+  "title": "Local characters and indices",
+  "summary": "Introduces split local coordinates for twisted quotients. The local root exchange here is independent of the global proof of 8.1.",
+  "area": "smooth-representations",
+  "also": [
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [
+   26,
+   78
+  ],
+  "words": [
+   337,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "9.2",
+  "page": 112,
+  "title": "Local calculation with smooth characters",
+  "summary": "Computes the first module by derivatives and successive modules by local exchange. The change of measure gives the determinant shift needed later.",
+  "area": "smooth-representations",
+  "also": [
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "9.1"
+  ],
+  "sources": [
+   26
+  ],
+  "words": [
+   83,
+   1029
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "9.3",
+  "page": 114,
+  "title": "Construct the descended space",
+  "summary": "This construction already needs existence theorems. Odd rank uses ordinary descent and even rank uses Fourier–Jacobi descent with the same extending character as the twist.",
+  "area": "smooth-representations",
+  "also": [
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.1",
+   "7.4",
+   "7.5",
+   "7.6",
+   "8.2",
+   "8.6",
+   "8.7",
+   "8.9"
+  ],
+  "sources": [],
+  "words": [
+   201,
+   0
+  ],
+  "lean": [],
+  "label": "Construction"
+ },
+ {
+  "id": "9.4",
+  "page": 114,
+  "title": "Translation and local properties of descent",
+  "summary": "Establishes translation stability and genericity, then local constituents only at almost all split places. The half-determinant adjustment in even rank is indispensable.",
+  "area": "smooth-representations",
+  "also": [
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.3",
+   "7.1",
+   "7.4",
+   "7.5",
+   "7.6",
+   "8.2",
+   "8.6",
+   "8.7",
+   "8.8",
+   "8.9",
+   "9.1",
+   "9.2",
+   "9.3",
+   "9.5"
+  ],
+  "sources": [
+   26,
+   154
+  ],
+  "words": [
+   151,
+   1133
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "9.5",
+  "page": 116,
+  "title": "Integral model for the quotient module",
+  "summary": "The integral realizes an isomorphism of vector spaces with a twisted group action. Ignoring the transformation law would leave the wrong local eigenvalues.",
+  "area": "smooth-representations",
+  "also": [
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "7.5",
+   "8.7",
+   "8.8",
+   "9.1"
+  ],
+  "sources": [
+   26
+  ],
+  "words": [
+   42,
+   204
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "9.6",
+  "page": 117,
+  "title": "The unitary Hasse kernel and cusp forms",
+  "summary": "The inner-form obstruction vanishes for this unitary group and the central quotient is compact. This justifies working on one space of compactly supported functions.",
+  "area": "smooth-representations",
+  "also": [
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "7.1"
+  ],
+  "sources": [
+   83,
+   120
+  ],
+  "words": [
+   61,
+   87
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "9.7",
+  "page": 117,
+  "title": "Identify the unitary output",
+  "summary": "One split place suffices for automorphy. Equality at almost all split places and finite centralizer exclude proper support and identify each excursion component. Only the existence assertion uses descent.",
+  "area": "smooth-representations",
+  "also": [
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "2.4",
+   "3.1",
+   "4.6",
+   "7.1",
+   "7.4",
+   "9.3",
+   "9.4",
+   "9.6"
+  ],
+  "sources": [
+   30,
+   120
+  ],
+  "words": [
+   108,
+   798
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "9.8",
+  "page": 119,
+  "title": "Compare the representations over E and F",
+  "summary": "The input is already a cuspidal constituent of the fixed excursion space. An intertwining-operator argument gives unitary unramified principal-series subquotients, with a possible finite-order twist only in the split case.",
+  "area": "smooth-representations",
+  "also": [
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "7.1",
+   "7.4"
+  ],
+  "sources": [
+   37,
+   101,
+   120,
+   131,
+   149
+  ],
+  "words": [
+   190,
+   3637
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "9.9",
+  "page": 124,
+  "title": "Special unitary occurrence",
+  "summary": "Requires a separable quadratic field, n at least three, and allows a larger constant field. When the curve is complete choose a split place so the twist used there disappears on restriction.",
+  "area": "smooth-representations",
+  "also": [
+   "automorphic-forms"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "smooth-representations",
+   "automorphic-forms"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "4.2",
+   "4.3",
+   "4.5",
+   "7.1",
+   "9.6",
+   "9.7",
+   "9.8"
+  ],
+  "sources": [
+   30
+  ],
+  "words": [
+   114,
+   683
+  ],
+  "lean": [],
+  "label": "Theorem"
+ }
+]

@@ -1,0 +1,276 @@
+[
+ {
+  "id": "24.1",
+  "page": 472,
+  "title": "Two stages of specialization",
+  "summary": "Common family specification. Use the full diagram action for a varying form, trivial geometric action and the selected trivialization in the other case. E1 is compatible for all legs of the original dual, E2 is one-leg for the enlarged dual and E3 is compatible with E1. The trace uses the component-group regular representation.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "etale-sheaves",
+   "geometric-satake"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "12.1",
+   "12.2",
+   "21.1",
+   "21.12",
+   "22.1",
+   "22.2",
+   "22.8",
+   "22.9"
+  ],
+  "sources": [
+   89
+  ],
+  "words": [
+   1115,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "24.2",
+  "page": 473,
+  "title": "Verify the hypotheses of comparison",
+  "summary": "Extends kernels and the family in the universally locally acyclic category, then checks the input hypotheses of the specialization theorem. It does not assert invariance of the total cofiber by itself.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "etale-sheaves",
+   "geometric-satake"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "10.1",
+   "10.14",
+   "12.6",
+   "21.12",
+   "22.8",
+   "22.9",
+   "24.1"
+  ],
+  "sources": [
+   18,
+   82,
+   89,
+   142,
+   155
+  ],
+  "words": [
+   285,
+   5439
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "24.3",
+  "page": 481,
+  "title": "Dualizing sheaf in the specialization family",
+  "summary": "The compactly supported pushforward over gluings preserves the family and contributes a torus and an affine shift. The trace multiplier depends on whole Frobenius cycles of root orbits and cannot vanish for a finite field.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "etale-sheaves",
+   "geometric-satake"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "12.2",
+   "12.3",
+   "12.4",
+   "12.5",
+   "21.1",
+   "21.12",
+   "24.1"
+  ],
+  "sources": [
+   134,
+   142
+  ],
+  "words": [
+   380,
+   3021
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "24.4",
+  "page": 486,
+  "title": "Trace comparison and existence of a specialized family",
+  "summary": "Separate propagation of the trace from existence of initial data. Specialize horizontally, push over the gluings, then specialize vertically. The trace is multiplied by q to the stated dimension times the factors q to each cycle length minus one. Only the geometrically split existence argument needs 22.10.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "etale-sheaves",
+   "geometric-satake"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "12.1",
+   "12.3",
+   "12.9",
+   "21.1",
+   "21.12",
+   "22.10",
+   "22.12",
+   "23.4",
+   "24.1",
+   "24.2",
+   "24.3"
+  ],
+  "sources": [],
+  "words": [
+   165,
+   326
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "24.5",
+  "page": 487,
+  "title": "Finite level bundle stacks",
+  "summary": "Defines a Hecke family at a nonzero effective level containing every ramified place. Besides H1 retain H2 on diagram representations, the precise Frobenius compatibility H3 and the isogeny on the connected torus of Z.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "etale-sheaves",
+   "geometric-satake"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "21.1",
+   "24.1"
+  ],
+  "sources": [
+   102
+  ],
+  "words": [
+   934,
+   0
+  ],
+  "lean": [],
+  "label": "Definition"
+ },
+ {
+  "id": "24.6",
+  "page": 489,
+  "title": "A Hecke family with nonzero trace at a rational point",
+  "summary": "Given nonzero total-cofiber trace, find a fixed vertex with nonzero stalk trace and lift it to the finite-level stack. Produce a Hecke family there. The complete-curve case permits depth one, the split case fixes a basepoint trivialization and E7 needs the central twist.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians",
+   "smooth-representations"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "etale-sheaves",
+   "geometric-satake",
+   "hecke-algebras"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "12.1",
+   "12.2",
+   "12.3",
+   "12.5",
+   "21.1",
+   "21.12",
+   "22.1",
+   "22.8",
+   "22.9",
+   "24.5",
+   "24.7"
+  ],
+  "sources": [
+   48,
+   51,
+   82,
+   102,
+   117,
+   155
+  ],
+  "words": [
+   315,
+   4359
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "24.7",
+  "page": 492,
+  "title": "Normalize the Satake identification",
+  "summary": "Inside the pullback proof, kernel identification requires preserving the pinning, convolution, fusion, leg permutations and the arithmetic structure. Earlier orbit comparisons inside 24.6 are used without assuming its conclusion.",
+  "area": "sheaf-theory",
+  "also": [
+   "affine-grassmannians"
+  ],
+  "kind": "sheaves",
+  "needs": [
+   "nearby-cycles",
+   "etale-sheaves",
+   "geometric-satake"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M7",
+  "cites": [
+   "21.1",
+   "22.8",
+   "22.9",
+   "24.1"
+  ],
+  "sources": [
+   48,
+   51,
+   82,
+   102,
+   155
+  ],
+  "words": [
+   104,
+   3020
+  ],
+  "lean": [],
+  "label": "Claim"
+ }
+]

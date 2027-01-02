@@ -1,0 +1,99 @@
+[
+ {
+  "id": "11.1",
+  "page": 147,
+  "title": "Auxiliary group from a pinned simple group",
+  "summary": "Constructs the central enlargement J with primitive coroots and a diagram-invariant grading cocharacter. The extra central coordinate in type E7 must be retained.",
+  "area": "reductive-groups",
+  "also": [
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "hecke-stacks"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [],
+  "sources": [],
+  "words": [
+   435,
+   699
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "11.2",
+  "page": 148,
+  "title": "Geometry of modifications for the auxiliary group",
+  "summary": "In the specified group a field in the indicated locus yields an isolated regular modification with nonzero pairing. The coweight choice distinguishes the highest coroot from a minuscule lift.",
+  "area": "reductive-groups",
+  "also": [
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "hecke-stacks"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "11.1"
+  ],
+  "sources": [
+   95,
+   96
+  ],
+  "words": [
+   282,
+   1907
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "11.3",
+  "page": 151,
+  "title": "Compare isolated modifications and their sheaves",
+  "summary": "First proves a geometric criterion, then applies it to an isolated modification, then chooses one under the field condition. The last part only needs the listed representations and their duals.",
+  "area": "reductive-groups",
+  "also": [
+   "sheaf-theory",
+   "stacks"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "reductive-group-schemes",
+   "hecke-stacks",
+   "etale-sheaves"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M3",
+  "cites": [
+   "10.1",
+   "10.6",
+   "10.7",
+   "11.1",
+   "11.2"
+  ],
+  "sources": [
+   14,
+   82,
+   135,
+   137,
+   142
+  ],
+  "words": [
+   761,
+   3469
+  ],
+  "lean": [],
+  "label": "Lemma"
+ }
+]

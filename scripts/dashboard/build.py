@@ -2,6 +2,7 @@
 """Build the dashboard that GitHub Pages serves (.github/workflows/dashboard.yml).
 
     python3 scripts/dashboard/build.py OUT_DIR               # collect, then write the site
+    python3 scripts/dashboard/build.py OUT_DIR --v4          # select the v4 proposal
     python3 scripts/dashboard/build.py OUT_DIR --offline     # without GitHub: roadmap and Lean only
     python3 scripts/dashboard/build.py OUT_DIR --data FILE   # write the page from a saved data.json
 
@@ -59,6 +60,11 @@ def collect_roadmap(R):
                  "cites": [number[c] for c in t["cites"]], "needs": t["needs"], "sources": t["sources"],
                  "lean": t["lean"], "state": R.state(i), "pieces": pieces.get(i, [])}
                 for i, t in R.theorems.items()]
+    if R.v4:
+        for t in theorems:
+            i = t["id"]
+            d = R.dependencies[i]
+            t.update(label=R.theorems[i]["label"], audit=d, inputs=[number[j] for j in R.inputs(i)])
     cases = []
     for c in R.cases.values():
         need = R.closure(c["roots"])
@@ -71,7 +77,7 @@ def collect_roadmap(R):
     for t in R.theorems.values():
         for s in t["sources"]:
             used[s] = used.get(s, 0) + 1
-    sources = [{"ref": s["ref"], "authors": s["authors"], "title": s["title"], "year": s["year"], "url": s["url"],
+    sources = [{"ref": s["ref"], "key": s.get("key"), "authors": s["authors"], "title": s["title"], "year": s["year"], "url": s["url"],
                 "used": used.get(s["ref"], 0), "results": len(s["results"]),
                 "checked": sum(bool(r.get("checked")) for r in s["results"]),
                 "unsure": sum(not r["sure"] and not r.get("checked") for r in s["results"])} for s in R.sources.values()]
@@ -96,7 +102,7 @@ def collect_work(R, sorries):
         if not R.task_open(t):
             continue
         waits = [R.tasks[n]["title"] for n in t["needs"] if n in R.tasks and R.task_open(R.tasks[n])]
-        work.append({"key": f"task {t['id']}", "title": t["title"], "text": first_sentence(t["body"]), "kind": t["kind"],
+        work.append({"key": f"task {t['id']}", "title": t["title"], "text": first_sentence(t["body"].split("\n\n", 1)[-1] if R.v4 else t["body"]), "kind": t["kind"],
                      "area": t["area"], "milestone": t["milestone"], "level": t["level"], "theorems": t["theorems"],
                      "url": f"{GH}/blob/main/{t['file']}", "file": "", "standard": "**Standard result.**" in t["body"],
                      "needed": False, "issue": 0, "by": "", "waits": waits,
@@ -129,7 +135,7 @@ def collect_issues(work):
     return reports
 
 
-def collect_pulls():
+def collect_pulls(v4=False):
     out, merged = [], []
     # GitHub holds CI back on the first pull request of a new contributor.
     held = {r["head_sha"] for r in json.loads(gh(
@@ -156,6 +162,10 @@ def collect_pulls():
             state = "waits for a review"
         out.append({"number": p["number"], "title": p["title"], "url": p["html_url"], "by": p["user"]["login"],
                     "date": p["updated_at"], "state": state})
+        if v4:
+            # Mentions suggest related work, not ownership or closure.
+            text = p["title"] + " " + (p.get("body") or "")
+            out[-1]["refs"] = sorted({int(n) for n in re.findall(r"(?<![\w/])#(\d+)\b", text)})
     closed = json.loads(gh("api", f"repos/{REPO}/pulls?state=closed&sort=updated&direction=desc&per_page=100"))
     for p in closed:
         if p["merged_at"]:
@@ -172,19 +182,24 @@ def collect_ci():
             "running": bool(runs and not runs[0]["conclusion"])}
 
 
-def collect(offline):
-    R = roadmap.load()
+def collect(offline, v4=False):
+    R = roadmap.load(v4=v4)
     sorries = read(".lake/check/sorries.json", [])
     decls = [d["state"] for d in (R.decls or {}).values()]
     data = {"repo": REPO, "url": GH, "generated": now().strftime("%Y-%m-%dT%H:%M:%SZ"), "commit": git("rev-parse", "HEAD"),
             "decls": {s: decls.count(s) for s in ("done", "reduced", "open")},
             "history": read(".lake/check/history.json", []), "github": not offline,
             "reports": [], "pulls": [], "merged": [], "ci": {"state": "", "url": "", "running": False}}
+    if v4:
+        data.update(v4=True, hasDecls=R.decls is not None, dispatch=R.table["dispatch"], history=[], hasGoals=os.path.exists(os.path.join(ROOT, ".lake/check/sorries.json")))
     data.update(collect_roadmap(R))
     data["work"] = collect_work(R, sorries)
     if not offline:
         data["reports"] = collect_issues(data["work"])
-        data["pulls"], data["merged"] = collect_pulls()
+        data["pulls"], data["merged"] = collect_pulls(v4)
+        if v4:
+            for w in data["work"]:
+                w["related"] = [p for p in data["pulls"] if w["issue"] in p["refs"]]
         data["ci"] = collect_ci()
     return data
 
@@ -195,7 +210,7 @@ def main(argv):
         with open(argv[argv.index("--data") + 1], encoding="utf-8") as f:
             data = json.load(f)
     else:
-        data = collect("--offline" in argv)
+        data = collect("--offline" in argv, "--v4" in argv)
     os.makedirs(out, exist_ok=True)
     text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     with open(os.path.join(out, "data.json"), "w", encoding="utf-8") as f:

@@ -1,0 +1,406 @@
+[
+ {
+  "id": "21.1",
+  "page": 406,
+  "title": "Exceptional groups and diagram actions",
+  "summary": "Sets the exceptional and triality data, distinguishing geometric from arithmetic diagram action. The enlarged group has a central torus in the connected dual, which need not be central in the semidirect product.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "2.1",
+   "11.1",
+   "12.1",
+   "12.2",
+   "12.3",
+   "12.4",
+   "12.5"
+  ],
+  "sources": [],
+  "words": [
+   1175,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "21.2",
+  "page": 408,
+  "title": "Auxiliary data for split simple groups",
+  "summary": "Excludes an everywhere unramified eligible parameter in genus zero, gives positive degree after one puncture otherwise, and allows sufficiently large multiplicities on an existing complement.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.1"
+  ],
+  "sources": [
+   144
+  ],
+  "words": [
+   133,
+   210
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "21.3",
+  "page": 409,
+  "title": "Galois groups and local lifting",
+  "summary": "Lifts finitely many local representations with finite wild image over a common totally ramified base. Tame lifting and the wild obstruction calculation have different scopes. Controlled enlargements of the excluded divisor matter later.",
+  "area": "function-fields",
+  "also": [
+   "foundations",
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory",
+   "valuation-rings"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.4",
+   "21.5",
+   "21.6"
+  ],
+  "sources": [
+   42
+  ],
+  "words": [
+   339,
+   1622
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "21.4",
+  "page": 411,
+  "title": "Control the Brauer obstruction",
+  "summary": "Kills a p-torsion Brauer class trivial after completion using the allowed changes of base and coordinate. It concerns a kernel, not arbitrary Brauer classes.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [],
+  "sources": [
+   42
+  ],
+  "words": [
+   29,
+   768
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "21.5",
+  "page": 412,
+  "title": "First cohomology with finite coefficients",
+  "summary": "After allowable changes, finite module classes in degree one lift and the obstruction in degree two vanishes upon testing the completion kernel.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.4"
+  ],
+  "sources": [],
+  "words": [
+   56,
+   414
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "21.6",
+  "page": 413,
+  "title": "Lift the finite group action",
+  "summary": "Induction on the finite wild group uses the elementary abelian part of its center. Extending an abstract lift and matching its prescribed restriction are different steps.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.5"
+  ],
+  "sources": [],
+  "words": [
+   45,
+   200
+  ],
+  "lean": [],
+  "label": "Claim"
+ },
+ {
+  "id": "21.7",
+  "page": 414,
+  "title": "Two traits for specialization",
+  "summary": "Fixes compatible systems of torsors, the two valuation bases and semilinear automorphisms. The action on a lifted closed point is arithmetic Frobenius.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.1"
+  ],
+  "sources": [
+   89
+  ],
+  "words": [
+   531,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "21.8",
+  "page": 415,
+  "title": "Choose auxiliary points on the curve",
+  "summary": "Globalizes the local lifts at a nonempty finite set. Both the equality of geometric images and the factorization of the arithmetic quotient over the base must be retained.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.1",
+   "21.3"
+  ],
+  "sources": [
+   93,
+   129,
+   139,
+   142
+  ],
+  "words": [
+   210,
+   1426
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "21.9",
+  "page": 417,
+  "title": "Lift the curve with marked points",
+  "summary": "Fixes a lifting with the asserted monodromy properties, the generic punctures, local parameters and inertia and Frobenius elements for gluing.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.1",
+   "21.7",
+   "21.8"
+  ],
+  "sources": [
+   89
+  ],
+  "words": [
+   371,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "21.10",
+  "page": 418,
+  "title": "Lifts over the generic divisor",
+  "summary": "Uses the Frobenius relation to split off a finite part and a commuting nilpotent part. The correction conjugating powers of inertia lies in the geometric group.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.9"
+  ],
+  "sources": [],
+  "words": [
+   176,
+   488
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "21.11",
+  "page": 419,
+  "title": "Control at the auxiliary closed point",
+  "summary": "Requires finite index of the geometric group, positive logarithmic degree, a marked point off the punctures and the choice of generic monodromy group. Constructs a semilinear smoothing with controlled diagram stabilizers.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "21.7",
+   "21.8",
+   "21.9",
+   "21.10"
+  ],
+  "sources": [
+   1,
+   52,
+   89,
+   142
+  ],
+  "words": [
+   464,
+   3398
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "21.12",
+  "page": 424,
+  "title": "Lift the curve, parameter and Frobenius data",
+  "summary": "For U equal to X require residue size above five, trivial diagram Frobenius, adjoint identity modulo ell squared on a stable lattice, and square divisor class. Also choose y0 off the exceptional set. Retain the compatible lifts, arithmetic action, marked orbit and connected stabilizer quotients. The generic image is Q for a varying form and Qg otherwise.",
+  "area": "function-fields",
+  "also": [
+   "parameters",
+   "ramification"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "galois-parameters",
+   "ramification-theory"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M6",
+  "cites": [
+   "2.1",
+   "2.2",
+   "4.1",
+   "4.5",
+   "12.1",
+   "12.2",
+   "21.1",
+   "21.2",
+   "21.7",
+   "21.8",
+   "21.11"
+  ],
+  "sources": [],
+  "words": [
+   908,
+   1577
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]

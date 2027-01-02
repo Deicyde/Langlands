@@ -1,0 +1,212 @@
+[
+ {
+  "id": "4.1",
+  "page": 43,
+  "title": "Differentials with prescribed divisor parity",
+  "summary": "Supplies a differential with even orders. The odd-characteristic square-root argument and the characteristic-two differential argument are separate.",
+  "area": "function-fields",
+  "also": [],
+  "kind": "geometry",
+  "needs": [
+   "curves-divisors",
+   "theta-characteristics"
+  ],
+  "other": [],
+  "distance": "soon",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [
+   16
+  ],
+  "words": [
+   27,
+   94
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "4.2",
+  "page": 43,
+  "title": "Pinned groups and Whittaker data",
+  "summary": "Fixes the global generic character, local coordinates and shift determined by a differential. Existence of that shift has content.",
+  "area": "parameters",
+  "also": [
+   "stacks"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "4.1"
+  ],
+  "sources": [],
+  "words": [
+   282,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "4.3",
+  "page": 43,
+  "title": "Adjust the level simultaneously",
+  "summary": "Local genericity and the specified subquotients of unramified unitary principal series after twisting allow a finite succession of changes preserving nonvanishing. Part (2) normalizes a more general character.",
+  "area": "parameters",
+  "also": [
+   "stacks"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "4.2"
+  ],
+  "sources": [
+   38
+  ],
+  "words": [
+   233,
+   844
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "4.4",
+  "page": 45,
+  "title": "Torus coefficients for the lifting obstruction",
+  "summary": "The second-cohomology vanishing is for a discrete primary torsion module. On a complete curve the asserted vanishing is only for the characteristic-primary piece.",
+  "area": "parameters",
+  "also": [
+   "stacks"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [],
+  "sources": [
+   118
+  ],
+  "words": [
+   94,
+   873
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "4.5",
+  "page": 47,
+  "title": "Lift a parameter through a central torus",
+  "summary": "Separates lifting on a proper open from allowing controlled inertia at one point of a complete curve. The unitary restriction and purity assertions use extra hypotheses.",
+  "area": "parameters",
+  "also": [
+   "stacks"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "level-structures",
+   "dual-group-l-group"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "2.2",
+   "4.4"
+  ],
+  "sources": [],
+  "words": [
+   479,
+   1146
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "4.6",
+  "page": 49,
+  "title": "Constant terms at full level",
+  "summary": "A minimal parabolic with nonzero constant term gives cuspidal support retaining the level. An annihilator inclusion suffices before specializing to generalized eigenfunctions.",
+  "area": "parameters",
+  "also": [
+   "stacks"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "2.3"
+  ],
+  "sources": [
+   104,
+   120
+  ],
+  "words": [
+   138,
+   493
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "4.7",
+  "page": 50,
+  "title": "Recognize a parameter using representations",
+  "summary": "Finite joint kernel makes the polynomial tests sufficient for Hecke finiteness. Cuspidality needs the centralizer equality and one of the two representation tests. Excursion decomposition additionally requires central invariance. Even orthogonal ambiguity survives up to an outer automorphism.",
+  "area": "parameters",
+  "also": [
+   "stacks"
+  ],
+  "kind": "automorphic",
+  "needs": [
+   "galois-parameters",
+   "level-structures"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M2",
+  "cites": [
+   "2.1",
+   "2.3",
+   "2.4",
+   "3.1",
+   "4.2",
+   "4.6"
+  ],
+  "sources": [
+   30
+  ],
+  "words": [
+   700,
+   1703
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]

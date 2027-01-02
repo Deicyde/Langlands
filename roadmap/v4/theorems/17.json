@@ -1,0 +1,353 @@
+[
+ {
+  "id": "17.1",
+  "page": 338,
+  "title": "Families of critical modules",
+  "summary": "Fixes relative differential modules, characteristic varieties and varying marked-point conventions. This is a relative support condition on the whole family.",
+  "area": "d-modules",
+  "also": [
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "d-modules",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "14.3",
+   "14.5"
+  ],
+  "sources": [
+   86
+  ],
+  "words": [
+   617,
+   0
+  ],
+  "lean": [],
+  "label": "Set-up"
+ },
+ {
+  "id": "17.2",
+  "page": 338,
+  "title": "Monodromy condition for local systems",
+  "summary": "Finiteness of the comparison set and inheritance of reductivity and the centralizer conditions are needed before varying the oper.",
+  "area": "d-modules",
+  "also": [
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "d-modules",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1"
+  ],
+  "sources": [],
+  "words": [
+   144,
+   371
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "17.3",
+  "page": 339,
+  "title": "Uniform monic relation for expressions in Taylor coefficients",
+  "summary": "For a fixed finite weight list and auxiliary point disjoint from moving marks, polynomial expressions in its Taylor coefficients satisfy a uniform monic relation on the specified affine open.",
+  "area": "d-modules",
+  "also": [
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "d-modules",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "14.1",
+   "14.3",
+   "17.2"
+  ],
+  "sources": [
+   123,
+   126,
+   140
+  ],
+  "words": [
+   236,
+   1728
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "17.4",
+  "page": 342,
+  "title": "Averaging with the symmetric-group projector",
+  "summary": "Defines the averaging operation by the symmetric-group projector on a multiple Hecke transform. Its signs require the specific Satake convention.",
+  "area": "d-modules",
+  "also": [
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "d-modules",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1"
+  ],
+  "sources": [
+   119
+  ],
+  "words": [
+   396,
+   0
+  ],
+  "lean": [],
+  "label": "Construction"
+ },
+ {
+  "id": "17.5",
+  "page": 343,
+  "title": "Boundedness, nonvanishing and filtration of the averaging functor",
+  "summary": "The averaging functor has a bounded local dependence range and acts nontrivially on eigenobjects. The finite filtration assertion for localized quotients requires the higher Tor hypothesis.",
+  "area": "d-modules",
+  "also": [
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "d-modules",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "13.4",
+   "14.3",
+   "14.11",
+   "14.14",
+   "15.7",
+   "15.8",
+   "17.4"
+  ],
+  "sources": [
+   21,
+   49,
+   86,
+   114,
+   155
+  ],
+  "words": [
+   248,
+   3039
+  ],
+  "lean": [],
+  "label": "Proposition"
+ },
+ {
+  "id": "17.6",
+  "page": 348,
+  "title": "Critical twisting in families",
+  "summary": "Moving insertions away from the graphs yield commuting filtered operators with controlled symbols. The finite polynomial parameters force the relevant quotient to have nilpotent relative characteristic variety.",
+  "area": "d-modules",
+  "also": [
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "d-modules",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "13.2",
+   "14.1",
+   "14.3",
+   "14.5",
+   "14.7",
+   "14.11",
+   "14.12",
+   "17.1"
+  ],
+  "sources": [],
+  "words": [
+   662,
+   1133
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "17.7",
+  "page": 350,
+  "title": "Differential operators on a smooth affine variety",
+  "summary": "Finite generation over differential operators with a finite-type commutative parameter algebra allows detection using finite-codimension ideals. Elementwise detection need not use reduced fibers alone.",
+  "area": "d-modules",
+  "also": [
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "d-modules",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [],
+  "sources": [],
+  "words": [
+   70,
+   247
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "17.8",
+  "page": 351,
+  "title": "Coherent modules in a family",
+  "summary": "Extends averaging to coherent relative families and controls projection, base change and characteristic supports. The auxiliary larger open depends on the target open.",
+  "area": "d-modules",
+  "also": [
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "d-modules",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "13.2",
+   "13.4",
+   "17.1",
+   "17.4",
+   "17.5"
+  ],
+  "sources": [
+   86,
+   142
+  ],
+  "words": [
+   426,
+   1144
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "17.9",
+  "page": 353,
+  "title": "Restriction to a quasi-compact open",
+  "summary": "A bounded coherent relative complex on a smooth projective parameter space descends to an extension- and subquotient-closed category under the nilpotent characteristic and derived-fiber assumptions.",
+  "area": "d-modules",
+  "also": [
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "d-modules",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "17.1",
+   "17.7",
+   "17.8"
+  ],
+  "sources": [],
+  "words": [
+   118,
+   765
+  ],
+  "lean": [],
+  "label": "Lemma"
+ },
+ {
+  "id": "17.10",
+  "page": 355,
+  "title": "Generation by opers with apparent singularities",
+  "summary": "The classification statement is restricted to the three indicated diagram types and simple eigenobjects. Local nilpotence and projective-family arguments produce a common constituent on an open. Comparison then respects the splitting torsor.",
+  "area": "d-modules",
+  "also": [
+   "weights"
+  ],
+  "kind": "geometry",
+  "needs": [
+   "opers",
+   "d-modules",
+   "local-systems"
+  ],
+  "other": [],
+  "distance": "far",
+  "milestone": "M5",
+  "cites": [
+   "13.1",
+   "14.5",
+   "14.7",
+   "15.11",
+   "15.17",
+   "16.6",
+   "16.7",
+   "17.2",
+   "17.3",
+   "17.4",
+   "17.5",
+   "17.6",
+   "17.7",
+   "17.8",
+   "17.9"
+  ],
+  "sources": [
+   15,
+   86,
+   126,
+   142
+  ],
+  "words": [
+   164,
+   3603
+  ],
+  "lean": [],
+  "label": "Proposition"
+ }
+]
