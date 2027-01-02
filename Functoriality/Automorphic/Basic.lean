@@ -1,5 +1,5 @@
 /-
-Copyright (c) 2026 The function-field-functoriality contributors. All rights reserved.
+Copyright (c) 2026 The Langlands contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
 module
@@ -16,8 +16,8 @@ Let `G` be an affine algebraic group over a global function field `F`. The group
 
 * `IsAutomorphicForm φ`: the function `φ` is invariant under left translation by `G(F)`, and its right translates span
   an admissible representation of `G(𝔸)`. Admissible includes smooth, so `φ` is right invariant under an open
-  subgroup. This is the definition of Borel and Jacquet over a function field; moderate growth is not asked for,
-  because it is automatic there.
+  subgroup. This follows Borel and Jacquet. Moderate growth is not asked for, because it should be automatic over a
+  function field. The task `audit-automorphic-definition` compares this with the convention of the paper.
 * `IsAutomorphic π`: the representation `π` is irreducible, and it is a quotient of a subrepresentation of the space of
   automorphic forms. So `π` is an irreducible subquotient of that space, not necessarily a subrepresentation.
 * `IsLocalComponent π v σ`: the irreducible representation `σ` of `G(F_v)` maps nontrivially to the restriction of `π`.
